@@ -1,6 +1,7 @@
 package com.dijitalite.fiyattakip
 
 import android.annotation.SuppressLint
+import android.app.AlarmManager
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -15,6 +16,7 @@ import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
 import android.os.PowerManager
+import android.os.SystemClock
 import android.webkit.SslErrorHandler
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -43,6 +45,7 @@ class TakipServisi : Service() {
 
     companion object {
         const val KANAL = "takip"
+        const val TUR = "com.dijitalite.fiyattakip.TUR"
         const val BILDIRIM_NO = 7
         private val gunluk = ArrayDeque<String>()
         var sonTur: String = "henüz yok"
@@ -107,16 +110,18 @@ class TakipServisi : Service() {
         kayit("Servis başladı. Her ${ayar.aralikDk} dakikada bir kontrol edilecek.")
     }
 
+    private var turSuruyor = false
+
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (!calisiyor) {
-            calisiyor = true
-            ana.post { tur() }
-        }
+        calisiyor = true
+        // İlk başlatma ya da alarmın tetiklediği tur
+        if (!turSuruyor) ana.post { tur() }
         return START_STICKY
     }
 
     override fun onDestroy() {
         calisiyor = false
+        alarmIptal()
         ana.removeCallbacksAndMessages(null)
         web?.destroy()
         web = null
@@ -153,14 +158,29 @@ class TakipServisi : Service() {
 
     // ------------------------------------------------------------------ tur
 
+    private fun alarmNiyeti(): PendingIntent {
+        val i = Intent(this, TakipServisi::class.java).setAction(TUR)
+        // Servis zaten ön planda çalıştığı için alarm onu doğrudan uyandırır.
+        return PendingIntent.getService(this, 1, i, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+    }
+
+    private fun alarmIptal() {
+        (getSystemService(Context.ALARM_SERVICE) as AlarmManager).cancel(alarmNiyeti())
+    }
+
+    /** Bir sonraki turu Android'in alarm servisiyle kurar: telefon derin uykudayken de çalışır. */
     private fun sonrakiTur() {
+        turSuruyor = false
         if (!calisiyor) return
+        val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        val zaman = SystemClock.elapsedRealtime() + ayar.aralikDk * 60_000L
+        am.setAndAllowWhileIdle(AlarmManager.ELAPSED_REALTIME_WAKEUP, zaman, alarmNiyeti())
         kilit?.let { if (it.isHeld) it.release() }
-        ana.postDelayed({ tur() }, ayar.aralikDk * 60_000L)
     }
 
     private fun tur() {
-        if (!calisiyor) return
+        if (!calisiyor || turSuruyor) return
+        turSuruyor = true
         if (!ayar.hazir) {
             kayit("Ayarlar eksik: erişim anahtarını gir.")
             sonrakiTur()
