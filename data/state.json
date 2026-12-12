@@ -14,22 +14,70 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-12T23:27:22+03:00",
- "ev_arama": {},
- "ev_arama_islenen": {},
+ "ev_ajan_son": "2026-12-12T23:51:22+03:00",
+ "ev_arama": {
+  "MLE.41910.LDV": "2026-12-12T23:51+03:00",
+  "MSM6M974": "2026-12-12T23:51+03:00"
+ },
+ "ev_arama_islenen": {
+  "ara|MLE.41910.LDV|amazon": "2026-12-12T23:49:44+03:00",
+  "ara|MLE.41910.LDV|beymen": "2026-12-12T23:51:16+03:00",
+  "ara|MLE.41910.LDV|hepsiburada": "2026-12-12T23:49:22+03:00",
+  "ara|MLE.41910.LDV|idefix": "2026-12-12T23:51:01+03:00",
+  "ara|MLE.41910.LDV|mediamarkt": "2026-12-12T23:50:36+03:00",
+  "ara|MLE.41910.LDV|n11": "2026-12-12T23:49:58+03:00",
+  "ara|MLE.41910.LDV|pttavm": "2026-12-12T23:50:09+03:00",
+  "ara|MLE.41910.LDV|teknosa": "2026-12-12T23:50:24+03:00",
+  "ara|MLE.41910.LDV|trendyol": "2026-12-12T23:49:34+03:00",
+  "ara|MLE.41910.LDV|vatan": "2026-12-12T23:50:47+03:00",
+  "ara|MSM6M974|amazon": "2026-12-12T23:47:29+03:00",
+  "ara|MSM6M974|beymen": "2026-12-12T23:49:06+03:00",
+  "ara|MSM6M974|hepsiburada": "2026-12-12T23:47:02+03:00",
+  "ara|MSM6M974|idefix": "2026-12-12T23:48:50+03:00",
+  "ara|MSM6M974|mediamarkt": "2026-12-12T23:48:25+03:00",
+  "ara|MSM6M974|n11": "2026-12-12T23:47:44+03:00",
+  "ara|MSM6M974|pttavm": "2026-12-12T23:47:55+03:00",
+  "ara|MSM6M974|teknosa": "2026-12-12T23:48:11+03:00",
+  "ara|MSM6M974|trendyol": "2026-12-12T23:47:16+03:00",
+  "ara|MSM6M974|vatan": "2026-12-12T23:48:39+03:00"
+ },
  "ev_uyarildi": false,
- "last_check": "2026-12-12T23:27+03:00",
+ "last_check": "2026-12-12T23:51+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
   "0a1af4c96f": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-12T23:51+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T23:45:05+03:00",
    "id": "0a1af4c96f",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T23:51+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356"
   },
   "111cf560af": {
@@ -46,11 +94,11 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:22:39+03:00",
+   "home_ts": "2026-12-12T23:45:17+03:00",
    "id": "111cf560af",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:27+03:00",
+   "last_seen": "2026-12-12T23:51+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -69,32 +117,93 @@
   },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 9503.04,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "AYMETDTM": {
+     "fiyat": 9503.04,
+     "stokta": true,
+     "zaman": "2026-12-12T23:51+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T23:45:31+03:00",
    "id": "2799314dc3",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T23:51+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9503.04,
+     "satici": "AYMETDTM",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377"
   },
   "398c0e0b0b": {
    "added": "2026-12-12T23:27+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-12T23:45:43+03:00",
    "id": "398c0e0b0b",
+   "last_error": "fiyat bulunamadı",
    "product": "MLE.41910.LDV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88"
   },
+  "73e6ea99dc": {
+   "added": "2026-12-12T23:51+03:00",
+   "ev": true,
+   "id": "73e6ea99dc",
+   "product": "MSM6M974",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186"
+  },
   "7ba5b1e135": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 13100.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 13100.0,
+     "stokta": true,
+     "zaman": "2026-12-12T23:51+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T23:45:55+03:00",
    "id": "7ba5b1e135",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T23:51+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 13100.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922"
   },
   "9c9c227d4a": {
@@ -111,11 +220,11 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:22:53+03:00",
+   "home_ts": "2026-12-12T23:46:09+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:27+03:00",
+   "last_seen": "2026-12-12T23:51+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -134,22 +243,80 @@
   },
   "9cbdd448fc": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 8999.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8999.0,
+     "stokta": true,
+     "zaman": "2026-12-12T23:51+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T23:46:22+03:00",
    "id": "9cbdd448fc",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T23:51+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8999.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716"
+  },
+  "a289c33ec0": {
+   "added": "2026-12-12T23:51+03:00",
+   "ev": true,
+   "id": "a289c33ec0",
+   "product": "MLE.41910.LDV",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-pm-HBC0000CDKYM7"
   },
   "a9823cc324": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 13500.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "Blacktech": {
+     "fiyat": 13500.0,
+     "stokta": true,
+     "zaman": "2026-12-12T23:51+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T23:46:38+03:00",
    "id": "a9823cc324",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T23:51+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 13500.0,
+     "satici": "Blacktech",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "teknosa.com",
+   "title": "Bosch MSM6M974 Bosch 1600 W Uzun Mikser",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555"
   },
   "ak0bd106041f": {
@@ -662,14 +829,68 @@
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190"
   },
+  "d0362f39cf": {
+   "added": "2026-12-12T23:51+03:00",
+   "ev": true,
+   "id": "d0362f39cf",
+   "product": "MSM6M974",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH"
+  },
+  "d4ce10b2a2": {
+   "added": "2026-12-12T23:51+03:00",
+   "ev": true,
+   "id": "d4ce10b2a2",
+   "product": "MSM6M974",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX"
+  },
+  "eab0c61d15": {
+   "added": "2026-12-12T23:51+03:00",
+   "ev": true,
+   "id": "eab0c61d15",
+   "product": "MSM6M974",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"
+  },
   "f6484dbc09": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 18446.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "ithalpazar": {
+     "fiyat": 18446.0,
+     "stokta": true,
+     "zaman": "2026-12-12T23:51+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T23:46:49+03:00",
    "id": "f6484dbc09",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T23:51+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 18446.0,
+     "satici": "ithalpazar",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah",
    "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075"
   }
  },
