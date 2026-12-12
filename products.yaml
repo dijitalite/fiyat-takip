@@ -1,0 +1,34 @@
+# Takip edilen ürünler
+# Her ürün için:
+#   ad:          Bildirimlerde görünecek ad
+#   model_kodu:  Üreticinin TAM model kodu (renk/varyant eki dahil). Eşleştirme buna göre yapılır.
+#   barkod:      EAN/GTIN numarası (varsa). Ek doğrulama için kullanılır.
+#   hedef_fiyat: Bu fiyatın altına inince ayrıca "HEDEF" uyarısı gelir (isteğe bağlı).
+#   baglantilar: Başlangıçta bildiğin mağaza bağlantıları. Bunlar onaysız takibe girer.
+#   haric_kodlar: Eşleşmemesi gereken benzer kodlar (diğer renk varyantları gibi).
+#   haric_magazalar: İzlenmeyecek mağazalar (alan adı ya da sayfa bağlantısı).
+# Bu dosyayı masaüstü panel de düzenler.
+
+urunler:
+  - ad: Bosch Serie 6 ErgoMaster El Blenderı
+    model_kodu: MSM6M974
+    barkod: "4242005561582"
+    hedef_fiyat: 6500
+    baglantilar:
+      - https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36
+
+  - ad: Mondaine Doppio Solar (mavi kordon)
+    model_kodu: MLE.41910.LDV
+    barkod: "7611382672506"
+    hedef_fiyat: 20000
+    haric_kodlar: [MLE.41910.LBV, MLE.41910.LCV, MLE.41910.LQV, MLE.41910.SM]
+    baglantilar:
+      - https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8
+
+# Genel ayarlar
+ayarlar:
+  min_dusus_yuzde: 3          # Bundan küçük düşüşler için bildirim gönderilmez
+  supheli_dusus_yuzde: 30     # Diğer mağazaların ortancasından bu kadar ucuzsa "şüpheli" etiketi
+  onay_okuma_sayisi: 2        # Yeni fiyat kaç ardışık okumada görülürse geçerli sayılır
+  aylik_arama_siniri: 800     # Brave aramalarının aylık üst sınırı (ücretsiz kredi ~1000)
+  gunluk_ozet_saati: 9        # Günlük "sistem çalışıyor" özeti (Türkiye saati)

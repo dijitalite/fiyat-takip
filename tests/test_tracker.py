@@ -1,0 +1,189 @@
+import json
+
+from tracker.alerts import decide, needs_recheck
+from tracker.prices import clean_url, match_product, parse_number, parse_tr_price, read_page
+
+CFG = {"onay_okuma_sayisi": 2, "min_dusus_yuzde": 3, "supheli_dusus_yuzde": 30}
+
+# Hepsiburada'nın tarayıcıda yüklenmiş sayfasındaki yapıya benzer örnek (12.12.2026'da gözlenen alanlar)
+HB_LD = {
+    "@context": "https://schema.org", "@type": "WebPage",
+    "@graph": [{
+        "@type": "Product", "name": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W MSM6M974",
+        "gtin13": "4242005561582", "sku": "HBCV0000CCKL36",
+        "offers": {"@type": "Offer", "price": "8544.90", "priceCurrency": "TRY",
+                   "availability": "https://schema.org/InStock", "seller": {"@type": "Organization", "name": "Bosch"}},
+    }],
+}
+HB_HTML = f"""<html><head><title>Bosch Serie 6 MSM6M974 Fiyatı</title>
+<script type="application/ld+json">{json.dumps(HB_LD)}</script></head><body>
+<div data-test-id="default-price">8.544,90 TL</div>
+<div data-test-id="merchant-name">BakserLTD</div><div data-test-id="price-current-price">8.553,09 TL</div>
+<div data-test-id="merchant-name">senalpazar</div><div data-test-id="price-current-price">8.645,00 TL</div>
+</body></html>"""
+HB_URL = "https://www.hepsiburada.com/bosch-msm6m974-p-HBCV0000CCKL36"
+
+
+def test_price_parsing():
+    assert parse_tr_price("8.544,90 TL") == 8544.90
+    assert parse_tr_price("7.076 TL") == 7076
+    assert parse_tr_price("₺23.550") == 23550
+    assert parse_number("8544.90") == 8544.90
+    assert parse_number("7.076") == 7076
+    assert parse_number("1.234.567,5") == 1234567.5
+    assert parse_number(799) == 799.0
+
+
+def test_clean_url():
+    u = ("https://www.hepsiburada.com/x-p-HB1?magaza=y%C4%B1lmazev&utm_source=akakce"
+         "&wt_pc=akakce&adj_t=abc&mwebtoapp=1&v=1.96.9")
+    assert clean_url(u) == "https://www.hepsiburada.com/x-p-HB1"
+    assert clean_url("https://shop.com/urun?id=5&utm_medium=cpc") == "https://shop.com/urun?id=5"
+
+
+def test_hepsiburada_reading():
+    r = read_page(HB_HTML, HB_URL)
+    assert r.ok and "4242005561582" in r.gtins
+    prices = sorted(o.price for o in r.offers)
+    assert prices == [8544.90, 8553.09, 8645.00]
+    assert r.best.price == 8544.90
+
+
+def test_match_by_gtin_and_code():
+    r = read_page(HB_HTML, HB_URL)
+    assert match_product(HB_HTML, r, "MSM6M974", "4242005561582")[0]
+    assert not match_product(HB_HTML, r, "MSM6M974", "4242000000000")[0]  # farklı barkod
+    assert match_product(HB_HTML, r, "MSM6M974", None)[0]  # barkod yoksa kod
+
+
+def test_variant_trap():
+    html = "<html><title>Mondaine Doppio Solar MLE.41910.LBV Siyah</title><body>23.000 TL</body></html>"
+    r = read_page(html, "https://saatci.com/a")
+    ok, why = match_product(html, r, "MLE.41910.LDV", None, ["MLE.41910.LBV"])
+    assert not ok and "varyant" in why
+    generic = "<html><title>Mondaine Doppio Solar MLE.41910 Erkek Kol Saati</title></html>"
+    assert not match_product(generic, read_page(generic, "https://x.com"), "MLE.41910.LDV", None)[0]
+    good = "<html><title>Mondaine MLE 41910 LDV Doppio</title></html>"
+    assert match_product(good, read_page(good, "https://x.com"), "MLE.41910.LDV", None)[0]
+    longer = "<html><title>Bosch MSM6M974X özel seri</title></html>"
+    assert not match_product(longer, read_page(longer, "https://x.com"), "MSM6M974", None)[0]
+
+
+def test_foreign_currency_ignored():
+    ld = {"@type": "Product", "name": "MLE.41910.LDV",
+          "offers": {"@type": "Offer", "price": "379.00", "priceCurrency": "GBP"}}
+    html = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
+    r = read_page(html, "https://johnlewis.com/x")
+    assert not r.currency_ok and not r.ok
+
+
+def test_out_of_stock():
+    ld = {"@type": "Product", "name": "X", "offers": {"@type": "Offer", "price": "100",
+          "priceCurrency": "TRY", "availability": "https://schema.org/OutOfStock"}}
+    r = read_page(f'<script type="application/ld+json">{json.dumps(ld)}</script>', "https://a.com")
+    assert r.offers[0].in_stock is False
+
+
+def test_alert_needs_two_readings():
+    l = {}
+    # ilk kayıt iki okumada oturur, alarm yok
+    assert decide(l, 7500, "", True, CFG, None, None) is None
+    assert decide(l, 7500, "", True, CFG, None, None) is None
+    assert l["confirmed_price"] == 7500
+    # tek seferlik hatalı 4.000 TL okuması alarm üretmez
+    assert decide(l, 4000, "", True, CFG, None, None) is None
+    assert needs_recheck(l)
+    assert decide(l, 7500, "", True, CFG, None, None) is None  # ikinci okumada düzeldi
+    assert l["confirmed_price"] == 7500 and not needs_recheck(l)
+    # gerçek düşüş: iki okuma -> alarm
+    assert decide(l, 6900, "s", True, CFG, None, None) is None
+    ev = decide(l, 6900, "s", True, CFG, None, None)
+    assert ev and ev.kind == "dusus" and ev.old == 7500 and ev.new == 6900
+    # aynı fiyat için tekrar alarm yok
+    assert decide(l, 6900, "s", True, CFG, None, None) is None
+
+
+def test_small_drop_ignored_and_target():
+    l = {"confirmed_price": 7000.0}
+    decide(l, 6950, "", True, CFG, None, None)
+    assert decide(l, 6950, "", True, CFG, None, None) is None  # %0,7 düşüş
+    decide(l, 6480, "", True, CFG, 6500, None)
+    ev = decide(l, 6480, "", True, CFG, 6500, None)
+    assert ev.kind == "hedef"
+
+
+def test_out_of_stock_no_alert_and_suspicious():
+    l = {"confirmed_price": 7500.0}
+    assert decide(l, 4000, "", False, CFG, None, 7400) is None
+    decide(l, 4000, "x", True, CFG, None, 7400)
+    ev = decide(l, 4000, "x", True, CFG, None, 7400)
+    assert ev and ev.suspicious
+
+
+# ---------------------------------------------------------------- panel veri katmanı
+from panel import model as pm
+
+
+def _state():
+    return {"last_check": "2026-12-12T14:30+03:00", "listings": {
+        "a": {"id": "a", "product": "MSM6M974", "url": "https://www.hepsiburada.com/x", "store": "hepsiburada.com",
+              "status": "approved", "last_seen": "2026-12-12T14:30+03:00", "confirmed_price": 8544.9,
+              "offers": [{"satici": "öne çıkan satıcı", "fiyat": 8544.9, "stokta": True},
+                         {"satici": "BakserLTD", "fiyat": 8553.09, "stokta": True}]},
+        "b": {"id": "b", "product": "MSM6M974", "url": "https://kucukdukkan.com/bosch", "store": "kucukdukkan.com",
+              "status": "approved", "last_seen": "2026-12-12T14:30+03:00",
+              "offers": [{"satici": "", "fiyat": 6999.0, "stokta": True}]},
+        "c": {"id": "c", "product": "MSM6M974", "url": "https://stoksuz.com/b", "store": "stoksuz.com",
+              "status": "approved", "offers": [{"satici": "", "fiyat": 5000.0, "stokta": False}]},
+    }}
+
+
+def test_panel_comparison_and_exclusion():
+    data = pm.load_products(open("products.yaml", encoding="utf-8").read())
+    p = pm.find_product(data, "MSM6M974")
+    rows = pm.comparison(_state(), p)
+    assert rows[0].store == "kucukdukkan.com" and rows[0].is_best
+    assert any(r.store == "stoksuz.com" and not r.is_best for r in rows)
+    s = {x.code: x for x in pm.summaries(_state(), data)}["MSM6M974"]
+    assert s.best == 6999.0 and s.stores == 3
+    assert pm.toggle_exclusion(p, "https://kucukdukkan.com/bosch", whole_store=True)
+    rows = pm.comparison(_state(), p)
+    assert [r for r in rows if r.store == "kucukdukkan.com"][0].status == "hariç"
+    assert [r for r in rows if r.is_best][0].price == 8544.9
+    assert not pm.toggle_exclusion(p, "https://kucukdukkan.com/bosch", whole_store=True)
+    text = pm.dump_products(data)
+    again = pm.load_products(text)
+    assert pm.find_product(again, "MLE.41910.LDV")["barkod"] == "7611382672506"
+
+
+def test_panel_history_series():
+    csv_text = ("zaman,urun,magaza,satici,fiyat,stokta,url\n"
+                "2026-12-10T10:00+03:00,MSM6M974,a,,8000,1,https://a\n"
+                "2026-12-10T10:00+03:00,MSM6M974,b,,7600,1,https://b\n"
+                "2026-12-11T10:00+03:00,MSM6M974,b,,7600,0,https://b\n"
+                "2026-12-12T10:00+03:00,MSM6M974,a,,7400,1,https://a\n")
+    p = {"model_kodu": "MSM6M974"}
+    s = pm.lowest_price_series(csv_text, p, {"listings": {}})
+    assert [v for _, v in s] == [7600, 8000, 7400]
+
+
+def test_sync_exclusion_and_discovery_flow(tmp_path, monkeypatch):
+    import tracker.main as m
+    st = {"listings": {}, "tg_offset": 0, "search_usage": {"month": "", "count": 0}, "last_summary": "",
+          "last_discover": {}}
+    products = {"MSM6M974": {"ad": "B", "model_kodu": "MSM6M974", "baglantilar": ["https://kucukdukkan.com/bosch?utm_source=x"],
+                             "haric_magazalar": ["kucukdukkan.com"]}}
+    m.sync_products(st, products)
+    (l,) = st["listings"].values()
+    assert l["url"] == "https://kucukdukkan.com/bosch" and l["status"] == "excluded"
+    products["MSM6M974"]["haric_magazalar"] = []
+    m.sync_products(st, products)
+    assert l["status"] == "approved"
+
+
+def test_new_store_cheaper_alert():
+    l = {"cand_price": 6999.0, "cand_count": 1}  # keşifte ilk okuma
+    ev = decide(l, 6999.0, "", True, CFG, None, 8544.9, others_min=8544.9)
+    assert ev and ev.kind == "yeni" and ev.old == 8544.9
+    l2 = {"cand_price": 9000.0, "cand_count": 1}
+    assert decide(l2, 9000.0, "", True, CFG, None, 8544.9, others_min=8544.9) is None
