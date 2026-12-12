@@ -349,3 +349,35 @@ def test_raw_to_pass():
     ps = m.raw_to_pass(raw, l, {"MSM6M974": {"model_kodu": "MSM6M974", "barkod": "4242005561582"}})
     assert ps["ok"] and ps["match_ok"] and sorted(o["fiyat"] for o in ps["offers"]) == [8544.9, 8553.09]
     assert not m.raw_to_pass({"hata": "HTTP 403"}, l, {})["ok"]
+
+
+def test_marketplace_search_flow():
+    import tracker.main as m
+    products = {"MLE.41910.LDV": {"ad": "Saat", "model_kodu": "MLE.41910.LDV"},
+                "MSM6M974": {"ad": "Blender", "model_kodu": "MSM6M974"}}
+    st = {"listings": {}}
+    tasks = m.search_tasks(st, products)
+    assert len(tasks) == 2 * len(m.PAZARYERLERI)
+    raw_tr = {"links": [
+        ["https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-123456?boutiqueId=1", "Bosch MSM6M974 Uzun Mikser"],
+        ["https://www.trendyol.com/bosch/msm6m874-blender-p-999", "Bosch MSM6M874"],
+        ["https://www.trendyol.com/sr?q=MSM6M974", "ara"],
+    ]}
+    raw_amz = {"links": [["https://www.amazon.com.tr/Bosch-MSM6M974-ErgoMaster/dp/B0ABCDEF12/ref=sr_1", "Bosch Serie 6"]]}
+    raw_hb = {"links": [
+        ["https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8", "Mondaine"],
+        ["https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000XXXXX", "Mondaine"],
+    ]}
+    ts = m.now_tr().isoformat(timespec="seconds")
+    readings = {
+        "ara|MSM6M974|trendyol": {"ts": ts, "passes": [{"raw": raw_tr}]},
+        "ara|MSM6M974|amazon": {"ts": ts, "passes": [{"raw": raw_amz}]},
+        "ara|MLE.41910.LDV|hepsiburada": {"ts": ts, "passes": [{"raw": raw_hb}]},
+    }
+    assert m.process_searches(st, products, readings) == 3
+    urls = sorted(l["url"] for l in st["listings"].values())
+    assert "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-123456" in urls
+    assert "https://www.amazon.com.tr/Bosch-MSM6M974-ErgoMaster/dp/B0ABCDEF12" in urls
+    assert not any("lbv" in u or "msm6m874" in u for u in urls)          # yanlış varyant/model alınmaz
+    assert m.process_searches(st, products, readings) == 0               # aynı okuma iki kez işlenmez
+    assert m.search_tasks(st, products) == []                            # 48 saat yeniden arama yok

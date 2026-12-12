@@ -311,6 +311,90 @@ def raw_to_pass(raw: dict, l, products) -> dict:
     return make_pass("".join(parts), l["url"], products[l["product"]])
 
 
+# Telefonun her ürünü aradığı pazaryerleri: arama sayfası ve ürün sayfası adres kalıbı.
+PAZARYERLERI = {
+    "hepsiburada": ("https://www.hepsiburada.com/ara?q={q}", r"https://www\.hepsiburada\.com/[^\s\"'?#]*-p-[A-Za-z0-9]+"),
+    "trendyol": ("https://www.trendyol.com/sr?q={q}", r"https://www\.trendyol\.com/[^\s\"'?#]*-p-\d+"),
+    "amazon": ("https://www.amazon.com.tr/s?k={q}", r"https://www\.amazon\.com\.tr/(?:[^\s\"'?#/]+/)?dp/[A-Z0-9]{10}"),
+    "n11": ("https://www.n11.com/arama?q={q}", r"https://www\.n11\.com/urun/[^\s\"'?#]+"),
+    "pttavm": ("https://www.pttavm.com/arama?q={q}", r"https://www\.pttavm\.com/[^\s\"'?#]*-p-\d+"),
+    "teknosa": ("https://www.teknosa.com/arama/?s={q}", r"https://www\.teknosa\.com/[^\s\"'?#]*-p-\d+"),
+    "mediamarkt": ("https://www.mediamarkt.com.tr/tr/search.html?query={q}",
+                   r"https://www\.mediamarkt\.com\.tr/tr/product/[^\s\"'?#]+\.html"),
+    "vatan": ("https://www.vatanbilgisayar.com/arama/{q}/", r"https://www\.vatanbilgisayar\.com/[^\s\"'?#/]+\.html"),
+    "idefix": ("https://www.idefix.com/arama?q={q}", r"https://www\.idefix\.com/[^\s\"'?#]*-p-\d+"),
+    "beymen": ("https://www.beymen.com/tr/search?q={q}", r"https://www\.beymen\.com/tr/p_[^\s\"'?#]+"),
+}
+ARAMA_EVERY_H = 48
+MAX_PER_STORE = 4
+
+
+def search_tasks(st, products):
+    """Süresi gelen ürünler için her pazaryerinde arama görevleri."""
+    from urllib.parse import quote
+    now = now_tr()
+    done = st.setdefault("ev_arama", {})
+    tasks = []
+    for code in products:
+        ts = done.get(code)
+        if ts and (now - datetime.fromisoformat(ts)).total_seconds() < ARAMA_EVERY_H * 3600:
+            continue
+        for name, (tpl, _) in PAZARYERLERI.items():
+            tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(code)), "urun": code, "magaza": name})
+    return tasks
+
+
+def links_from_search(raw: dict, store: str, code: str) -> list[str]:
+    """Arama sonucundaki ürün bağlantılarından, model kodu geçenleri seçer."""
+    import re as _re
+    from .prices import code_regex
+    pat = _re.compile(PAZARYERLERI[store][1])
+    rx = code_regex(code)
+    out = []
+    for a in raw.get("links") or []:
+        href, text = (a[0], a[1]) if isinstance(a, list) else (a.get("h", ""), a.get("t", ""))
+        m = pat.match(href or "")
+        if not m:
+            continue
+        url = clean_url(m.group(0))
+        hay = (text + " " + url.replace("-", " ")).upper().replace("İ", "I").replace("ı", "I")
+        if rx.search(hay) and url not in out:
+            out.append(url)
+        if len(out) >= MAX_PER_STORE:
+            break
+    return out
+
+
+def process_searches(st, products, readings: dict) -> int:
+    """Telefonun arama sonuçlarından yeni ürün sayfalarını takibe alır."""
+    added = 0
+    finished = set()
+    for rid, r in readings.items():
+        if not rid.startswith("ara|") or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
+            continue
+        st["ev_arama_islenen"][rid] = r["ts"]
+        _, code, store = rid.split("|", 2)
+        if code not in products or store not in PAZARYERLERI:
+            continue
+        raw = (r.get("passes") or [{}])[0].get("raw") or {}
+        finished.add(code)
+        if raw.get("hata"):
+            continue
+        for url in links_from_search(raw, store, code):
+            if is_excluded(products[code], url):
+                continue
+            lid = listing_id(url)
+            if lid in st["listings"]:
+                continue
+            st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
+                                   "status": "approved", "source": "pazaryeri arama", "ev": True,
+                                   "added": now_tr().isoformat(timespec="minutes")}
+            added += 1
+    for code in finished:
+        st.setdefault("ev_arama", {})[code] = now_tr().isoformat(timespec="minutes")
+    return added
+
+
 # Telefonun ilk turlarında tüm pazaryerlerinin okunabilirliği denenir (arama sayfaları).
 ERISIM_TESTI = {
     "test_trendyol": "https://www.trendyol.com/sr?q=MSM6M974",
@@ -335,6 +419,8 @@ def write_home_tasks(st, products, cfg):
              for l in st["listings"].values()
              if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
              and l.get("source") != "akakce"]
+    if ev_enabled(cfg):
+        tasks += search_tasks(st, products)
     if not st.get("erisim_testi_bitti"):
         tasks += [{"id": k, "url": u, "urun": "", "magaza": k.removeprefix("test_")} for k, u in ERISIM_TESTI.items()]
     os.makedirs(DATA_DIR, exist_ok=True)
@@ -451,6 +537,14 @@ def run_checks(st, products, cfg):
     # 1) Evdeki ajanın gönderdiği okumalar
     home = load_home()
     readings = home.get("okumalar") or {}
+    if any(k.startswith("test_") for k in readings):
+        st["erisim_testi_bitti"] = True
+    found = process_searches(st, products, readings)
+    if found:
+        print(f"Pazaryeri aramalarından {found} yeni ürün sayfası takibe alındı.")
+    homes = [l for l in st["listings"].values()
+             if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
+             and l.get("source") != "akakce"]
     used = 0
     for l in homes:
         r = readings.get(l["id"])

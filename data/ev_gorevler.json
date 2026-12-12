@@ -13,64 +13,124 @@
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "test_trendyol",
+   "id": "ara|MSM6M974|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada"
+  },
+  {
+   "id": "ara|MSM6M974|trendyol",
    "url": "https://www.trendyol.com/sr?q=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "trendyol"
   },
   {
-   "id": "test_amazon",
+   "id": "ara|MSM6M974|amazon",
    "url": "https://www.amazon.com.tr/s?k=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "amazon"
   },
   {
-   "id": "test_n11",
+   "id": "ara|MSM6M974|n11",
    "url": "https://www.n11.com/arama?q=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "n11"
   },
   {
-   "id": "test_pttavm",
+   "id": "ara|MSM6M974|pttavm",
    "url": "https://www.pttavm.com/arama?q=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "pttavm"
   },
   {
-   "id": "test_teknosa",
+   "id": "ara|MSM6M974|teknosa",
    "url": "https://www.teknosa.com/arama/?s=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "teknosa"
   },
   {
-   "id": "test_mediamarkt",
+   "id": "ara|MSM6M974|mediamarkt",
    "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "mediamarkt"
   },
   {
-   "id": "test_vatan",
+   "id": "ara|MSM6M974|vatan",
    "url": "https://www.vatanbilgisayar.com/arama/MSM6M974/",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "vatan"
   },
   {
-   "id": "test_beymen",
-   "url": "https://www.beymen.com/tr/search?q=MSM6M974",
-   "urun": "",
-   "magaza": "beymen"
-  },
-  {
-   "id": "test_idefix",
+   "id": "ara|MSM6M974|idefix",
    "url": "https://www.idefix.com/arama?q=MSM6M974",
-   "urun": "",
+   "urun": "MSM6M974",
    "magaza": "idefix"
   },
   {
-   "id": "test_hepsiburada_arama",
-   "url": "https://www.hepsiburada.com/ara?q=MSM6M974",
-   "urun": "",
-   "magaza": "hepsiburada_arama"
+   "id": "ara|MSM6M974|beymen",
+   "url": "https://www.beymen.com/tr/search?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "beymen"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "hepsiburada"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|trendyol",
+   "url": "https://www.trendyol.com/sr?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "trendyol"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|amazon",
+   "url": "https://www.amazon.com.tr/s?k=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "amazon"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|n11",
+   "url": "https://www.n11.com/arama?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "n11"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|pttavm",
+   "url": "https://www.pttavm.com/arama?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "pttavm"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "teknosa"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "mediamarkt"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/MLE.41910.LDV/",
+   "urun": "MLE.41910.LDV",
+   "magaza": "vatan"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|idefix",
+   "url": "https://www.idefix.com/arama?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "idefix"
+  },
+  {
+   "id": "ara|MLE.41910.LDV|beymen",
+   "url": "https://www.beymen.com/tr/search?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "beymen"
   }
  ]
 }

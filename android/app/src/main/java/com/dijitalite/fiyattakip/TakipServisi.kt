@@ -74,7 +74,12 @@ class TakipServisi : Service() {
               var mn=q('[data-test-id="merchant-name"]').map(function(e){return e.textContent.trim();});
               var mp=q('[data-test-id="price-current-price"]').map(function(e){return e.textContent.trim();});
               var t=document.body?document.body.innerText:'';
-              return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href});
+              var seen={}, links=[];
+              q('a[href]').forEach(function(a){
+                var h=a.href; if(!h||seen[h]||links.length>=500) return; seen[h]=1;
+                links.push([h,(a.innerText||a.title||'').replace(/\s+/g,' ').trim().slice(0,160)]);
+              });
+              return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links});
             })()
         """
     }
@@ -192,7 +197,8 @@ class TakipServisi : Service() {
                 .put("passes", JSONArray().put(JSONObject().put("raw", ham)))
             sonuc.put(g.getString("id"), okuma)
             val durum = if (ham.has("hata")) ham.getString("hata") else "okundu"
-            kayit("${g.optString("magaza")}: $durum")
+            val tur = if (g.getString("id").startsWith("ara|")) "arama" else "ürün"
+            kayit("${g.optString("magaza")} ($tur): $durum")
             // Siteyi yormamak için sayfalar arasında birkaç saniye bekle
             ana.postDelayed({ sayfalariOku(gorevler, i + 1, sonuc) }, 4000L + (0..4000).random())
         }
