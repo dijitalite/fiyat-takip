@@ -1,17 +1,21 @@
 {
  "akakce_sayfalar": {
   "MLE.41910.LDV": {
-   "pages": [],
-   "ts": "2026-12-12T20:36+03:00"
+   "pages": [
+    "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html"
+   ],
+   "ts": "2026-12-12T20:38+03:00"
   },
   "MSM6M974": {
-   "pages": [],
-   "ts": "2026-12-12T20:36+03:00"
+   "pages": [
+    "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html"
+   ],
+   "ts": "2026-12-12T20:38+03:00"
   }
  },
  "ev_ajan_son": null,
  "ev_uyarildi": true,
- "last_check": "2026-12-12T20:36+03:00",
+ "last_check": "2026-12-12T20:38+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
@@ -36,6 +40,516 @@
    "status": "pasif",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36"
+  },
+  "ak0bd106041f": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 8999.0,
+   "fail_count": 0,
+   "hist_last": {
+    "Kuşak Bosch İstikbal": {
+     "fiyat": 8999.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak0bd106041f",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8999.0,
+     "satici": "Kuşak Bosch İstikbal",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Trendyol",
+   "title": "Bosch MSM6M974-Bosch Uzun Mikser",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821"
+  },
+  "ak12f00ecd28": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html",
+   "cand_count": 1,
+   "cand_price": 23550.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak12f00ecd28",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:20:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MLE.41910.LDV",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Beymen",
+   "title": "Mondaine Doppıo Mle.41910.ldv Deri Erkek Kol Saati - Mavi",
+   "url": "https://www.akakce.com/r/?pr=1637708982&vd=3008&pg=1842179808"
+  },
+  "ak17d2a3b535": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html",
+   "cand_count": 1,
+   "cand_price": 23550.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak17d2a3b535",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:30:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MLE.41910.LDV",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Teksaat.com",
+   "title": "MONDAINE MONDAINE DOPPIO SOLAR MLE.41910.LDV Erkek Kol Saati",
+   "url": "https://www.akakce.com/r/?pr=1637708982&vd=2122&pg=1842262553"
+  },
+  "ak395e35259d": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 8740.0,
+   "fail_count": 0,
+   "hist_last": {
+    "senalpazar": {
+     "fiyat": 8740.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak395e35259d",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8740.0,
+     "satici": "senalpazar",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "idefix",
+   "title": "Bosch MSM6M974 Serie İnox Blender Seti",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=13275&pg=1567882475"
+  },
+  "ak4561fc8fff": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html",
+   "cand_count": 1,
+   "cand_price": 23550.0,
+   "fail_count": 0,
+   "hist_last": {
+    "Günkut Saat": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak4561fc8fff",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "Günkut Saat",
+     "stokta": true
+    }
+   ],
+   "product": "MLE.41910.LDV",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Hepsiburada",
+   "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol Saati",
+   "url": "https://www.akakce.com/r/?pr=1637708982&vd=12088&pg=1351993332"
+  },
+  "ak574a181e67": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 9503.04,
+   "fail_count": 0,
+   "hist_last": {
+    "AYMETDTM": {
+     "fiyat": 9503.04,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak574a181e67",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9503.04,
+     "satici": "AYMETDTM",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Pttavm",
+   "title": "Bosch Serie 6 Ergomaster Msm6m974 1600 W El Blender Seti",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805"
+  },
+  "ak714a10ad13": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 9300.0,
+   "fail_count": 0,
+   "hist_last": {
+    "HELVACIOGULLARI": {
+     "fiyat": 9300.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak714a10ad13",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9300.0,
+     "satici": "HELVACIOGULLARI",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Trendyol",
+   "title": "Bosch MSM6M974-Bosch Uzun Mikser",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882"
+  },
+  "ak72adfa5c95": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 7790.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 7790.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak72adfa5c95",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:20:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7790.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Beymen",
+   "title": "Bosch Serie 6 Ergomaster Çelik 1600 W El Blenderı - Siyah",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=3008&pg=1771503144"
+  },
+  "ak7616aa74ea": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 8553.09,
+   "fail_count": 0,
+   "hist_last": {
+    "BakserLTD": {
+     "fiyat": 8553.09,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak7616aa74ea",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8553.09,
+     "satici": "BakserLTD",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Hepsiburada",
+   "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1812590426"
+  },
+  "ak8916b81021": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 8660.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8660.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ak8916b81021",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:09:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8660.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Memicioglu.com",
+   "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=3785&pg=1481348454"
+  },
+  "aka7a69eaf87": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html",
+   "cand_count": 1,
+   "cand_price": 23550.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "aka7a69eaf87",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:29:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MLE.41910.LDV",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Boyner",
+   "title": "MONDAINE DOPPIO SOLAR MLE.41910.LDV Erkek Kol Saati",
+   "url": "https://www.akakce.com/r/?pr=1637708982&vd=335&pg=1599027090"
+  },
+  "akaaeb62e050": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 8499.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8499.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "akaaeb62e050",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:16:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8499.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Gumuscudtm.com",
+   "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=3544&pg=1728424227"
+  },
+  "ake3f6af1297": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 8544.9,
+   "fail_count": 0,
+   "hist_last": {
+    "yılmazev": {
+     "fiyat": 8544.9,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "ake3f6af1297",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8544.9,
+     "satici": "yılmazev",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Hepsiburada",
+   "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1768337042"
+  },
+  "akf73ca983c1": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 18446.0,
+   "fail_count": 0,
+   "hist_last": {
+    "ithalpazar": {
+     "fiyat": 18446.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "akf73ca983c1",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 18446.0,
+     "satici": "ithalpazar",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Pttavm",
+   "title": "Bosch Msm6m974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1887327198"
+  },
+  "akf9114c4a24": {
+   "added": "2026-12-12T20:38+03:00",
+   "akakce_sayfa": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+   "cand_count": 1,
+   "cand_price": 10150.0,
+   "fail_count": 0,
+   "hist_last": {
+    "YANARDAĞ AVM": {
+     "fiyat": 10150.0,
+     "stokta": true,
+     "zaman": "2026-12-12T20:38+03:00"
+    }
+   },
+   "id": "akf9114c4a24",
+   "in_stock": true,
+   "kaynak_guncelleme": "2026-12-12T20:32:00+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-12T20:38+03:00",
+   "match": "akakçe ilanı, başlıkta tam model kodu",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 10150.0,
+     "satici": "YANARDAĞ AVM",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "source": "akakce",
+   "status": "approved",
+   "store": "Hepsiburada",
+   "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190"
   }
  },
  "search_usage": {
