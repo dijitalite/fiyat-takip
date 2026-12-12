@@ -1,0 +1,25 @@
+name: magaza-testi
+on:
+  workflow_dispatch:
+  push:
+    paths: ["tools/magaza_testi.py"]
+permissions:
+  contents: write
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - run: mkdir -p data/test && python -u tools/magaza_testi.py | tee data/test/magaza.txt
+      - run: |
+          git config user.name "fiyat-takip-bot"
+          git config user.email "fiyat-takip-bot@users.noreply.github.com"
+          git add data/test
+          git commit -m "mağaza testi sonuçları" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
