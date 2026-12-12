@@ -1,14 +1,6 @@
 == requests ==
-cimri        HTTP 403 uzunluk=14197 TL_sayisi=0 ornek=[]
-epey_urun    HTTP 403 uzunluk=5231 TL_sayisi=0 ornek=[]
-epey_ara     HTTP 403 uzunluk=5135 TL_sayisi=0 ornek=[]
-akakce_ara   HTTP 200 uzunluk=118202 TL_sayisi=4 ornek=['5.000 TL', '5.000 TL', '5.000 TL', '5.000 TL']
-cimri_ara    HTTP 403 uzunluk=5208 TL_sayisi=0 ornek=[]
-mediamarkt   HTTP 403 uzunluk=25417 TL_sayisi=0 ornek=[]
+akakce_urun  HTTP 200 uzunluk=235469 TL_sayisi=12 ornek=['4.290,00 TL', '4.290,00 TL', '5.000 TL', '5.000 TL']
+akakce_ara_saat HTTP 200 uzunluk=126616 TL_sayisi=4 ornek=['5.000 TL', '5.000 TL', '5.000 TL', '5.000 TL']
 == tarayıcı ==
-cimri        HTTP 403 uzunluk=16152 TL_sayisi=0 ornek=[] url=https://www.cimri.com/blenderler/en-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiy
-epey_urun    HTTP 403 uzunluk=44933 TL_sayisi=0 ornek=[] url=https://www.epey.com/blender/bosch-serie-6-msm6m974.html
-epey_ara     HTTP 403 uzunluk=44831 TL_sayisi=0 ornek=[] url=https://www.epey.com/ara/MSM6M974
-akakce_ara   HTTP 200 uzunluk=738497 TL_sayisi=5 ornek=['5.000 TL', '5.000 TL', '5.000 TL', '5.000 TL'] url=https://www.akakce.com/arama/?q=MSM6M974
-cimri_ara    HTTP 403 uzunluk=5458 TL_sayisi=0 ornek=[] url=https://www.cimri.com/arama?q=MSM6M974
-mediamarkt   HTTP 403 uzunluk=27516 TL_sayisi=0 ornek=[] url=https://www.mediamarkt.com.tr/tr/product/_bosch-msm6m974-serie-6-ergomaster-1600-w-el-blen
+akakce_urun  HTTP 200 uzunluk=856928 TL_sayisi=12 ornek=['4.290,00 TL', '4.290,00 TL', '5.000 TL', '5.000 TL'] url=https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fi
+akakce_ara_saat HTTP 200 uzunluk=752761 TL_sayisi=4 ornek=['5.000 TL', '5.000 TL', '5.000 TL', '5.000 TL'] url=https://www.akakce.com/arama/?q=MLE.41910.LDV
