@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T01:02+03:00",
+ "guncelleme": "2026-12-13T01:16+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -20,45 +20,12 @@
      "fark": 0.0
     },
     {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 8544.9,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
-    },
-    {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 8999.0,
      "stokta": true,
      "son": "2026-12-13T01:02+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 5.3
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 8999.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 5.3
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 8999.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
      "durum": "izleniyor",
      "en_ucuz": false,
      "fark": 5.3
@@ -75,50 +42,6 @@
      "fark": 11.2
     },
     {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 11500.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 34.6
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 13100.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 53.3
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 13100.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 53.3
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 13100.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 53.3
-    },
-    {
      "magaza": "teknosa.com",
      "satici": "Blacktech",
      "fiyat": 13500.0,
@@ -128,61 +51,6 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "fark": 58.0
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 14892.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 74.3
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 16094.59,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 88.4
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "ithalpazar",
-     "fiyat": 18446.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "fark": 115.9
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1334565",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
     }
    ]
   },
@@ -200,17 +68,6 @@
      "stokta": true,
      "son": "2026-12-13T01:02+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=kronossaat",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356",
      "durum": "izleniyor",
      "en_ucuz": true,
      "fark": 0.0
@@ -236,50 +93,6 @@
      "durum": "izleniyor",
      "en_ucuz": true,
      "fark": 0.0
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-pm-HBC0000CDKYM7",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
-    },
-    {
-     "magaza": "amazon.com.tr",
-     "satici": "en düşük (3 satıcı)",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-13T01:02+03:00",
-     "url": "https://www.amazon.com.tr/gp/offer-listing/B0FJ8JMD88?condition=NEW",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=gunkutsaat",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
     }
    ]
   }

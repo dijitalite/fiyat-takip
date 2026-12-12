@@ -259,6 +259,18 @@ def fetch_pass(fetch, l, products) -> dict:
     return make_pass(fetch.html, l["url"], products[l["product"]])
 
 
+def store_cheapest(st, l, price) -> bool:
+    """Bu fiyat, aynı üründe aynı mağazadaki (pazaryerindeki) en ucuz stoktaki fiyat mı?
+    Her pazaryerinden yalnızca en ucuz satıcı için uyarı gönderilir."""
+    for x in product_listings(st, l["product"]):
+        if x["id"] == l["id"] or x["store"] != l["store"] or x.get("in_stock") is False:
+            continue
+        cp = x.get("confirmed_price")
+        if cp and cp < price - 0.01:
+            return False
+    return True
+
+
 def send_event(st, l, p, ev, med):
     head = {
         "dusus": "🔻 <b>Fiyat düştü</b>",
@@ -675,6 +687,10 @@ def run_checks(st, products, cfg):
 
     append_history(history)
     for l, p, ev, med in events:
+        if ev.kind != "stok" or ev.new:
+            if not store_cheapest(st, l, ev.new):
+                print(f"uyarı atlandı ({l['store']} içinde daha ucuz satıcı var): {ev.kind} {ev.new}")
+                continue
         send_event(st, l, p, ev, med)
     write_home_tasks(st, products, cfg)
     try:

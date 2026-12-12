@@ -127,7 +127,9 @@ def listing_status(l: dict, p: dict) -> str:
     return "izleniyor"
 
 
-def comparison(state: dict, p: dict) -> list[Row]:
+def comparison(state: dict, p: dict, tekil: bool = True) -> list[Row]:
+    """Mağaza karşılaştırması. tekil=True: her mağazadan (pazaryerinden) yalnızca
+    en ucuz geçerli satıcı gösterilir; geçerli fiyatı olmayan mağaza tek satırla görünür."""
     rows: list[Row] = []
     for l in state.get("listings", {}).values():
         if l.get("product") != p["model_kodu"] or l.get("status") == "pasif":
@@ -148,6 +150,17 @@ def comparison(state: dict, p: dict) -> list[Row]:
             r.is_best = r.status == "izleniyor" and bool(r.in_stock) and abs(r.price - best) < 0.01
     order = {"izleniyor": 0, "bekliyor": 1, "ev cihazı bekleniyor": 1, "okunamıyor": 2, "eşleşmiyor": 3, "hariç": 4}
     rows.sort(key=lambda r: (order.get(r.status, 9), not r.in_stock, r.price if r.price else 1e18))
+    if tekil:
+        # Sıralama zaten "geçerli + stokta + en ucuz" önce olacak biçimde; her mağazanın ilkini tut.
+        # Hariç tutulan ilanlar panelde geri açılabilsin diye ayrıca kalır.
+        seen, kept = set(), []
+        for r in rows:
+            key = (r.store, r.status == "hariç")
+            if key in seen:
+                continue
+            seen.add(key)
+            kept.append(r)
+        rows = kept
     return rows
 
 

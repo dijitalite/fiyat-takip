@@ -394,3 +394,21 @@ def test_search_hb_pm_and_accessory():
     assert m.links_from_search(raw, "hepsiburada", "MSM6M974") == ["https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"]
     assert m.links_from_search(raw, "pttavm", "MSM6M974") == []
     assert m.search_tokens("MLE.41910.LDV") == ["41910", "mle41910ldv"]
+
+
+def test_comparison_one_row_per_store_and_alert_only_cheapest():
+    from panel import model as pm
+    from tracker import main as m
+    p = {"model_kodu": "X1", "ad": "x", "hedef_fiyat": 100}
+    def L(i, store, price, stok=True):
+        return {"id": i, "product": "X1", "store": store, "url": f"https://{store}/{i}", "status": "approved",
+                "offers": [{"satici": i, "fiyat": price, "stokta": stok}], "confirmed_price": price,
+                "in_stock": stok, "last_seen": "t"}
+    st = {"listings": {i: L(i, s, pr, sk) for i, s, pr, sk in [
+        ("a", "hb.com", 120, True), ("b", "hb.com", 110, True), ("c", "hb.com", 90, False),
+        ("d", "ty.com", 130, True)]}}
+    rows = pm.comparison(st, p)
+    assert [(r.store, r.price) for r in rows] == [("hb.com", 110), ("ty.com", 130)]
+    assert len(pm.comparison(st, p, tekil=False)) == 4
+    assert m.store_cheapest(st, st["listings"]["b"], 110)
+    assert not m.store_cheapest(st, st["listings"]["a"], 120)
