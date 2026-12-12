@@ -397,7 +397,7 @@ def seller_links(raw: dict, l: dict) -> list[tuple[str, str]]:
         same = href.split("?")[0].split("#")[0] == base
         if l["store"] == "trendyol.com" and same and "merchantId" in q:
             out.append((f"{base}?merchantId={q['merchantId'][0]}", ""))
-        elif l["store"] == "n11.com" and same and q.get("magaza", [""])[0] and "#" not in href:
+        elif l["store"] in ("n11.com", "hepsiburada.com") and same and q.get("magaza", [""])[0] and "#" not in href:
             out.append((f"{base}?magaza={q['magaza'][0]}", _re.sub(r"\s*\d+([.,]\d)?$", "", text).strip()))
         elif l["store"] == "amazon.com.tr" and "/gp/offer-listing/" in href:
             asin = href.split("/gp/offer-listing/")[1].split("/")[0].split("?")[0]

@@ -300,7 +300,16 @@ class TakipServisi : Service() {
 
             override fun onPageFinished(v: WebView, u: String) {
                 if (bitti) return
-                // Sayfanın kendi betikleri fiyatı yerleştirsin diye biraz bekle
+                // Sayfa yüklensin, sonra aşağı kaydır (alttaki "diğer satıcılar" gibi bölümler
+                // ancak kaydırınca yükleniyor), biraz daha bekle ve oku.
+                ana.postDelayed({
+                    if (bitti) return@postDelayed
+                    v.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
+                }, 3000L)
+                ana.postDelayed({
+                    if (bitti) return@postDelayed
+                    v.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null)
+                }, 5500L)
                 ana.postDelayed({
                     if (bitti) return@postDelayed
                     v.evaluateJavascript(betik(aranan)) { sonuc ->
@@ -313,7 +322,7 @@ class TakipServisi : Service() {
                         httpHata?.let { ham.put("hata", it) }
                         tamamla(ham)
                     }
-                }, 5000L)
+                }, 9000L)
             }
         }
         w.loadUrl(url)
