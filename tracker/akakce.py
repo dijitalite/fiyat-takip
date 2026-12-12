@@ -132,7 +132,9 @@ def find_pages(model_code: str, session: requests.Session | None = None) -> list
         status, page = fetch(f"{BASE}/arama/?q={quote(q)}", session)
         if status != 200:
             continue
-        links = list(dict.fromkeys(re.findall(r'href="(https://www\.akakce\.com/[^"]*fiyati,\d+\.html)"', page)))
+        raw = re.findall(r'(?:https://www\.akakce\.com)?(/[a-z0-9\-]+/en-ucuz-[^"\'\s<>]*?fiyati,\d+\.html)', page)
+        links = list(dict.fromkeys(BASE + l for l in raw))
+        print(f"akakçe arama '{q}': HTTP {status}, {len(links)} ürün bağlantısı")
         exact = [l for l in links if "-".join(toks) in l.lower()]
         if exact:
             return exact[:2]

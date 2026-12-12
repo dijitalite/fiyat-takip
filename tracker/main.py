@@ -324,7 +324,8 @@ def run_akakce(st, products, cfg, history, events):
             pages = [pages]
         if not pages:
             c = pages_cache.get(code) or {}
-            fresh = c.get("ts") and (now - datetime.fromisoformat(c["ts"])).total_seconds() < AKAKCE_FIND_EVERY_H * 3600
+            fresh = c.get("pages") and c.get("ts") and \
+                (now - datetime.fromisoformat(c["ts"])).total_seconds() < AKAKCE_FIND_EVERY_H * 3600
             if not fresh:
                 try:
                     c = {"ts": now.isoformat(timespec="minutes"), "pages": akakce.find_pages(code, sess)}
@@ -346,6 +347,7 @@ def run_akakce(st, products, cfg, history, events):
             parsed = akakce.parse_product(page)
             offers = akakce.usable_offers(parsed["offers"], code, p.get("haric_kodlar"),
                                           require_code=not akakce.page_is_exact(url, code))
+            print(f"akakçe {code}: {len(parsed['offers'])} ilan, {len(offers)} uygun ({url[-60:]})")
             read += 1
             for o in offers:
                 lid = akakce_listing_id(code, o["magaza"], o["satici"])
