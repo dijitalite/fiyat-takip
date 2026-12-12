@@ -26,7 +26,7 @@
    "last_error": "engellendi/hata (HTTP 403)",
    "product": "MLE.41910.LDV",
    "source": "elle",
-   "status": "pasif",
+   "status": "approved",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8"
   },
@@ -37,7 +37,7 @@
    "last_error": "engellendi/hata (HTTP 403)",
    "product": "MSM6M974",
    "source": "elle",
-   "status": "pasif",
+   "status": "approved",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36"
   },
@@ -70,7 +70,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Trendyol",
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821"
@@ -104,7 +104,7 @@
    ],
    "product": "MLE.41910.LDV",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Beymen",
    "title": "Mondaine Doppıo Mle.41910.ldv Deri Erkek Kol Saati - Mavi",
    "url": "https://www.akakce.com/r/?pr=1637708982&vd=3008&pg=1842179808"
@@ -138,7 +138,7 @@
    ],
    "product": "MLE.41910.LDV",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Teksaat.com",
    "title": "MONDAINE MONDAINE DOPPIO SOLAR MLE.41910.LDV Erkek Kol Saati",
    "url": "https://www.akakce.com/r/?pr=1637708982&vd=2122&pg=1842262553"
@@ -172,7 +172,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix",
    "title": "Bosch MSM6M974 Serie İnox Blender Seti",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=13275&pg=1567882475"
@@ -206,7 +206,7 @@
    ],
    "product": "MLE.41910.LDV",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Hepsiburada",
    "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol Saati",
    "url": "https://www.akakce.com/r/?pr=1637708982&vd=12088&pg=1351993332"
@@ -240,7 +240,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Pttavm",
    "title": "Bosch Serie 6 Ergomaster Msm6m974 1600 W El Blender Seti",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805"
@@ -274,7 +274,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Trendyol",
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882"
@@ -308,7 +308,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Beymen",
    "title": "Bosch Serie 6 Ergomaster Çelik 1600 W El Blenderı - Siyah",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=3008&pg=1771503144"
@@ -342,7 +342,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Hepsiburada",
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1812590426"
@@ -376,7 +376,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Memicioglu.com",
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=3785&pg=1481348454"
@@ -410,7 +410,7 @@
    ],
    "product": "MLE.41910.LDV",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Boyner",
    "title": "MONDAINE DOPPIO SOLAR MLE.41910.LDV Erkek Kol Saati",
    "url": "https://www.akakce.com/r/?pr=1637708982&vd=335&pg=1599027090"
@@ -444,7 +444,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Gumuscudtm.com",
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=3544&pg=1728424227"
@@ -478,7 +478,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Hepsiburada",
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1768337042"
@@ -512,7 +512,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Pttavm",
    "title": "Bosch Msm6m974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1887327198"
@@ -546,7 +546,7 @@
    ],
    "product": "MSM6M974",
    "source": "akakce",
-   "status": "approved",
+   "status": "pasif",
    "store": "Hepsiburada",
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190"

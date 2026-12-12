@@ -116,8 +116,8 @@ def cycle(gh: GitHub, session: requests.Session) -> None:
 
     targets = [l for l in state.get("listings", {}).values()
                if l.get("status") == "approved" and l.get("product") in products and is_home(l, cfg)]
-    if not cfg.get("ev_ajani"):
-        targets = []
+    if not cfg.get("ev_ajani_termux"):
+        targets = []  # sayfaları telefon uygulaması okuyor; Termux yalnızca zamanlayıcı
 
     readings, wake = {}, False
     for i, l in enumerate(targets):

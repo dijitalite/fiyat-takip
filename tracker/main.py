@@ -97,8 +97,10 @@ def sync_products(st, products, cfg=None):
             continue
         if is_excluded(p, l["url"]):
             l["status"] = "excluded"
-        elif l.get("source") != "akakce" and is_home(l, cfg) and not cfg.get("ev_ajani"):
-            l["status"] = "pasif"  # bu siteyi akakçe üzerinden izliyoruz
+        elif l.get("source") == "akakce" and not cfg.get("akakce_kaynak"):
+            l["status"] = "pasif"  # akakçe kaynağı kapalı: fiyatlar mağazaların kendi sayfalarından
+        elif l.get("source") != "akakce" and is_home(l, cfg) and not ev_enabled(cfg):
+            l["status"] = "pasif"
         elif l["status"] in ("excluded", "rejected", "pending", "pasif"):
             l["status"] = "approved"
 
@@ -206,6 +208,11 @@ def home_domains(cfg) -> list[str]:
     return [d.lower().removeprefix("www.") for d in (cfg.get("ev_alanlari") or DEFAULT_HOME_DOMAINS)]
 
 
+def ev_enabled(cfg) -> bool:
+    """Evdeki cihaz (telefon uygulaması) büyük mağazaları okuyor mu? Varsayılan: evet."""
+    return cfg.get("ev_ajani", True) is not False
+
+
 def is_home(l, cfg) -> bool:
     d = l["store"]
     return bool(l.get("ev")) or any(d == x or d.endswith("." + x) for x in home_domains(cfg))
@@ -289,6 +296,39 @@ def load_home() -> dict:
         return {}
 
 
+def raw_to_pass(raw: dict, l, products) -> dict:
+    """Telefon uygulamasının tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin)
+    takip motorunun okuma biçimine çevirir; okuma ve eşleştirme kuralları burada, tek yerde kalır."""
+    if not raw or raw.get("hata"):
+        return error_pass((raw or {}).get("hata") or "boş okuma")
+    parts = [f"<title>{html.escape(raw.get('title') or '')}</title>"]
+    for ld in raw.get("ld") or []:
+        parts.append(f'<script type="application/ld+json">{ld}</script>')
+    for n, pr in zip(raw.get("mn") or [], raw.get("mp") or []):
+        parts.append(f'<div data-test-id="merchant-name">{html.escape(n)}</div>'
+                     f'<div data-test-id="price-current-price">{html.escape(pr)}</div>')
+    parts.append(f"<body>{html.escape(raw.get('text') or '')}</body>")
+    return make_pass("".join(parts), l["url"], products[l["product"]])
+
+
+def write_home_tasks(st, products, cfg):
+    """Telefon uygulamasının okuyacağı sayfaların listesi (data/ev_gorevler.json)."""
+    import json
+    import os
+    from .store import DATA_DIR
+    tasks = [{"id": l["id"], "url": l["url"], "urun": l["product"], "magaza": l["store"]}
+             for l in st["listings"].values()
+             if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
+             and l.get("source") != "akakce"]
+    os.makedirs(DATA_DIR, exist_ok=True)
+    path = os.path.join(DATA_DIR, "ev_gorevler.json")
+    new = json.dumps({"gorevler": tasks}, ensure_ascii=False, indent=1)
+    old = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+    if new != old:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+
+
 def check_home_agent(st, home: dict, has_home_listings: bool):
     """Evdeki ajan veri göndermeyi keserse bir kez haber verir, geri gelince yine haber verir."""
     ts = (home.get("ajan") or {}).get("ts")
@@ -300,8 +340,8 @@ def check_home_agent(st, home: dict, has_home_listings: bool):
     if stale and not st.get("ev_uyarildi"):
         st["ev_uyarildi"] = True
         when = f"{int(age)} dakikadır" if age is not None else "hiç"
-        tg.send(f"📵 <b>Ev cihazı {when} veri göndermiyor.</b>\nHepsiburada, Trendyol gibi siteler şu an izlenemiyor. "
-                "Telefonda Termux'un açık olduğunu ve internete bağlı olduğunu kontrol et.", silent=True)
+        tg.send(f"📵 <b>Telefon uygulaması {when} veri göndermiyor.</b>\nHepsiburada, Trendyol gibi siteler şu an izlenemiyor. "
+                "Telefonda Fiyat Takip uygulamasının çalıştığını ve internete bağlı olduğunu kontrol et.", silent=True)
     elif not stale and st.get("ev_uyarildi"):
         st["ev_uyarildi"] = False
         tg.send("📶 Ev cihazı yeniden veri gönderiyor.", silent=True)
@@ -389,7 +429,7 @@ def run_checks(st, products, cfg):
     history, events = [], []
 
     # 0) Akakçe: Hepsiburada, Trendyol, PttAVM ve diğer mağazaların satıcı fiyatları
-    ak = run_akakce(st, products, cfg, history, events)
+    ak = run_akakce(st, products, cfg, history, events) if cfg.get("akakce_kaynak") else 0
 
     # 1) Evdeki ajanın gönderdiği okumalar
     home = load_home()
@@ -400,6 +440,8 @@ def run_checks(st, products, cfg):
         if not r or r.get("ts", "") <= l.get("home_ts", ""):
             continue
         for ps in r.get("passes") or []:
+            if "raw" in ps:
+                ps = raw_to_pass(ps["raw"], l, products)
             apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
         l["home_ts"] = r["ts"]
         used += 1
@@ -429,6 +471,7 @@ def run_checks(st, products, cfg):
     append_history(history)
     for l, p, ev, med in events:
         send_event(st, l, p, ev, med)
+    write_home_tasks(st, products, cfg)
     st["last_check"] = now_tr().isoformat(timespec="minutes")
     print(f"{ak} akakçe sayfası, {len(web)} mağaza sayfası, {used} ev okuması işlendi; {len(events)} uyarı gönderildi.")
 
@@ -459,7 +502,7 @@ def run_discovery(st, products, cfg, force=False):
         added = []
         hd = home_domains(cfg)
         home_urls = [u for u in urls if any(domain_of(u) == x or domain_of(u).endswith("." + x) for x in hd)]
-        for u in (home_urls if cfg.get("ev_ajani") else []):
+        for u in (home_urls if ev_enabled(cfg) else []):
             # Bu siteleri GitHub okuyamaz; ev cihazı okuyup eşleşmeyi doğrulayacak.
             lid = listing_id(u)
             st["listings"][lid] = {"id": lid, "product": code, "url": u, "store": domain_of(u),

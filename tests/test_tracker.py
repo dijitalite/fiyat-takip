@@ -231,7 +231,7 @@ def test_agent_cycle(monkeypatch):
     ag = importlib.util.module_from_spec(spec); spec.loader.exec_module(ag)
     monkeypatch.setattr(ag.time, "sleep", lambda s: None)
     files = {
-        "products.yaml": open("products.yaml", encoding="utf-8").read() + "\n  ev_ajani: true\n",
+        "products.yaml": open("products.yaml", encoding="utf-8").read() + "\n  ev_ajani_termux: true\n",
         "data/state.json": _j.dumps({"listings": {
             "h": {"id": "h", "product": "MSM6M974", "url": HB_URL, "store": "hepsiburada.com",
                   "status": "approved", "confirmed_price": 8544.9},
@@ -339,3 +339,13 @@ def test_run_akakce_alerts(monkeypatch, tmp_path):
     assert not ev
     m.run_akakce(st, products, CFG, [], ev)
     assert len(ev) == 1 and ev[0][2].new == 6900 and ev[0][2].old == 7790
+
+
+def test_raw_to_pass():
+    import tracker.main as m
+    raw = {"title": "Bosch Serie 6 MSM6M974 Fiyatı", "ld": [json.dumps(HB_LD)],
+           "mn": ["BakserLTD"], "mp": ["8.553,09 TL"], "text": "Sepete ekle MSM6M974"}
+    l = {"url": HB_URL, "product": "MSM6M974"}
+    ps = m.raw_to_pass(raw, l, {"MSM6M974": {"model_kodu": "MSM6M974", "barkod": "4242005561582"}})
+    assert ps["ok"] and ps["match_ok"] and sorted(o["fiyat"] for o in ps["offers"]) == [8544.9, 8553.09]
+    assert not m.raw_to_pass({"hata": "HTTP 403"}, l, {})["ok"]
