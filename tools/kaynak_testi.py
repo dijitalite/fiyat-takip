@@ -3,12 +3,8 @@ import asyncio, os, re
 import requests
 
 URLS = {
-    "cimri": "https://www.cimri.com/blenderler/en-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari,2590353906",
-    "epey_urun": "https://www.epey.com/blender/bosch-serie-6-msm6m974.html",
-    "epey_ara": "https://www.epey.com/ara/MSM6M974",
-    "akakce_ara": "https://www.akakce.com/arama/?q=MSM6M974",
-    "cimri_ara": "https://www.cimri.com/arama?q=MSM6M974",
-    "mediamarkt": "https://www.mediamarkt.com.tr/tr/product/_bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-173897523.html",
+    "akakce_urun": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fiyati,1320811476.html",
+    "akakce_ara_saat": "https://www.akakce.com/arama/?q=MLE.41910.LDV",
 }
 os.makedirs("data/test", exist_ok=True)
 
@@ -47,4 +43,4 @@ async def pw():
 
 print("== tarayıcı ==")
 asyncio.run(pw())
-# v2
+# v3
