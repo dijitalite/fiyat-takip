@@ -311,6 +311,21 @@ def raw_to_pass(raw: dict, l, products) -> dict:
     return make_pass("".join(parts), l["url"], products[l["product"]])
 
 
+# Telefonun ilk turlarında tüm pazaryerlerinin okunabilirliği denenir (arama sayfaları).
+ERISIM_TESTI = {
+    "test_trendyol": "https://www.trendyol.com/sr?q=MSM6M974",
+    "test_amazon": "https://www.amazon.com.tr/s?k=MSM6M974",
+    "test_n11": "https://www.n11.com/arama?q=MSM6M974",
+    "test_pttavm": "https://www.pttavm.com/arama?q=MSM6M974",
+    "test_teknosa": "https://www.teknosa.com/arama/?s=MSM6M974",
+    "test_mediamarkt": "https://www.mediamarkt.com.tr/tr/search.html?query=MSM6M974",
+    "test_vatan": "https://www.vatanbilgisayar.com/arama/MSM6M974/",
+    "test_beymen": "https://www.beymen.com/tr/search?q=MSM6M974",
+    "test_idefix": "https://www.idefix.com/arama?q=MSM6M974",
+    "test_hepsiburada_arama": "https://www.hepsiburada.com/ara?q=MSM6M974",
+}
+
+
 def write_home_tasks(st, products, cfg):
     """Telefon uygulamasının okuyacağı sayfaların listesi (data/ev_gorevler.json)."""
     import json
@@ -320,6 +335,8 @@ def write_home_tasks(st, products, cfg):
              for l in st["listings"].values()
              if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
              and l.get("source") != "akakce"]
+    if not st.get("erisim_testi_bitti"):
+        tasks += [{"id": k, "url": u, "urun": "", "magaza": k.removeprefix("test_")} for k, u in ERISIM_TESTI.items()]
     os.makedirs(DATA_DIR, exist_ok=True)
     path = os.path.join(DATA_DIR, "ev_gorevler.json")
     new = json.dumps({"gorevler": tasks}, ensure_ascii=False, indent=1)

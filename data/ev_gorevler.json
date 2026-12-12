@@ -11,6 +11,66 @@
    "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "test_trendyol",
+   "url": "https://www.trendyol.com/sr?q=MSM6M974",
+   "urun": "",
+   "magaza": "trendyol"
+  },
+  {
+   "id": "test_amazon",
+   "url": "https://www.amazon.com.tr/s?k=MSM6M974",
+   "urun": "",
+   "magaza": "amazon"
+  },
+  {
+   "id": "test_n11",
+   "url": "https://www.n11.com/arama?q=MSM6M974",
+   "urun": "",
+   "magaza": "n11"
+  },
+  {
+   "id": "test_pttavm",
+   "url": "https://www.pttavm.com/arama?q=MSM6M974",
+   "urun": "",
+   "magaza": "pttavm"
+  },
+  {
+   "id": "test_teknosa",
+   "url": "https://www.teknosa.com/arama/?s=MSM6M974",
+   "urun": "",
+   "magaza": "teknosa"
+  },
+  {
+   "id": "test_mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MSM6M974",
+   "urun": "",
+   "magaza": "mediamarkt"
+  },
+  {
+   "id": "test_vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/MSM6M974/",
+   "urun": "",
+   "magaza": "vatan"
+  },
+  {
+   "id": "test_beymen",
+   "url": "https://www.beymen.com/tr/search?q=MSM6M974",
+   "urun": "",
+   "magaza": "beymen"
+  },
+  {
+   "id": "test_idefix",
+   "url": "https://www.idefix.com/arama?q=MSM6M974",
+   "urun": "",
+   "magaza": "idefix"
+  },
+  {
+   "id": "test_hepsiburada_arama",
+   "url": "https://www.hepsiburada.com/ara?q=MSM6M974",
+   "urun": "",
+   "magaza": "hepsiburada_arama"
   }
  ]
 }
