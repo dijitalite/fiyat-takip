@@ -377,9 +377,9 @@ def process_searches(st, products, readings: dict) -> int:
         if code not in products or store not in PAZARYERLERI:
             continue
         raw = (r.get("passes") or [{}])[0].get("raw") or {}
+        if raw.get("hata") or "links" not in raw:
+            continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
         finished.add(code)
-        if raw.get("hata"):
-            continue
         for url in links_from_search(raw, store, code):
             if is_excluded(products[code], url):
                 continue
