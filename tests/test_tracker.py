@@ -231,7 +231,7 @@ def test_agent_cycle(monkeypatch):
     ag = importlib.util.module_from_spec(spec); spec.loader.exec_module(ag)
     monkeypatch.setattr(ag.time, "sleep", lambda s: None)
     files = {
-        "products.yaml": open("products.yaml", encoding="utf-8").read(),
+        "products.yaml": open("products.yaml", encoding="utf-8").read() + "\n  ev_ajani: true\n",
         "data/state.json": _j.dumps({"listings": {
             "h": {"id": "h", "product": "MSM6M974", "url": HB_URL, "store": "hepsiburada.com",
                   "status": "approved", "confirmed_price": 8544.9},
@@ -243,6 +243,7 @@ def test_agent_cycle(monkeypatch):
         def read(self, p): return files.get(p)
         def write(self, p, t, m): written[p] = t
         def dispatch(self, k): dispatched.append(k)
+        def latest_run(self): return {"status": "completed"}
 
     calls = []
     def fake_fetch(session, url):
@@ -256,6 +257,11 @@ def test_agent_cycle(monkeypatch):
     passes = doc["okumalar"]["h"]["passes"]
     assert len(passes) == 2 and passes[1]["match_ok"]    # değişim -> doğrulama okuması
     assert dispatched == ["check"]
+    # ev_ajani kapalıyken: hiçbir sayfa okunmaz, yalnızca kontrol başlatılır
+    files["products.yaml"] = open("products.yaml", encoding="utf-8").read()
+    written.clear(); dispatched.clear(); calls.clear()
+    ag.cycle(FakeGH(), None)
+    assert not calls and not written and dispatched == ["check"]
 
 
 # ---------------------------------------------------------------- akakçe kaynağı

@@ -1,6 +1,9 @@
 """Fiyat Takip — ev ajanı (Android telefonda Termux içinde çalışır).
 
-Ne yapar?
+Asıl görevi ZAMANLAYICI olmak: GitHub'ın kendi zamanlayıcısı saatlerce gecikebildiği için
+ajan belirli aralıklarla GitHub'daki fiyat kontrolünü başlatır.
+
+İsteğe bağlı (products.yaml -> ayarlar -> ev_ajani: true) ek görev:
 - GitHub'dan izlenen ürünleri ve mağazaları alır.
 - Veri merkezlerini engelleyen sitelerin (Hepsiburada, Trendyol, Amazon, n11...) sayfalarını
   senin ev internetinden, normal bir tarayıcı gibi ve seyrek aralıklarla açar.
@@ -11,7 +14,8 @@ Ne yapar?
 Kullanım (Termux'ta, depo klasöründe):
     python ajan/ev_ajani.py kurulum   # bir kez: kullanıcı adı, depo, erişim anahtarı
     python ajan/ev_ajani.py test      # bağlantıyı ve bir sayfayı dener
-    python ajan/ev_ajani.py calis     # sürekli çalışır (10 dakikada bir)
+    python ajan/ev_ajani.py calis     # sürekli çalışır
+    python ajan/ev_ajani.py aralik 10 # kontrol aralığını değiştirir (dakika)
 """
 from __future__ import annotations
 
@@ -112,8 +116,8 @@ def cycle(gh: GitHub, session: requests.Session) -> None:
 
     targets = [l for l in state.get("listings", {}).values()
                if l.get("status") == "approved" and l.get("product") in products and is_home(l, cfg)]
-    if not targets:
-        log("Ev cihazının okuyacağı mağaza yok (ürün eklendikçe gelecek).")
+    if not cfg.get("ev_ajani"):
+        targets = []
 
     readings, wake = {}, False
     for i, l in enumerate(targets):
@@ -132,15 +136,20 @@ def cycle(gh: GitHub, session: requests.Session) -> None:
             + (f"{b['fiyat']:>10,.2f} TL {'stokta' if b['stokta'] else 'STOK YOK'}" if b else ps["error"] or ps["match_why"]))
         readings[l["id"]] = {"url": l["url"], "ts": now(), "passes": passes}
 
-    doc = {"ajan": {"ts": now(), "cihaz": platform.platform()[:60], "okunan": len(readings)},
-           "okumalar": readings}
-    gh.write(HOME_PATH, json.dumps(doc, ensure_ascii=False, indent=1), f"ev ajanı: {len(readings)} okuma")
-    if wake:
-        log("Fiyat değişikliği var: GitHub'daki kontrol hemen başlatılıyor")
-        try:
+    if readings:
+        doc = {"ajan": {"ts": now(), "cihaz": platform.platform()[:60], "okunan": len(readings)},
+               "okumalar": readings}
+        gh.write(HOME_PATH, json.dumps(doc, ensure_ascii=False, indent=1), f"ev ajanı: {len(readings)} okuma")
+    # Zamanlayıcı görevi: GitHub'daki fiyat kontrolünü başlat (önceki hâlâ sürüyorsa sıraya girer)
+    try:
+        run = gh.latest_run()
+        if run and run.get("status") in ("queued", "in_progress") and not wake:
+            log("GitHub'da kontrol zaten sürüyor, bu tur atlandı")
+        else:
             gh.dispatch("check")
-        except Exception as e:
-            log(f"Kontrol başlatılamadı: {e}")
+            log("GitHub'da fiyat kontrolü başlatıldı")
+    except Exception as e:
+        log(f"Kontrol başlatılamadı: {e}")
 
 
 # ------------------------------------------------------------------ komutlar
@@ -156,6 +165,15 @@ def test() -> None:
     except Exception as e:
         print(f"HATA: {e}")
         return
+    print("2) Kontrol başlatma izni...", end=" ")
+    try:
+        gh.dispatch("check")
+        print("tamam (GitHub'da bir kontrol başlatıldı)")
+    except Exception as e:
+        print(f"HATA: {e}")
+        return
+    print("\nHer şey tamamsa sürekli çalıştır:  python ajan/ev_ajani.py calis")
+    return
     print("2) Hepsiburada erişimi...", end=" ")
     s = requests.Session()
     status, html, err = fetch(s, "https://www.hepsiburada.com/")
@@ -187,8 +205,19 @@ def run_forever() -> None:
         time.sleep(interval * 60 + random.uniform(-30, 30))
 
 
+def set_interval() -> None:
+    c = load_conf()
+    c["aralik_dk"] = max(5, int(sys.argv[2])) if len(sys.argv) > 2 else 10
+    with open(CONF, "w", encoding="utf-8") as f:
+        json.dump(c, f)
+    print(f"Kontrol aralığı: {c['aralik_dk']} dakika")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "calis"
+    if cmd == "aralik":
+        set_interval()
+        sys.exit(0)
     {"kurulum": setup, "test": test, "calis": run_forever,
      "tek": lambda: cycle(GitHub(**{k: load_conf()[k] for k in ("owner", "repo", "token")}), requests.Session())
      }.get(cmd, run_forever)()
