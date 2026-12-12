@@ -1,6 +1,18 @@
 {
  "gorevler": [
   {
+   "id": "03dd0aebd9",
+   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "0709a07c61",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=kronossaat",
+   "urun": "MLE.41910.LDV",
+   "magaza": "n11.com"
+  },
+  {
    "id": "0a1af4c96f",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356",
    "urun": "MLE.41910.LDV",
@@ -31,8 +43,20 @@
    "magaza": "hepsiburada.com"
   },
   {
+   "id": "793458907b",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat",
+   "urun": "MLE.41910.LDV",
+   "magaza": "n11.com"
+  },
+  {
    "id": "7ba5b1e135",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "94e94f3c86",
+   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719",
    "urun": "MSM6M974",
    "magaza": "trendyol.com"
   },
@@ -67,6 +91,12 @@
    "magaza": "hepsiburada.com"
   },
   {
+   "id": "d09ad6e071",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "d4ce10b2a2",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX",
    "urun": "MSM6M974",
@@ -79,22 +109,16 @@
    "magaza": "hepsiburada.com"
   },
   {
+   "id": "f3e8538e30",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "f6484dbc09",
    "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
    "urun": "MSM6M974",
    "magaza": "pttavm.com"
-  },
-  {
-   "id": "0709a07c61",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=kronossaat",
-   "urun": "MLE.41910.LDV",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "793458907b",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat",
-   "urun": "MLE.41910.LDV",
-   "magaza": "n11.com"
   },
   {
    "id": "f9f24791b5",
@@ -103,26 +127,20 @@
    "magaza": "amazon.com.tr"
   },
   {
-   "id": "94e94f3c86",
-   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719",
+   "id": "0b08182ffa",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=gunkutsaat",
+   "urun": "MLE.41910.LDV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "8bdeb4ec81",
+   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1334565",
    "urun": "MSM6M974",
    "magaza": "trendyol.com"
   },
   {
-   "id": "03dd0aebd9",
-   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "d09ad6e071",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "f3e8538e30",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
+   "id": "6bba942317",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
    "urun": "MSM6M974",
    "magaza": "trendyol.com"
   }

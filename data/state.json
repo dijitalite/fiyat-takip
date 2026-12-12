@@ -14,7 +14,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T00:40:04+03:00",
+ "ev_ajan_son": "2026-12-13T01:02:07+03:00",
  "ev_arama": {
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-12T23:51+03:00"
@@ -42,30 +42,78 @@
   "ara|MSM6M974|vatan": "2026-12-12T23:48:39+03:00"
  },
  "ev_uyarildi": false,
- "last_check": "2026-12-13T00:40+03:00",
+ "last_check": "2026-12-13T01:02+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
   "03dd0aebd9": {
    "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 13100.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 13100.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:01:38+03:00",
    "id": "03dd0aebd9",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 13100.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805"
   },
   "0709a07c61": {
    "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:00:43+03:00",
    "id": "0709a07c61",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "satici_adi": "KRONOSSAAT",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=kronossaat"
   },
   "0a1af4c96f": {
@@ -83,12 +131,13 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:37:13+03:00",
+   "home_ts": "2026-12-13T00:57:48+03:00",
    "id": "0a1af4c96f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "model kodu eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 23550.0,
@@ -102,6 +151,17 @@
    "store": "n11.com",
    "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356"
+  },
+  "0b08182ffa": {
+   "added": "2026-12-13T01:02+03:00",
+   "ev": true,
+   "id": "0b08182ffa",
+   "product": "MLE.41910.LDV",
+   "satici_adi": "GünkutSaat",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=gunkutsaat"
   },
   "111cf560af": {
    "added": "2026-12-12T15:02+03:00",
@@ -117,12 +177,13 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:37:26+03:00",
+   "home_ts": "2026-12-13T00:58:03+03:00",
    "id": "111cf560af",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "barkod eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 23550.0,
@@ -152,12 +213,13 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:37:38+03:00",
+   "home_ts": "2026-12-13T00:58:15+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "model kodu eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 9503.04,
@@ -174,16 +236,48 @@
   },
   "398c0e0b0b": {
    "added": "2026-12-12T23:27+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
-   "fail_count": 4,
-   "home_ts": "2026-12-13T00:37:51+03:00",
+   "fail_count": 0,
+   "hist_last": {
+    "en düşük (3 satıcı)": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T00:58:27+03:00",
    "id": "398c0e0b0b",
-   "last_error": "fiyat bulunamadı",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "en düşük (3 satıcı)",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88"
+  },
+  "6bba942317": {
+   "added": "2026-12-13T01:02+03:00",
+   "ev": true,
+   "id": "6bba942317",
+   "product": "MSM6M974",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611"
   },
   "73e6ea99dc": {
    "added": "2026-12-12T23:51+03:00",
@@ -200,12 +294,13 @@
      "zaman": "2026-12-13T00:12+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:38:03+03:00",
+   "home_ts": "2026-12-13T00:58:40+03:00",
    "id": "73e6ea99dc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "barkod eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 16094.59,
@@ -222,13 +317,37 @@
   },
   "793458907b": {
    "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:00:58+03:00",
    "id": "793458907b",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "satici_adi": "TekSaat",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat"
   },
   "7ba5b1e135": {
@@ -246,12 +365,13 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:38:15+03:00",
+   "home_ts": "2026-12-13T00:58:53+03:00",
    "id": "7ba5b1e135",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "model kodu eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 13100.0,
@@ -266,15 +386,50 @@
    "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922"
   },
-  "94e94f3c86": {
-   "added": "2026-12-13T00:56+03:00",
+  "8bdeb4ec81": {
+   "added": "2026-12-13T01:02+03:00",
    "ev": true,
-   "id": "94e94f3c86",
+   "id": "8bdeb4ec81",
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1334565"
+  },
+  "94e94f3c86": {
+   "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 13100.0,
+   "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 13100.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:01:24+03:00",
+   "id": "94e94f3c86",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 13100.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
+   "product": "MSM6M974",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719"
   },
   "9c9c227d4a": {
@@ -291,12 +446,13 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:38:29+03:00",
+   "home_ts": "2026-12-13T00:59:06+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "barkod eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 8544.9,
@@ -326,12 +482,13 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:38:40+03:00",
+   "home_ts": "2026-12-13T00:59:17+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "model kodu eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 8999.0,
@@ -361,12 +518,13 @@
      "zaman": "2026-12-13T00:12+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:38:52+03:00",
+   "home_ts": "2026-12-13T00:59:28+03:00",
    "id": "a289c33ec0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "barkod eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 23550.0,
@@ -396,12 +554,13 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:39:07+03:00",
+   "home_ts": "2026-12-13T00:59:45+03:00",
    "id": "a9823cc324",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "model kodu eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 13500.0,
@@ -913,37 +1072,105 @@
   },
   "d0362f39cf": {
    "added": "2026-12-12T23:51+03:00",
+   "cand_count": 1,
+   "cand_price": 11500.0,
    "ev": true,
-   "home_ts": "2026-12-13T00:39:19+03:00",
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 11500.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T00:59:55+03:00",
    "id": "d0362f39cf",
-   "match": "barkod farklı (720762)",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti (barkod farklı)",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 11500.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH"
   },
   "d09ad6e071": {
    "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 8999.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8999.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:01:50+03:00",
    "id": "d09ad6e071",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8999.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016"
   },
   "d4ce10b2a2": {
    "added": "2026-12-12T23:51+03:00",
+   "cand_count": 1,
+   "cand_price": 14892.0,
    "ev": true,
-   "home_ts": "2026-12-13T00:39:30+03:00",
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 14892.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:00:07+03:00",
    "id": "d4ce10b2a2",
-   "match": "barkod farklı (22010)",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti (barkod farklı)",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 14892.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "MSM6M974-BOSCH Uzun",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX"
   },
   "eab0c61d15": {
@@ -961,12 +1188,13 @@
      "zaman": "2026-12-13T00:12+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:39:45+03:00",
+   "home_ts": "2026-12-13T01:00:18+03:00",
    "id": "eab0c61d15",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "barkod eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 8544.9,
@@ -983,13 +1211,37 @@
   },
   "f3e8538e30": {
    "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 8999.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8999.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:02:03+03:00",
    "id": "f3e8538e30",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8999.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842"
   },
   "f6484dbc09": {
@@ -1007,12 +1259,13 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T00:39:57+03:00",
+   "home_ts": "2026-12-13T01:00:28+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T00:40+03:00",
+   "last_seen": "2026-12-13T01:02+03:00",
    "match": "model kodu eşleşti",
+   "mismatch": false,
    "offers": [
     {
      "fiyat": 18446.0,
@@ -1029,13 +1282,37 @@
   },
   "f9f24791b5": {
    "added": "2026-12-13T00:56+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "en düşük (3 satıcı)": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-13T01:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T01:01:10+03:00",
    "id": "f9f24791b5",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T01:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "en düşük (3 satıcı)",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FJ8JMD88?condition=NEW"
   }
  },
