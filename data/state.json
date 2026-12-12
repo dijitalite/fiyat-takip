@@ -1,7 +1,17 @@
 {
+ "akakce_sayfalar": {
+  "MLE.41910.LDV": {
+   "pages": [],
+   "ts": "2026-12-12T20:36+03:00"
+  },
+  "MSM6M974": {
+   "pages": [],
+   "ts": "2026-12-12T20:36+03:00"
+  }
+ },
  "ev_ajan_son": null,
  "ev_uyarildi": true,
- "last_check": "2026-12-12T18:12+03:00",
+ "last_check": "2026-12-12T20:36+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
@@ -12,7 +22,7 @@
    "last_error": "engellendi/hata (HTTP 403)",
    "product": "MLE.41910.LDV",
    "source": "elle",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8"
   },
@@ -23,7 +33,7 @@
    "last_error": "engellendi/hata (HTTP 403)",
    "product": "MSM6M974",
    "source": "elle",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36"
   }
