@@ -47,3 +47,4 @@ async def pw():
 
 print("== tarayıcı ==")
 asyncio.run(pw())
+# v2

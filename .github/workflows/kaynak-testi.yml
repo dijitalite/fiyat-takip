@@ -16,7 +16,7 @@ jobs:
       - run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-      - run: python tools/kaynak_testi.py | tee data/test/sonuc.txt
+      - run: mkdir -p data/test && python -u tools/kaynak_testi.py | tee data/test/sonuc.txt
       - run: |
           git config user.name "fiyat-takip-bot"
           git config user.email "fiyat-takip-bot@users.noreply.github.com"
