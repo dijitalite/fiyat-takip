@@ -10,8 +10,8 @@ android {
         applicationId = "com.dijitalite.fiyattakip"
         minSdk = 26
         targetSdk = 34
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
     }
     // Sabit imza: güncellemeler eski uygulamayı silmeden üzerine kurulabilsin.
     // (Kişisel uygulama; anahtar yalnızca bu APK'nın güncellemelerini eşleştirmek için.)

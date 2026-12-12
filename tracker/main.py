@@ -410,6 +410,33 @@ ERISIM_TESTI = {
 }
 
 
+def write_summary(st, products):
+    """Telefon uygulamasının Fiyatlar ekranı için özet (data/ozet.json)."""
+    import json
+    import os
+    from panel import model as pm
+    from .store import DATA_DIR
+    data = {"urunler": list(products.values())}
+    out = []
+    for p in products.values():
+        rows = pm.comparison(st, p)
+        best = next((r for r in rows if r.is_best), None)
+        out.append({
+            "kod": p["model_kodu"], "ad": p["ad"],
+            "hedef": float(p["hedef_fiyat"]) if p.get("hedef_fiyat") else None,
+            "en_dusuk": best.price if best else None,
+            "en_dusuk_magaza": best.store if best else "",
+            "magazalar": [{"magaza": r.store, "satici": r.seller, "fiyat": r.price, "stokta": r.in_stock,
+                           "son": r.last_seen, "url": r.url, "durum": r.status, "en_ucuz": r.is_best,
+                           "fark": round(r.diff_pct, 1) if r.diff_pct is not None else None} for r in rows],
+        })
+    doc = {"guncelleme": now_tr().isoformat(timespec="minutes"), "urunler": out}
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(os.path.join(DATA_DIR, "ozet.json"), "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+    del data
+
+
 def write_home_tasks(st, products, cfg):
     """Telefon uygulamasının okuyacağı sayfaların listesi (data/ev_gorevler.json)."""
     import json
@@ -583,6 +610,10 @@ def run_checks(st, products, cfg):
     for l, p, ev, med in events:
         send_event(st, l, p, ev, med)
     write_home_tasks(st, products, cfg)
+    try:
+        write_summary(st, products)
+    except Exception as e:  # özet yazılamasa da takip sürsün
+        print(f"özet yazılamadı: {e}")
     st["last_check"] = now_tr().isoformat(timespec="minutes")
     print(f"{ak} akakçe sayfası, {len(web)} mağaza sayfası, {used} ev okuması işlendi; {len(events)} uyarı gönderildi.")
 
