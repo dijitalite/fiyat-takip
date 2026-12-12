@@ -12,8 +12,16 @@ class Ayarlar(ctx: Context) {
         get() = sp.getString("depo", "fiyat-takip") ?: "fiyat-takip"
         set(v) = sp.edit().putString("depo", v.trim()).apply()
     var anahtar: String
-        get() = sp.getString("anahtar", "") ?: ""
-        set(v) = sp.edit().putString("anahtar", v.trim()).apply()
+        get() = temizle(sp.getString("anahtar", "") ?: "")
+        set(v) = sp.edit().putString("anahtar", temizle(v)).apply()
+
+    companion object {
+        /** Yapıştırılan metinden yalnızca GitHub anahtarını alır (boşluk, satır sonu, fazlalık atılır). */
+        fun temizle(v: String): String {
+            val m = Regex("(github_pat_[A-Za-z0-9_]+|gh[pousr]_[A-Za-z0-9]+)").find(v)
+            return m?.value ?: v.replace(Regex("\\s"), "")
+        }
+    }
     var aralikDk: Int
         get() = sp.getInt("aralik", 10)
         set(v) = sp.edit().putInt("aralik", v.coerceIn(5, 120)).apply()

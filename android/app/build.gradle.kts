@@ -10,11 +10,24 @@ android {
         applicationId = "com.dijitalite.fiyattakip"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
+    }
+    // Sabit imza: güncellemeler eski uygulamayı silmeden üzerine kurulabilsin.
+    // (Kişisel uygulama; anahtar yalnızca bu APK'nın güncellemelerini eşleştirmek için.)
+    signingConfigs {
+        create("sabit") {
+            storeFile = file("imza.keystore")
+            storePassword = "fiyattakip"
+            keyAlias = "fiyattakip"
+            keyPassword = "fiyattakip"
+        }
     }
     buildTypes {
-        getByName("debug") { isMinifyEnabled = false }
+        getByName("debug") {
+            isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("sabit")
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

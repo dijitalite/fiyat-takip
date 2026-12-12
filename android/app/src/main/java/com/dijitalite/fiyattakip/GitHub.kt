@@ -11,6 +11,17 @@ class GitHub(private val a: Ayarlar) {
 
     private fun istek(yontem: String, yol: String, govde: String? = null,
                       kabul: String = "application/vnd.github+json"): Pair<Int, String> {
+        try {
+            return istekYap(yontem, yol, govde, kabul)
+        } catch (e: Exception) {
+            // Hata mesajlarında anahtar asla görünmesin
+            val msg = (e.message ?: e.javaClass.simpleName).replace(a.anahtar, "***")
+                .replace(Regex("github_pat_[A-Za-z0-9_]+"), "***")
+            throw Exception(msg)
+        }
+    }
+
+    private fun istekYap(yontem: String, yol: String, govde: String?, kabul: String): Pair<Int, String> {
         val c = URL(base + yol).openConnection() as HttpURLConnection
         c.requestMethod = yontem
         c.connectTimeout = 20000
