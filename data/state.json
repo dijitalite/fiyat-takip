@@ -15,32 +15,8 @@
  },
  "erisim_testi_bitti": true,
  "ev_ajan_son": "2026-12-12T23:27:22+03:00",
- "ev_arama": {
-  "MLE.41910.LDV": "2026-12-12T23:27+03:00",
-  "MSM6M974": "2026-12-12T23:27+03:00"
- },
- "ev_arama_islenen": {
-  "ara|MLE.41910.LDV|amazon": "2026-12-12T23:25:45+03:00",
-  "ara|MLE.41910.LDV|beymen": "2026-12-12T23:27:18+03:00",
-  "ara|MLE.41910.LDV|hepsiburada": "2026-12-12T23:25:21+03:00",
-  "ara|MLE.41910.LDV|idefix": "2026-12-12T23:27:04+03:00",
-  "ara|MLE.41910.LDV|mediamarkt": "2026-12-12T23:26:41+03:00",
-  "ara|MLE.41910.LDV|n11": "2026-12-12T23:25:57+03:00",
-  "ara|MLE.41910.LDV|pttavm": "2026-12-12T23:26:10+03:00",
-  "ara|MLE.41910.LDV|teknosa": "2026-12-12T23:26:26+03:00",
-  "ara|MLE.41910.LDV|trendyol": "2026-12-12T23:25:35+03:00",
-  "ara|MLE.41910.LDV|vatan": "2026-12-12T23:26:51+03:00",
-  "ara|MSM6M974|amazon": "2026-12-12T23:23:30+03:00",
-  "ara|MSM6M974|beymen": "2026-12-12T23:25:09+03:00",
-  "ara|MSM6M974|hepsiburada": "2026-12-12T23:23:05+03:00",
-  "ara|MSM6M974|idefix": "2026-12-12T23:24:55+03:00",
-  "ara|MSM6M974|mediamarkt": "2026-12-12T23:24:30+03:00",
-  "ara|MSM6M974|n11": "2026-12-12T23:23:45+03:00",
-  "ara|MSM6M974|pttavm": "2026-12-12T23:23:58+03:00",
-  "ara|MSM6M974|teknosa": "2026-12-12T23:24:16+03:00",
-  "ara|MSM6M974|trendyol": "2026-12-12T23:23:20+03:00",
-  "ara|MSM6M974|vatan": "2026-12-12T23:24:41+03:00"
- },
+ "ev_arama": {},
+ "ev_arama_islenen": {},
  "ev_uyarildi": false,
  "last_check": "2026-12-12T23:27+03:00",
  "last_discover": {},
@@ -110,26 +86,6 @@
    "status": "approved",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88"
-  },
-  "4ad461920b": {
-   "added": "2026-12-12T23:27+03:00",
-   "ev": true,
-   "id": "4ad461920b",
-   "product": "MSM6M974",
-   "source": "pazaryeri arama",
-   "status": "approved",
-   "store": "trendyol.com",
-   "url": "https://www.trendyol.com/bosch/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-1210144039"
-  },
-  "6f1f100fb7": {
-   "added": "2026-12-12T23:27+03:00",
-   "ev": true,
-   "id": "6f1f100fb7",
-   "product": "MSM6M974",
-   "source": "pazaryeri arama",
-   "status": "approved",
-   "store": "pttavm.com",
-   "url": "https://www.pttavm.com/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-2014687344"
   },
   "7ba5b1e135": {
    "added": "2026-12-12T23:27+03:00",
@@ -705,16 +661,6 @@
    "store": "Hepsiburada",
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190"
-  },
-  "d9e28a758b": {
-   "added": "2026-12-12T23:27+03:00",
-   "ev": true,
-   "id": "d9e28a758b",
-   "product": "MSM6M974",
-   "source": "pazaryeri arama",
-   "status": "approved",
-   "store": "pttavm.com",
-   "url": "https://www.pttavm.com/uzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910"
   },
   "f6484dbc09": {
    "added": "2026-12-12T23:27+03:00",

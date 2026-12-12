@@ -313,7 +313,7 @@ def raw_to_pass(raw: dict, l, products) -> dict:
 
 # Telefonun her ürünü aradığı pazaryerleri: arama sayfası ve ürün sayfası adres kalıbı.
 PAZARYERLERI = {
-    "hepsiburada": ("https://www.hepsiburada.com/ara?q={q}", r"https://www\.hepsiburada\.com/[^\s\"'?#]*-p-[A-Za-z0-9]+"),
+    "hepsiburada": ("https://www.hepsiburada.com/ara?q={q}", r"https://www\.hepsiburada\.com/[^\s\"'?#]*-pm?-[A-Za-z0-9]+"),
     "trendyol": ("https://www.trendyol.com/sr?q={q}", r"https://www\.trendyol\.com/[^\s\"'?#]*-p-\d+"),
     "amazon": ("https://www.amazon.com.tr/s?k={q}", r"https://www\.amazon\.com\.tr/(?:[^\s\"'?#/]+/)?dp/[A-Z0-9]{10}"),
     "n11": ("https://www.n11.com/arama?q={q}", r"https://www\.n11\.com/urun/[^\s\"'?#]+"),
@@ -340,8 +340,23 @@ def search_tasks(st, products):
         if ts and (now - datetime.fromisoformat(ts)).total_seconds() < ARAMA_EVERY_H * 3600:
             continue
         for name, (tpl, _) in PAZARYERLERI.items():
-            tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(code)), "urun": code, "magaza": name})
+            tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(code)), "urun": code, "magaza": name,
+                          "aranan": search_tokens(code)})
     return tasks
+
+
+def search_tokens(code: str) -> list[str]:
+    """Telefonun bağlantı süzmesi için model kodunun ayırt edici parçaları (MLE.41910.LDV -> 41910, mle41910ldv)."""
+    import re as _re
+    parts = [p.lower() for p in _re.findall(r"[A-Za-z0-9]+", code)]
+    toks = {"".join(parts)} | {p for p in parts if len(p) >= 5}
+    return sorted(toks)
+
+
+def is_accessory(text: str) -> bool:
+    from .akakce import ACCESSORY_WORDS
+    low = text.lower().replace("-", " ")
+    return any(w in low for w in ACCESSORY_WORDS)
 
 
 def links_from_search(raw: dict, store: str, code: str) -> list[str]:
@@ -358,6 +373,8 @@ def links_from_search(raw: dict, store: str, code: str) -> list[str]:
             continue
         url = clean_url(m.group(0))
         hay = (text + " " + url.replace("-", " ")).upper().replace("İ", "I").replace("ı", "I")
+        if is_accessory(text + " " + url):
+            continue
         if rx.search(hay) and url not in out:
             out.append(url)
         if len(out) >= MAX_PER_STORE:

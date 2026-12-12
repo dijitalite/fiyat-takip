@@ -111,6 +111,7 @@ class TakipServisi : Service() {
     }
 
     private var turSuruyor = false
+    private var okumaBetigi: String? = null  // GitHub'daki android/okuma/okuma.js
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         calisiyor = true
@@ -191,6 +192,8 @@ class TakipServisi : Service() {
         bildirimGuncelle("Fiyatlar okunuyor…")
         thread {
             try {
+                try { gh.oku("android/okuma/okuma.js")?.let { if (it.contains("ARANAN")) okumaBetigi = it.trim() } }
+                catch (e: Exception) { kayit("Okuma betiği alınamadı, yerleşik betik kullanılacak") }
                 val metin = gh.oku("data/ev_gorevler.json")
                 val gorevler = if (metin == null) JSONArray()
                                else JSONObject(metin).optJSONArray("gorevler") ?: JSONArray()
@@ -210,7 +213,8 @@ class TakipServisi : Service() {
         }
         val g = gorevler.getJSONObject(i)
         val url = g.getString("url")
-        sayfaOku(url) { ham ->
+        val aranan = g.optJSONArray("aranan") ?: JSONArray()
+        sayfaOku(url, aranan) { ham ->
             val okuma = JSONObject()
                 .put("url", url)
                 .put("ts", simdi())
@@ -264,7 +268,12 @@ class TakipServisi : Service() {
         return w
     }
 
-    private fun sayfaOku(url: String, sonra: (JSONObject) -> Unit) {
+    private fun betik(aranan: JSONArray): String {
+        val govde = okumaBetigi
+        return if (govde != null) "($govde)(${aranan})" else OKUMA_JS
+    }
+
+    private fun sayfaOku(url: String, aranan: JSONArray, sonra: (JSONObject) -> Unit) {
         val w = webHazirla()
         var bitti = false
         var httpHata: String? = null
@@ -294,7 +303,7 @@ class TakipServisi : Service() {
                 // Sayfanın kendi betikleri fiyatı yerleştirsin diye biraz bekle
                 ana.postDelayed({
                     if (bitti) return@postDelayed
-                    v.evaluateJavascript(OKUMA_JS) { sonuc ->
+                    v.evaluateJavascript(betik(aranan)) { sonuc ->
                         ana.removeCallbacks(zamanAsimi)
                         val ham = try {
                             JSONObject(JSONTokener(sonuc).nextValue() as String)

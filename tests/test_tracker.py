@@ -381,3 +381,14 @@ def test_marketplace_search_flow():
     assert not any("lbv" in u or "msm6m874" in u for u in urls)          # yanlış varyant/model alınmaz
     assert m.process_searches(st, products, readings) == 0               # aynı okuma iki kez işlenmez
     assert m.search_tasks(st, products) == []                            # 48 saat yeniden arama yok
+
+
+def test_search_hb_pm_and_accessory():
+    import tracker.main as m
+    raw = {"links": [
+        ["https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35", "Teslimat bilgisi"],
+        ["https://www.pttavm.com/uzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910", "Uzun Çırpıcı Aparatı"],
+    ]}
+    assert m.links_from_search(raw, "hepsiburada", "MSM6M974") == ["https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"]
+    assert m.links_from_search(raw, "pttavm", "MSM6M974") == []
+    assert m.search_tokens("MLE.41910.LDV") == ["41910", "mle41910ldv"]

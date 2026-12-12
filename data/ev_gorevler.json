@@ -1,10 +1,34 @@
 {
  "gorevler": [
   {
+   "id": "0a1af4c96f",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356",
+   "urun": "MLE.41910.LDV",
+   "magaza": "n11.com"
+  },
+  {
    "id": "111cf560af",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8",
    "urun": "MLE.41910.LDV",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "2799314dc3",
+   "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+   "urun": "MSM6M974",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "398c0e0b0b",
+   "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88",
+   "urun": "MLE.41910.LDV",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "7ba5b1e135",
+   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
   },
   {
    "id": "9c9c227d4a",
@@ -19,34 +43,10 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "4ad461920b",
-   "url": "https://www.trendyol.com/bosch/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-1210144039",
+   "id": "a9823cc324",
+   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "7ba5b1e135",
-   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "2799314dc3",
-   "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "6f1f100fb7",
-   "url": "https://www.pttavm.com/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-2014687344",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "d9e28a758b",
-   "url": "https://www.pttavm.com/uzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
+   "magaza": "teknosa.com"
   },
   {
    "id": "f6484dbc09",
@@ -55,22 +55,194 @@
    "magaza": "pttavm.com"
   },
   {
-   "id": "a9823cc324",
-   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+   "id": "ara|MSM6M974|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=MSM6M974",
    "urun": "MSM6M974",
-   "magaza": "teknosa.com"
+   "magaza": "hepsiburada",
+   "aranan": [
+    "msm6m974"
+   ]
   },
   {
-   "id": "398c0e0b0b",
-   "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88",
-   "urun": "MLE.41910.LDV",
-   "magaza": "amazon.com.tr"
+   "id": "ara|MSM6M974|trendyol",
+   "url": "https://www.trendyol.com/sr?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "trendyol",
+   "aranan": [
+    "msm6m974"
+   ]
   },
   {
-   "id": "0a1af4c96f",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356",
+   "id": "ara|MSM6M974|amazon",
+   "url": "https://www.amazon.com.tr/s?k=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "amazon",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|n11",
+   "url": "https://www.n11.com/arama?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "n11",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|pttavm",
+   "url": "https://www.pttavm.com/arama?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "pttavm",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "teknosa",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/MSM6M974/",
+   "urun": "MSM6M974",
+   "magaza": "vatan",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|idefix",
+   "url": "https://www.idefix.com/arama?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "idefix",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MSM6M974|beymen",
+   "url": "https://www.beymen.com/tr/search?q=MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "beymen",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=MLE.41910.LDV",
    "urun": "MLE.41910.LDV",
-   "magaza": "n11.com"
+   "magaza": "hepsiburada",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|trendyol",
+   "url": "https://www.trendyol.com/sr?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "trendyol",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|amazon",
+   "url": "https://www.amazon.com.tr/s?k=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "amazon",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|n11",
+   "url": "https://www.n11.com/arama?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "n11",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|pttavm",
+   "url": "https://www.pttavm.com/arama?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "pttavm",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "teknosa",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/MLE.41910.LDV/",
+   "urun": "MLE.41910.LDV",
+   "magaza": "vatan",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|idefix",
+   "url": "https://www.idefix.com/arama?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "idefix",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LDV|beymen",
+   "url": "https://www.beymen.com/tr/search?q=MLE.41910.LDV",
+   "urun": "MLE.41910.LDV",
+   "magaza": "beymen",
+   "aranan": [
+    "41910",
+    "mle41910ldv"
+   ]
   }
  ]
 }
