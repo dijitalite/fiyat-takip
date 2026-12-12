@@ -14,7 +14,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-12T22:49:56+03:00",
+ "ev_ajan_son": "2026-12-12T22:53:34+03:00",
  "ev_arama": {
   "MLE.41910.LDV": "2026-12-12T22:50+03:00",
   "MSM6M974": "2026-12-12T22:50+03:00"
@@ -42,7 +42,7 @@
   "ara|MSM6M974|vatan": "2026-12-12T22:47:09+03:00"
  },
  "ev_uyarildi": false,
- "last_check": "2026-12-12T22:50+03:00",
+ "last_check": "2026-12-12T22:54+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
@@ -60,11 +60,11 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-12T22:45:08+03:00",
+   "home_ts": "2026-12-12T22:53:17+03:00",
    "id": "111cf560af",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T22:50+03:00",
+   "last_seen": "2026-12-12T22:54+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -95,11 +95,11 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-12T22:45:20+03:00",
+   "home_ts": "2026-12-12T22:53:29+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T22:50+03:00",
+   "last_seen": "2026-12-12T22:54+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
