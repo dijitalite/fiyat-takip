@@ -210,8 +210,28 @@ def read_hepsiburada(html: str, r: PageReading) -> None:
             r.offers.append(Offer(p, htmllib.unescape(name.strip())))
 
 
+def read_amazon(html: str, r: PageReading) -> None:
+    """Amazon: fiyat sayfa metninde. 'karşılaştır (3): 23.550,00TL' en düşük yeni fiyatı verir;
+    satıcı listesi sayfasında (offer-listing) her satıcının fiyatı ayrı okunur."""
+    txt = visible_text(html)
+    if r.offers:
+        return
+    m = re.search(r"karşılaştır\s*\((\d+)\)\s*:\s*([\d.]+,\d{2})\s*TL", txt)
+    if m:
+        p = parse_tr_price(m.group(2))
+        if p:
+            r.offers.append(Offer(p, f"en düşük ({m.group(1)} satıcı)"))
+            return
+    for m in re.finditer(r"([\d.]+,\d{2})\s*TL", txt[:6000]):
+        p = parse_tr_price(m.group(1))
+        if p and p > 50:
+            r.offers.append(Offer(p))
+            return
+
+
 SITE_READERS = {
     "hepsiburada.com": read_hepsiburada,
+    "amazon.com.tr": read_amazon,
 }
 
 
@@ -249,10 +269,9 @@ def match_product(html: str, reading: PageReading, model_code: str, gtin: str | 
 
     Döner: (eşleşti_mi, gerekçe)
     """
-    if gtin and reading.gtins:
-        if gtin in reading.gtins:
-            return True, "barkod eşleşti"
-        return False, f"barkod farklı ({', '.join(sorted(reading.gtins))})"
+    if gtin and reading.gtins and gtin in reading.gtins:
+        return True, "barkod eşleşti"
+    barkod_farkli = bool(gtin and reading.gtins)
 
     text = (reading.title + " " + " ".join(reading.mpns) + " " + visible_text(html)[:30000])
     text = text.upper().replace("İ", "I").replace("ı", "I")
@@ -261,7 +280,9 @@ def match_product(html: str, reading: PageReading, model_code: str, gtin: str | 
         if code_regex(ex).search(text) and not found:
             return False, f"farklı varyant ({ex})"
     if found:
-        return True, "model kodu eşleşti"
+        return True, "model kodu eşleşti (barkod farklı)" if barkod_farkli else "model kodu eşleşti"
+    if barkod_farkli:
+        return False, f"barkod farklı ({', '.join(sorted(reading.gtins))}), model kodu yok"
     return False, "model kodu sayfada yok"
 
 

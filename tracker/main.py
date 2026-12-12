@@ -382,6 +382,53 @@ def links_from_search(raw: dict, store: str, code: str) -> list[str]:
     return out
 
 
+def seller_links(raw: dict, l: dict) -> list[tuple[str, str]]:
+    """Ürün sayfasındaki 'diğer satıcı' bağlantıları: (adres, satıcı adı)."""
+    import re as _re
+    from urllib.parse import urlsplit, parse_qs
+    base = l["url"].split("?")[0]
+    out = []
+    for a in raw.get("links") or []:
+        href, text = (a[0], a[1]) if isinstance(a, list) else (a.get("h", ""), a.get("t", ""))
+        if not href:
+            continue
+        u = urlsplit(href)
+        q = parse_qs(u.query)
+        same = href.split("?")[0].split("#")[0] == base
+        if l["store"] == "trendyol.com" and same and "merchantId" in q:
+            out.append((f"{base}?merchantId={q['merchantId'][0]}", ""))
+        elif l["store"] == "n11.com" and same and q.get("magaza", [""])[0] and "#" not in href:
+            out.append((f"{base}?magaza={q['magaza'][0]}", _re.sub(r"\s*\d+([.,]\d)?$", "", text).strip()))
+        elif l["store"] == "amazon.com.tr" and "/gp/offer-listing/" in href:
+            asin = href.split("/gp/offer-listing/")[1].split("/")[0].split("?")[0]
+            out.append((f"https://www.amazon.com.tr/gp/offer-listing/{asin}?condition=NEW", "tüm satıcılar"))
+    seen, uniq = set(), []
+    for u, t in out:
+        if u not in seen and u != l["url"]:
+            seen.add(u)
+            uniq.append((u, t))
+    return uniq[:15]
+
+
+def process_seller_links(st, products, readings: dict) -> int:
+    """Pazaryeri ürün sayfalarındaki diğer satıcıları ayrı ilan olarak takibe alır."""
+    added = 0
+    for lid, r in readings.items():
+        l = st["listings"].get(lid)
+        if not l or l.get("status") != "approved" or l["product"] not in products:
+            continue
+        raw = (r.get("passes") or [{}])[0].get("raw") or {}
+        for url, name in seller_links(raw, l):
+            nid = listing_id(url)
+            if nid in st["listings"] or is_excluded(products[l["product"]], url):
+                continue
+            st["listings"][nid] = {"id": nid, "product": l["product"], "url": url, "store": l["store"],
+                                   "status": "approved", "source": "diğer satıcı", "ev": True,
+                                   "satici_adi": name, "added": now_tr().isoformat(timespec="minutes")}
+            added += 1
+    return added
+
+
 def process_searches(st, products, readings: dict) -> int:
     """Telefonun arama sonuçlarından yeni ürün sayfalarını takibe alır."""
     added = 0
@@ -586,6 +633,9 @@ def run_checks(st, products, cfg):
     found = process_searches(st, products, readings)
     if found:
         print(f"Pazaryeri aramalarından {found} yeni ürün sayfası takibe alındı.")
+    sellers = process_seller_links(st, products, readings)
+    if sellers:
+        print(f"Ürün sayfalarından {sellers} diğer satıcı takibe alındı.")
     homes = [l for l in st["listings"].values()
              if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
              and l.get("source") != "akakce"]

@@ -52,7 +52,9 @@ def test_hepsiburada_reading():
 def test_match_by_gtin_and_code():
     r = read_page(HB_HTML, HB_URL)
     assert match_product(HB_HTML, r, "MSM6M974", "4242005561582")[0]
-    assert not match_product(HB_HTML, r, "MSM6M974", "4242000000000")[0]  # farklı barkod
+    ok, why = match_product(HB_HTML, r, "MSM6M974", "4242000000000")  # farklı barkod, kod var
+    assert ok and "barkod farklı" in why
+    assert not match_product(HB_HTML.replace("MSM6M974", "MSM6M874"), read_page(HB_HTML.replace("MSM6M974", "MSM6M874"), HB_URL), "MSM6M974", "4242000000000")[0]
     assert match_product(HB_HTML, r, "MSM6M974", None)[0]  # barkod yoksa kod
 
 
