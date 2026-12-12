@@ -14,7 +14,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-12T23:51:22+03:00",
+ "ev_ajan_son": "2026-12-13T00:12:02+03:00",
  "ev_arama": {
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-12T23:51+03:00"
@@ -42,14 +42,16 @@
   "ara|MSM6M974|vatan": "2026-12-12T23:48:39+03:00"
  },
  "ev_uyarildi": false,
- "last_check": "2026-12-12T23:51+03:00",
+ "last_check": "2026-12-13T00:12+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
   "0a1af4c96f": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 23550.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 23550.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -59,11 +61,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:45:05+03:00",
+   "home_ts": "2026-12-13T00:09:07+03:00",
    "id": "0a1af4c96f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -94,11 +96,11 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:45:17+03:00",
+   "home_ts": "2026-12-13T00:09:22+03:00",
    "id": "111cf560af",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -117,8 +119,10 @@
   },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 9503.04,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 9503.04,
+   "confirmed_seller": "AYMETDTM",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -128,11 +132,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:45:31+03:00",
+   "home_ts": "2026-12-13T00:09:34+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -152,8 +156,8 @@
   "398c0e0b0b": {
    "added": "2026-12-12T23:27+03:00",
    "ev": true,
-   "fail_count": 1,
-   "home_ts": "2026-12-12T23:45:43+03:00",
+   "fail_count": 2,
+   "home_ts": "2026-12-13T00:09:47+03:00",
    "id": "398c0e0b0b",
    "last_error": "fiyat bulunamadı",
    "product": "MLE.41910.LDV",
@@ -164,18 +168,44 @@
   },
   "73e6ea99dc": {
    "added": "2026-12-12T23:51+03:00",
+   "cand_count": 1,
+   "cand_price": 16094.59,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 16094.59,
+     "stokta": true,
+     "zaman": "2026-12-13T00:12+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T00:11:31+03:00",
    "id": "73e6ea99dc",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T00:12+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 16094.59,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186"
   },
   "7ba5b1e135": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 13100.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 13100.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -185,11 +215,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:45:55+03:00",
+   "home_ts": "2026-12-13T00:10:00+03:00",
    "id": "7ba5b1e135",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -220,11 +250,11 @@
      "zaman": "2026-12-12T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:46:09+03:00",
+   "home_ts": "2026-12-13T00:10:15+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -243,8 +273,10 @@
   },
   "9cbdd448fc": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 8999.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 8999.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -254,11 +286,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:46:22+03:00",
+   "home_ts": "2026-12-13T00:10:27+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -277,18 +309,44 @@
   },
   "a289c33ec0": {
    "added": "2026-12-12T23:51+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-13T00:12+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T00:11:58+03:00",
    "id": "a289c33ec0",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T00:12+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-pm-HBC0000CDKYM7"
   },
   "a9823cc324": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 13500.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 13500.0,
+   "confirmed_seller": "Blacktech",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -298,11 +356,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:46:38+03:00",
+   "home_ts": "2026-12-13T00:10:42+03:00",
    "id": "a9823cc324",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -832,7 +890,10 @@
   "d0362f39cf": {
    "added": "2026-12-12T23:51+03:00",
    "ev": true,
+   "home_ts": "2026-12-13T00:11:19+03:00",
    "id": "d0362f39cf",
+   "match": "barkod farklı (720762)",
+   "mismatch": true,
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -842,7 +903,10 @@
   "d4ce10b2a2": {
    "added": "2026-12-12T23:51+03:00",
    "ev": true,
+   "home_ts": "2026-12-13T00:11:45+03:00",
    "id": "d4ce10b2a2",
+   "match": "barkod farklı (22010)",
+   "mismatch": true,
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -851,18 +915,44 @@
   },
   "eab0c61d15": {
    "added": "2026-12-12T23:51+03:00",
+   "cand_count": 1,
+   "cand_price": 8544.9,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 8544.9,
+     "stokta": true,
+     "zaman": "2026-12-13T00:12+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T00:11:06+03:00",
    "id": "eab0c61d15",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T00:12+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8544.9,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"
   },
   "f6484dbc09": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 18446.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 18446.0,
+   "confirmed_seller": "ithalpazar",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -872,11 +962,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-12T23:46:49+03:00",
+   "home_ts": "2026-12-13T00:10:53+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-12T23:51+03:00",
+   "last_seen": "2026-12-13T00:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [

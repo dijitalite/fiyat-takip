@@ -25,6 +25,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "73e6ea99dc",
+   "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "7ba5b1e135",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922",
    "urun": "MSM6M974",
@@ -43,32 +49,20 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "a289c33ec0",
+   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-pm-HBC0000CDKYM7",
+   "urun": "MLE.41910.LDV",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "a9823cc324",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
    "magaza": "teknosa.com"
   },
   {
-   "id": "f6484dbc09",
-   "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "eab0c61d15",
-   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "d0362f39cf",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "73e6ea99dc",
-   "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
   },
@@ -79,10 +73,16 @@
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "a289c33ec0",
-   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-pm-HBC0000CDKYM7",
-   "urun": "MLE.41910.LDV",
+   "id": "eab0c61d15",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35",
+   "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "f6484dbc09",
+   "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+   "urun": "MSM6M974",
+   "magaza": "pttavm.com"
   }
  ]
 }
