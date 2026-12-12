@@ -1,11 +1,11 @@
 {
- "last_check": "2026-12-12T15:03+03:00",
+ "last_check": "2026-12-12T15:17+03:00",
  "last_discover": {},
- "last_summary": "",
+ "last_summary": "2026-12-12",
  "listings": {
   "111cf560af": {
    "added": "2026-12-12T15:02+03:00",
-   "fail_count": 1,
+   "fail_count": 2,
    "id": "111cf560af",
    "last_error": "engellendi/hata (HTTP 403)",
    "product": "MLE.41910.LDV",
@@ -16,7 +16,7 @@
   },
   "9c9c227d4a": {
    "added": "2026-12-12T15:02+03:00",
-   "fail_count": 1,
+   "fail_count": 2,
    "id": "9c9c227d4a",
    "last_error": "engellendi/hata (HTTP 403)",
    "product": "MSM6M974",
