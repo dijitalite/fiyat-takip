@@ -1,6 +1,0 @@
-== requests ==
-akakce_urun  HTTP 200 uzunluk=235469 TL_sayisi=12 ornek=['4.290,00 TL', '4.290,00 TL', '5.000 TL', '5.000 TL']
-akakce_ara_saat HTTP 200 uzunluk=126616 TL_sayisi=4 ornek=['5.000 TL', '5.000 TL', '5.000 TL', '5.000 TL']
-== tarayıcı ==
-akakce_urun  HTTP 200 uzunluk=856928 TL_sayisi=12 ornek=['4.290,00 TL', '4.290,00 TL', '5.000 TL', '5.000 TL'] url=https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600-w-el-seti-fi
-akakce_ara_saat HTTP 200 uzunluk=752761 TL_sayisi=4 ornek=['5.000 TL', '5.000 TL', '5.000 TL', '5.000 TL'] url=https://www.akakce.com/arama/?q=MLE.41910.LDV

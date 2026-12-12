@@ -22,11 +22,13 @@ from . import telegram as tg
 from .alerts import decide, market_median, needs_recheck
 from .browser import fetch_pages
 from .discover import find_candidate_urls
+from . import akakce
 from .okuma import best_offer, make_pass, error_pass
 from .prices import clean_url, domain_of
 from .store import append_history, listing_id, load_state, now_tr, save_state
 
 DISCOVER_EVERY_H = 48
+AKAKCE_FIND_EVERY_H = 48
 FAIL_NOTIFY_AFTER = 3
 HISTORY_KEEPALIVE_H = 24
 HOME_STALE_MIN = 45
@@ -77,7 +79,8 @@ def is_excluded(p: dict, url: str) -> bool:
     return False
 
 
-def sync_products(st, products):
+def sync_products(st, products, cfg=None):
+    cfg = cfg or {}
     """products.yaml ile durumu eşitler: başlangıç bağlantıları ekler, hariç tutmaları uygular."""
     for code, p in products.items():
         for u in p.get("baglantilar") or []:
@@ -94,12 +97,22 @@ def sync_products(st, products):
             continue
         if is_excluded(p, l["url"]):
             l["status"] = "excluded"
-        elif l["status"] in ("excluded", "rejected", "pending"):
+        elif l.get("source") != "akakce" and is_home(l, cfg) and not cfg.get("ev_ajani"):
+            l["status"] = "pasif"  # bu siteyi akakçe üzerinden izliyoruz
+        elif l["status"] in ("excluded", "rejected", "pending", "pasif"):
             l["status"] = "approved"
 
 
 def product_listings(st, code, status="approved"):
     return [l for l in st["listings"].values() if l["product"] == code and l["status"] == status]
+
+
+def fmt_age(ts):
+    try:
+        mins = int((now_tr() - datetime.fromisoformat(ts)).total_seconds() // 60)
+    except (TypeError, ValueError):
+        return "zamanı bilinmiyor"
+    return f"{mins} dk önce" if mins < 120 else f"{mins // 60} sa önce"
 
 
 def best_listing(st, code, exclude_id=None):
@@ -116,7 +129,9 @@ def best_line(st, code):
     b = best_listing(st, code)
     if not b:
         return "henüz geçerli fiyat yok"
-    return f'{tl(b["confirmed_price"])} — <a href="{esc(b["url"])}">{esc(b["store"])}</a>'
+    seller = (b.get("offers") or [{}])[0].get("satici") or ""
+    name = b["store"] + (f" / {seller}" if seller else "")
+    return f'{tl(b["confirmed_price"])} — <a href="{esc(b["url"])}">{esc(name)}</a>'
 
 
 # ---------------------------------------------------------------- Telegram komutları
@@ -252,6 +267,8 @@ def send_event(st, l, p, ev, med):
         lines.append(f"{label}: {tl(ev.old)} → <b>{tl(ev.new)}</b> (−%{pct})")
     else:
         lines.append(f"Fiyat: <b>{tl(ev.new)}</b>")
+    if l.get("source") == "akakce":
+        lines.append(f"Kaynak: akakçe satıcı listesi (mağaza verisi {fmt_age(l.get('kaynak_guncelleme'))})")
     if ev.suspicious and med:
         lines.append(f"⚠️ <b>Şüpheli:</b> diğer mağazaların ortancası {tl(med)}. "
                      "Satıcıyı, varyantı ve stok durumunu kontrol et.")
@@ -290,11 +307,87 @@ def check_home_agent(st, home: dict, has_home_listings: bool):
         tg.send("📶 Ev cihazı yeniden veri gönderiyor.", silent=True)
 
 
+def akakce_listing_id(code, magaza, satici):
+    return "ak" + listing_id(f"{code}|{magaza}|{satici}")[:10]
+
+
+def run_akakce(st, products, cfg, history, events):
+    """Her ürünün akakçe sayfasını okur; her mağaza+satıcı ayrı bir ilan olarak izlenir."""
+    import requests as _rq
+    sess = _rq.Session()
+    pages_cache = st.setdefault("akakce_sayfalar", {})
+    now = now_tr()
+    read = 0
+    for code, p in products.items():
+        pages = p.get("akakce")
+        if isinstance(pages, str):
+            pages = [pages]
+        if not pages:
+            c = pages_cache.get(code) or {}
+            fresh = c.get("ts") and (now - datetime.fromisoformat(c["ts"])).total_seconds() < AKAKCE_FIND_EVERY_H * 3600
+            if not fresh:
+                try:
+                    c = {"ts": now.isoformat(timespec="minutes"), "pages": akakce.find_pages(code, sess)}
+                except Exception as e:
+                    print(f"akakçe arama hatası {code}: {e}")
+                    c = {"ts": now.isoformat(timespec="minutes"), "pages": c.get("pages") or []}
+                pages_cache[code] = c
+            pages = c.get("pages") or []
+        seen = set()
+        for url in pages:
+            try:
+                status, page = akakce.fetch(url, sess)
+            except Exception as e:
+                print(f"akakçe okunamadı {url}: {e}")
+                continue
+            if status != 200:
+                print(f"akakçe HTTP {status}: {url}")
+                continue
+            parsed = akakce.parse_product(page)
+            offers = akakce.usable_offers(parsed["offers"], code, p.get("haric_kodlar"),
+                                          require_code=not akakce.page_is_exact(url, code))
+            read += 1
+            for o in offers:
+                lid = akakce_listing_id(code, o["magaza"], o["satici"])
+                if lid in seen:  # aynı satıcının ikinci ilanı: ucuz olanı kalsın
+                    continue
+                same = [x for x in offers if x["magaza"] == o["magaza"] and x["satici"] == o["satici"]]
+                o = min(same, key=lambda x: (not x["stokta"], x["fiyat"]))
+                seen.add(lid)
+                l = st["listings"].get(lid)
+                if not l:
+                    l = st["listings"][lid] = {
+                        "id": lid, "product": code, "store": o["magaza"], "status": "approved",
+                        "source": "akakce", "added": now.isoformat(timespec="minutes"),
+                    }
+                l["url"] = o["link"]
+                l["akakce_sayfa"] = url
+                l["kaynak_guncelleme"] = o["guncelleme"]
+                if is_excluded(p, o["link"]) or l["status"] == "excluded":
+                    continue
+                ps = {"ok": True, "error": "", "title": o["baslik"][:150],
+                      "offers": [{"satici": o["satici"], "fiyat": o["fiyat"], "stokta": o["stokta"]}],
+                      "match_ok": True, "match_why": "akakçe ilanı, başlıkta tam model kodu", "currency_ok": True}
+                apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
+        # Bu okumada görünmeyen akakçe ilanları artık satışta sayılmaz
+        for l in st["listings"].values():
+            if l.get("source") == "akakce" and l["product"] == code and l["id"] not in seen and pages:
+                l["in_stock"] = False
+                l["cand_price"], l["cand_count"] = None, 0
+                if l.get("offers"):
+                    l["offers"] = [dict(o, stokta=False) for o in l["offers"]]
+    return read
+
+
 def run_checks(st, products, cfg):
-    listings = [l for l in st["listings"].values() if l["status"] == "approved" and l["product"] in products]
+    listings = [l for l in st["listings"].values()
+                if l["status"] == "approved" and l["product"] in products and l.get("source") != "akakce"]
     web = [l for l in listings if not is_home(l, cfg)]
     homes = [l for l in listings if is_home(l, cfg)]
     history, events = [], []
+
+    # 0) Akakçe: Hepsiburada, Trendyol, PttAVM ve diğer mağazaların satıcı fiyatları
+    ak = run_akakce(st, products, cfg, history, events)
 
     # 1) Evdeki ajanın gönderdiği okumalar
     home = load_home()
@@ -335,7 +428,7 @@ def run_checks(st, products, cfg):
     for l, p, ev, med in events:
         send_event(st, l, p, ev, med)
     st["last_check"] = now_tr().isoformat(timespec="minutes")
-    print(f"{len(web)} ilan GitHub'dan, {used} ilan ev cihazından işlendi; {len(events)} uyarı gönderildi.")
+    print(f"{ak} akakçe sayfası, {len(web)} mağaza sayfası, {used} ev okuması işlendi; {len(events)} uyarı gönderildi.")
 
 
 # ---------------------------------------------------------------- keşif
@@ -364,7 +457,7 @@ def run_discovery(st, products, cfg, force=False):
         added = []
         hd = home_domains(cfg)
         home_urls = [u for u in urls if any(domain_of(u) == x or domain_of(u).endswith("." + x) for x in hd)]
-        for u in home_urls:
+        for u in (home_urls if cfg.get("ev_ajani") else []):
             # Bu siteleri GitHub okuyamaz; ev cihazı okuyup eşleşmeyi doğrulayacak.
             lid = listing_id(u)
             st["listings"][lid] = {"id": lid, "product": code, "url": u, "store": domain_of(u),
@@ -390,9 +483,9 @@ def run_discovery(st, products, cfg, force=False):
                 "in_stock": best["stokta"], "last_seen": stamp, "offers": ps["offers"],
             }
             added.append((u, best))
-        if added or home_urls:
+        if added:
             cheapest = min((b["fiyat"] for _, b in added if b["stokta"]), default=None)
-            extra = f", {len(home_urls)} pazaryeri sayfası ev cihazına verildi" if home_urls else ""
+            extra = ""
             tg.send(f"🔎 <b>{esc(p['ad'])}</b>: {len(added)} yeni mağaza takibe alındı{extra}"
                     + (f" (en düşüğü {tl(cheapest)})" if cheapest else "")
                     + ". Daha ucuz olan varsa doğrulanınca ayrıca haber vereceğim.", silent=True)
@@ -405,7 +498,7 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
     products, cfg = load_config()
     st = load_state()
-    sync_products(st, products)
+    sync_products(st, products, cfg)
     try:
         want_discover = process_updates(st, products)
         if cmd == "check":

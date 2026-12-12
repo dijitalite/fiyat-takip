@@ -1,0 +1,147 @@
+"""Akakçe'yi veri kaynağı olarak kullanır — ama akakçe'nin hatalarını tekrarlamadan.
+
+Akakçe ürün sayfası her satıcının fiyatını, mağazasını, satıcı adını, stokunu ve son güncelleme
+zamanını sayfanın içinde düzenli veri olarak taşır. Hepsiburada ve Trendyol gibi bizim doğrudan
+okuyamadığımız pazaryerlerinin fiyatları da buradadır.
+
+Akakçe'den farkımız:
+- "Piyasa fiyatı" gibi tıklanamayan, satıcısı belli olmayan fiyatları kullanmayız.
+- Her ilanın başlığında TAM model kodu (varyant eki dahil) aranır; MLE.41910.LBV, LDV yerine geçmez.
+- Aksesuar/yedek parça ilanları elenir.
+- 24 saatten eski güncellemeler ve stokta olmayan ilanlar uyarı üretmez.
+- Düşüş iki ardışık okumada görülmeden geçerli sayılmaz; diğer satıcıların ortancasından
+  çok ucuzsa "şüpheli" etiketi eklenir (bunlar tracker.alerts'te).
+"""
+from __future__ import annotations
+
+import html as htmllib
+import json
+import re
+from datetime import datetime, timedelta, timezone
+from urllib.parse import quote, unquote
+
+import requests
+
+from .prices import code_regex
+
+BASE = "https://www.akakce.com"
+TR = timezone(timedelta(hours=3))
+HEADERS = {"Accept-Language": "tr-TR,tr;q=0.9"}
+ACCESSORY_WORDS = ("aparat", "yedek", "uyumlu", "kordon kayış", "kayışı", "kılıf", "koruyucu", "şarj kablosu",
+                   "parça", "kapak", "hazne")
+STALE_HOURS = 24
+
+
+def fetch(url: str, session: requests.Session | None = None) -> tuple[int, str]:
+    s = session or requests
+    r = s.get(url, headers=HEADERS, timeout=40)
+    r.encoding = "utf-8"
+    return r.status_code, r.text
+
+
+# ------------------------------------------------------------------ ürün sayfası
+
+def _decode(x):
+    """Akakçe (Astro) sayfa verisi [tip, değer] çiftleriyle kodlanır; düz Python yapısına çevirir."""
+    if isinstance(x, list) and len(x) == 2 and isinstance(x[0], int):
+        t, v = x
+        if t == 1:
+            return [_decode(i) for i in v]
+        return _decode(v)
+    if isinstance(x, dict):
+        return {k: _decode(v) for k, v in x.items()}
+    return x
+
+
+def parse_product(page: str) -> dict:
+    """Döner: {"name", "offers": [...], "notification": {...}} — offers boşsa sayfa okunamadı."""
+    m = re.search(r'props="(\{&quot;initialPgList.*?)"', page)
+    if not m:
+        return {"name": "", "offers": [], "notification": None}
+    data = _decode(json.loads(htmllib.unescape(m.group(1))))
+    meta = data.get("metadata") or {}
+    offers = []
+    for o in data.get("initialPgList") or []:
+        f = ((o.get("params") or {}).get("f")) or ""
+        link = BASE + unquote(f) if f else BASE + (meta.get("prUrl") or "")
+        offers.append({
+            "magaza": o.get("vdName") or "",
+            "satici": o.get("pgNick") or "",
+            "fiyat": float(o.get("price") or 0),
+            "kargo": float(o.get("shipPrice") or 0),
+            "stok": o.get("stock"),
+            "guncelleme": o.get("lastUpdateTime") or "",
+            "baslik": o.get("pgName") or "",
+            "link": link,
+        })
+    return {"name": meta.get("name") or "", "offers": offers, "notification": meta.get("notification")}
+
+
+def page_is_exact(url: str, model_code: str) -> bool:
+    """Sayfa adresi tam model kodunu (varyant eki dahil) içeriyor mu?"""
+    return "-".join(_slug_tokens(model_code)) in url.lower()
+
+
+def usable_offers(offers: list[dict], model_code: str, exclude_codes: list[str] | None = None,
+                  now: datetime | None = None, require_code: bool = True) -> list[dict]:
+    """Bu ürüne (bu varyanta) ait, güncel ve gerçek satıcı ilanlarını döndürür.
+
+    require_code=False: sayfa zaten tam kodun sayfası; başlığında kod yazmayan ilanlar da kabul edilir
+    (ama başka bir varyantın kodu yazıyorsa elenir)."""
+    now = now or datetime.now(TR)
+    rx = code_regex(model_code)
+    ex = [code_regex(c) for c in exclude_codes or []]
+    out = []
+    for o in offers:
+        title = o["baslik"].upper().replace("İ", "I").replace("ı", "I")
+        if not o["fiyat"] or (require_code and not rx.search(title)):
+            continue
+        if any(e.search(title) for e in ex):
+            continue
+        low = o["baslik"].lower()
+        if any(w in low for w in ACCESSORY_WORDS):
+            continue
+        try:
+            age_h = (now - datetime.fromisoformat(o["guncelleme"])).total_seconds() / 3600
+        except ValueError:
+            age_h = None
+        o = dict(o)
+        o["eski"] = age_h is not None and age_h > STALE_HOURS
+        o["stokta"] = not (o["stok"] == 0) and not o["eski"]
+        out.append(o)
+    return out
+
+
+# ------------------------------------------------------------------ ürün sayfasını bulma
+
+def _slug_tokens(code: str) -> list[str]:
+    return [p.lower() for p in re.findall(r"[A-Za-z0-9]+", code)]
+
+
+def find_pages(model_code: str, session: requests.Session | None = None) -> list[str]:
+    """Model koduna ait akakçe ürün sayfalarını bulur.
+
+    Önce tam kodla arar; tam kodlu sayfa yoksa (ör. renk varyantının ayrı sayfası yoksa)
+    ana kodun genel sayfasını döndürür — ilanlar zaten başlıktaki tam koda göre süzülür.
+    """
+    toks = _slug_tokens(model_code)
+    found: list[str] = []
+    for q in (model_code, " ".join(toks[:-1]) if len(toks) > 1 else None):
+        if not q:
+            continue
+        status, page = fetch(f"{BASE}/arama/?q={quote(q)}", session)
+        if status != 200:
+            continue
+        links = list(dict.fromkeys(re.findall(r'href="(https://www\.akakce\.com/[^"]*fiyati,\d+\.html)"', page)))
+        exact = [l for l in links if "-".join(toks) in l.lower()]
+        if exact:
+            return exact[:2]
+        if len(toks) > 1:
+            base = "-".join(toks[:-1])
+            # Genel sayfa: ana kodu içeren ama ardından kısa bir varyant eki (lbv, sm...) gelmeyen.
+            generic = [l for l in links if base in l.lower()
+                       and not re.search(re.escape(base) + r"-[a-z0-9]{1,3}-", l.lower())]
+            found.extend(generic[:2])
+        if found:
+            break
+    return list(dict.fromkeys(found))

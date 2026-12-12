@@ -130,7 +130,7 @@ def listing_status(l: dict, p: dict) -> str:
 def comparison(state: dict, p: dict) -> list[Row]:
     rows: list[Row] = []
     for l in state.get("listings", {}).values():
-        if l.get("product") != p["model_kodu"]:
+        if l.get("product") != p["model_kodu"] or l.get("status") == "pasif":
             continue
         status = listing_status(l, p)
         seen = l.get("last_seen", "")

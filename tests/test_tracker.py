@@ -256,3 +256,80 @@ def test_agent_cycle(monkeypatch):
     passes = doc["okumalar"]["h"]["passes"]
     assert len(passes) == 2 and passes[1]["match_ok"]    # değişim -> doğrulama okuması
     assert dispatched == ["check"]
+
+
+# ---------------------------------------------------------------- akakçe kaynağı
+import gzip as _gz
+from datetime import datetime as _dt
+from tracker import akakce as _ak
+
+
+def _fx(name):
+    return _gz.open(f"tests/fixtures/{name}", "rt", encoding="utf-8").read()
+
+
+def test_akakce_parse_and_filter():
+    d = _ak.parse_product(_fx("akakce_msm6m974.html.gz"))
+    assert len(d["offers"]) >= 10
+    hb = [o for o in d["offers"] if o["magaza"] == "Hepsiburada" and o["satici"] == "yılmazev"]
+    assert hb and hb[0]["fiyat"] == 8544.9 and hb[0]["link"].startswith("https://www.akakce.com/r/?")
+    assert d["notification"]["price"] == 4290           # akakçe'nin gönderdiği hatalı uyarı
+    now = _dt.fromisoformat("2026-12-12T20:30:00+03:00")
+    use = _ak.usable_offers(d["offers"], "MSM6M974", now=now, require_code=False)
+    prices = [o["fiyat"] for o in use if o["stokta"]]
+    assert min(prices) == 7790                           # 4.290 TL satıcı listesinde yok
+    assert not any("Aparat" in o["baslik"] for o in use)  # aksesuar ilanları elendi
+    assert 4290 not in prices
+
+
+def test_akakce_variant_page(monkeypatch):
+    page = _fx("akakce_ara_mle41910ldv.html.gz")
+    monkeypatch.setattr(_ak, "fetch", lambda url, s=None: (200, page))
+    pages = _ak.find_pages("MLE.41910.LDV")
+    assert pages and all("lbv" not in p and "lqv" not in p and "-sm-" not in p for p in pages)
+    assert "mle-41910-erkek" in pages[0]
+
+
+def test_akakce_variant_offers():
+    offers = [
+        {"magaza": "A", "satici": "x", "fiyat": 20000.0, "kargo": 0, "stok": 3, "guncelleme": "2026-12-12T20:00:00+03:00",
+         "baslik": "Mondaine Doppio Solar MLE.41910.LBV Siyah", "link": "l"},
+        {"magaza": "B", "satici": "y", "fiyat": 21000.0, "kargo": 0, "stok": 2, "guncelleme": "2026-12-12T20:00:00+03:00",
+         "baslik": "Mondaine Doppio Solar MLE.41910.LDV Mavi", "link": "l"},
+        {"magaza": "C", "satici": "z", "fiyat": 15000.0, "kargo": 0, "stok": 2, "guncelleme": "2026-12-09T20:00:00+03:00",
+         "baslik": "Mondaine MLE.41910.LDV", "link": "l"},
+    ]
+    now = _dt.fromisoformat("2026-12-12T20:30:00+03:00")
+    use = _ak.usable_offers(offers, "MLE.41910.LDV", ["MLE.41910.LBV"], now=now)
+    assert [o["magaza"] for o in use] == ["B", "C"]
+    assert _ak.page_is_exact("https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-1600,1.html", "MSM6M974")
+    assert not _ak.page_is_exact("https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1.html", "MLE.41910.LDV")
+    assert use[1]["stokta"] is False                     # 3 gün önce güncellenmiş: eski
+
+
+def test_run_akakce_alerts(monkeypatch, tmp_path):
+    import tracker.main as m
+    from tracker import store
+    monkeypatch.setattr(store, "HISTORY_PATH", str(tmp_path / "h.csv"))
+    monkeypatch.setattr(store, "DATA_DIR", str(tmp_path))
+    sent = []
+    monkeypatch.setattr(m.tg, "send", lambda text, **k: sent.append(text))
+    page = _fx("akakce_msm6m974.html.gz")
+    monkeypatch.setattr(_ak, "fetch", lambda url, s=None: (200, page))
+    monkeypatch.setattr(_ak, "STALE_HOURS", 10 ** 6)
+    products = {"MSM6M974": {"ad": "Blender", "model_kodu": "MSM6M974",
+                             "akakce": "https://www.akakce.com/blender/en-ucuz-bosch-serie-6-ergomaster-msm6m974-fiyati,1.html"}}
+    st = {"listings": {}, "search_usage": {}, "last_discover": {}}
+    for _ in range(2):
+        m.run_akakce(st, products, CFG, [], [])
+    ak = [l for l in st["listings"].values() if l.get("source") == "akakce"]
+    assert any(l["store"] == "Hepsiburada" and l.get("confirmed_price") == 8544.9 for l in ak)
+    assert m.best_listing(st, "MSM6M974")["confirmed_price"] == 7790
+    # Beymen ilanı 6.900'e düşsün: iki okumada görülünce uyarı
+    page2 = page.replace("&quot;price&quot;:[0,7790]", "&quot;price&quot;:[0,6900]")
+    monkeypatch.setattr(_ak, "fetch", lambda url, s=None: (200, page2))
+    ev = []
+    m.run_akakce(st, products, CFG, [], ev)
+    assert not ev
+    m.run_akakce(st, products, CFG, [], ev)
+    assert len(ev) == 1 and ev[0][2].new == 6900 and ev[0][2].old == 7790

@@ -2,7 +2,7 @@ name: fiyat-takip
 
 on:
   schedule:
-    - cron: "*/15 * * * *"     # her 15 dakikada bir (GitHub yoğunlukta birkaç dakika geciktirebilir)
+    - cron: "*/10 * * * *"     # her 10 dakikada bir (GitHub yoğunlukta birkaç dakika geciktirebilir)
   workflow_dispatch:
     inputs:
       komut:
