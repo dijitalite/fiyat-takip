@@ -22,12 +22,17 @@ from . import telegram as tg
 from .alerts import decide, market_median, needs_recheck
 from .browser import fetch_pages
 from .discover import find_candidate_urls
-from .prices import clean_url, domain_of, match_product, read_page
+from .okuma import best_offer, make_pass, error_pass
+from .prices import clean_url, domain_of
 from .store import append_history, listing_id, load_state, now_tr, save_state
 
 DISCOVER_EVERY_H = 48
 FAIL_NOTIFY_AFTER = 3
 HISTORY_KEEPALIVE_H = 24
+HOME_STALE_MIN = 45
+HOME_PATH = "data/ev_okumalar.json"
+# Veri merkezinden gelen istekleri engelleyen siteler: bunları evdeki ajan okur.
+DEFAULT_HOME_DOMAINS = ["hepsiburada.com", "trendyol.com", "amazon.com.tr", "n11.com"]
 
 
 # ---------------------------------------------------------------- yardımcılar
@@ -151,7 +156,13 @@ def send_summary(st, products, title="☀️ Günlük özet — sistem çalış�
            if l["status"] == "approved" and (l.get("fail_count") or 0) >= FAIL_NOTIFY_AFTER]
     if bad:
         lines.append(f"\n⚠️ Okunamayan sayfa: {len(bad)}")
-    lines.append(f"\nBu ay yapılan arama: {st['search_usage'].get('count', 0)}")
+    ts = st.get("ev_ajan_son")
+    if ts:
+        mins = int((now_tr() - datetime.fromisoformat(ts)).total_seconds() // 60)
+        lines.append(f"\nEv cihazı: son veri {mins} dk önce")
+    else:
+        lines.append("\nEv cihazı: henüz bağlanmadı")
+    lines.append(f"Bu ay yapılan arama: {st['search_usage'].get('count', 0)}")
     tg.send("\n".join(lines), silent=True)
 
 
@@ -162,39 +173,43 @@ def log_history(l, p, offers, history, stamp):
     last = l.setdefault("hist_last", {})
     now = now_tr()
     for o in offers:
-        key = o.seller or "-"
+        key = o["satici"] or "-"
         prev = last.get(key)
         changed = (
             prev is None
-            or abs(prev["fiyat"] - o.price) > 0.009
-            or prev["stokta"] != o.in_stock
+            or abs(prev["fiyat"] - o["fiyat"]) > 0.009
+            or prev["stokta"] != o["stokta"]
             or (now - datetime.fromisoformat(prev["zaman"])).total_seconds() > HISTORY_KEEPALIVE_H * 3600
         )
         if changed:
-            history.append({"zaman": stamp, "urun": p["model_kodu"], "magaza": l["store"], "satici": o.seller,
-                            "fiyat": f"{o.price:.2f}", "stokta": int(o.in_stock), "url": l["url"]})
-            last[key] = {"fiyat": o.price, "stokta": o.in_stock, "zaman": stamp}
+            history.append({"zaman": stamp, "urun": p["model_kodu"], "magaza": l["store"], "satici": o["satici"],
+                            "fiyat": f"{o['fiyat']:.2f}", "stokta": int(o["stokta"]), "url": l["url"]})
+            last[key] = {"fiyat": o["fiyat"], "stokta": o["stokta"], "zaman": stamp}
 
 
-def evaluate(st, products, cfg, l, fetch, history, events):
+def home_domains(cfg) -> list[str]:
+    return [d.lower().removeprefix("www.") for d in (cfg.get("ev_alanlari") or DEFAULT_HOME_DOMAINS)]
+
+
+def is_home(l, cfg) -> bool:
+    d = l["store"]
+    return bool(l.get("ev")) or any(d == x or d.endswith("." + x) for x in home_domains(cfg))
+
+
+def apply_pass(st, products, cfg, l, ps, history, events, notify_fail=True):
+    """Bir okumayı (GitHub'dan ya da evdeki ajandan) ilana uygular, gerekirse uyarı üretir."""
     p = products.get(l["product"])
     if not p:
         return
-    if not fetch.ok:
+    if not ps["ok"]:
         l["fail_count"] = (l.get("fail_count") or 0) + 1
-        l["last_error"] = fetch.error
-        if l["fail_count"] == FAIL_NOTIFY_AFTER and l.get("source") == "elle":
+        l["last_error"] = ps["error"]
+        if notify_fail and l["fail_count"] == FAIL_NOTIFY_AFTER and l.get("source") == "elle":
             tg.send(f"⚠️ <b>{esc(p['ad'])}</b>\n{esc(l['store'])} sayfası art arda {FAIL_NOTIFY_AFTER} kez "
-                    f"okunamadı ({esc(fetch.error)}).\n{esc(l['url'])}", silent=True)
+                    f"okunamadı ({esc(ps['error'])}).\n{esc(l['url'])}", silent=True)
         return
-    reading = read_page(fetch.html, l["url"])
-    if not reading.ok:
-        l["fail_count"] = (l.get("fail_count") or 0) + 1
-        l["last_error"] = reading.error
-        return
-    ok, why = match_product(fetch.html, reading, p["model_kodu"], p.get("barkod"), p.get("haric_kodlar"))
-    l["match"] = why
-    if not ok:
+    l["match"] = ps["match_why"]
+    if not ps["match_ok"]:
         l["mismatch"] = True
         return
     l["mismatch"] = False
@@ -202,18 +217,24 @@ def evaluate(st, products, cfg, l, fetch, history, events):
     l["last_error"] = ""
     stamp = now_tr().isoformat(timespec="minutes")
     l["last_seen"] = stamp
-    l["title"] = reading.title[:150]
-    l["offers"] = [{"satici": o.seller, "fiyat": o.price, "stokta": o.in_stock} for o in reading.offers]
-    log_history(l, p, reading.offers, history, stamp)
+    l["title"] = ps["title"]
+    l["offers"] = ps["offers"]
+    log_history(l, p, ps["offers"], history, stamp)
 
-    best = reading.best
+    best = best_offer(ps["offers"])
     others = [x["confirmed_price"] for x in product_listings(st, l["product"])
               if x["id"] != l["id"] and x.get("in_stock") is not False and x.get("confirmed_price")]
     target = float(p["hedef_fiyat"]) if p.get("hedef_fiyat") else None
     med = market_median(others)
-    ev = decide(l, best.price, best.seller, best.in_stock, cfg, target, med, min(others) if others else None)
+    ev = decide(l, best["fiyat"], best["satici"], best["stokta"], cfg, target, med, min(others) if others else None)
     if ev:
         events.append((l, p, ev, med))
+
+
+def fetch_pass(fetch, l, products) -> dict:
+    if not fetch.ok:
+        return error_pass(fetch.error)
+    return make_pass(fetch.html, l["url"], products[l["product"]])
 
 
 def send_event(st, l, p, ev, med):
@@ -239,29 +260,82 @@ def send_event(st, l, p, ev, med):
     tg.send("\n".join(lines))
 
 
+def load_home() -> dict:
+    import json
+    import os
+    if not os.path.exists(HOME_PATH):
+        return {}
+    try:
+        with open(HOME_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def check_home_agent(st, home: dict, has_home_listings: bool):
+    """Evdeki ajan veri göndermeyi keserse bir kez haber verir, geri gelince yine haber verir."""
+    ts = (home.get("ajan") or {}).get("ts")
+    st["ev_ajan_son"] = ts
+    if not has_home_listings:
+        return
+    age = (now_tr() - datetime.fromisoformat(ts)).total_seconds() / 60 if ts else None
+    stale = age is None or age > HOME_STALE_MIN
+    if stale and not st.get("ev_uyarildi"):
+        st["ev_uyarildi"] = True
+        when = f"{int(age)} dakikadır" if age is not None else "hiç"
+        tg.send(f"📵 <b>Ev cihazı {when} veri göndermiyor.</b>\nHepsiburada, Trendyol gibi siteler şu an izlenemiyor. "
+                "Telefonda Termux'un açık olduğunu ve internete bağlı olduğunu kontrol et.", silent=True)
+    elif not stale and st.get("ev_uyarildi"):
+        st["ev_uyarildi"] = False
+        tg.send("📶 Ev cihazı yeniden veri gönderiyor.", silent=True)
+
+
 def run_checks(st, products, cfg):
     listings = [l for l in st["listings"].values() if l["status"] == "approved" and l["product"] in products]
+    web = [l for l in listings if not is_home(l, cfg)]
+    homes = [l for l in listings if is_home(l, cfg)]
     history, events = [], []
-    results = fetch_pages([l["url"] for l in listings])
-    for l in listings:
-        evaluate(st, products, cfg, l, results[l["url"]], history, events)
+
+    # 1) Evdeki ajanın gönderdiği okumalar
+    home = load_home()
+    readings = home.get("okumalar") or {}
+    used = 0
+    for l in homes:
+        r = readings.get(l["id"])
+        if not r or r.get("ts", "") <= l.get("home_ts", ""):
+            continue
+        for ps in r.get("passes") or []:
+            apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
+        l["home_ts"] = r["ts"]
+        used += 1
+    check_home_agent(st, home, bool(homes))
+
+    # 2) GitHub'dan doğrudan okunabilen mağazalar
+    results = fetch_pages([l["url"] for l in web])
+    for l in web:
+        f = results[l["url"]]
+        if not f.ok and "403" in (f.error or ""):
+            l["ev"] = True  # site bizi engelliyor: bundan sonra evdeki ajan okusun
+            l["last_error"] = "veri merkezi engeli, ev cihazına devredildi"
+            continue
+        apply_pass(st, products, cfg, l, fetch_pass(f, l, products), history, events)
 
     # Onay bekleyen fiyatları 60 sn sonra yeniden oku (hızlı ama doğrulanmış uyarı)
-    recheck = [l for l in listings if needs_recheck(l)]
+    recheck = [l for l in web if needs_recheck(l) and not l.get("ev")]
     for _ in range(int(cfg.get("onay_okuma_sayisi", 2)) - 1):
         if not recheck:
             break
         time.sleep(60)
         results = fetch_pages([l["url"] for l in recheck])
         for l in recheck:
-            evaluate(st, products, cfg, l, results[l["url"]], history, events)
+            apply_pass(st, products, cfg, l, fetch_pass(results[l["url"]], l, products), history, events)
         recheck = [l for l in recheck if needs_recheck(l)]
 
     append_history(history)
     for l, p, ev, med in events:
         send_event(st, l, p, ev, med)
     st["last_check"] = now_tr().isoformat(timespec="minutes")
-    print(f"{len(listings)} ilan kontrol edildi, {len(events)} uyarı gönderildi.")
+    print(f"{len(web)} ilan GitHub'dan, {used} ilan ev cihazından işlendi; {len(events)} uyarı gönderildi.")
 
 
 # ---------------------------------------------------------------- keşif
@@ -286,38 +360,43 @@ def run_discovery(st, products, cfg, force=False):
         st["last_discover"][code] = now.isoformat(timespec="minutes")
         if not urls:
             continue
-        results = fetch_pages(urls)
-        added = []
         stamp = now.isoformat(timespec="minutes")
+        added = []
+        hd = home_domains(cfg)
+        home_urls = [u for u in urls if any(domain_of(u) == x or domain_of(u).endswith("." + x) for x in hd)]
+        for u in home_urls:
+            # Bu siteleri GitHub okuyamaz; ev cihazı okuyup eşleşmeyi doğrulayacak.
+            lid = listing_id(u)
+            st["listings"][lid] = {"id": lid, "product": code, "url": u, "store": domain_of(u),
+                                   "status": "approved", "source": "arama", "added": stamp, "ev": True}
+        urls = [u for u in urls if u not in home_urls]
+        results = fetch_pages(urls)
         for u in urls:
             f = results[u]
             if not f.ok:
                 continue
-            r = read_page(f.html, u)
-            if not r.ok or not r.currency_ok:
+            ps = make_pass(f.html, u, p)
+            if not ps["ok"] or not ps["currency_ok"] or not ps["match_ok"]:
                 continue
-            ok, why = match_product(f.html, r, p["model_kodu"], p.get("barkod"), p.get("haric_kodlar"))
-            if not ok:
-                continue
-            best = r.best
+            best = best_offer(ps["offers"])
             lid = listing_id(u)
             # Onay yok: doğrudan takibe girer. İlk okuma aday fiyat olarak yazılır;
             # bir sonraki kontrolde doğrulanır, en ucuzdan ucuzsa uyarı gelir.
             st["listings"][lid] = {
                 "id": lid, "product": code, "url": u, "store": domain_of(u), "status": "approved",
-                "source": "arama", "added": stamp, "title": r.title[:150], "match": why,
-                "cand_price": best.price if best.in_stock else None,
-                "cand_count": 1 if best.in_stock else 0,
-                "in_stock": best.in_stock, "last_seen": stamp,
-                "offers": [{"satici": o.seller, "fiyat": o.price, "stokta": o.in_stock} for o in r.offers],
+                "source": "arama", "added": stamp, "title": ps["title"], "match": ps["match_why"],
+                "cand_price": best["fiyat"] if best["stokta"] else None,
+                "cand_count": 1 if best["stokta"] else 0,
+                "in_stock": best["stokta"], "last_seen": stamp, "offers": ps["offers"],
             }
             added.append((u, best))
-        if added:
-            cheapest = min((b.price for _, b in added if b.in_stock), default=None)
-            tg.send(f"🔎 <b>{esc(p['ad'])}</b>: {len(added)} yeni mağaza takibe alındı"
+        if added or home_urls:
+            cheapest = min((b["fiyat"] for _, b in added if b["stokta"]), default=None)
+            extra = f", {len(home_urls)} pazaryeri sayfası ev cihazına verildi" if home_urls else ""
+            tg.send(f"🔎 <b>{esc(p['ad'])}</b>: {len(added)} yeni mağaza takibe alındı{extra}"
                     + (f" (en düşüğü {tl(cheapest)})" if cheapest else "")
                     + ". Daha ucuz olan varsa doğrulanınca ayrıca haber vereceğim.", silent=True)
-        print(f"{code}: {len(urls)} aday, {len(added)} eşleşen yeni mağaza")
+        print(f"{code}: {len(urls)} aday, {len(added)} eşleşen yeni mağaza, {len(home_urls)} ev cihazına")
 
 
 # ---------------------------------------------------------------- giriş

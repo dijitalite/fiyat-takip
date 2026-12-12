@@ -52,7 +52,7 @@ Bu adımı atlarsan sistem yine çalışır. Yalnızca yeni mağaza araması yap
 1. Dosyalar yüklendikten birkaç dakika sonra GitHub, paneli Windows için kendisi derler
    (`exe-derle` iş akışı). Deponun sağ tarafındaki **Releases** bölümünden **FiyatTakip.exe**'yi indir.
    Derleme başlamadıysa Actions → `exe-derle` → **Run workflow**.
-2. Panelin depoya yazabilmesi için bir erişim anahtarı gerekiyor:
+2. Panelin (ve ev ajanının) depoya yazabilmesi için bir erişim anahtarı gerekiyor:
    GitHub → sağ üstte profil → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**
    - Repository access: **Only select repositories** → `fiyat-takip`
    - Permissions: **Contents: Read and write**, **Actions: Read and write**
@@ -60,6 +60,37 @@ Bu adımı atlarsan sistem yine çalışır. Yalnızca yeni mağaza araması yap
 3. Exe'yi çalıştır. Windows "bilinmeyen yayımcı" uyarısı verirse **Ek bilgi → Yine de çalıştır**
    (exe imzasız olduğu için bu uyarı normal). İlk açılışta kullanıcı adı, depo adı ve anahtarı gir.
 4. **Yeni mağaza ara** düğmesiyle ilk taramayı başlat.
+
+## Ev cihazı (Android telefon)
+
+Hepsiburada, Trendyol, Amazon ve n11 gibi büyük siteler GitHub sunucularından gelen istekleri engelliyor.
+Bu sayfaları telefonundaki **ev ajanı** senin internetinden, 10 dakikada bir okur ve sonucu GitHub'a bırakır.
+Fiyat değişince 60 sn sonra yeniden okuyup doğrular ve GitHub'ı hemen uyandırır; uyarıyı yine Telegram gönderir.
+GitHub, engellendiğini gördüğü başka bir siteyi de kendiliğinden ev cihazına devreder.
+
+### Kurulum (bir kez, ~10 dakika)
+1. Telefona **Termux** uygulamasını F-Droid'den kur (Google Play sürümü eski). İsteğe bağlı: aynı yerden **Termux:Boot**.
+2. Termux'u aç ve sırayla yaz:
+   ```
+   pkg update -y && pkg install -y python git
+   pip install requests pyyaml
+   git clone https://github.com/dijitalite/fiyat-takip ~/fiyat-takip
+   cd ~/fiyat-takip
+   python ajan/ev_ajani.py kurulum
+   ```
+   Kurulum kullanıcı adı, depo adı ve panelde kullandığın **erişim anahtarını** sorar.
+3. Dene: `python ajan/ev_ajani.py test`
+4. Sürekli çalıştır:
+   ```
+   termux-wake-lock
+   python ajan/ev_ajani.py calis
+   ```
+5. Pil ayarı: **Ayarlar → Uygulamalar → Termux → Pil → Kısıtlama yok**. Yoksa Android ajanı uyutur.
+6. Telefon yeniden başlayınca kendiliğinden açılsın (Termux:Boot kuruluysa):
+   ```
+   mkdir -p ~/.termux/boot && cp ajan/termux-baslat.sh ~/.termux/boot/ && chmod +x ~/.termux/boot/termux-baslat.sh
+   ```
+Ev cihazı 45 dakikadan uzun süre veri göndermezse Telegram'a "📵 Ev cihazı veri göndermiyor" mesajı gelir.
 
 ## Panel
 

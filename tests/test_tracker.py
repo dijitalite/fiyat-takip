@@ -187,3 +187,72 @@ def test_new_store_cheaper_alert():
     assert ev and ev.kind == "yeni" and ev.old == 8544.9
     l2 = {"cand_price": 9000.0, "cand_count": 1}
     assert decide(l2, 9000.0, "", True, CFG, None, 8544.9, others_min=8544.9) is None
+
+
+def test_home_agent_flow(tmp_path, monkeypatch):
+    """403 veren site ev cihazına devredilir; ev okumaları uyarı üretir."""
+    import json as _j
+    import tracker.main as m
+    from tracker.browser import FetchResult
+    from tracker import store
+    monkeypatch.setattr(m, "HOME_PATH", str(tmp_path / "ev.json"))
+    monkeypatch.setattr(store, "HISTORY_PATH", str(tmp_path / "h.csv"))
+    monkeypatch.setattr(store, "DATA_DIR", str(tmp_path))
+    sent = []
+    monkeypatch.setattr(m.tg, "send", lambda text, **k: sent.append(text))
+    monkeypatch.setattr(m.time, "sleep", lambda s: None)
+    products = {"MSM6M974": {"ad": "Blender", "model_kodu": "MSM6M974", "barkod": "4242005561582"}}
+    st = {"listings": {
+        "w": {"id": "w", "product": "MSM6M974", "url": "https://kucuk.com/b", "store": "kucuk.com", "status": "approved"},
+        "h": {"id": "h", "product": "MSM6M974", "url": "https://www.hepsiburada.com/x", "store": "hepsiburada.com",
+              "status": "approved", "confirmed_price": 8544.9, "in_stock": True},
+    }, "search_usage": {}, "last_discover": {}}
+    monkeypatch.setattr(m, "fetch_pages", lambda urls: {u: FetchResult(u, error="engellendi/hata (HTTP 403)") for u in urls})
+    m.run_checks(st, products, CFG)
+    assert st["listings"]["w"]["ev"] is True          # 403 -> ev cihazına
+    assert any("veri göndermiyor" in t for t in sent)  # ajan yok uyarısı
+    ps = {"ok": True, "error": "", "title": "Bosch MSM6M974", "offers": [{"satici": "x", "fiyat": 7900.0, "stokta": True}],
+          "match_ok": True, "match_why": "barkod eşleşti", "currency_ok": True}
+    now = m.now_tr().isoformat(timespec="seconds")
+    (tmp_path / "ev.json").write_text(_j.dumps({"ajan": {"ts": now}, "okumalar": {"h": {"url": "u", "ts": now, "passes": [ps, ps]}}}))
+    sent.clear()
+    m.run_checks(st, products, CFG)
+    assert any("Fiyat düştü" in t and "7.900,00 TL" in t for t in sent)
+    assert any("yeniden veri gönderiyor" in t for t in sent)
+    sent.clear()
+    m.run_checks(st, products, CFG)                    # aynı okuma ikinci kez işlenmez
+    assert not any("Fiyat düştü" in t for t in sent)
+
+
+def test_agent_cycle(monkeypatch):
+    import json as _j
+    import importlib.util, os
+    spec = importlib.util.spec_from_file_location("ev_ajani", os.path.join("ajan", "ev_ajani.py"))
+    ag = importlib.util.module_from_spec(spec); spec.loader.exec_module(ag)
+    monkeypatch.setattr(ag.time, "sleep", lambda s: None)
+    files = {
+        "products.yaml": open("products.yaml", encoding="utf-8").read(),
+        "data/state.json": _j.dumps({"listings": {
+            "h": {"id": "h", "product": "MSM6M974", "url": HB_URL, "store": "hepsiburada.com",
+                  "status": "approved", "confirmed_price": 8544.9},
+            "k": {"id": "k", "product": "MSM6M974", "url": "https://kucuk.com/b", "store": "kucuk.com", "status": "approved"}}}),
+    }
+    written, dispatched = {}, []
+
+    class FakeGH:
+        def read(self, p): return files.get(p)
+        def write(self, p, t, m): written[p] = t
+        def dispatch(self, k): dispatched.append(k)
+
+    calls = []
+    def fake_fetch(session, url):
+        calls.append(url)
+        price = "7900.00" if len(calls) > 0 else "8544.90"
+        return 200, HB_HTML.replace("8544.90", price), ""
+    monkeypatch.setattr(ag, "fetch", fake_fetch)
+    ag.cycle(FakeGH(), None)
+    doc = _j.loads(written["data/ev_okumalar.json"])
+    assert list(doc["okumalar"]) == ["h"]               # yalnızca engelleyen site
+    passes = doc["okumalar"]["h"]["passes"]
+    assert len(passes) == 2 and passes[1]["match_ok"]    # değişim -> doğrulama okuması
+    assert dispatched == ["check"]

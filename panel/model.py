@@ -123,7 +123,7 @@ def listing_status(l: dict, p: dict) -> str:
     if (l.get("fail_count") or 0) >= 3:
         return "okunamıyor"
     if not l.get("offers"):
-        return "bekliyor"
+        return "ev cihazı bekleniyor" if l.get("ev") else "bekliyor"
     return "izleniyor"
 
 
@@ -146,7 +146,7 @@ def comparison(state: dict, p: dict) -> list[Row]:
         if best and r.price:
             r.diff_pct = (r.price - best) / best * 100
             r.is_best = r.status == "izleniyor" and bool(r.in_stock) and abs(r.price - best) < 0.01
-    order = {"izleniyor": 0, "bekliyor": 1, "okunamıyor": 2, "eşleşmiyor": 3, "hariç": 4}
+    order = {"izleniyor": 0, "bekliyor": 1, "ev cihazı bekleniyor": 1, "okunamıyor": 2, "eşleşmiyor": 3, "hariç": 4}
     rows.sort(key=lambda r: (order.get(r.status, 9), not r.in_stock, r.price if r.price else 1e18))
     return rows
 
