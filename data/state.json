@@ -13,32 +13,76 @@
    "ts": "2026-12-12T20:38+03:00"
   }
  },
- "ev_ajan_son": null,
- "ev_uyarildi": true,
- "last_check": "2026-12-12T20:38+03:00",
+ "ev_ajan_son": "2026-12-12T22:34:57+03:00",
+ "ev_uyarildi": false,
+ "last_check": "2026-12-12T22:35+03:00",
  "last_discover": {},
  "last_summary": "2026-12-12",
  "listings": {
   "111cf560af": {
    "added": "2026-12-12T15:02+03:00",
-   "fail_count": 2,
+   "cand_count": 1,
+   "cand_price": 23550.0,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-12T22:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T22:32:25+03:00",
    "id": "111cf560af",
-   "last_error": "engellendi/hata (HTTP 403)",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T22:35+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LDV",
    "source": "elle",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8"
   },
   "9c9c227d4a": {
    "added": "2026-12-12T15:02+03:00",
-   "fail_count": 2,
+   "cand_count": 1,
+   "cand_price": 8544.9,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 8544.9,
+     "stokta": true,
+     "zaman": "2026-12-12T22:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-12T22:32:38+03:00",
    "id": "9c9c227d4a",
-   "last_error": "engellendi/hata (HTTP 403)",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-12T22:35+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8544.9,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "elle",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik",
    "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36"
   },
   "ak0bd106041f": {
