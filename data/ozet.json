@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T23:08+03:00",
+ "guncelleme": "2026-12-13T23:10+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T23:07+03:00",
+     "son": "2026-12-13T23:09+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T23:07+03:00",
+     "son": "2026-12-13T23:09+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -335,7 +335,7 @@
      "satici": "",
      "fiyat": 6258.0,
      "stokta": true,
-     "son": "2026-12-13T23:07+03:00",
+     "son": "2026-12-13T23:09+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -399,11 +399,33 @@
      "satici": "",
      "fiyat": 6623.28,
      "stokta": true,
-     "son": "2026-12-13T23:06+03:00",
+     "son": "2026-12-13T23:08+03:00",
      "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1216331642",
      "durum": "izleniyor",
      "en_ucuz": true,
      "fark": 0.0
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 7523.32,
+     "stokta": true,
+     "son": "2026-12-13T23:08+03:00",
+     "url": "https://www.n11.com/urun/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-siyah-105138358",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "fark": 13.6
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "OutdoorPost",
+     "fiyat": 7820.29,
+     "stokta": true,
+     "son": "2026-12-13T23:08+03:00",
+     "url": "https://www.pttavm.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-sigir-derisi-p-1384308247",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "fark": 18.1
     },
     {
      "magaza": "idefix.com",
@@ -411,7 +433,7 @@
      "fiyat": 8043.75,
      "stokta": true,
      "son": "2026-12-13T23:08+03:00",
-     "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=16429",
+     "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610287",
      "durum": "izleniyor",
      "en_ucuz": false,
      "fark": 21.4
@@ -421,7 +443,7 @@
      "satici": "en düşük (2 satıcı)",
      "fiyat": 8414.0,
      "stokta": true,
-     "son": "2026-12-13T23:06+03:00",
+     "son": "2026-12-13T23:08+03:00",
      "url": "https://www.amazon.com.tr/CLYFFE-INSULATED-Trekking-Ayakkab%C4%B1s%C4%B1-NF0A8D8XKX71/dp/B0HNWQNGZG",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -432,33 +454,11 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 8469.0,
      "stokta": true,
-     "son": "2026-12-13T23:06+03:00",
+     "son": "2026-12-13T23:08+03:00",
      "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000I58QW2",
      "durum": "izleniyor",
      "en_ucuz": false,
      "fark": 27.9
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.n11.com/urun/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-siyah-105138358",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.pttavm.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-sigir-derisi-p-1384308247",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
     },
     {
      "magaza": "pazarama.com",
