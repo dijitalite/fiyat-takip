@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T18:25+03:00",
+ "guncelleme": "2026-12-13T18:41+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T18:25+03:00",
+     "son": "2026-12-13T18:41+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T18:25+03:00",
+     "son": "2026-12-13T18:41+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -90,7 +90,7 @@
   {
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
-   "hedef": null,
+   "hedef": 2300.0,
    "en_dusuk": 2856.0,
    "en_dusuk_magaza": "idefix.com",
    "magazalar": [
@@ -176,7 +176,7 @@
      "satici": "",
      "fiyat": 3723.05,
      "stokta": true,
-     "son": "2026-12-13T18:25+03:00",
+     "son": "2026-12-13T18:41+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
