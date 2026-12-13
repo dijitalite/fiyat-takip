@@ -1,24 +1,5 @@
-# Takip edilen ürünler
-# Her ürün için:
-#   ad:          Bildirimlerde görünecek ad
-#   model_kodu:  Üreticinin TAM model kodu (renk/varyant eki dahil). Eşleştirme buna göre yapılır.
-#   barkod:      EAN/GTIN numarası (varsa). Ek doğrulama için kullanılır.
-#   hedef_fiyat: Bu fiyatın altına inince ayrıca "HEDEF" uyarısı gelir (isteğe bağlı).
-#   baglantilar: Başlangıçta bildiğin mağaza bağlantıları. Bunlar onaysız takibe girer.
-#   haric_kodlar: Eşleşmemesi gereken benzer kodlar (diğer renk varyantları gibi).
-#   haric_magazalar: İzlenmeyecek mağazalar (alan adı ya da sayfa bağlantısı).
-# Bu dosyayı masaüstü panel de düzenler.
-
-urunler:
-  - ad: Bosch Serie 6 ErgoMaster El Blenderı
-    model_kodu: MSM6M974
-    barkod: "4242005561582"
-    hedef_fiyat: 6500
-    kaynak_sayfalari:   # karşılaştırma sitelerindeki sayfası (boşsa telefon arayıp bulur)
-      cimri: https://www.cimri.com/blenderler/en-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari,2590353906
-      epey: https://www.epey.com/blender/bosch-serie-6-msm6m974.html
-    baglantilar:
-      - https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36
+# Takip edilen ürünler artık urunler.json dosyasında; telefon uygulamasından eklenip kaldırılır.
+# Bu dosyada yalnızca genel ayarlar durur.
 
 # Genel ayarlar
 ayarlar:

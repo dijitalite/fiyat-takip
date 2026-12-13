@@ -5,7 +5,8 @@ Kullanım:
     python -m tracker.main discover   # yeni mağaza taramasını hemen çalıştır
 
 Dosyalar:
-    products.yaml     -> ayarlar ve ürünler (masaüstü panel yazar, bu program okur)
+    products.yaml     -> genel ayarlar
+    urunler.json      -> takip edilen ürünler (telefon uygulaması yazar)
     data/state.json   -> mağazalar, güncel fiyatlar (bu program yazar, panel okur)
     data/history.csv  -> fiyat geçmişi; yalnızca fiyat/stok değişince ya da günde bir kez yazılır
 """
@@ -50,11 +51,23 @@ def esc(s: str) -> str:
     return html.escape(str(s or ""))
 
 
-def load_config(path="products.yaml"):
+def load_config(path="products.yaml", urun_yolu="urunler.json"):
+    """Ayarlar products.yaml'dan, ürünler urunler.json'dan (telefon uygulaması bu dosyayı yazar)."""
+    import json as _json
+    import os as _os
     with open(path, encoding="utf-8") as f:
         cfg = yaml.safe_load(f) or {}
+    urunler = cfg.get("urunler") or []
+    if _os.path.exists(urun_yolu):
+        with open(urun_yolu, encoding="utf-8") as f:
+            urunler = (_json.load(f) or {}).get("urunler") or []
     products = {}
-    for p in cfg.get("urunler") or []:
+    for p in urunler:
+        if not isinstance(p, dict):
+            continue
+        p["model_kodu"] = str(p.get("model_kodu") or "").strip()
+        if p.get("hedef_fiyat") in ("", 0):
+            p["hedef_fiyat"] = None
         if not p.get("model_kodu"):
             continue
         if p.get("barkod"):
@@ -81,7 +94,7 @@ def is_excluded(p: dict, url: str) -> bool:
 
 def sync_products(st, products, cfg=None):
     cfg = cfg or {}
-    """products.yaml ile durumu eşitler: başlangıç bağlantıları ekler, hariç tutmaları uygular."""
+    """urunler.json ile durumu eşitler: başlangıç bağlantıları ekler, hariç tutmaları uygular."""
     for code, p in products.items():
         for u in p.get("baglantilar") or []:
             url = clean_url(u)

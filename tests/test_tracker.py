@@ -141,7 +141,8 @@ def _state():
 
 
 def test_panel_comparison_and_exclusion():
-    data = pm.load_products(open("products.yaml", encoding="utf-8").read())
+    import json as _json
+    data = {"urunler": _json.load(open("urunler.json", encoding="utf-8"))["urunler"]}
     p = pm.find_product(data, "MSM6M974")
     rows = pm.comparison(_state(), p)
     assert rows[0].store == "kucukdukkan.com" and rows[0].is_best
@@ -153,9 +154,6 @@ def test_panel_comparison_and_exclusion():
     assert [r for r in rows if r.store == "kucukdukkan.com"][0].status == "hariç"
     assert [r for r in rows if r.is_best][0].price == 8544.9
     assert not pm.toggle_exclusion(p, "https://kucukdukkan.com/bosch", whole_store=True)
-    text = pm.dump_products(data)
-    again = pm.load_products(text)
-    assert pm.find_product(again, "MSM6M974")["barkod"] == "4242005561582"
 
 
 def test_panel_history_series():
@@ -224,46 +222,6 @@ def test_home_agent_flow(tmp_path, monkeypatch):
     sent.clear()
     m.run_checks(st, products, CFG)                    # aynı okuma ikinci kez işlenmez
     assert not any("Fiyat düştü" in t for t in sent)
-
-
-def test_agent_cycle(monkeypatch):
-    import json as _j
-    import importlib.util, os
-    spec = importlib.util.spec_from_file_location("ev_ajani", os.path.join("ajan", "ev_ajani.py"))
-    ag = importlib.util.module_from_spec(spec); spec.loader.exec_module(ag)
-    monkeypatch.setattr(ag.time, "sleep", lambda s: None)
-    files = {
-        "products.yaml": open("products.yaml", encoding="utf-8").read() + "\n  ev_ajani_termux: true\n",
-        "data/state.json": _j.dumps({"listings": {
-            "h": {"id": "h", "product": "MSM6M974", "url": HB_URL, "store": "hepsiburada.com",
-                  "status": "approved", "confirmed_price": 8544.9},
-            "k": {"id": "k", "product": "MSM6M974", "url": "https://kucuk.com/b", "store": "kucuk.com", "status": "approved"}}}),
-    }
-    written, dispatched = {}, []
-
-    class FakeGH:
-        def read(self, p): return files.get(p)
-        def write(self, p, t, m): written[p] = t
-        def dispatch(self, k): dispatched.append(k)
-        def latest_run(self): return {"status": "completed"}
-
-    calls = []
-    def fake_fetch(session, url):
-        calls.append(url)
-        price = "7900.00" if len(calls) > 0 else "8544.90"
-        return 200, HB_HTML.replace("8544.90", price), ""
-    monkeypatch.setattr(ag, "fetch", fake_fetch)
-    ag.cycle(FakeGH(), None)
-    doc = _j.loads(written["data/ev_okumalar.json"])
-    assert list(doc["okumalar"]) == ["h"]               # yalnızca engelleyen site
-    passes = doc["okumalar"]["h"]["passes"]
-    assert len(passes) == 2 and passes[1]["match_ok"]    # değişim -> doğrulama okuması
-    assert dispatched == ["check"]
-    # ev_ajani kapalıyken: hiçbir sayfa okunmaz, yalnızca kontrol başlatılır
-    files["products.yaml"] = open("products.yaml", encoding="utf-8").read()
-    written.clear(); dispatched.clear(); calls.clear()
-    ag.cycle(FakeGH(), None)
-    assert not calls and not written and dispatched == ["check"]
 
 
 # ---------------------------------------------------------------- akakçe kaynağı

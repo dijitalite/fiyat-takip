@@ -2,6 +2,7 @@ package com.dijitalite.fiyattakip
 
 import android.Manifest
 import android.app.Activity
+import android.app.AlertDialog
 import android.content.Intent
 import android.graphics.Color
 import android.graphics.Typeface
@@ -23,6 +24,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import org.json.JSONArray
 import org.json.JSONObject
 import java.text.NumberFormat
 import java.util.Locale
@@ -97,7 +99,11 @@ class MainActivity : Activity() {
             setBackgroundColor(BG)
             setPadding(dp(16), dp(20), dp(16), dp(16))
         }
-        dis.addView(etiket("● Fiyat Takip", 22f, TEXT, true))
+        val baslik = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        baslik.addView(etiket("● Fiyat Takip", 22f, TEXT, true), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        val surum = try { packageManager.getPackageInfo(packageName, 0).versionName } catch (e: Exception) { "?" }
+        baslik.addView(etiket("sürüm $surum", 12f))
+        dis.addView(baslik)
         val sekmeler = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         sekmeFiyat = Button(this).apply { text = "Fiyatlar"; isAllCaps = false; setOnClickListener { sekmeSec(true) } }
         sekmeAyar = Button(this).apply { text = "Ayarlar"; isAllCaps = false; setOnClickListener { sekmeSec(false) } }
@@ -222,7 +228,10 @@ class MainActivity : Activity() {
         fiyatDurum.text = "Yükleniyor…"
         thread {
             try {
-                val metin = GitHub(ayar).oku("data/ozet.json")
+                val gh = GitHub(ayar)
+                val metin = gh.oku("data/ozet.json")
+                val ur = gh.oku("urunler.json")
+                urunDoc = if (ur == null) JSONObject().put("urunler", JSONArray()) else JSONObject(ur)
                 runOnUiThread { fiyatlariCiz(if (metin == null) null else JSONObject(metin)) }
             } catch (e: Exception) {
                 runOnUiThread { fiyatDurum.text = "Yüklenemedi: ${e.message}" }
@@ -230,18 +239,35 @@ class MainActivity : Activity() {
         }
     }
 
+    private var urunDoc: JSONObject = JSONObject().put("urunler", JSONArray())
+
     private fun fiyatlariCiz(o: JSONObject?) {
         fiyatListe.removeAllViews()
-        if (o == null) {
-            fiyatDurum.text = "Henüz özet yok. İlk kontrolden sonra burada görünecek."
-            return
+        fiyatListe.ekle(Button(this).apply {
+            text = "+  Ürün ekle"; isAllCaps = false; textSize = 15f; typeface = Typeface.DEFAULT_BOLD
+            setTextColor(BG); background = yuvarlak(ORANGE, null, 10)
+            setOnClickListener { urunDuzenle(null) }
+        }, 4)
+        fiyatDurum.text = if (o == null) "Henüz özet yok. İlk kontrolden sonra burada görünecek."
+                          else "Son güncelleme " + o.optString("guncelleme").replace("T", " ").take(16)
+        val ozet = HashMap<String, JSONObject>()
+        o?.optJSONArray("urunler")?.let { a -> for (i in 0 until a.length()) a.getJSONObject(i).let { ozet[it.optString("kod")] = it } }
+        val liste = urunDoc.optJSONArray("urunler") ?: JSONArray()
+        if (liste.length() == 0) {
+            fiyatListe.ekle(etiket("Takip edilen ürün yok. Yukarıdan ürün ekle.", 13f), 12)
         }
-        fiyatDurum.text = "Son güncelleme " + o.optString("guncelleme").replace("T", " ").take(16)
-        val urunler = o.optJSONArray("urunler") ?: return
-        for (i in 0 until urunler.length()) {
-            val u = urunler.getJSONObject(i)
+        for (i in 0 until liste.length()) {
+            val p = liste.getJSONObject(i)
+            val kod = p.optString("model_kodu")
+            val u = ozet[kod] ?: JSONObject().put("ad", p.optString("ad")).put("kod", kod)
+                .put("hedef", if (p.isNull("hedef_fiyat") || !p.has("hedef_fiyat")) JSONObject.NULL else p.optDouble("hedef_fiyat"))
+                .put("en_dusuk", JSONObject.NULL)
             val k = kart()
-            k.addView(etiket(u.optString("ad"), 16f, TEXT, true))
+            val ust = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+            ust.addView(etiket(p.optString("ad").ifBlank { kod }, 16f, TEXT, true), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+            ust.addView(kucukDugme("Düzenle") { urunDuzenle(i) })
+            ust.addView(kucukDugme("Kaldır") { urunKaldir(i) }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { leftMargin = dp(6) })
+            k.addView(ust)
             val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
             val enDusuk = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
             k.ekle(etiket("Model ${u.optString("kod")}" + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 2)
@@ -250,7 +276,7 @@ class MainActivity : Activity() {
             if (enDusuk != null) k.ekle(etiket("en düşük · " + u.optString("en_dusuk_magaza"), 12f), 0)
             val mg = u.optJSONArray("magazalar")
             if (mg == null || mg.length() == 0) {
-                k.ekle(etiket("Henüz mağaza bulunmadı. Telefon aramaları sürüyor.", 12f), 10)
+                k.ekle(etiket("Mağazalar aranıyor. İlk sonuçlar birkaç tur içinde burada görünür.", 12f), 10)
             } else {
                 for (j in 0 until mg.length()) {
                     val m = mg.getJSONObject(j)
@@ -258,6 +284,112 @@ class MainActivity : Activity() {
                 }
             }
             fiyatListe.ekle(k, 12)
+        }
+    }
+
+    private fun kucukDugme(t: String, f: () -> Unit) = Button(this).apply {
+        text = t; isAllCaps = false; textSize = 12f; setTextColor(TEXT)
+        minHeight = 0; minimumHeight = 0; minWidth = 0; minimumWidth = 0
+        setPadding(dp(12), dp(6), dp(12), dp(6))
+        background = yuvarlak(CARD2, LINE, 10)
+        setOnClickListener { f() }
+    }
+
+    // ------------------------------------------------------------------ Ürün ekle / düzenle / kaldır
+
+    private fun alan(kok: LinearLayout, baslik: String, deger: String, ipucu: String = "", sayi: Boolean = false): EditText {
+        kok.ekle(etiket(baslik, 12f), 10)
+        val e = kutu(deger, sayi = sayi).apply { hint = ipucu; setHintTextColor(Color.parseColor("#6B6E75")) }
+        kok.ekle(e, 4)
+        return e
+    }
+
+    /** sira == null: yeni ürün. */
+    private fun urunDuzenle(sira: Int?) {
+        val liste = urunDoc.optJSONArray("urunler") ?: JSONArray().also { urunDoc.put("urunler", it) }
+        val p = if (sira == null) JSONObject() else liste.getJSONObject(sira)
+        val kok = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(20), dp(8), dp(20), dp(4))
+        }
+        val eAd = alan(kok, "Ürün adı", p.optString("ad"), "ör. Bosch Serie 6 El Blenderı")
+        val eKod = alan(kok, "Model kodu (zorunlu, üreticinin tam kodu)", p.optString("model_kodu"), "ör. MSM6M974")
+        if (sira != null) { eKod.isEnabled = false; eKod.alpha = 0.6f }
+        val hedef = if (p.has("hedef_fiyat") && !p.isNull("hedef_fiyat")) p.optDouble("hedef_fiyat").toLong().toString() else ""
+        val eHedef = alan(kok, "Hedef fiyat (TL, isteğe bağlı)", hedef, "ör. 6500", sayi = true)
+        val eBarkod = alan(kok, "Barkod (isteğe bağlı)", p.optString("barkod"), "kutunun üzerindeki 13 haneli sayı", sayi = true)
+        val ilk = p.optJSONArray("baglantilar")?.optString(0) ?: ""
+        val eLink = alan(kok, "Bildiğin bir ürün bağlantısı (isteğe bağlı)", ilk, "https://…")
+        kok.ekle(etiket("Mağazaları sistem kendisi arar. Bağlantı vermek zorunlu değil.", 11f), 10)
+
+        val d = AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            .setTitle(if (sira == null) "Ürün ekle" else "Ürünü düzenle")
+            .setView(ScrollView(this).apply { addView(kok) })
+            .setPositiveButton("Kaydet", null)
+            .setNegativeButton("Vazgeç", null)
+            .create()
+        d.setOnShowListener {
+            d.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+                val kod = eKod.text.toString().trim().uppercase(Locale.ROOT)
+                if (kod.length < 3) { eKod.error = "Model kodu gerekli"; return@setOnClickListener }
+                if (sira == null) {
+                    for (i in 0 until liste.length()) if (liste.getJSONObject(i).optString("model_kodu").equals(kod, true)) {
+                        eKod.error = "Bu ürün zaten listede"; return@setOnClickListener
+                    }
+                    p.put("model_kodu", kod)
+                }
+                p.put("ad", eAd.text.toString().trim().ifBlank { kod })
+                val h = eHedef.text.toString().trim().toDoubleOrNull()
+                if (h != null && h > 0) p.put("hedef_fiyat", h) else p.remove("hedef_fiyat")
+                val b = eBarkod.text.toString().trim()
+                if (b.isNotEmpty()) p.put("barkod", b) else p.remove("barkod")
+                val l = eLink.text.toString().trim()
+                val eski = p.optJSONArray("baglantilar") ?: JSONArray()
+                if (l.startsWith("http")) {
+                    val yeni = JSONArray().put(l)
+                    for (i in 0 until eski.length()) if (eski.optString(i) != l) yeni.put(eski.optString(i))
+                    p.put("baglantilar", yeni)
+                }
+                if (sira == null) liste.put(p)
+                d.dismiss()
+                kaydetVeKontrol(if (sira == null) "Ürün eklendi: $kod" else "Ürün güncellendi: ${p.optString("model_kodu")}")
+            }
+        }
+        d.show()
+    }
+
+    private fun urunKaldir(sira: Int) {
+        val liste = urunDoc.optJSONArray("urunler") ?: return
+        val p = liste.getJSONObject(sira)
+        AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            .setTitle("Ürünü kaldır")
+            .setMessage("${p.optString("ad")} (${p.optString("model_kodu")}) takipten çıkarılsın mı?")
+            .setPositiveButton("Kaldır") { _, _ ->
+                liste.remove(sira)
+                kaydetVeKontrol("Ürün kaldırıldı: ${p.optString("model_kodu")}")
+            }
+            .setNegativeButton("Vazgeç", null)
+            .show()
+    }
+
+    private fun kaydetVeKontrol(mesaj: String) {
+        fiyatDurum.text = "Kaydediliyor…"
+        val metin = urunDoc.toString(1)
+        thread {
+            try {
+                val gh = GitHub(ayar)
+                gh.yaz("urunler.json", metin, "Telefondan: $mesaj")
+                try { if (!gh.kontrolSuruyor()) gh.kontrolBaslat() } catch (e: Exception) {}
+                runOnUiThread {
+                    Toast.makeText(this, "$mesaj. Fiyatlar birkaç dakika içinde güncellenir.", Toast.LENGTH_LONG).show()
+                    fiyatlariYukle()
+                }
+            } catch (e: Exception) {
+                runOnUiThread {
+                    fiyatDurum.text = "Kaydedilemedi: ${e.message}"
+                    fiyatlariYukle()
+                }
+            }
         }
     }
 
