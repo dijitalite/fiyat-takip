@@ -43,7 +43,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T00:44:52+03:00",
+ "ev_ajan_son": "2026-12-14T00:46:14+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -832,7 +832,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T00:46+03:00",
+ "last_check": "2026-12-14T00:47+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -962,11 +962,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:35:55+03:00",
+   "home_ts": "2026-12-14T00:45:02+03:00",
    "id": "08533f8220",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1281,11 +1281,11 @@
      "zaman": "2026-12-13T21:07+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:33+03:00",
+   "home_ts": "2026-12-14T00:45:35+03:00",
    "id": "17389545c7",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1300,7 +1300,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 40 1/2 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 42.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=atlaskamp"
   },
   "181fe1cc75": {
@@ -1318,11 +1318,11 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:40+03:00",
+   "home_ts": "2026-12-14T00:45:42+03:00",
    "id": "181fe1cc75",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1403,11 +1403,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:37:02+03:00",
+   "home_ts": "2026-12-14T00:46:06+03:00",
    "id": "20dc7ab2db",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1439,12 +1439,12 @@
      "zaman": "2026-12-13T20:58+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:25+03:00",
+   "home_ts": "2026-12-14T00:45:25+03:00",
    "id": "21a0ae4ba9",
    "in_stock": true,
    "last_alert_price": 7499.9,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1524,11 +1524,11 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:37:10+03:00",
+   "home_ts": "2026-12-14T00:46:14+03:00",
    "id": "26876c932d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1623,11 +1623,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:56+03:00",
+   "home_ts": "2026-12-14T00:45:58+03:00",
    "id": "2a09763820",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1856,7 +1856,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T00:46+03:00",
+   "last_seen": "2026-12-14T00:47+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2482,7 +2482,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:46+03:00",
+   "last_seen": "2026-12-14T00:47+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2713,12 +2713,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:03+03:00",
+   "home_ts": "2026-12-14T00:45:10+03:00",
    "id": "5aafe210d7",
    "in_stock": true,
    "last_alert_price": 3295.0,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4026,11 +4026,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:11+03:00",
+   "home_ts": "2026-12-14T00:45:17+03:00",
    "id": "9af3de1141",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6387,11 +6387,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:36:48+03:00",
+   "home_ts": "2026-12-14T00:45:50+03:00",
    "id": "f6dcfe840a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:37+03:00",
+   "last_seen": "2026-12-14T00:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6569,7 +6569,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:46+03:00",
+   "last_seen": "2026-12-14T00:47+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
