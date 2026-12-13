@@ -43,14 +43,15 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T23:00:23+03:00",
+ "ev_ajan_son": "2026-12-13T23:01:47+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
   "A700W-1ADF": "2026-12-13T18:03+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
-  "MSM6M974": "2026-12-12T23:51+03:00"
+  "MSM6M974": "2026-12-12T23:51+03:00",
+  "NF0A8D8XKX71": "2026-12-13T23:03+03:00"
  },
  "ev_arama_islenen": {
   "ara|55OLED810|amazon": "2026-12-13T18:51:26+03:00",
@@ -112,7 +113,17 @@
   "ara|MSM6M974|pttavm": "2026-12-12T23:47:55+03:00",
   "ara|MSM6M974|teknosa": "2026-12-12T23:48:11+03:00",
   "ara|MSM6M974|trendyol": "2026-12-12T23:47:16+03:00",
-  "ara|MSM6M974|vatan": "2026-12-12T23:48:39+03:00"
+  "ara|MSM6M974|vatan": "2026-12-12T23:48:39+03:00",
+  "ara|NF0A8D8XKX71|amazon": "2026-12-13T23:00:49+03:00",
+  "ara|NF0A8D8XKX71|beymen": "2026-12-13T23:01:47+03:00",
+  "ara|NF0A8D8XKX71|hepsiburada": "2026-12-13T23:00:35+03:00",
+  "ara|NF0A8D8XKX71|idefix": "2026-12-13T23:01:39+03:00",
+  "ara|NF0A8D8XKX71|mediamarkt": "2026-12-13T23:01:24+03:00",
+  "ara|NF0A8D8XKX71|n11": "2026-12-13T23:00:58+03:00",
+  "ara|NF0A8D8XKX71|pttavm": "2026-12-13T23:01:05+03:00",
+  "ara|NF0A8D8XKX71|teknosa": "2026-12-13T23:01:16+03:00",
+  "ara|NF0A8D8XKX71|trendyol": "2026-12-13T23:00:43+03:00",
+  "ara|NF0A8D8XKX71|vatan": "2026-12-13T23:01:33+03:00"
  },
  "ev_uyarildi": false,
  "kaynak": {
@@ -784,7 +795,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T23:02+03:00",
+ "last_check": "2026-12-13T23:03+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1008,6 +1019,16 @@
    "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=gunkutsaat"
   },
+  "0b10a49e65": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "0b10a49e65",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610287"
+  },
   "111cf560af": {
    "added": "2026-12-12T15:02+03:00",
    "cand_count": 0,
@@ -1042,6 +1063,26 @@
    "store": "hepsiburada.com",
    "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8"
+  },
+  "118c1175ce": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "118c1175ce",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Clyffe-%C4%B0zolasyonlu-Unisex-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0HT4351WQ"
+  },
+  "12f0206f74": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "12f0206f74",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-siyah-105138358"
   },
   "1352bfb022": {
    "added": "2026-12-13T18:03+03:00",
@@ -1310,6 +1351,16 @@
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615"
+  },
+  "23fee1fde6": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "23fee1fde6",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/CLYFFE-INSULATED-Trekking-Ayakkab%C4%B1s%C4%B1-NF0A8D8XKX71/dp/B0HNWQNGZG"
   },
   "2603cbe83c": {
    "added": "2026-12-13T20:58+03:00",
@@ -1672,7 +1723,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T23:02+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2075,7 +2126,7 @@
    "id": "4160679e1e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2112,7 +2163,7 @@
    "id": "4220d1078e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2180,6 +2231,16 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=615645"
   },
+  "4e36e9b747": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "4e36e9b747",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-siyah-142588028"
+  },
   "4f376642f9": {
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
@@ -2197,7 +2258,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:02+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2214,6 +2275,16 @@
    "store": "memicioglu.com",
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
+  },
+  "52936943d0": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "52936943d0",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318"
   },
   "5354bf464c": {
    "added": "2026-12-13T18:25+03:00",
@@ -2271,7 +2342,7 @@
    "id": "53b1cdfa43",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2444,6 +2515,16 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=1225226"
   },
+  "627765cd54": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "627765cd54",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Clyffe-%C4%B0zolasyonlu-Unisex-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0HT43DXZ4"
+  },
   "6432f10e29": {
    "added": "2026-12-13T20:52+03:00",
    "cand_count": 0,
@@ -2536,7 +2617,7 @@
    "id": "683487841a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2646,7 +2727,7 @@
    "id": "6debbfd46e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3143,6 +3224,16 @@
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=dalkilicspor"
   },
+  "8608329e87": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "8608329e87",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1216331642"
+  },
   "86e14f2548": {
    "added": "2026-12-13T21:00+03:00",
    "cand_count": 1,
@@ -3325,6 +3416,16 @@
    "title": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
   },
+  "919a9e11fa": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "919a9e11fa",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-134956421"
+  },
   "94e94f3c86": {
    "added": "2026-12-13T00:56+03:00",
    "cand_count": 0,
@@ -3361,6 +3462,16 @@
    "store": "trendyol.com",
    "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719"
+  },
+  "973c892ddc": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "973c892ddc",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-sigir-derisi-p-1384308247"
   },
   "97d4b4a094": {
    "added": "2026-12-13T18:03+03:00",
@@ -3465,7 +3576,7 @@
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -3662,6 +3773,16 @@
    "store": "teknosa.com",
    "title": "Bosch MSM6M974 Bosch 1600 W Uzun Mikser",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555"
+  },
+  "aaca913761": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "aaca913761",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/North-Clyffe-%C4%B0zolasyonlu-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0DQF47J7N"
   },
   "aae7332c41": {
    "added": "2026-12-13T18:03+03:00",
@@ -4423,6 +4544,26 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=128691"
   },
+  "b4f22a152c": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "b4f22a152c",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/erkekler-icin-the-north-face-clyffe-mid-insulated-wp-siyah-ayakkabi-yalitimli-ve-dayanikli-nf0a8d8xkx71-p-HBCV0000A3F4W9"
+  },
+  "b73527c42d": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "b73527c42d",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-su-gecirmez-ayakkabi-nf0a8d8xkx71-p-HBCV0000A3CLW3"
+  },
   "b9a8746f4e": {
    "added": "2026-12-13T21:54+03:00",
    "cand_count": 0,
@@ -4442,7 +4583,7 @@
    "id": "b9a8746f4e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4681,6 +4822,16 @@
    "title": "Logitech Logıtech 910-007562, Mx Master 4, Siyah, Bluetooth, 8000DPI, Lazer, 8 Tuşlu, Usb-C Den",
    "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000S0KTZ4"
   },
+  "c4f7862bdf": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "c4f7862bdf",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
+  },
   "ce5c70f499": {
    "added": "2026-12-13T21:54+03:00",
    "cand_count": 1,
@@ -4750,6 +4901,16 @@
    "store": "trendyol.com",
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097"
+  },
+  "d02072a62d": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "d02072a62d",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000I58QW2"
   },
   "d0362f39cf": {
    "added": "2026-12-12T23:51+03:00",
@@ -4966,6 +5127,16 @@
    "title": "77OLED910/12 65OLED910/12 55OLED910/12 42OLED810/12 48OLED810/12 55OLED810/12 Mikrofonlu Google Smart Tv Kumanda",
    "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225"
   },
+  "d8ec3f87e3": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "d8ec3f87e3",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-40-p-1191377274"
+  },
   "dafa04eb7a": {
    "added": "2026-12-13T20:52+03:00",
    "cand_count": 1,
@@ -5037,6 +5208,16 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=143912"
   },
+  "dbe54ec64c": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "dbe54ec64c",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285"
+  },
   "e3de7d02a5": {
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
@@ -5092,7 +5273,7 @@
    "id": "e4671a0ee0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5199,7 +5380,7 @@
    "id": "eab0c61d15",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:01+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -5288,6 +5469,16 @@
    "store": "hepsiburada.com",
    "title": "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS"
+  },
+  "f4e833e2bd": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "f4e833e2bd",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-30568715"
   },
   "f6484dbc09": {
    "added": "2026-12-12T23:27+03:00",
@@ -5435,6 +5626,16 @@
    "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FJ8JMD88?condition=NEW"
   },
+  "fb50f51ff7": {
+   "added": "2026-12-13T23:03+03:00",
+   "ev": true,
+   "id": "fb50f51ff7",
+   "product": "NF0A8D8XKX71",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-p-HBCV0000MZNLJB"
+  },
   "fd4afb17d0": {
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
@@ -5488,7 +5689,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:02+03:00",
+   "last_seen": "2026-12-13T23:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
