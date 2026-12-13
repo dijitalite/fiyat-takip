@@ -13,6 +13,10 @@
    ],
    "ts": "2026-12-13T17:39+03:00"
   },
+  "L41731600": {
+   "pages": [],
+   "ts": "2026-12-13T20:25+03:00"
+  },
   "MLE.41910.LDV": {
    "pages": [
     "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html"
@@ -241,6 +245,11 @@
     }
    ],
    "ts": "2026-12-13T17:39+03:00"
+  },
+  "L41731600": {
+   "cozulen": {},
+   "ilanlar": [],
+   "ts": "2026-12-13T20:25+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -541,7 +550,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T20:07+03:00",
+ "last_check": "2026-12-13T20:25+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1012,7 +1021,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T20:07+03:00",
+   "last_seen": "2026-12-13T20:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1278,7 +1287,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:07+03:00",
+   "last_seen": "2026-12-13T20:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
