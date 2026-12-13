@@ -332,7 +332,11 @@ class MainActivity : Activity() {
 
     /** sira == null: yeni ürün. */
     private fun urunDuzenle(sira: Int?) {
-        val liste = urunDoc.optJSONArray("urunler") ?: JSONArray().also { urunDoc.put("urunler", it) }
+        // Pencere açıkken arka planda yenileme urunDoc'u değiştirebilir; bu yüzden
+        // düzenlenen belge burada sabitlenir ve kaydederken bu belge yazılır.
+        val doc = urunDoc
+        val liste = doc.optJSONArray("urunler") ?: JSONArray().also { doc.put("urunler", it) }
+        pencereAcik = true
         val p = if (sira == null) JSONObject() else liste.getJSONObject(sira)
         val kok = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -354,6 +358,7 @@ class MainActivity : Activity() {
             .setPositiveButton("Kaydet", null)
             .setNegativeButton("Vazgeç", null)
             .create()
+        d.setOnDismissListener { pencereAcik = false }
         d.setOnShowListener {
             d.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
                 val kod = eKod.text.toString().trim().uppercase(Locale.ROOT)
@@ -378,29 +383,33 @@ class MainActivity : Activity() {
                 }
                 if (sira == null) liste.put(p)
                 d.dismiss()
-                kaydetVeKontrol(if (sira == null) "Ürün eklendi: $kod" else "Ürün güncellendi: ${p.optString("model_kodu")}")
+                kaydetVeKontrol(doc, if (sira == null) "Ürün eklendi: $kod" else "Ürün güncellendi: ${p.optString("model_kodu")}")
             }
         }
         d.show()
     }
 
     private fun urunKaldir(sira: Int) {
-        val liste = urunDoc.optJSONArray("urunler") ?: return
+        val doc = urunDoc
+        val liste = doc.optJSONArray("urunler") ?: return
         val p = liste.getJSONObject(sira)
         AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
             .setTitle("Ürünü kaldır")
             .setMessage("${p.optString("ad")} (${p.optString("model_kodu")}) takipten çıkarılsın mı?")
             .setPositiveButton("Kaldır") { _, _ ->
                 liste.remove(sira)
-                kaydetVeKontrol("Ürün kaldırıldı: ${p.optString("model_kodu")}")
+                kaydetVeKontrol(doc, "Ürün kaldırıldı: ${p.optString("model_kodu")}")
             }
             .setNegativeButton("Vazgeç", null)
             .show()
     }
 
-    private fun kaydetVeKontrol(mesaj: String) {
+    private var pencereAcik = false
+
+    private fun kaydetVeKontrol(doc: JSONObject, mesaj: String) {
         fiyatDurum.text = "Kaydediliyor…"
-        val metin = urunDoc.toString(1)
+        urunDoc = doc
+        val metin = doc.toString(1)
         thread {
             try {
                 val gh = GitHub(ayar)
@@ -459,7 +468,7 @@ class MainActivity : Activity() {
         // Uygulama öne geldiğinde ve açık kaldığı sürece dakikada bir fiyatları yenile
         h.post(object : Runnable {
             override fun run() {
-                if (fiyatGorunumu?.parent != null && ayar.hazir) fiyatlariYukle()
+                if (fiyatGorunumu?.parent != null && ayar.hazir && !pencereAcik) fiyatlariYukle()
                 h.postDelayed(this, 60_000)
             }
         })
