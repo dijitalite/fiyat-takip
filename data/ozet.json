@@ -1,13 +1,24 @@
 {
- "guncelleme": "2026-12-13T16:25+03:00",
+ "guncelleme": "2026-12-13T16:29+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "hedef": 6500.0,
-   "en_dusuk": 8999.0,
-   "en_dusuk_magaza": "trendyol.com",
+   "en_dusuk": 8499.0,
+   "en_dusuk_magaza": "gumuscudtm.com",
    "magazalar": [
+    {
+     "magaza": "gumuscudtm.com",
+     "satici": "",
+     "fiyat": 8499.0,
+     "stokta": true,
+     "son": "2026-12-13T16:29+03:00",
+     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "fark": 0.0
+    },
     {
      "magaza": "trendyol.com",
      "satici": "",
@@ -16,8 +27,8 @@
      "son": "2026-12-13T16:25+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
      "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
+     "en_ucuz": false,
+     "fark": 5.9
     },
     {
      "magaza": "pttavm.com",
@@ -28,7 +39,7 @@
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": 5.6
+     "fark": 11.8
     },
     {
      "magaza": "hepsiburada.com",
@@ -39,7 +50,7 @@
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": 12.8
+     "fark": 19.4
     },
     {
      "magaza": "teknosa.com",
@@ -50,29 +61,7 @@
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": 50.0
-    },
-    {
-     "magaza": "memicioglu.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "bekliyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "gumuscudtm.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "bekliyor",
-     "en_ucuz": false,
-     "fark": null
+     "fark": 58.8
     },
     {
      "magaza": "idefix.com",
@@ -81,6 +70,17 @@
      "stokta": null,
      "son": "",
      "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
+     "durum": "bekliyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "memicioglu.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "bekliyor",
      "en_ucuz": false,
      "fark": null
