@@ -43,7 +43,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T23:01:47+03:00",
+ "ev_ajan_son": "2026-12-13T23:03:04+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -51,7 +51,7 @@
   "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-12T23:51+03:00",
-  "NF0A8D8XKX71": "2026-12-13T23:03+03:00"
+  "NF0A8D8XKX71": "2026-12-13T23:04+03:00"
  },
  "ev_arama_islenen": {
   "ara|55OLED810|amazon": "2026-12-13T18:51:26+03:00",
@@ -442,22 +442,22 @@
   },
   "NF0A8D8XKX71": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1710364862": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1711111994": "",
+    "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1710364862": "https://www.amazon.com.tr/dp/B0DQF23WPD?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1711111994": "https://www.amazon.com.tr/dp/B0DQF3DSLT?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1711121547": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1718898582": "",
+    "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1718898582": "https://www.amazon.com.tr/dp/B0DQF3RL4X?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "https://www.akakce.com/r/?pr=1735139363&vd=10694&pg=1718730945": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=11070&pg=1804911814": "",
+    "https://www.akakce.com/r/?pr=1735139363&vd=11070&pg=1804911814": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?numara=40-5&magaza=korayspor",
     "https://www.akakce.com/r/?pr=1735139363&vd=11070&pg=1807281927": "",
     "https://www.akakce.com/r/?pr=1735139363&vd=11070&pg=1807282092": "",
     "https://www.akakce.com/r/?pr=1735139363&vd=12088&pg=1693524569": "",
     "https://www.akakce.com/r/?pr=1735139363&vd=12088&pg=1693524585": "",
     "https://www.akakce.com/r/?pr=1735139363&vd=12088&pg=1693524644": "",
     "https://www.akakce.com/r/?pr=1735139363&vd=12088&pg=1770783010": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1424617324": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1424617328": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1711408732": "",
-    "https://www.akakce.com/r/?pr=1735139363&vd=14770&pg=1860403219": ""
+    "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1424617324": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=16429",
+    "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1424617328": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=6061",
+    "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1711408732": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610267?vendorId=11153",
+    "https://www.akakce.com/r/?pr=1735139363&vd=14770&pg=1860403219": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-siyah-outdoor-ayakkabi-p-1198589788?merchantId=106971"
    },
    "ilanlar": [
     {
@@ -745,6 +745,8 @@
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kara|L41731600|cimri": "2026-12-13T20:52:20+03:00",
   "kara|L41731600|epey": "2026-12-13T20:52:27+03:00",
+  "kara|NF0A8D8XKX71|cimri": "2026-12-13T23:01:58+03:00",
+  "kara|NF0A8D8XKX71|epey": "2026-12-13T23:02:05+03:00",
   "kaysf|55OLED810|epey": "2026-12-13T19:29:49+03:00",
   "kaysf|A700W-1ADF|cimri": "2026-12-13T18:24:17+03:00",
   "kaysf|A700W-1ADF|epey": "2026-12-13T18:24:36+03:00",
@@ -753,20 +755,26 @@
   "yon|00bbf24719": "2026-12-13T18:00:31+03:00",
   "yon|175d735260": "2026-12-13T16:23:14+03:00",
   "yon|1fd10ba788": "2026-12-13T16:23:33+03:00",
+  "yon|2d7815580a": "2026-12-13T23:02:29+03:00",
   "yon|316edade87": "2026-12-13T18:00:48+03:00",
   "yon|36e81b3a7c": "2026-12-13T16:23:43+03:00",
   "yon|3a142158eb": "2026-12-13T16:23:57+03:00",
   "yon|3c384d4229": "2026-12-13T16:24:09+03:00",
+  "yon|3f6bdf7857": "2026-12-13T23:02:51+03:00",
   "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
   "yon|57f26c81ea": "2026-12-13T18:54:58+03:00",
   "yon|5c9f004261": "2026-12-13T18:55:14+03:00",
   "yon|65004b54c6": "2026-12-13T18:55:29+03:00",
+  "yon|6573d88c91": "2026-12-13T23:02:44+03:00",
   "yon|67faca48f7": "2026-12-13T18:55:45+03:00",
   "yon|74c561a809": "2026-12-13T18:01:22+03:00",
   "yon|7cbf3e0d7b": "2026-12-13T18:56:01+03:00",
+  "yon|7d917446f5": "2026-12-13T23:02:57+03:00",
   "yon|7de0c5423b": "2026-12-13T18:01:40+03:00",
+  "yon|7f1fa73d95": "2026-12-13T23:03:04+03:00",
   "yon|873da9b8f9": "2026-12-13T16:24:21+03:00",
   "yon|8e5d14ce25": "2026-12-13T16:24:32+03:00",
+  "yon|9bc3077d2d": "2026-12-13T23:02:36+03:00",
   "yon|9d0c4f4793": "2026-12-13T16:24:44+03:00",
   "yon|9e674d363b": "2026-12-13T18:56:18+03:00",
   "yon|aa2e474e2c": "2026-12-13T18:02:00+03:00",
@@ -777,7 +785,9 @@
   "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
   "yon|e934b548e3": "2026-12-13T21:57:59+03:00",
-  "yon|f71ac184c8": "2026-12-13T16:25:18+03:00"
+  "yon|eedaa99dbf": "2026-12-13T23:02:13+03:00",
+  "yon|f71ac184c8": "2026-12-13T16:25:18+03:00",
+  "yon|fcf45aafac": "2026-12-13T23:02:21+03:00"
  },
  "kaynak_sayfa": {
   "55OLED810": {
@@ -786,6 +796,9 @@
   "A700W-1ADF": {
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-casio-a700w-1adf-kol-saati-fiyatlari,272206299",
    "epey": "https://www.epey.com/saat/casio-a700w-1adf.html"
+  },
+  "NF0A8D8XKX71": {
+   "cimri": "https://www.cimri.com/bot/en-ucuz-the-north-face-clyfee-mid-nf0a8d8xkx71-siyah-unisex-bot-fiyatlari,2645936066"
   }
  },
  "kaynak_sayfa_okundu": {
@@ -795,7 +808,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T23:03+03:00",
+ "last_check": "2026-12-13T23:04+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1020,7 +1033,7 @@
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=gunkutsaat"
   },
   "0b10a49e65": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "0b10a49e65",
    "product": "NF0A8D8XKX71",
@@ -1065,7 +1078,7 @@
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8"
   },
   "118c1175ce": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "118c1175ce",
    "product": "NF0A8D8XKX71",
@@ -1075,7 +1088,7 @@
    "url": "https://www.amazon.com.tr/Clyffe-%C4%B0zolasyonlu-Unisex-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0HT4351WQ"
   },
   "12f0206f74": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "12f0206f74",
    "product": "NF0A8D8XKX71",
@@ -1353,7 +1366,7 @@
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615"
   },
   "23fee1fde6": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "23fee1fde6",
    "product": "NF0A8D8XKX71",
@@ -1723,7 +1736,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T23:03+03:00",
+   "last_seen": "2026-12-13T23:04+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2074,6 +2087,16 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0BS9QP1TK"
   },
+  "405e39f2e5": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "405e39f2e5",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Macera Cumhuriyeti",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=6061"
+  },
   "40fb2758bc": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 1,
@@ -2180,6 +2203,16 @@
    "title": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
    "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683"
   },
+  "43ea7dcea5": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "43ea7dcea5",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Korayspor",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/dp/B0DQF3DSLT?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
    "ev": true,
@@ -2232,7 +2265,7 @@
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=615645"
   },
   "4e36e9b747": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "4e36e9b747",
    "product": "NF0A8D8XKX71",
@@ -2258,7 +2291,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:03+03:00",
+   "last_seen": "2026-12-13T23:04+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2277,7 +2310,7 @@
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
   },
   "52936943d0": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "52936943d0",
    "product": "NF0A8D8XKX71",
@@ -2515,8 +2548,18 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=1225226"
   },
+  "5e0c05e282": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "5e0c05e282",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Samuraysport",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-siyah-outdoor-ayakkabi-p-1198589788?merchantId=106971"
+  },
   "627765cd54": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "627765cd54",
    "product": "NF0A8D8XKX71",
@@ -2634,6 +2677,16 @@
    "title": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı 4K Ultra HD Google Smart OLED TV",
    "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074"
   },
+  "68e297fb22": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "68e297fb22",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Korayspor",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/dp/B0DQF3RL4X?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
   "6b3669b5a3": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -2707,6 +2760,16 @@
    "store": "trendyol.com",
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611"
+  },
+  "6dbd90c6aa": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "6dbd90c6aa",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "korayspor",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?numara=40-5&magaza=korayspor"
   },
   "6debbfd46e": {
    "added": "2026-12-13T18:57+03:00",
@@ -3225,7 +3288,7 @@
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=dalkilicspor"
   },
   "8608329e87": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "8608329e87",
    "product": "NF0A8D8XKX71",
@@ -3417,7 +3480,7 @@
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
   },
   "919a9e11fa": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "919a9e11fa",
    "product": "NF0A8D8XKX71",
@@ -3464,7 +3527,7 @@
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719"
   },
   "973c892ddc": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "973c892ddc",
    "product": "NF0A8D8XKX71",
@@ -3665,6 +3728,16 @@
    "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat"
   },
+  "9eb94f4e6a": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "9eb94f4e6a",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Korayspor",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/dp/B0DQF23WPD?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
   "a289c33ec0": {
    "added": "2026-12-12T23:51+03:00",
    "cand_count": 0,
@@ -3775,7 +3848,7 @@
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555"
   },
   "aaca913761": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "aaca913761",
    "product": "NF0A8D8XKX71",
@@ -4545,7 +4618,7 @@
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=128691"
   },
   "b4f22a152c": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "b4f22a152c",
    "product": "NF0A8D8XKX71",
@@ -4555,7 +4628,7 @@
    "url": "https://www.hepsiburada.com/erkekler-icin-the-north-face-clyffe-mid-insulated-wp-siyah-ayakkabi-yalitimli-ve-dayanikli-nf0a8d8xkx71-p-HBCV0000A3F4W9"
   },
   "b73527c42d": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "b73527c42d",
    "product": "NF0A8D8XKX71",
@@ -4823,7 +4896,7 @@
    "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000S0KTZ4"
   },
   "c4f7862bdf": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "c4f7862bdf",
    "product": "NF0A8D8XKX71",
@@ -4831,6 +4904,16 @@
    "status": "approved",
    "store": "trendyol.com",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
+  },
+  "cd7f8fa8f8": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "cd7f8fa8f8",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Adrenalin Outdoor",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=16429"
   },
   "ce5c70f499": {
    "added": "2026-12-13T21:54+03:00",
@@ -4903,7 +4986,7 @@
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097"
   },
   "d02072a62d": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "d02072a62d",
    "product": "NF0A8D8XKX71",
@@ -5128,7 +5211,7 @@
    "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225"
   },
   "d8ec3f87e3": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "d8ec3f87e3",
    "product": "NF0A8D8XKX71",
@@ -5209,7 +5292,7 @@
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=143912"
   },
   "dbe54ec64c": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "dbe54ec64c",
    "product": "NF0A8D8XKX71",
@@ -5217,6 +5300,16 @@
    "status": "approved",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285"
+  },
+  "e3316bfd3f": {
+   "added": "2026-12-13T23:04+03:00",
+   "id": "e3316bfd3f",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "Nsport",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610267?vendorId=11153"
   },
   "e3de7d02a5": {
    "added": "2026-12-13T18:03+03:00",
@@ -5471,7 +5564,7 @@
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS"
   },
   "f4e833e2bd": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "f4e833e2bd",
    "product": "NF0A8D8XKX71",
@@ -5627,7 +5720,7 @@
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FJ8JMD88?condition=NEW"
   },
   "fb50f51ff7": {
-   "added": "2026-12-13T23:03+03:00",
+   "added": "2026-12-13T23:04+03:00",
    "ev": true,
    "id": "fb50f51ff7",
    "product": "NF0A8D8XKX71",
@@ -5689,7 +5782,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:03+03:00",
+   "last_seen": "2026-12-13T23:04+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5766,29 +5859,11 @@
    "satici": "Korayspor",
    "urun": "NF0A8D8XKX71"
   },
-  "yon|2d7815580a": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1424617324",
-   "magaza": "idefix",
-   "satici": "Adrenalin Outdoor",
-   "urun": "NF0A8D8XKX71"
-  },
-  "yon|3f6bdf7857": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1718898582",
-   "magaza": "Amazon Türkiye",
-   "satici": "Korayspor",
-   "urun": "NF0A8D8XKX71"
-  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|6573d88c91": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1424617328",
-   "magaza": "idefix",
-   "satici": "Macera Cumhuriyeti",
-   "urun": "NF0A8D8XKX71"
   },
   "yon|6cae65f826": {
    "link": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
@@ -5802,18 +5877,6 @@
    "satici": "korayspor",
    "urun": "NF0A8D8XKX71"
   },
-  "yon|7d917446f5": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1711111994",
-   "magaza": "Amazon Türkiye",
-   "satici": "Korayspor",
-   "urun": "NF0A8D8XKX71"
-  },
-  "yon|7f1fa73d95": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=10001&pg=1710364862",
-   "magaza": "Amazon Türkiye",
-   "satici": "Korayspor",
-   "urun": "NF0A8D8XKX71"
-  },
   "yon|80a103439a": {
    "link": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
    "magaza": "epey",
@@ -5825,12 +5888,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|9bc3077d2d": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=13275&pg=1711408732",
-   "magaza": "idefix",
-   "satici": "Nsport",
-   "urun": "NF0A8D8XKX71"
   },
   "yon|9beb4a20c9": {
    "link": "https://www.akakce.com/r/?pr=1735139363&vd=12088&pg=1693524585",
@@ -5861,18 +5918,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|eedaa99dbf": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=11070&pg=1804911814",
-   "magaza": "n11",
-   "satici": "korayspor",
-   "urun": "NF0A8D8XKX71"
-  },
-  "yon|fcf45aafac": {
-   "link": "https://www.akakce.com/r/?pr=1735139363&vd=14770&pg=1860403219",
-   "magaza": "Trendyol Plus",
-   "satici": "Samuraysport",
-   "urun": "NF0A8D8XKX71"
   }
  }
 }
