@@ -185,7 +185,7 @@
  "kaynak_sayfa_okundu": {
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00"
  },
- "last_check": "2026-12-13T16:29+03:00",
+ "last_check": "2026-12-13T16:33+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -434,7 +434,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T16:29+03:00",
+   "last_seen": "2026-12-13T16:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -490,9 +490,9 @@
   },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
-   "fail_count": 1,
+   "fail_count": 2,
    "id": "462e420cb8",
-   "last_error": "fiyat bulunamadı",
+   "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "MSM6M974",
    "satici_adi": "senalpazar",
    "source": "kaynak sitesi",
@@ -511,14 +511,37 @@
   },
   "4f376642f9": {
    "added": "2026-12-13T16:25+03:00",
-   "fail_count": 1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 8660.0,
+   "confirmed_seller": "sayfa metni",
+   "fail_count": 0,
+   "hist_last": {
+    "sayfa metni": {
+     "fiyat": 8660.0,
+     "stokta": true,
+     "zaman": "2026-12-13T16:31+03:00"
+    }
+   },
    "id": "4f376642f9",
-   "last_error": "fiyat bulunamadı",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T16:33+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8660.0,
+     "satici": "sayfa metni",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "memicioglu.com",
+   "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
   },
   "6bba942317": {
