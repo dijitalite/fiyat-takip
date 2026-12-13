@@ -1,18 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "3a1cef7be3",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=slalomsport",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "81be6c7fe4",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=mantaoutdoor",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -301,6 +289,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "f3e8538e30",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "03dd0aebd9",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805",
    "urun": "MSM6M974",
@@ -391,6 +385,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "e86f47b809",
+   "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=139694",
+   "urun": "A700W-1ADF",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "0830fc26ee",
    "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147",
    "urun": "A700W-1ADF",
@@ -471,6 +471,12 @@
   {
    "id": "d0362f39cf",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "f48c2881ee",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
   },

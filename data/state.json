@@ -43,7 +43,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T01:57:02+03:00",
+ "ev_ajan_son": "2026-12-14T01:58:36+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -832,7 +832,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T01:58+03:00",
+ "last_check": "2026-12-14T01:59+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1856,7 +1856,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T01:58+03:00",
+   "last_seen": "2026-12-14T01:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2092,13 +2092,37 @@
   },
   "3a1cef7be3": {
    "added": "2026-12-14T01:56+03:00",
+   "cand_count": 1,
+   "cand_price": 9899.99,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 9899.99,
+     "stokta": true,
+     "zaman": "2026-12-14T01:59+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T01:57:15+03:00",
    "id": "3a1cef7be3",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T01:59+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9899.99,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "satici_adi": "SlalomSport",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 47 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=slalomsport"
   },
   "3a2918f5c4": {
@@ -2312,11 +2336,11 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:47:56+03:00",
+   "home_ts": "2026-12-14T01:57:48+03:00",
    "id": "4160679e1e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:49+03:00",
+   "last_seen": "2026-12-14T01:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2341,7 +2365,7 @@
    "confirmed_price": 13102.16,
    "confirmed_seller": "Tatlıgel",
    "ev": true,
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "Tatlıgel": {
      "fiyat": 13102.16,
@@ -2349,10 +2373,10 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:48:17+03:00",
+   "home_ts": "2026-12-14T01:58:15+03:00",
    "id": "4220d1078e",
    "in_stock": true,
-   "last_error": "",
+   "last_error": "HTTP 403",
    "last_seen": "2026-12-14T00:49+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -2394,8 +2418,8 @@
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
    "ev": true,
-   "fail_count": 22,
-   "home_ts": "2026-12-14T00:48:25+03:00",
+   "fail_count": 23,
+   "home_ts": "2026-12-14T01:58:22+03:00",
    "id": "462e420cb8",
    "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "MSM6M974",
@@ -2493,7 +2517,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T01:58+03:00",
+   "last_seen": "2026-12-14T01:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2589,7 +2613,7 @@
    "confirmed_price": 3723.05,
    "confirmed_seller": "",
    "ev": true,
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "-": {
      "fiyat": 3723.05,
@@ -2597,10 +2621,10 @@
      "zaman": "2026-12-13T18:18+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:48:33+03:00",
+   "home_ts": "2026-12-14T01:58:30+03:00",
    "id": "53b1cdfa43",
    "in_stock": true,
-   "last_error": "",
+   "last_error": "HTTP 403",
    "last_seen": "2026-12-14T00:49+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -2919,7 +2943,7 @@
    "confirmed_price": 120000.0,
    "confirmed_seller": "La casede tasarım",
    "ev": true,
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "La casede tasarım": {
      "fiyat": 120000.0,
@@ -2927,10 +2951,10 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:48:40+03:00",
+   "home_ts": "2026-12-14T01:58:36+03:00",
    "id": "683487841a",
    "in_stock": true,
-   "last_error": "",
+   "last_error": "HTTP 403",
    "last_seen": "2026-12-14T00:49+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -3057,11 +3081,11 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:48:04+03:00",
+   "home_ts": "2026-12-14T01:58:03+03:00",
    "id": "6debbfd46e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:49+03:00",
+   "last_seen": "2026-12-14T01:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3488,13 +3512,37 @@
   },
   "81be6c7fe4": {
    "added": "2026-12-14T01:56+03:00",
+   "cand_count": 1,
+   "cand_price": 11549.99,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 11549.99,
+     "stokta": true,
+     "zaman": "2026-12-14T01:59+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T01:57:23+03:00",
    "id": "81be6c7fe4",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T01:59+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 11549.99,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "satici_adi": "MantaOutdoor",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 47 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=mantaoutdoor"
   },
   "826b61ccdd": {
@@ -5206,7 +5254,7 @@
    "confirmed_price": 7421.57,
    "confirmed_seller": "Ucuz Sepet",
    "ev": true,
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "Ucuz Sepet": {
      "fiyat": 7421.57,
@@ -5214,10 +5262,10 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:48:10+03:00",
+   "home_ts": "2026-12-14T01:58:09+03:00",
    "id": "b9a8746f4e",
    "in_stock": true,
-   "last_error": "",
+   "last_error": "HTTP 403",
    "last_seen": "2026-12-14T00:49+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -6102,11 +6150,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T00:47:49+03:00",
+   "home_ts": "2026-12-14T01:57:31+03:00",
    "id": "e4671a0ee0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:49+03:00",
+   "last_seen": "2026-12-14T01:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6591,7 +6639,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T01:58+03:00",
+   "last_seen": "2026-12-14T01:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
