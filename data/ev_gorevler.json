@@ -1,192 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "43ea7dcea5",
-   "url": "https://www.amazon.com.tr/dp/B0DQF3DSLT?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "550464d38e",
-   "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000I58SG0",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "5e0c05e282",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-siyah-outdoor-ayakkabi-p-1198589788?merchantId=106971",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "68e297fb22",
-   "url": "https://www.amazon.com.tr/dp/B0DQF3RL4X?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "6dbd90c6aa",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?numara=40-5&magaza=korayspor",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "9eb94f4e6a",
-   "url": "https://www.amazon.com.tr/dp/B0DQF23WPD?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "a121d6a6f1",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?numara=45&magaza=dalkilicspor",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "ac4efcf107",
-   "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000I58UGC",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "bba1d4037e",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?numara=45&magaza=boyner",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "c206dd7dba",
-   "url": "https://www.amazon.com.tr/dp/B0DQF2QRBN?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "cb92031f28",
-   "url": "https://www.pazarama.com/the-north-face-clyffe-mid-outdoor-ayakkabi-siyah-47-0197804408092-p-0197804408092",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "pazarama.com"
-  },
-  {
-   "id": "f2f2a2f037",
-   "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000MP1B3V",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "d9a8330989",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587?merchantId=306998",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "63b37a2a36",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587?merchantId=587606",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "917dbd1361",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=104929",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "8f76dda30b",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=587606",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "3d7b83bcf1",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-40-p-1191377274?merchantId=1483",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "f53a035633",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DQF47J7N?condition=NEW",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "b248b8b10b",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0HNWQNGZG?condition=NEW",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "be31c333e8",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-siyah-142588028?magaza=outdoorsteps",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "4564d0024c",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=dalkilicspor",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "85fcd521e2",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=samuraysport",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "b04c1fb491",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=boyner",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "834d528e4a",
-   "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=korayspor",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "d9a8330989",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587?merchantId=306998",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "63b37a2a36",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587?merchantId=587606",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "917dbd1361",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=104929",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "8f76dda30b",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=587606",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "3d7b83bcf1",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-40-p-1191377274?merchantId=1483",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "f53a035633",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DQF47J7N?condition=NEW",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "b248b8b10b",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0HNWQNGZG?condition=NEW",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -337,18 +151,6 @@
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "23fee1fde6",
-   "url": "https://www.amazon.com.tr/CLYFFE-INSULATED-Trekking-Ayakkab%C4%B1s%C4%B1-NF0A8D8XKX71/dp/B0HNWQNGZG",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "aaca913761",
-   "url": "https://www.amazon.com.tr/North-Clyffe-%C4%B0zolasyonlu-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0DQF47J7N",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "amazon.com.tr"
-  },
-  {
    "id": "26876c932d",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
    "urun": "55OLED810",
@@ -451,18 +253,6 @@
    "magaza": "idefix.com"
   },
   {
-   "id": "52936943d0",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "8608329e87",
-   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1216331642",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "53b1cdfa43",
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
    "urun": "A700W-1ADF",
@@ -527,18 +317,6 @@
    "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
    "urun": "55OLED810",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "b4f22a152c",
-   "url": "https://www.hepsiburada.com/erkekler-icin-the-north-face-clyffe-mid-insulated-wp-siyah-ayakkabi-yalitimli-ve-dayanikli-nf0a8d8xkx71-p-HBCV0000A3F4W9",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "b73527c42d",
-   "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-su-gecirmez-ayakkabi-nf0a8d8xkx71-p-HBCV0000A3CLW3",
-   "urun": "NF0A8D8XKX71",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "e3de7d02a5",
