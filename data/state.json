@@ -27,13 +27,24 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T18:24:40+03:00",
+ "ev_ajan_son": "2026-12-13T18:56:25+03:00",
  "ev_arama": {
+  "55OLED810": "2026-12-13T18:57+03:00",
   "A700W-1ADF": "2026-12-13T18:03+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-12T23:51+03:00"
  },
  "ev_arama_islenen": {
+  "ara|55OLED810|amazon": "2026-12-13T18:51:26+03:00",
+  "ara|55OLED810|beymen": "2026-12-13T18:54:11+03:00",
+  "ara|55OLED810|hepsiburada": "2026-12-13T18:50:54+03:00",
+  "ara|55OLED810|idefix": "2026-12-13T18:53:55+03:00",
+  "ara|55OLED810|mediamarkt": "2026-12-13T18:53:20+03:00",
+  "ara|55OLED810|n11": "2026-12-13T18:51:47+03:00",
+  "ara|55OLED810|pttavm": "2026-12-13T18:52:01+03:00",
+  "ara|55OLED810|teknosa": "2026-12-13T18:52:58+03:00",
+  "ara|55OLED810|trendyol": "2026-12-13T18:51:12+03:00",
+  "ara|55OLED810|vatan": "2026-12-13T18:53:39+03:00",
   "ara|A700W-1ADF|amazon": "2026-12-13T17:57:40+03:00",
   "ara|A700W-1ADF|beymen": "2026-12-13T17:59:42+03:00",
   "ara|A700W-1ADF|hepsiburada": "2026-12-13T17:57:07+03:00",
@@ -69,12 +80,12 @@
  "kaynak": {
   "55OLED810": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298": "",
-    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281": "",
-    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470": "",
-    "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851": "",
-    "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564": "",
-    "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039": ""
+    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
+    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
+    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm",
+    "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
+    "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
+    "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
    },
    "ilanlar": [
     {
@@ -393,6 +404,8 @@
   }
  },
  "kaynak_islenen": {
+  "kara|55OLED810|cimri": "2026-12-13T18:54:27+03:00",
+  "kara|55OLED810|epey": "2026-12-13T18:54:43+03:00",
   "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kaysf|A700W-1ADF|cimri": "2026-12-13T18:24:17+03:00",
@@ -407,11 +420,17 @@
   "yon|3a142158eb": "2026-12-13T16:23:57+03:00",
   "yon|3c384d4229": "2026-12-13T16:24:09+03:00",
   "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
+  "yon|57f26c81ea": "2026-12-13T18:54:58+03:00",
+  "yon|5c9f004261": "2026-12-13T18:55:14+03:00",
+  "yon|65004b54c6": "2026-12-13T18:55:29+03:00",
+  "yon|67faca48f7": "2026-12-13T18:55:45+03:00",
   "yon|74c561a809": "2026-12-13T18:01:22+03:00",
+  "yon|7cbf3e0d7b": "2026-12-13T18:56:01+03:00",
   "yon|7de0c5423b": "2026-12-13T18:01:40+03:00",
   "yon|873da9b8f9": "2026-12-13T16:24:21+03:00",
   "yon|8e5d14ce25": "2026-12-13T16:24:32+03:00",
   "yon|9d0c4f4793": "2026-12-13T16:24:44+03:00",
+  "yon|9e674d363b": "2026-12-13T18:56:18+03:00",
   "yon|aa2e474e2c": "2026-12-13T18:02:00+03:00",
   "yon|af90b3ed53": "2026-12-13T18:02:18+03:00",
   "yon|b74411f50e": "2026-12-13T16:24:54+03:00",
@@ -421,6 +440,9 @@
   "yon|f71ac184c8": "2026-12-13T16:25:18+03:00"
  },
  "kaynak_sayfa": {
+  "55OLED810": {
+   "epey": "https://www.epey.com/televizyon/philips-55oled810.html"
+  },
   "A700W-1ADF": {
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-casio-a700w-1adf-kol-saati-fiyatlari,272206299",
    "epey": "https://www.epey.com/saat/casio-a700w-1adf.html"
@@ -432,7 +454,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T18:48+03:00",
+ "last_check": "2026-12-13T18:57+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -451,11 +473,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:13:19+03:00",
+   "home_ts": "2026-12-13T18:34:58+03:00",
    "id": "03dd0aebd9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -512,8 +534,10 @@
   },
   "0830fc26ee": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3331.15,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3331.15,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -523,11 +547,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:19:05+03:00",
+   "home_ts": "2026-12-13T18:35:12+03:00",
    "id": "0830fc26ee",
    "in_stock": true,
+   "last_alert_price": 3331.15,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -654,8 +679,10 @@
   },
   "1352bfb022": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3527.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3527.1,
+   "confirmed_seller": "öne çıkan satıcı",
    "fail_count": 0,
    "hist_last": {
     "öne çıkan satıcı": {
@@ -664,11 +691,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:23:09+03:00",
+   "home_ts": "2026-12-13T18:35:30+03:00",
    "id": "1352bfb022",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -688,25 +715,83 @@
   },
   "14d8acadac": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:49:07+03:00",
    "id": "14d8acadac",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=681490"
   },
   "181fe1cc75": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 2939.25,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "en düşük (2 satıcı)": {
+     "fiyat": 2939.25,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:49:57+03:00",
    "id": "181fe1cc75",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 2939.25,
+     "satici": "en düşük (2 satıcı)",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW"
+  },
+  "26876c932d": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "26876c932d",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951"
   },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
@@ -723,11 +808,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:13:37+03:00",
+   "home_ts": "2026-12-13T18:35:44+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -746,13 +831,37 @@
   },
   "2e573221d8": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3919.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3919.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:50:16+03:00",
    "id": "2e573221d8",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3919.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "Casio A700W-1ADF Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW"
   },
   "325390d69c": {
@@ -773,7 +882,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T18:48+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -793,14 +902,49 @@
   },
   "332d31135b": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:48:30+03:00",
    "id": "332d31135b",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=274082"
+  },
+  "35b150a474": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "35b150a474",
+   "product": "A700W-1ADF",
+   "satici_adi": "DuruSaatOnline",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline"
   },
   "398c0e0b0b": {
    "added": "2026-12-12T23:27+03:00",
@@ -838,9 +982,29 @@
    "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88"
   },
+  "40fb2758bc": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "40fb2758bc",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874"
+  },
+  "4160679e1e": {
+   "added": "2026-12-13T18:57+03:00",
+   "id": "4160679e1e",
+   "product": "55OLED810",
+   "satici_adi": "Tekloji",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
+  },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
-   "fail_count": 10,
+   "fail_count": 11,
    "id": "462e420cb8",
    "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "MSM6M974",
@@ -852,13 +1016,37 @@
   },
   "482d319e4c": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:46:33+03:00",
    "id": "482d319e4c",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=615645"
   },
   "4f376642f9": {
@@ -878,7 +1066,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:48+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -898,13 +1086,37 @@
   },
   "5354bf464c": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:46:50+03:00",
    "id": "5354bf464c",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=111114"
   },
   "53b1cdfa43": {
@@ -924,7 +1136,7 @@
    "id": "53b1cdfa43",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:48+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -942,21 +1154,57 @@
    "title": "A700W-1ADF Casio Retro Unisex Kol Saati",
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
   },
+  "544007b3a1": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "544007b3a1",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "mediamarkt.com.tr",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
+  },
   "59ead482c0": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:48:49+03:00",
    "id": "59ead482c0",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=707830"
   },
   "5aafe210d7": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3295.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3295.0,
+   "confirmed_seller": "öne çıkan satıcı",
    "fail_count": 0,
    "hist_last": {
     "öne çıkan satıcı": {
@@ -965,11 +1213,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:23:44+03:00",
+   "home_ts": "2026-12-13T18:36:01+03:00",
    "id": "5aafe210d7",
    "in_stock": true,
+   "last_alert_price": 3295.0,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -989,19 +1238,45 @@
   },
   "5bc1a046e5": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:47:25+03:00",
    "id": "5bc1a046e5",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=1225226"
   },
   "67078c1018": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3919.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3919.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1011,11 +1286,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:19:40+03:00",
+   "home_ts": "2026-12-13T18:36:19+03:00",
    "id": "67078c1018",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1032,15 +1307,49 @@
    "title": "Casio A700W-1ADF Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ"
   },
+  "683487841a": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "683487841a",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074"
+  },
   "6b3669b5a3": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:46:14+03:00",
    "id": "6b3669b5a3",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=1221782"
   },
   "6bba942317": {
@@ -1058,11 +1367,11 @@
      "zaman": "2026-12-13T02:13+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:13:53+03:00",
+   "home_ts": "2026-12-13T18:36:35+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1080,6 +1389,16 @@
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611"
   },
+  "6debbfd46e": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "6debbfd46e",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ"
+  },
   "73e6ea99dc": {
    "added": "2026-12-12T23:51+03:00",
    "cand_count": 0,
@@ -1095,11 +1414,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:14:10+03:00",
+   "home_ts": "2026-12-13T18:36:51+03:00",
    "id": "73e6ea99dc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -1130,11 +1449,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:14:27+03:00",
+   "home_ts": "2026-12-13T18:37:06+03:00",
    "id": "76bd679287",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -1204,11 +1523,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:14:44+03:00",
+   "home_ts": "2026-12-13T18:37:23+03:00",
    "id": "7ba5b1e135",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1227,8 +1546,10 @@
   },
   "7bd7dd07a4": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3527.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3527.1,
+   "confirmed_seller": "Megasaat",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1238,11 +1559,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:20:35+03:00",
+   "home_ts": "2026-12-13T18:37:41+03:00",
    "id": "7bd7dd07a4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1261,8 +1582,10 @@
   },
   "7c215481ce": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 4955.37,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 4955.37,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1272,11 +1595,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:21:58+03:00",
+   "home_ts": "2026-12-13T18:37:59+03:00",
    "id": "7c215481ce",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1295,8 +1618,10 @@
   },
   "7c2ad97a42": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3213.58,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3213.58,
+   "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
@@ -1305,11 +1630,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:22:49+03:00",
+   "home_ts": "2026-12-13T18:38:16+03:00",
    "id": "7c2ad97a42",
    "in_stock": true,
+   "last_alert_price": 3213.58,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1327,37 +1653,119 @@
    "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat"
   },
+  "7d348ac9b7": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "7d348ac9b7",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753"
+  },
   "8049d3e12f": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:47:56+03:00",
    "id": "8049d3e12f",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=109050"
   },
   "826b61ccdd": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3358.74,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3358.74,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:50:32+03:00",
    "id": "826b61ccdd",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3358.74,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "ŞişliSaatcisi",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Casio A700w-1adf Erkek Kol Saati Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi"
   },
   "875dec4587": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:49:38+03:00",
    "id": "875dec4587",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=867123"
   },
   "8bdeb4ec81": {
@@ -1375,11 +1783,11 @@
      "zaman": "2026-12-13T02:13+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:15:02+03:00",
+   "home_ts": "2026-12-13T18:38:30+03:00",
    "id": "8bdeb4ec81",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1399,8 +1807,10 @@
   },
   "8d2894f6a6": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 2889.6,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2889.6,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1410,11 +1820,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:20:00+03:00",
+   "home_ts": "2026-12-13T18:38:48+03:00",
    "id": "8d2894f6a6",
    "in_stock": true,
+   "last_alert_price": 2889.6,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1431,6 +1842,16 @@
    "title": "Casio A700w-1adf Erkek Kol Saati Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187"
   },
+  "8f69d591cc": {
+   "added": "2026-12-13T18:57+03:00",
+   "id": "8f69d591cc",
+   "product": "55OLED810",
+   "satici_adi": "tekloji",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
+  },
   "94e94f3c86": {
    "added": "2026-12-13T00:56+03:00",
    "cand_count": 0,
@@ -1446,11 +1867,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:15:19+03:00",
+   "home_ts": "2026-12-13T18:39:03+03:00",
    "id": "94e94f3c86",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1470,8 +1891,10 @@
   },
   "97d4b4a094": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3723.05,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3723.05,
+   "confirmed_seller": "Günkut Saat",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1481,11 +1904,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:21:07+03:00",
+   "home_ts": "2026-12-13T18:39:17+03:00",
    "id": "97d4b4a094",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1504,8 +1927,10 @@
   },
   "9af3de1141": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3295.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3295.0,
+   "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1515,11 +1940,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:18:16+03:00",
+   "home_ts": "2026-12-13T18:39:36+03:00",
    "id": "9af3de1141",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1550,11 +1975,11 @@
      "zaman": "2026-12-13T16:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:15:33+03:00",
+   "home_ts": "2026-12-13T18:39:54+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -1586,11 +2011,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:15:49+03:00",
+   "home_ts": "2026-12-13T18:40:11+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1609,8 +2034,10 @@
   },
   "9d2e747509": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3033.31,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3033.31,
+   "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
@@ -1619,11 +2046,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:24:01+03:00",
+   "home_ts": "2026-12-13T18:40:28+03:00",
    "id": "9d2e747509",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1679,8 +2106,10 @@
   },
   "a5a6b119dd": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 2856.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2856.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1690,11 +2119,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:21:41+03:00",
+   "home_ts": "2026-12-13T18:40:43+03:00",
    "id": "a5a6b119dd",
    "in_stock": true,
+   "last_alert_price": 2856.0,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1726,11 +2156,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:16:09+03:00",
+   "home_ts": "2026-12-13T18:41:02+03:00",
    "id": "a9823cc324",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1749,8 +2179,10 @@
   },
   "aae7332c41": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 2866.71,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2866.71,
+   "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
@@ -1759,11 +2191,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:22:31+03:00",
+   "home_ts": "2026-12-13T18:41:20+03:00",
    "id": "aae7332c41",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1781,10 +2213,22 @@
    "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru"
   },
+  "ab5976adde": {
+   "added": "2026-12-13T18:57+03:00",
+   "id": "ab5976adde",
+   "product": "55OLED810",
+   "satici_adi": "evimmm",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm"
+  },
   "ab9ba9a719": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3919.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3919.0,
+   "confirmed_seller": "Duru Saat",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1794,11 +2238,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:20:50+03:00",
+   "home_ts": "2026-12-13T18:41:36+03:00",
    "id": "ab9ba9a719",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1814,6 +2258,16 @@
    "store": "pttavm.com",
    "title": "Casio A700W-1ADF Erkek Kol Saati",
    "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812"
+  },
+  "ad7b37f37a": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "ad7b37f37a",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451"
   },
   "ak0bd106041f": {
    "added": "2026-12-12T20:38+03:00",
@@ -2312,30 +2766,80 @@
   },
   "b2b9c87134": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:49:23+03:00",
    "id": "b2b9c87134",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=240323"
   },
   "b4230d709e": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:47:09+03:00",
    "id": "b4230d709e",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=128691"
   },
   "bca7d49f9b": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3527.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3527.1,
+   "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2345,11 +2849,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:18:34+03:00",
+   "home_ts": "2026-12-13T18:41:56+03:00",
    "id": "bca7d49f9b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2368,8 +2872,10 @@
   },
   "bed5458e3f": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3315.38,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3315.38,
+   "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
@@ -2378,11 +2884,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:23:27+03:00",
+   "home_ts": "2026-12-13T18:42:14+03:00",
    "id": "bed5458e3f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2402,8 +2908,10 @@
   },
   "cfd99efcd8": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3136.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3136.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2413,11 +2921,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:18:50+03:00",
+   "home_ts": "2026-12-13T18:42:31+03:00",
    "id": "cfd99efcd8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2449,11 +2957,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:16:26+03:00",
+   "home_ts": "2026-12-13T18:42:52+03:00",
    "id": "d0362f39cf",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -2485,11 +2993,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:16:42+03:00",
+   "home_ts": "2026-12-13T18:43:09+03:00",
    "id": "d09ad6e071",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2507,10 +3015,22 @@
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016"
   },
+  "d20bae478a": {
+   "added": "2026-12-13T18:57+03:00",
+   "id": "d20bae478a",
+   "product": "55OLED810",
+   "satici_adi": "lacasedegrup",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup"
+  },
   "d336f45857": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 2866.71,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2866.71,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2520,11 +3040,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:20:17+03:00",
+   "home_ts": "2026-12-13T18:43:29+03:00",
    "id": "d336f45857",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2556,11 +3076,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:16:59+03:00",
+   "home_ts": "2026-12-13T18:43:47+03:00",
    "id": "d4ce10b2a2",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -2577,21 +3097,57 @@
    "title": "MSM6M974-BOSCH Uzun",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX"
   },
+  "d824de1092": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "d824de1092",
+   "product": "55OLED810",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225"
+  },
   "dbcb0b2d93": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:47:41+03:00",
    "id": "dbcb0b2d93",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=143912"
   },
   "e3de7d02a5": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3331.15,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3331.15,
+   "confirmed_seller": "Megasaat",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2601,11 +3157,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:21:26+03:00",
+   "home_ts": "2026-12-13T18:44:14+03:00",
    "id": "e3de7d02a5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2624,13 +3180,37 @@
   },
   "e86f47b809": {
    "added": "2026-12-13T18:25+03:00",
+   "cand_count": 1,
+   "cand_price": 3136.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3136.0,
+     "stokta": true,
+     "zaman": "2026-12-13T18:57+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T18:48:13+03:00",
    "id": "e86f47b809",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:57+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3136.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=139694"
   },
   "eab0c61d15": {
@@ -2648,11 +3228,11 @@
      "zaman": "2026-12-13T16:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:17:13+03:00",
+   "home_ts": "2026-12-13T18:44:32+03:00",
    "id": "eab0c61d15",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -2684,11 +3264,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:17:30+03:00",
+   "home_ts": "2026-12-13T18:44:48+03:00",
    "id": "f3e8538e30",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2720,11 +3300,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:17:45+03:00",
+   "home_ts": "2026-12-13T18:45:09+03:00",
    "id": "f48c2881ee",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -2757,11 +3337,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:18:02+03:00",
+   "home_ts": "2026-12-13T18:45:24+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2780,8 +3360,10 @@
   },
   "f6dcfe840a": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 2939.25,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2939.25,
+   "confirmed_seller": "en düşük (2 satıcı)",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2791,11 +3373,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:19:22+03:00",
+   "home_ts": "2026-12-13T18:45:43+03:00",
    "id": "f6dcfe840a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2811,6 +3393,17 @@
    "store": "amazon.com.tr",
    "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/Casio-A700W-1ADF-Erkek-Kol-Saati/dp/B0DJ1TZ1KM"
+  },
+  "f881a9f1e8": {
+   "added": "2026-12-13T18:57+03:00",
+   "ev": true,
+   "id": "f881a9f1e8",
+   "product": "A700W-1ADF",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=283302"
   },
   "f9f24791b5": {
    "added": "2026-12-13T00:56+03:00",
@@ -2851,8 +3444,10 @@
   },
   "fd4afb17d0": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 2939.25,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2939.25,
+   "confirmed_seller": "en düşük (2 satıcı)",
    "fail_count": 0,
    "hist_last": {
     "en düşük (2 satıcı)": {
@@ -2861,11 +3456,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T18:22:14+03:00",
+   "home_ts": "2026-12-13T18:45:59+03:00",
    "id": "fd4afb17d0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:25+03:00",
+   "last_seen": "2026-12-13T18:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2889,42 +3484,5 @@
   "month": ""
  },
  "tg_offset": 772403603,
- "yon_gorevleri": {
-  "yon|57f26c81ea": {
-   "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039",
-   "magaza": "Hepsiburada",
-   "satici": "Tekloji",
-   "urun": "55OLED810"
-  },
-  "yon|5c9f004261": {
-   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851",
-   "magaza": "Pttavm",
-   "satici": "La casede tasarım",
-   "urun": "55OLED810"
-  },
-  "yon|65004b54c6": {
-   "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564",
-   "magaza": "Hepsiburada",
-   "satici": "lacase de",
-   "urun": "55OLED810"
-  },
-  "yon|67faca48f7": {
-   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281",
-   "magaza": "n11",
-   "satici": "tekloji",
-   "urun": "55OLED810"
-  },
-  "yon|7cbf3e0d7b": {
-   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298",
-   "magaza": "n11",
-   "satici": "lacasedegrup",
-   "urun": "55OLED810"
-  },
-  "yon|9e674d363b": {
-   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470",
-   "magaza": "n11",
-   "satici": "evimmm",
-   "urun": "55OLED810"
-  }
- }
+ "yon_gorevleri": {}
 }
