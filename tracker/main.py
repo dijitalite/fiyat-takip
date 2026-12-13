@@ -485,6 +485,22 @@ def _ddg_targets(raw):
     return out
 
 
+SELLER_PARAMS = {"hepsiburada.com": "magaza", "trendyol.com": "merchantId", "idefix.com": "vendorId",
+                 "n11.com": "magaza", "pttavm.com": "magaza"}
+
+
+def keep_seller(url: str) -> str:
+    """Adresi temizler ama pazaryerinde hangi satıcının seçili olduğunu gösteren parametreyi korur
+    (ör. Hepsiburada ?magaza=BakserLTD): o satıcının fiyatı ayrı ilan olarak okunur."""
+    from urllib.parse import urlsplit, parse_qs, urlencode
+    base = clean_url(url)
+    key = SELLER_PARAMS.get(domain_of(url))
+    val = parse_qs(urlsplit(url).query).get(key, [""])[0] if key else ""
+    if not val or key + "=" in urlsplit(base).query:
+        return base
+    return base + ("&" if "?" in base else "?") + urlencode({key: val})
+
+
 def process_sources(st, products, readings: dict) -> int:
     """Telefonun karşılaştırma sitesi okumalarını işler. Döner: takibe alınan yeni mağaza sayfası sayısı."""
     import re as _re
@@ -528,7 +544,7 @@ def process_sources(st, products, readings: dict) -> int:
         final = raw.get("url") or ""
         if not t or not final.startswith("http") or _is_aggregator(final):
             continue
-        url = clean_url(final)
+        url = keep_seller(final)
         code = t["urun"]
         if code not in products or is_excluded(products[code], url):
             continue

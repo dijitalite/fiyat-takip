@@ -7,10 +7,22 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "12da38c9fc",
+   "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36?magaza=BakserLTD",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "2799314dc3",
    "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
    "magaza": "pttavm.com"
+  },
+  {
+   "id": "4c2c70cc86",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY?magaza=AUREN+GLOBAL",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "6bba942317",
@@ -21,6 +33,18 @@
   {
    "id": "73e6ea99dc",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "76bd679287",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "7ba1bdc79c",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS?magaza=YANARDA%C4%9E+AVM",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
   },
@@ -61,6 +85,12 @@
    "magaza": "teknosa.com"
   },
   {
+   "id": "b09fe9c405",
+   "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36?magaza=YANARDA%C4%9E+AVM",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "d0362f39cf",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
    "urun": "MSM6M974",
@@ -91,22 +121,16 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "f6484dbc09",
-   "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "76bd679287",
-   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "f48c2881ee",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "f6484dbc09",
+   "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+   "urun": "MSM6M974",
+   "magaza": "pttavm.com"
   },
   {
    "id": "kaysf|MSM6M974|epey",
