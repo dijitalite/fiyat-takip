@@ -175,7 +175,13 @@ class TakipServisi : Service() {
         if (!calisiyor) return
         val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
         val zaman = SystemClock.elapsedRealtime() + ayar.aralikDk * 60_000L
-        am.setAndAllowWhileIdle(AlarmManager.ELAPSED_REALTIME_WAKEUP, zaman, alarmNiyeti())
+        // Tam zamanlı alarm izni varsa telefon uykudayken de tur zamanında başlar;
+        // yoksa Android turu kendi uygun gördüğü ana (bazen bir saat sonraya) erteler.
+        if (Build.VERSION.SDK_INT < 31 || am.canScheduleExactAlarms()) {
+            am.setExactAndAllowWhileIdle(AlarmManager.ELAPSED_REALTIME_WAKEUP, zaman, alarmNiyeti())
+        } else {
+            am.setAndAllowWhileIdle(AlarmManager.ELAPSED_REALTIME_WAKEUP, zaman, alarmNiyeti())
+        }
         kilit?.let { if (it.isHeld) it.release() }
     }
 
@@ -188,7 +194,7 @@ class TakipServisi : Service() {
             return
         }
         val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
-        kilit = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "fiyattakip:tur").apply { acquire(15 * 60_000L) }
+        kilit = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "fiyattakip:tur").apply { acquire(40 * 60_000L) }
         bildirimGuncelle("Fiyatlar okunuyor…")
         thread {
             try {
@@ -205,8 +211,14 @@ class TakipServisi : Service() {
         }
     }
 
+    private val sayac = LinkedHashMap<String, Int>()
+
     private fun sayfalariOku(gorevler: JSONArray, i: Int, sonuc: JSONObject) {
         if (!calisiyor) return
+        if (i == 0) {
+            sayac.clear()
+            kayit("Tur başladı: ${gorevler.length()} sayfa okunacak.")
+        }
         if (i >= gorevler.length()) {
             bitir(sonuc)
             return
@@ -220,9 +232,14 @@ class TakipServisi : Service() {
                 .put("ts", simdi())
                 .put("passes", JSONArray().put(JSONObject().put("raw", ham)))
             sonuc.put(g.getString("id"), okuma)
-            val durum = if (ham.has("hata")) ham.getString("hata") else "okundu"
-            val tur = if (g.getString("id").startsWith("ara|")) "arama" else "ürün"
-            kayit("${g.optString("magaza")} ($tur): $durum")
+            if (ham.has("hata")) kayit("${g.optString("magaza")}: ${ham.getString("hata")}")
+            val id = g.getString("id")
+            val tur = when {
+                id.startsWith("ara|") || id.startsWith("kara|") -> "arama"
+                id.startsWith("yon|") || id.startsWith("kaysf|") -> "karşılaştırma sitesi"
+                else -> "fiyat"
+            }
+            sayac[tur] = (sayac[tur] ?: 0) + 1
             // Siteyi yormamak için sayfalar arasında birkaç saniye bekle
             ana.postDelayed({ sayfalariOku(gorevler, i + 1, sonuc) }, 4000L + (0..4000).random())
         }
@@ -244,6 +261,7 @@ class TakipServisi : Service() {
                     gh.kontrolBaslat()
                     kayit("GitHub'da fiyat kontrolü başlatıldı.")
                 }
+                kayit("Tur bitti: " + sayac.entries.joinToString(", ") { "${it.value} ${it.key}" } + " sayfası okundu.")
                 sonTur = SimpleDateFormat("HH:mm", Locale("tr")).format(Date())
                 ana.post { bildirimGuncelle("Son tur $sonTur · ${sonuc.length()} sayfa okundu") }
             } catch (e: Exception) {

@@ -183,6 +183,14 @@ class MainActivity : Activity() {
             setOnClickListener { pilIzni() }
         }
         k2.ekle(pil, 10)
+        if (Build.VERSION.SDK_INT >= 31) {
+            val alarm = Button(this).apply {
+                text = "Turları zamanında başlat (alarm izni)"; setTextColor(TEXT); isAllCaps = false
+                background = yuvarlak(CARD2, LINE, 10)
+                setOnClickListener { alarmIzni() }
+            }
+            k2.ekle(alarm, 10)
+        }
         kok.ekle(k2, 12)
 
         // Günlük
@@ -239,6 +247,7 @@ class MainActivity : Activity() {
         }
     }
 
+    private val acik = HashSet<String>()   // ayrıntısı açık ürünler
     private var urunDoc: JSONObject = JSONObject().put("urunler", JSONArray())
 
     private fun fiyatlariCiz(o: JSONObject?) {
@@ -263,26 +272,43 @@ class MainActivity : Activity() {
                 .put("hedef", if (p.isNull("hedef_fiyat") || !p.has("hedef_fiyat")) JSONObject.NULL else p.optDouble("hedef_fiyat"))
                 .put("en_dusuk", JSONObject.NULL)
             val k = kart()
+            // Başlık: ad, en ucuz fiyat ve mağaza. Üzerine dokununca ayrıntı açılır/kapanır.
+            val hedef0 = if (u.isNull("hedef")) null else u.optDouble("hedef")
+            val enDusuk0 = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
+            val hit0 = enDusuk0 != null && hedef0 != null && enDusuk0 <= hedef0
+            val bas = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+            val basSol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            basSol.addView(etiket(p.optString("ad").ifBlank { kod }, 16f, TEXT, true))
+            basSol.addView(etiket(if (enDusuk0 != null) u.optString("en_dusuk_magaza") else "mağazalar aranıyor", 12f))
+            bas.addView(basSol, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+            bas.addView(etiket(para(enDusuk0), 18f, if (hit0) Color.parseColor("#7CC96B") else ORANGE, true))
+            k.addView(bas)
+            val ayrinti = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                visibility = if (acik.contains(kod)) android.view.View.VISIBLE else android.view.View.GONE
+            }
+            k.setOnClickListener {
+                if (acik.remove(kod)) ayrinti.visibility = android.view.View.GONE
+                else { acik.add(kod); ayrinti.visibility = android.view.View.VISIBLE }
+            }
             val ust = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-            ust.addView(etiket(p.optString("ad").ifBlank { kod }, 16f, TEXT, true), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+            ust.addView(android.view.View(this), LinearLayout.LayoutParams(0, 1, 1f))
             ust.addView(kucukDugme("Düzenle") { urunDuzenle(i) })
             ust.addView(kucukDugme("Kaldır") { urunKaldir(i) }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { leftMargin = dp(6) })
-            k.addView(ust)
+            ayrinti.ekle(ust, 10)
             val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
-            val enDusuk = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
-            k.ekle(etiket("Model ${u.optString("kod")}" + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 2)
-            val hit = enDusuk != null && hedef != null && enDusuk <= hedef
-            k.ekle(etiket(para(enDusuk), 24f, if (hit) Color.parseColor("#7CC96B") else ORANGE, true), 8)
-            if (enDusuk != null) k.ekle(etiket("en düşük · " + u.optString("en_dusuk_magaza"), 12f), 0)
+            ayrinti.ekle(etiket("Model ${u.optString("kod")}" + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
             val mg = u.optJSONArray("magazalar")
             if (mg == null || mg.length() == 0) {
-                k.ekle(etiket("Mağazalar aranıyor. İlk sonuçlar birkaç tur içinde burada görünür.", 12f), 10)
+                ayrinti.ekle(etiket("Mağazalar aranıyor. Telefon her turda pazaryerlerinde ve karşılaştırma sitelerinde arar; " +
+                        "bulunan sayfaların fiyatı bir sonraki turda okunur.", 12f), 10)
             } else {
                 for (j in 0 until mg.length()) {
                     val m = mg.getJSONObject(j)
-                    k.ekle(magazaSatiri(m), if (j == 0) 12 else 6)
+                    ayrinti.ekle(magazaSatiri(m), if (j == 0) 12 else 6)
                 }
             }
+            k.addView(ayrinti)
             fiyatListe.ekle(k, 12)
         }
     }
@@ -472,6 +498,19 @@ class MainActivity : Activity() {
             TakipServisi.baslat(this)
         }
         durumYaz()
+    }
+
+    private fun alarmIzni() {
+        val am = getSystemService(ALARM_SERVICE) as android.app.AlarmManager
+        if (Build.VERSION.SDK_INT < 31 || am.canScheduleExactAlarms()) {
+            Toast.makeText(this, "İzin zaten verilmiş.", Toast.LENGTH_SHORT).show()
+            return
+        }
+        try {
+            startActivity(Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:$packageName")))
+        } catch (e: Exception) {
+            Toast.makeText(this, "Ayarlar açılamadı.", Toast.LENGTH_SHORT).show()
+        }
     }
 
     private fun pilIzni() {

@@ -7,22 +7,10 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "12da38c9fc",
-   "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36?magaza=BakserLTD",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "2799314dc3",
    "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
    "magaza": "pttavm.com"
-  },
-  {
-   "id": "4c2c70cc86",
-   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY?magaza=AUREN+GLOBAL",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "6bba942317",
@@ -39,12 +27,6 @@
   {
    "id": "76bd679287",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "7ba1bdc79c",
-   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS?magaza=YANARDA%C4%9E+AVM",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
   },
@@ -83,12 +65,6 @@
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "b09fe9c405",
-   "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36?magaza=YANARDA%C4%9E+AVM",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "d0362f39cf",
@@ -253,20 +229,14 @@
    ]
   },
   {
-   "id": "yon|316edade87",
-   "url": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363",
-   "urun": "A700W-1ADF",
-   "magaza": "n11"
-  },
-  {
    "id": "yon|00bbf24719",
    "url": "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698",
    "urun": "A700W-1ADF",
    "magaza": "Amazon Türkiye"
   },
   {
-   "id": "yon|d74ece9989",
-   "url": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816",
+   "id": "yon|316edade87",
+   "url": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363",
    "urun": "A700W-1ADF",
    "magaza": "n11"
   },
@@ -277,10 +247,16 @@
    "magaza": "n11"
   },
   {
-   "id": "yon|af90b3ed53",
-   "url": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565",
+   "id": "yon|74c561a809",
+   "url": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020",
    "urun": "A700W-1ADF",
    "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|7de0c5423b",
+   "url": "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903",
+   "urun": "A700W-1ADF",
+   "magaza": "Boyner"
   },
   {
    "id": "yon|aa2e474e2c",
@@ -289,8 +265,8 @@
    "magaza": "n11"
   },
   {
-   "id": "yon|74c561a809",
-   "url": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020",
+   "id": "yon|af90b3ed53",
+   "url": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565",
    "urun": "A700W-1ADF",
    "magaza": "Hepsiburada"
   },
@@ -301,10 +277,10 @@
    "magaza": "Pttavm"
   },
   {
-   "id": "yon|7de0c5423b",
-   "url": "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903",
+   "id": "yon|d74ece9989",
+   "url": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816",
    "urun": "A700W-1ADF",
-   "magaza": "Boyner"
+   "magaza": "n11"
   }
  ]
 }
