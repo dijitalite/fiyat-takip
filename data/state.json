@@ -20,12 +20,23 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T17:45:17+03:00",
+ "ev_ajan_son": "2026-12-13T18:03:02+03:00",
  "ev_arama": {
+  "A700W-1ADF": "2026-12-13T18:03+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-12T23:51+03:00"
  },
  "ev_arama_islenen": {
+  "ara|A700W-1ADF|amazon": "2026-12-13T17:57:40+03:00",
+  "ara|A700W-1ADF|beymen": "2026-12-13T17:59:42+03:00",
+  "ara|A700W-1ADF|hepsiburada": "2026-12-13T17:57:07+03:00",
+  "ara|A700W-1ADF|idefix": "2026-12-13T17:59:27+03:00",
+  "ara|A700W-1ADF|mediamarkt": "2026-12-13T17:58:51+03:00",
+  "ara|A700W-1ADF|n11": "2026-12-13T17:57:59+03:00",
+  "ara|A700W-1ADF|pttavm": "2026-12-13T17:58:14+03:00",
+  "ara|A700W-1ADF|teknosa": "2026-12-13T17:58:35+03:00",
+  "ara|A700W-1ADF|trendyol": "2026-12-13T17:57:25+03:00",
+  "ara|A700W-1ADF|vatan": "2026-12-13T17:59:08+03:00",
   "ara|MLE.41910.LDV|amazon": "2026-12-12T23:49:44+03:00",
   "ara|MLE.41910.LDV|beymen": "2026-12-12T23:51:16+03:00",
   "ara|MLE.41910.LDV|hepsiburada": "2026-12-12T23:49:22+03:00",
@@ -51,15 +62,15 @@
  "kaynak": {
   "A700W-1ADF": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020": "",
-    "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903": ""
+    "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
+    "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
+    "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+    "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+    "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
    },
    "ilanlar": [
     {
@@ -275,26 +286,42 @@
   }
  },
  "kaynak_islenen": {
+  "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
+  "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kaysf|MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "kaysf|MSM6M974|epey": "2026-12-13T17:28:28+03:00",
+  "yon|00bbf24719": "2026-12-13T18:00:31+03:00",
   "yon|175d735260": "2026-12-13T16:23:14+03:00",
   "yon|1fd10ba788": "2026-12-13T16:23:33+03:00",
+  "yon|316edade87": "2026-12-13T18:00:48+03:00",
   "yon|36e81b3a7c": "2026-12-13T16:23:43+03:00",
   "yon|3a142158eb": "2026-12-13T16:23:57+03:00",
   "yon|3c384d4229": "2026-12-13T16:24:09+03:00",
+  "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
+  "yon|74c561a809": "2026-12-13T18:01:22+03:00",
+  "yon|7de0c5423b": "2026-12-13T18:01:40+03:00",
   "yon|873da9b8f9": "2026-12-13T16:24:21+03:00",
   "yon|8e5d14ce25": "2026-12-13T16:24:32+03:00",
   "yon|9d0c4f4793": "2026-12-13T16:24:44+03:00",
+  "yon|aa2e474e2c": "2026-12-13T18:02:00+03:00",
+  "yon|af90b3ed53": "2026-12-13T18:02:18+03:00",
   "yon|b74411f50e": "2026-12-13T16:24:54+03:00",
+  "yon|d3abd95a06": "2026-12-13T18:02:35+03:00",
+  "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
   "yon|f71ac184c8": "2026-12-13T16:25:18+03:00"
  },
- "kaynak_sayfa": {},
+ "kaynak_sayfa": {
+  "A700W-1ADF": {
+   "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-casio-a700w-1adf-kol-saati-fiyatlari,272206299",
+   "epey": "https://www.epey.com/saat/casio-a700w-1adf.html"
+  }
+ },
  "kaynak_sayfa_okundu": {
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T17:46+03:00",
+ "last_check": "2026-12-13T18:04+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -313,11 +340,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:39:28+03:00",
+   "home_ts": "2026-12-13T17:52:24+03:00",
    "id": "03dd0aebd9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -371,6 +398,16 @@
    "store": "n11.com",
    "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=kronossaat"
+  },
+  "0830fc26ee": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "0830fc26ee",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147"
   },
   "0a1af4c96f": {
    "added": "2026-12-12T23:27+03:00",
@@ -480,6 +517,16 @@
    "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8"
   },
+  "1352bfb022": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "1352bfb022",
+   "product": "A700W-1ADF",
+   "satici_adi": "Mega Saat Aksesuar",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C"
+  },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
    "cand_count": 0,
@@ -495,11 +542,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:39:59+03:00",
+   "home_ts": "2026-12-13T17:52:38+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -534,7 +581,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:04+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -590,7 +637,7 @@
   },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
-   "fail_count": 5,
+   "fail_count": 6,
    "id": "462e420cb8",
    "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "MSM6M974",
@@ -617,7 +664,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:04+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -635,6 +682,36 @@
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
   },
+  "53b1cdfa43": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "53b1cdfa43",
+   "product": "A700W-1ADF",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "boyner.com.tr",
+   "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
+  },
+  "5aafe210d7": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "5aafe210d7",
+   "product": "A700W-1ADF",
+   "satici_adi": "DuruSaat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T"
+  },
+  "67078c1018": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "67078c1018",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ"
+  },
   "6bba942317": {
    "added": "2026-12-13T01:02+03:00",
    "cand_count": 0,
@@ -650,11 +727,11 @@
      "zaman": "2026-12-13T02:13+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:40:28+03:00",
+   "home_ts": "2026-12-13T17:52:54+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -687,11 +764,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:40:45+03:00",
+   "home_ts": "2026-12-13T17:53:10+03:00",
    "id": "73e6ea99dc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -722,11 +799,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:41:02+03:00",
+   "home_ts": "2026-12-13T17:53:26+03:00",
    "id": "76bd679287",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -796,11 +873,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:41:34+03:00",
+   "home_ts": "2026-12-13T17:53:40+03:00",
    "id": "7ba5b1e135",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -817,6 +894,36 @@
    "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922"
   },
+  "7bd7dd07a4": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "7bd7dd07a4",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-2005744320"
+  },
+  "7c215481ce": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "7c215481ce",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/casio-retro-a700w-1adf-unisex-kol-saati-p-19593867"
+  },
+  "7c2ad97a42": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "7c2ad97a42",
+   "product": "A700W-1ADF",
+   "satici_adi": "kumrularsaat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat"
+  },
   "8bdeb4ec81": {
    "added": "2026-12-13T01:02+03:00",
    "cand_count": 0,
@@ -832,11 +939,11 @@
      "zaman": "2026-12-13T02:13+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:41:51+03:00",
+   "home_ts": "2026-12-13T17:53:54+03:00",
    "id": "8bdeb4ec81",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -854,6 +961,16 @@
    "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1334565"
   },
+  "8d2894f6a6": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "8d2894f6a6",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187"
+  },
   "94e94f3c86": {
    "added": "2026-12-13T00:56+03:00",
    "cand_count": 0,
@@ -869,11 +986,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:42:08+03:00",
+   "home_ts": "2026-12-13T17:54:10+03:00",
    "id": "94e94f3c86",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -891,6 +1008,26 @@
    "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1306719"
   },
+  "97d4b4a094": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "97d4b4a094",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597"
+  },
+  "9af3de1141": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "9af3de1141",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S"
+  },
   "9c9c227d4a": {
    "added": "2026-12-12T15:02+03:00",
    "cand_count": 0,
@@ -905,11 +1042,11 @@
      "zaman": "2026-12-13T16:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:42:24+03:00",
+   "home_ts": "2026-12-13T17:54:27+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -941,11 +1078,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:42:39+03:00",
+   "home_ts": "2026-12-13T17:54:44+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -961,6 +1098,16 @@
    "store": "trendyol.com",
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716"
+  },
+  "9d2e747509": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "9d2e747509",
+   "product": "A700W-1ADF",
+   "satici_adi": "megasaat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat"
   },
   "a289c33ec0": {
    "added": "2026-12-12T23:51+03:00",
@@ -998,6 +1145,16 @@
    "title": "Mondaine Mondaıne Doppıo Solar MLE.41910.LDV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-pm-HBC0000CDKYM7"
   },
+  "a5a6b119dd": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "a5a6b119dd",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550"
+  },
   "a9823cc324": {
    "added": "2026-12-12T23:27+03:00",
    "cand_count": 0,
@@ -1013,11 +1170,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:43:00+03:00",
+   "home_ts": "2026-12-13T17:55:03+03:00",
    "id": "a9823cc324",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1033,6 +1190,26 @@
    "store": "teknosa.com",
    "title": "Bosch MSM6M974 Bosch 1600 W Uzun Mikser",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555"
+  },
+  "aae7332c41": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "aae7332c41",
+   "product": "A700W-1ADF",
+   "satici_adi": "enguru",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru"
+  },
+  "ab9ba9a719": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "ab9ba9a719",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812"
   },
   "ak0bd106041f": {
    "added": "2026-12-12T20:38+03:00",
@@ -1529,6 +1706,36 @@
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190"
   },
+  "bca7d49f9b": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "bca7d49f9b",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-pm-HBC0000QCOD3B"
+  },
+  "bed5458e3f": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "bed5458e3f",
+   "product": "A700W-1ADF",
+   "satici_adi": "friend-watch",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch"
+  },
+  "cfd99efcd8": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "cfd99efcd8",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097"
+  },
   "d0362f39cf": {
    "added": "2026-12-12T23:51+03:00",
    "cand_count": 0,
@@ -1544,11 +1751,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:43:32+03:00",
+   "home_ts": "2026-12-13T17:55:18+03:00",
    "id": "d0362f39cf",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -1580,11 +1787,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:43:47+03:00",
+   "home_ts": "2026-12-13T17:55:34+03:00",
    "id": "d09ad6e071",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1602,6 +1809,16 @@
    "title": "Bosch MSM6M974-Bosch Uzun Mikser",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016"
   },
+  "d336f45857": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "d336f45857",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648"
+  },
   "d4ce10b2a2": {
    "added": "2026-12-12T23:51+03:00",
    "cand_count": 0,
@@ -1617,11 +1834,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:44:04+03:00",
+   "home_ts": "2026-12-13T17:55:49+03:00",
    "id": "d4ce10b2a2",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -1638,6 +1855,16 @@
    "title": "MSM6M974-BOSCH Uzun",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX"
   },
+  "e3de7d02a5": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "e3de7d02a5",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979"
+  },
   "eab0c61d15": {
    "added": "2026-12-12T23:51+03:00",
    "cand_count": 0,
@@ -1653,11 +1880,11 @@
      "zaman": "2026-12-13T16:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:44:21+03:00",
+   "home_ts": "2026-12-13T17:56:05+03:00",
    "id": "eab0c61d15",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -1689,11 +1916,11 @@
      "zaman": "2026-12-13T01:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:44:38+03:00",
+   "home_ts": "2026-12-13T17:56:21+03:00",
    "id": "f3e8538e30",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1725,11 +1952,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:44:53+03:00",
+   "home_ts": "2026-12-13T17:56:35+03:00",
    "id": "f48c2881ee",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -1762,11 +1989,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T17:45:11+03:00",
+   "home_ts": "2026-12-13T17:56:50+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:46+03:00",
+   "last_seen": "2026-12-13T18:03+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1782,6 +2009,16 @@
    "store": "pttavm.com",
    "title": "BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah",
    "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075"
+  },
+  "f6dcfe840a": {
+   "added": "2026-12-13T18:03+03:00",
+   "ev": true,
+   "id": "f6dcfe840a",
+   "product": "A700W-1ADF",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Casio-A700W-1ADF-Erkek-Kol-Saati/dp/B0DJ1TZ1KM"
   },
   "f9f24791b5": {
    "added": "2026-12-13T00:56+03:00",
@@ -1819,6 +2056,16 @@
    "store": "amazon.com.tr",
    "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FJ8JMD88?condition=NEW"
+  },
+  "fd4afb17d0": {
+   "added": "2026-12-13T18:03+03:00",
+   "id": "fd4afb17d0",
+   "product": "A700W-1ADF",
+   "satici_adi": "Megasaat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
   }
  },
  "search_usage": {
@@ -1826,60 +2073,5 @@
   "month": ""
  },
  "tg_offset": 772403603,
- "yon_gorevleri": {
-  "yon|00bbf24719": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698",
-   "magaza": "Amazon Türkiye",
-   "satici": "Megasaat",
-   "urun": "A700W-1ADF"
-  },
-  "yon|316edade87": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363",
-   "magaza": "n11",
-   "satici": "enguru",
-   "urun": "A700W-1ADF"
-  },
-  "yon|4d610f7f2c": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491",
-   "magaza": "n11",
-   "satici": "kumrularsaat",
-   "urun": "A700W-1ADF"
-  },
-  "yon|74c561a809": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020",
-   "magaza": "Hepsiburada",
-   "satici": "Mega Saat Aksesuar",
-   "urun": "A700W-1ADF"
-  },
-  "yon|7de0c5423b": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903",
-   "magaza": "Boyner",
-   "satici": "",
-   "urun": "A700W-1ADF"
-  },
-  "yon|aa2e474e2c": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580",
-   "magaza": "n11",
-   "satici": "friend-watch",
-   "urun": "A700W-1ADF"
-  },
-  "yon|af90b3ed53": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565",
-   "magaza": "Hepsiburada",
-   "satici": "DuruSaat",
-   "urun": "A700W-1ADF"
-  },
-  "yon|d3abd95a06": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095",
-   "magaza": "Pttavm",
-   "satici": "Günkut Saat",
-   "urun": "A700W-1ADF"
-  },
-  "yon|d74ece9989": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816",
-   "magaza": "n11",
-   "satici": "megasaat",
-   "urun": "A700W-1ADF"
-  }
- }
+ "yon_gorevleri": {}
 }
