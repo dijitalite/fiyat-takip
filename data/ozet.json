@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T20:58+03:00",
+ "guncelleme": "2026-12-13T20:59+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T20:58+03:00",
+     "son": "2026-12-13T20:59+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T20:58+03:00",
+     "son": "2026-12-13T20:59+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -263,9 +263,20 @@
    "kod": "L41731600",
    "ad": "salamon supercross 4 gore-tex",
    "hedef": null,
-   "en_dusuk": 7499.9,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": 7087.43,
+   "en_dusuk_magaza": "idefix.com",
    "magazalar": [
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 7087.43,
+     "stokta": true,
+     "son": "2026-12-13T20:59+03:00",
+     "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001470",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "fark": 0.0
+    },
     {
      "magaza": "n11.com",
      "satici": "",
@@ -274,8 +285,19 @@
      "son": "2026-12-13T20:58+03:00",
      "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615",
      "durum": "izleniyor",
-     "en_ucuz": true,
-     "fark": 0.0
+     "en_ucuz": false,
+     "fark": 5.8
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "ADRENALİN",
+     "fiyat": 9869.99,
+     "stokta": true,
+     "son": "2026-12-13T20:59+03:00",
+     "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "fark": 39.3
     },
     {
      "magaza": "hepsiburada.com",
@@ -286,29 +308,7 @@
      "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": 40.0
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001469",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
+     "fark": 48.1
     },
     {
      "magaza": "amazon.com.tr",
@@ -316,7 +316,7 @@
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.amazon.com.tr/gp/offer-listing/B0B51Y16T3?condition=NEW",
+     "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLBG2T4Q?condition=NEW",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "fark": null
