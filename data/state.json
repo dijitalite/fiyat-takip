@@ -31,7 +31,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T21:08:13+03:00",
+ "ev_ajan_son": "2026-12-13T21:09:31+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "A700W-1ADF": "2026-12-13T18:03+03:00",
@@ -563,7 +563,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T21:09+03:00",
+ "last_check": "2026-12-13T21:10+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -969,13 +969,37 @@
   },
   "18a4196101": {
    "added": "2026-12-13T21:07+03:00",
+   "cand_count": 1,
+   "cand_price": 9344.11,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 9344.11,
+     "stokta": true,
+     "zaman": "2026-12-13T21:10+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T21:08:26+03:00",
    "id": "18a4196101",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T21:10+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9344.11,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "satici_adi": "YILDIZAYAKKABI62",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 42.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=yildizayakkabi62"
   },
   "1cb96500cd": {
@@ -1057,11 +1081,11 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:00:41+03:00",
+   "home_ts": "2026-12-13T21:08:34+03:00",
    "id": "26876c932d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:02+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1107,11 +1131,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:00:54+03:00",
+   "home_ts": "2026-12-13T21:08:48+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:02+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1178,8 +1202,10 @@
   },
   "2d2a5f3d77": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 10499.99,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 10499.99,
+   "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1189,11 +1215,11 @@
      "zaman": "2026-12-13T20:58+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:56:42+03:00",
+   "home_ts": "2026-12-13T21:09:01+03:00",
    "id": "2d2a5f3d77",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:58+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1285,8 +1311,10 @@
   },
   "2f52270561": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 7559.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 7559.1,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1296,11 +1324,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:58:05+03:00",
+   "home_ts": "2026-12-13T21:09:17+03:00",
    "id": "2f52270561",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:59+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1349,7 +1377,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T21:09+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1443,8 +1471,10 @@
   },
   "35fbe1c8c2": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 15224.99,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 15224.99,
+   "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -1454,11 +1484,11 @@
      "zaman": "2026-12-13T20:58+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:56:49+03:00",
+   "home_ts": "2026-12-13T21:09:09+03:00",
    "id": "35fbe1c8c2",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:58+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1800,7 +1830,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:09+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2049,8 +2079,10 @@
   },
   "6432f10e29": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 7087.43,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 7087.43,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2060,11 +2092,12 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:58:19+03:00",
+   "home_ts": "2026-12-13T21:09:24+03:00",
    "id": "6432f10e29",
    "in_stock": true,
+   "last_alert_price": 7087.43,
    "last_error": "",
-   "last_seen": "2026-12-13T20:59+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2405,6 +2438,17 @@
    "store": "n11.com",
    "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat"
+  },
+  "7b85f2afca": {
+   "added": "2026-12-13T21:10+03:00",
+   "ev": true,
+   "id": "7b85f2afca",
+   "product": "L41731600",
+   "satici_adi": "Vakanakamp",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=vakanakamp"
   },
   "7ba5b1e135": {
    "added": "2026-12-12T23:27+03:00",
@@ -2868,11 +2912,11 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:00:48+03:00",
+   "home_ts": "2026-12-13T21:08:41+03:00",
    "id": "8f69d591cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:02+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3242,11 +3286,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:01:08+03:00",
+   "home_ts": "2026-12-13T21:09:31+03:00",
    "id": "aae7332c41",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:02+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4717,11 +4761,11 @@
      "zaman": "2026-12-12T23:51+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:01:01+03:00",
+   "home_ts": "2026-12-13T21:08:54+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:02+03:00",
+   "last_seen": "2026-12-13T21:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
