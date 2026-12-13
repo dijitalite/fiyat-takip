@@ -37,7 +37,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T21:53:59+03:00",
+ "ev_ajan_son": "2026-12-13T21:58:08+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -179,8 +179,8 @@
   },
   "910-007562": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925": ""
+    "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
+    "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562"
    },
    "ilanlar": [
     {
@@ -555,6 +555,8 @@
  "kaynak_islenen": {
   "kara|55OLED810|cimri": "2026-12-13T20:01:12+03:00",
   "kara|55OLED810|epey": "2026-12-13T18:54:43+03:00",
+  "kara|910-007562|cimri": "2026-12-13T21:54:09+03:00",
+  "kara|910-007562|epey": "2026-12-13T21:54:15+03:00",
   "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kara|L41731600|cimri": "2026-12-13T20:52:20+03:00",
@@ -586,9 +588,11 @@
   "yon|aa2e474e2c": "2026-12-13T18:02:00+03:00",
   "yon|af90b3ed53": "2026-12-13T18:02:18+03:00",
   "yon|b74411f50e": "2026-12-13T16:24:54+03:00",
+  "yon|bc8e5c5cab": "2026-12-13T21:57:51+03:00",
   "yon|d3abd95a06": "2026-12-13T18:02:35+03:00",
   "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
+  "yon|e934b548e3": "2026-12-13T21:57:59+03:00",
   "yon|f71ac184c8": "2026-12-13T16:25:18+03:00"
  },
  "kaynak_sayfa": {
@@ -607,7 +611,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T21:54+03:00",
+ "last_check": "2026-12-13T21:59+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1443,7 +1447,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T21:54+03:00",
+   "last_seen": "2026-12-13T21:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1916,7 +1920,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:54+03:00",
+   "last_seen": "2026-12-13T21:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2324,11 +2328,11 @@
      "zaman": "2026-12-13T02:13+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:43:52+03:00",
+   "home_ts": "2026-12-13T21:58:07+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:44+03:00",
+   "last_seen": "2026-12-13T21:59+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3525,6 +3529,16 @@
    "store": "teknosa.com",
    "title": "Philips 55OLED810 12 55 139 Ekran 4K UHD Google Ambilight TV",
    "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451"
+  },
+  "afbdc0c333": {
+   "added": "2026-12-13T21:59+03:00",
+   "id": "afbdc0c333",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "724alsak.com",
+   "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah"
   },
   "ak0bd106041f": {
    "added": "2026-12-12T20:38+03:00",
@@ -5078,6 +5092,16 @@
    "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
   },
+  "fd53dfc64f": {
+   "added": "2026-12-13T21:59+03:00",
+   "id": "fd53dfc64f",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "bizdehesapli.com",
+   "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562"
+  },
   "ffbd602e1c": {
    "added": "2026-12-13T20:52+03:00",
    "cand_count": 1,
@@ -5148,18 +5172,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|bc8e5c5cab": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925",
-   "magaza": "Bizdehesapli",
-   "satici": "",
-   "urun": "910-007562"
-  },
-  "yon|e934b548e3": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261",
-   "magaza": "724alsak.com",
-   "satici": "",
-   "urun": "910-007562"
   }
  }
 }
