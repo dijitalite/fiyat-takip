@@ -39,6 +39,7 @@ class PageReading:
     mpns: set[str] = field(default_factory=set)
     currency_ok: bool = True
     error: str = ""
+    out_of_stock_hint: bool = False
 
     @property
     def best(self) -> Offer | None:
@@ -172,6 +173,8 @@ def read_jsonld(html: str, r: PageReading) -> None:
                     p = parse_number(off.get("price"))
                     if p is None and isinstance(off.get("priceSpecification"), dict):
                         p = parse_number(off["priceSpecification"].get("price"))
+                if not p and not _availability(off.get("availability")):
+                    r.out_of_stock_hint = True
                 if p and p > 0:
                     seller = ""
                     if isinstance(off.get("seller"), dict):
@@ -256,9 +259,30 @@ def read_page(html: str, url: str) -> PageReading:
         if any(w in txt for w in OUT_OF_STOCK_WORDS) and "sepete ekle" not in txt:
             r.offers[0].in_stock = False
     if not r.offers:
+        read_text_price(html, r)
+    if not r.offers:
         r.ok = False
-        r.error = "fiyat bulunamadı"
+        r.error = "stokta yok (fiyat gösterilmiyor)" if r.out_of_stock_hint else "fiyat bulunamadı"
     return r
+
+
+TEXT_PRICE = re.compile(r"(?:₺\s?([\d.]+(?:,\d{1,2})?))|(?:([\d.]+,\d{2})\s?(?:TL|₺))")
+
+
+def read_text_price(html: str, r: PageReading) -> None:
+    """Yapısal veri olmayan küçük mağaza siteleri için son çare: ürün başlığından hemen sonra
+    gelen ilk fiyat (ör. '₺8.660,00'). Başlığın yakınında değilse (öneri ürünleri vb.) alınmaz."""
+    txt = visible_text(html)
+    title = re.split(r"\s[|\-–]\s", r.title or "")[0].strip()
+    start = txt.find(title[:40]) if title else -1
+    if start < 0:
+        return
+    m = TEXT_PRICE.search(txt, start, start + len(title) + 1500)
+    if not m:
+        return
+    p = parse_tr_price(m.group(1) or m.group(2))
+    if p and p > 1:
+        r.offers.append(Offer(p, "sayfa metni"))
 
 
 # ---------------------------------------------------------------- eşleştirme
