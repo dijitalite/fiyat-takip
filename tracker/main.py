@@ -475,6 +475,8 @@ def source_tasks(st, products):
         for site, (tpl, _) in KAYNAK_SITELERI.items():
             url = (p.get("kaynak_sayfalari") or {}).get(site) or pages.get(code, {}).get(site)
             if not url:
+                if _hours_since((st.get("kaynak_islenen") or {}).get(f"kara|{code}|{site}")) < ARAMA_EVERY_H:
+                    continue  # yakın zamanda arandı, bulunamadı
                 tasks.append({"id": f"kara|{code}|{site}", "url": tpl.format(q=quote(code)), "urun": code,
                               "magaza": site, "aranan": search_tokens(code)})
                 continue
@@ -646,20 +648,64 @@ def write_summary(st, products):
     del data
 
 
+HOME_REREAD_H = 6        # en ucuz olmayan ilanlar en fazla bu sıklıkta okunur
+HOME_CHEAPEST_PER_STORE = 2
+
+
+def _hours_since(ts: str | None) -> float:
+    if not ts:
+        return 1e9
+    try:
+        return (now_tr() - datetime.fromisoformat(ts)).total_seconds() / 3600
+    except ValueError:
+        return 1e9
+
+
+def order_home_tasks(st, products, cfg) -> list[dict]:
+    """Telefonun okuyacağı sayfalar, önem sırasıyla:
+    1) Fiyatı henüz olmayan (yeni) ürünlerin aramaları ve hiç okunmamış sayfalar
+    2) Karşılaştırma sitesi yönlendirmeleri
+    3) Her mağazanın en ucuz 2 ilanı (her turda)
+    4) Diğer ilanlar (6 saatte bir) ve kalan aramalar
+    Eşleşmeyen (başka ürün/aksesuar) ilanlar günde bir kez yeniden denenir."""
+    listings = [l for l in st["listings"].values()
+                if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
+                and l.get("source") != "akakce"]
+    priced = {l["product"] for l in listings if l.get("confirmed_price") and not l.get("mismatch")}
+    first, cheap, rest = [], [], []
+    groups: dict = {}
+    for l in listings:
+        t = {"id": l["id"], "url": l["url"], "urun": l["product"], "magaza": l["store"]}
+        if not l.get("offers") and not l.get("home_ts"):
+            first.append(t)
+        elif l.get("mismatch"):
+            if _hours_since(l.get("home_ts")) >= 24:
+                rest.append(t)
+        else:
+            groups.setdefault((l["product"], l["store"]), []).append((l, t))
+    for items in groups.values():
+        items.sort(key=lambda x: x[0].get("confirmed_price") or 1e18)
+        for i, (l, t) in enumerate(items):
+            if i < HOME_CHEAPEST_PER_STORE:
+                cheap.append(t)
+            elif _hours_since(l.get("home_ts")) >= HOME_REREAD_H:
+                rest.append(t)
+    searches = (search_tasks(st, products) + source_tasks(st, products)) if ev_enabled(cfg) else []
+    new_prod = [t for t in searches if t["urun"] not in priced and not t["id"].startswith("yon|")]
+    yon = [t for t in searches if t["id"].startswith("yon|")]
+    other = [t for t in searches if t["urun"] in priced and not t["id"].startswith("yon|")]
+    tasks = new_prod + first + yon + cheap + other + rest
+    if not st.get("erisim_testi_bitti"):
+        tasks += [{"id": k, "url": u, "urun": "", "magaza": k.removeprefix("test_")} for k, u in ERISIM_TESTI.items()]
+    return tasks
+
+
 def write_home_tasks(st, products, cfg):
-    """Telefon uygulamasının okuyacağı sayfaların listesi (data/ev_gorevler.json)."""
+    """Telefon uygulamasının okuyacağı sayfaların listesi (data/ev_gorevler.json), önem sırasıyla."""
     import json
     import os
     from .store import DATA_DIR
-    tasks = [{"id": l["id"], "url": l["url"], "urun": l["product"], "magaza": l["store"]}
-             for l in st["listings"].values()
-             if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
-             and l.get("source") != "akakce"]
-    if ev_enabled(cfg):
-        tasks += search_tasks(st, products)
-        tasks += source_tasks(st, products)
-    if not st.get("erisim_testi_bitti"):
-        tasks += [{"id": k, "url": u, "urun": "", "magaza": k.removeprefix("test_")} for k, u in ERISIM_TESTI.items()]
+    tasks = order_home_tasks(st, products, cfg)
     os.makedirs(DATA_DIR, exist_ok=True)
     path = os.path.join(DATA_DIR, "ev_gorevler.json")
     new = json.dumps({"gorevler": tasks}, ensure_ascii=False, indent=1)

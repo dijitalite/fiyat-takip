@@ -200,10 +200,14 @@ class TakipServisi : Service() {
             try {
                 try { gh.oku("android/okuma/okuma.js")?.let { if (it.contains("ARANAN")) okumaBetigi = it.trim() } }
                 catch (e: Exception) { kayit("Okuma betiği alınamadı, yerleşik betik kullanılacak") }
-                val metin = gh.oku("data/ev_gorevler.json")
-                val gorevler = if (metin == null) JSONArray()
-                               else JSONObject(metin).optJSONArray("gorevler") ?: JSONArray()
-                ana.post { sayfalariOku(gorevler, 0, JSONObject()) }
+                val gorevler = gorevleriAl()
+                ana.post {
+                    kuyruk.clear(); kuyruk.addAll(gorevler)
+                    yapilan.clear(); sayac.clear()
+                    toplam = gorevler.size
+                    kayit("Tur başladı: $toplam sayfa okunacak. Sonuçlar 10 sayfada bir gönderilir.")
+                    sonraki(JSONObject())
+                }
             } catch (e: Exception) {
                 kayit("GitHub'a ulaşılamadı: ${e.message}")
                 ana.post { bitir(JSONObject()) }
@@ -212,55 +216,79 @@ class TakipServisi : Service() {
     }
 
     private val sayac = LinkedHashMap<String, Int>()
+    private val kuyruk = ArrayDeque<JSONObject>()
+    private val yapilan = HashSet<String>()
+    private var toplam = 0
+    private val PARCA = 10          // bu kadar sayfada bir sonuç gönderilir
+    private val TUR_SINIRI = 200    // bir turda en fazla okunacak sayfa
 
-    private fun sayfalariOku(gorevler: JSONArray, i: Int, sonuc: JSONObject) {
+    /** GitHub'daki güncel görev listesi (önem sırasıyla). */
+    private fun gorevleriAl(): List<JSONObject> {
+        val metin = gh.oku("data/ev_gorevler.json") ?: return emptyList()
+        val a = JSONObject(metin).optJSONArray("gorevler") ?: return emptyList()
+        return (0 until a.length()).map { a.getJSONObject(it) }
+    }
+
+    private fun sonraki(sonuc: JSONObject) {
         if (!calisiyor) return
-        if (i == 0) {
-            sayac.clear()
-            kayit("Tur başladı: ${gorevler.length()} sayfa okunacak.")
-        }
-        if (i >= gorevler.length()) {
+        val g = kuyruk.removeFirstOrNull()
+        if (g == null || yapilan.size >= TUR_SINIRI) {
             bitir(sonuc)
             return
         }
-        val g = gorevler.getJSONObject(i)
+        val id = g.getString("id")
+        if (id in yapilan) { sonraki(sonuc); return }
         val url = g.getString("url")
         val aranan = g.optJSONArray("aranan") ?: JSONArray()
         sayfaOku(url, aranan) { ham ->
-            val okuma = JSONObject()
-                .put("url", url)
-                .put("ts", simdi())
-                .put("passes", JSONArray().put(JSONObject().put("raw", ham)))
-            sonuc.put(g.getString("id"), okuma)
+            sonuc.put(id, JSONObject().put("url", url).put("ts", simdi())
+                .put("passes", JSONArray().put(JSONObject().put("raw", ham))))
+            yapilan.add(id)
             if (ham.has("hata")) kayit("${g.optString("magaza")}: ${ham.getString("hata")}")
-            val id = g.getString("id")
             val tur = when {
                 id.startsWith("ara|") || id.startsWith("kara|") -> "arama"
                 id.startsWith("yon|") || id.startsWith("kaysf|") -> "karşılaştırma sitesi"
                 else -> "fiyat"
             }
             sayac[tur] = (sayac[tur] ?: 0) + 1
-            // Siteyi yormamak için sayfalar arasında birkaç saniye bekle
-            ana.postDelayed({ sayfalariOku(gorevler, i + 1, sonuc) }, 4000L + (0..4000).random())
+            bildirimGuncelle("Okunuyor ${yapilan.size}/$toplam")
+            if (yapilan.size % PARCA == 0 && kuyruk.isNotEmpty()) araGonder(sonuc)
+            else ana.postDelayed({ sonraki(sonuc) }, 800L + (0..1200).random())
         }
     }
 
-    private fun bitir(sonuc: JSONObject) {
+    /** Tur sürerken o ana kadarki sonuçları gönderir, kontrolü başlatır ve görev listesini yeniler
+     *  (yeni eklenen ürünün aramaları bu sayede tur bitmeden öne geçer). */
+    private fun araGonder(sonuc: JSONObject) {
+        val metin = belge(sonuc)
         thread {
             try {
-                if (sonuc.length() > 0) {
-                    val doc = JSONObject()
-                        .put("ajan", JSONObject().put("ts", simdi()).put("cihaz", "android ${Build.MODEL}")
-                            .put("okunan", sonuc.length()))
-                        .put("okumalar", sonuc)
-                    gh.yaz("data/ev_okumalar.json", doc.toString(1), "telefon: ${sonuc.length()} okuma")
+                gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma (tur sürüyor)")
+                gh.kontrolBaslat()
+                kayit("${yapilan.size}/$toplam sayfa okundu, sonuçlar gönderildi.")
+                val yeni = gorevleriAl().filter { it.getString("id") !in yapilan }
+                ana.post {
+                    if (yeni.isNotEmpty()) { kuyruk.clear(); kuyruk.addAll(yeni) }
+                    toplam = yapilan.size + kuyruk.size
+                    sonraki(sonuc)
                 }
-                if (gh.kontrolSuruyor()) {
-                    kayit("GitHub'da kontrol zaten sürüyor.")
-                } else {
-                    gh.kontrolBaslat()
-                    kayit("GitHub'da fiyat kontrolü başlatıldı.")
-                }
+            } catch (e: Exception) {
+                kayit("Ara sonuç gönderilemedi: ${e.message}")
+                ana.post { sonraki(sonuc) }
+            }
+        }
+    }
+
+    private fun belge(sonuc: JSONObject): String = JSONObject()
+        .put("ajan", JSONObject().put("ts", simdi()).put("cihaz", "android ${Build.MODEL}").put("okunan", sonuc.length()))
+        .put("okumalar", sonuc).toString(1)
+
+    private fun bitir(sonuc: JSONObject) {
+        val metin = if (sonuc.length() > 0) belge(sonuc) else null
+        thread {
+            try {
+                if (metin != null) gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma")
+                gh.kontrolBaslat()
                 kayit("Tur bitti: " + sayac.entries.joinToString(", ") { "${it.value} ${it.key}" } + " sayfası okundu.")
                 sonTur = SimpleDateFormat("HH:mm", Locale("tr")).format(Date())
                 ana.post { bildirimGuncelle("Son tur $sonTur · ${sonuc.length()} sayfa okundu") }
@@ -304,7 +332,7 @@ class TakipServisi : Service() {
         }
 
         val zamanAsimi = Runnable { tamamla(JSONObject().put("hata", "zaman aşımı")) }
-        ana.postDelayed(zamanAsimi, 60_000L)
+        ana.postDelayed(zamanAsimi, 40_000L)
 
         w.webViewClient = object : WebViewClient() {
             override fun onReceivedHttpError(v: WebView, r: WebResourceRequest, resp: WebResourceResponse) {
@@ -323,11 +351,11 @@ class TakipServisi : Service() {
                 ana.postDelayed({
                     if (bitti) return@postDelayed
                     v.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
-                }, 3000L)
+                }, 1500L)
                 ana.postDelayed({
                     if (bitti) return@postDelayed
                     v.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null)
-                }, 5500L)
+                }, 3000L)
                 ana.postDelayed({
                     if (bitti) return@postDelayed
                     v.evaluateJavascript(betik(aranan)) { sonuc ->
@@ -340,7 +368,7 @@ class TakipServisi : Service() {
                         httpHata?.let { ham.put("hata", it) }
                         tamamla(ham)
                     }
-                }, 9000L)
+                }, 4500L)
             }
         }
         w.loadUrl(url)

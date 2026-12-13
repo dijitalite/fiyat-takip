@@ -414,9 +414,17 @@ class MainActivity : Activity() {
             try {
                 val gh = GitHub(ayar)
                 gh.yaz("urunler.json", metin, "Telefondan: $mesaj")
-                try { if (!gh.kontrolSuruyor()) gh.kontrolBaslat() } catch (e: Exception) {}
+                try { gh.kontrolBaslat() } catch (e: Exception) {}
                 runOnUiThread {
-                    Toast.makeText(this, "$mesaj. Fiyatlar birkaç dakika içinde güncellenir.", Toast.LENGTH_LONG).show()
+                    // Sunucu yeni görevleri yazınca (yaklaşık 1,5 dk) telefon hemen bir tur başlatsın;
+                    // tur zaten sürüyorsa yeni ürünün aramaları sıradaki ara gönderimde öne alınır.
+                    if (ayar.calissin) android.os.Handler(mainLooper).postDelayed({
+                        try {
+                            val i = Intent(this, TakipServisi::class.java).setAction(TakipServisi.TUR)
+                            if (Build.VERSION.SDK_INT >= 26) startForegroundService(i) else startService(i)
+                        } catch (e: Exception) {}
+                    }, 90_000L)
+                    Toast.makeText(this, "$mesaj. Arama 2 dakika içinde başlar, ilk fiyatlar birkaç dakikada gelir.", Toast.LENGTH_LONG).show()
                     fiyatlariYukle()
                 }
             } catch (e: Exception) {
