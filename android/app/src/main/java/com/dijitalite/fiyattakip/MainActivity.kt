@@ -456,6 +456,13 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        // Uygulama öne geldiğinde ve açık kaldığı sürece dakikada bir fiyatları yenile
+        h.post(object : Runnable {
+            override fun run() {
+                if (fiyatGorunumu?.parent != null && ayar.hazir) fiyatlariYukle()
+                h.postDelayed(this, 60_000)
+            }
+        })
         h.post(object : Runnable {
             override fun run() {
                 if (ayarGorunumu != null) {

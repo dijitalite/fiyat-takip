@@ -28,7 +28,8 @@ BASE = "https://www.akakce.com"
 TR = timezone(timedelta(hours=3))
 HEADERS = {"Accept-Language": "tr-TR,tr;q=0.9"}
 ACCESSORY_WORDS = ("aparat", "yedek", "uyumlu", "kordon kayış", "kayışı", "kılıf", "koruyucu", "şarj kablosu",
-                   "parça", "kapak", "hazne")
+                   "parça", "kapak", "hazne", "kumanda", "askı aparatı", "duvar askı", "ekran koruyucu",
+                   "adaptör", "kablosu", "batarya")
 STALE_HOURS = 24
 
 

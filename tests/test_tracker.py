@@ -397,3 +397,13 @@ def test_kaynak_sources_via_phone():
         ["https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.cimri.com%2Fblenderler%2Fen-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari%2C2590353906&rut=x", "Bosch"]]}}]}}
     m.process_sources(st2, products, r)
     assert st2["kaynak_sayfa"]["MSM6M974"]["cimri"].endswith(",2590353906")
+
+
+def test_accessory_and_sibling_model_rejected():
+    from tracker.okuma import make_pass, sibling_in_title
+    p = {"model_kodu": "55OLED810", "ad": "philips 4k 55 ince tv"}
+    html = lambda t: f'<html><head><title>{t}</title><script type="application/ld+json">{{"@type":"Product","name":"{t}","offers":{{"@type":"Offer","price":"500","priceCurrency":"TRY","availability":"InStock"}}}}</script></head><body>{t}</body></html>'
+    assert not make_pass(html("Philips 55OLED810/12 Tv Kumandası"), "https://x.com/a", p)["match_ok"]
+    assert make_pass(html("Philips 55OLED810/12 4K OLED TV"), "https://x.com/a", p)["match_ok"]
+    assert sibling_in_title("PHILIPS 77OLED810/12 77 inç", "55OLED810") == "77OLED810"
+    assert sibling_in_title("Bosch MSM6M974", "MSM6M974") is None

@@ -142,13 +142,21 @@ def comparison(state: dict, p: dict, tekil: bool = True) -> list[Row]:
         for o in offers:
             rows.append(Row(l["id"], l["store"], o.get("satici", ""), o.get("fiyat"), o.get("stokta"),
                             seen, status, l["url"]))
-    valid = [r.price for r in rows if r.price and r.in_stock and r.status == "izleniyor"]
+    valid = sorted(r.price for r in rows if r.price and r.in_stock and r.status == "izleniyor")
+    if len(valid) >= 3:
+        # Diğerlerinin ortancasının %40'ının altındaki fiyat büyük olasılıkla aksesuar ya da hatalı ilan:
+        # gösterilir ama "en ucuz" sayılmaz.
+        med = valid[len(valid) // 2]
+        for r in rows:
+            if r.status == "izleniyor" and r.price and r.price < med * 0.4:
+                r.status = "çok ucuz (aksesuar olabilir)"
+        valid = [v for v in valid if v >= med * 0.4]
     best = min(valid) if valid else None
     for r in rows:
         if best and r.price:
             r.diff_pct = (r.price - best) / best * 100
             r.is_best = r.status == "izleniyor" and bool(r.in_stock) and abs(r.price - best) < 0.01
-    order = {"izleniyor": 0, "bekliyor": 1, "ev cihazı bekleniyor": 1, "okunamıyor": 2, "eşleşmiyor": 3, "hariç": 4}
+    order = {"izleniyor": 0, "çok ucuz (aksesuar olabilir)": 1, "bekliyor": 1, "ev cihazı bekleniyor": 1, "okunamıyor": 2, "eşleşmiyor": 3, "hariç": 4}
     rows.sort(key=lambda r: (order.get(r.status, 9), not r.in_stock, r.price if r.price else 1e18))
     if tekil:
         # Sıralama zaten "geçerli + stokta + en ucuz" önce olacak biçimde; her mağazanın ilkini tut.
