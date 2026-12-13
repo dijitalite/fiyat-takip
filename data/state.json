@@ -125,7 +125,7 @@
   "ara|NF0A8D8XKX71|trendyol": "2026-12-13T23:00:43+03:00",
   "ara|NF0A8D8XKX71|vatan": "2026-12-13T23:01:33+03:00"
  },
- "ev_uyarildi": false,
+ "ev_uyarildi": true,
  "kaynak": {
   "55OLED810": {
    "cozulen": {
@@ -832,7 +832,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T00:51+03:00",
+ "last_check": "2026-12-14T01:47+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1856,7 +1856,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T00:51+03:00",
+   "last_seen": "2026-12-14T01:47+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2482,7 +2482,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:51+03:00",
+   "last_seen": "2026-12-14T01:47+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6569,7 +6569,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T00:51+03:00",
+   "last_seen": "2026-12-14T01:47+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
