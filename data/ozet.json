@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T20:52+03:00",
+ "guncelleme": "2026-12-13T20:57+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T20:52+03:00",
+     "son": "2026-12-13T20:57+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T20:52+03:00",
+     "son": "2026-12-13T20:57+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -35,7 +35,7 @@
      "satici": "",
      "fiyat": 8999.0,
      "stokta": true,
-     "son": "2026-12-13T20:07+03:00",
+     "son": "2026-12-13T20:57+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -237,14 +237,14 @@
     },
     {
      "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?merchantId=1253623",
-     "durum": "ev cihazı bekleniyor",
+     "satici": "sayfa metni",
+     "fiyat": 433.33,
+     "stokta": true,
+     "son": "2026-12-13T19:30+03:00",
+     "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
+     "durum": "eşleşmiyor",
      "en_ucuz": false,
-     "fark": null
+     "fark": -99.5
     },
     {
      "magaza": "mediamarkt.com.tr",
@@ -267,12 +267,12 @@
    "en_dusuk_magaza": "",
    "magazalar": [
     {
-     "magaza": "hepsiburada.com",
+     "magaza": "pttavm.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA",
+     "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "fark": null
@@ -283,7 +283,7 @@
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0B51Y16T3",
+     "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "fark": null
@@ -300,12 +300,12 @@
      "fark": null
     },
     {
-     "magaza": "pttavm.com",
+     "magaza": "hepsiburada.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388",
+     "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "fark": null
