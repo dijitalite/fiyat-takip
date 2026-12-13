@@ -31,6 +31,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "26876c932d",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
    "id": "2799314dc3",
    "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
@@ -49,6 +55,30 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "35b150a474",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "40fb2758bc",
+   "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
+   "urun": "55OLED810",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "4160679e1e",
+   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "462e420cb8",
+   "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
+   "urun": "MSM6M974",
+   "magaza": "idefix.com"
+  },
+  {
    "id": "482d319e4c",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=615645",
    "urun": "A700W-1ADF",
@@ -59,6 +89,18 @@
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=111114",
    "urun": "A700W-1ADF",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "53b1cdfa43",
+   "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
+   "urun": "A700W-1ADF",
+   "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "544007b3a1",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html",
+   "urun": "55OLED810",
+   "magaza": "mediamarkt.com.tr"
   },
   {
    "id": "59ead482c0",
@@ -85,6 +127,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "683487841a",
+   "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
+   "urun": "55OLED810",
+   "magaza": "pttavm.com"
+  },
+  {
    "id": "6b3669b5a3",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=1221782",
    "urun": "A700W-1ADF",
@@ -95,6 +143,12 @@
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
    "urun": "MSM6M974",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "6debbfd46e",
+   "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "73e6ea99dc",
@@ -133,6 +187,12 @@
    "magaza": "n11.com"
   },
   {
+   "id": "7d348ac9b7",
+   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+   "urun": "55OLED810",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "8049d3e12f",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=109050",
    "urun": "A700W-1ADF",
@@ -160,6 +220,12 @@
    "id": "8d2894f6a6",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187",
    "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "8f69d591cc",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
+   "urun": "55OLED810",
    "magaza": "n11.com"
   },
   {
@@ -217,10 +283,22 @@
    "magaza": "n11.com"
   },
   {
+   "id": "ab5976adde",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
    "id": "ab9ba9a719",
    "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
    "urun": "A700W-1ADF",
    "magaza": "pttavm.com"
+  },
+  {
+   "id": "ad7b37f37a",
+   "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
+   "urun": "55OLED810",
+   "magaza": "teknosa.com"
   },
   {
    "id": "b2b9c87134",
@@ -265,6 +343,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "d20bae478a",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
    "id": "d336f45857",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648",
    "urun": "A700W-1ADF",
@@ -275,6 +359,12 @@
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "d824de1092",
+   "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
+   "urun": "55OLED810",
+   "magaza": "pttavm.com"
   },
   {
    "id": "dbcb0b2d93",
@@ -325,94 +415,22 @@
    "magaza": "amazon.com.tr"
   },
   {
-   "id": "fd4afb17d0",
-   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "A700W-1ADF",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "6debbfd46e",
-   "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "7d348ac9b7",
-   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "40fb2758bc",
-   "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "26876c932d",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
-   "urun": "55OLED810",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "683487841a",
-   "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
-   "urun": "55OLED810",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "d824de1092",
-   "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
-   "urun": "55OLED810",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "ad7b37f37a",
-   "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
-   "urun": "55OLED810",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "544007b3a1",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html",
-   "urun": "55OLED810",
-   "magaza": "mediamarkt.com.tr"
-  },
-  {
-   "id": "4160679e1e",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "8f69d591cc",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
-   "urun": "55OLED810",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "d20bae478a",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
-   "urun": "55OLED810",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "ab5976adde",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm",
-   "urun": "55OLED810",
-   "magaza": "n11.com"
-  },
-  {
    "id": "f881a9f1e8",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=283302",
    "urun": "A700W-1ADF",
    "magaza": "trendyol.com"
   },
   {
-   "id": "35b150a474",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline",
+   "id": "fd4afb17d0",
+   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
    "urun": "A700W-1ADF",
-   "magaza": "n11.com"
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "bb5e61ce11",
+   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?merchantId=818237",
+   "urun": "55OLED810",
+   "magaza": "trendyol.com"
   },
   {
    "id": "kara|55OLED810|cimri",
@@ -424,8 +442,32 @@
    ]
   },
   {
-   "id": "kaysf|55OLED810|epey",
-   "url": "https://www.epey.com/televizyon/philips-55oled810.html",
+   "id": "yon|6cae65f826",
+   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
+   "id": "yon|5a43aa9eba",
+   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
+   "id": "yon|8dc942a17b",
+   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Devimmm",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
+   "id": "yon|80a103439a",
+   "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
+   "id": "yon|bc011d0ca7",
+   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "urun": "55OLED810",
    "magaza": "epey"
   }
