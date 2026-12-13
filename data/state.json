@@ -158,7 +158,7 @@
      "url": ""
     }
    ],
-   "ts": "2026-12-13T16:03+03:00"
+   "ts": "2026-12-13T16:06+03:00"
   }
  },
  "last_check": "2026-12-13T15:09+03:00",
@@ -1537,5 +1537,73 @@
   "count": 0,
   "month": ""
  },
- "tg_offset": 772403603
+ "tg_offset": 772403603,
+ "yon_gorevleri": {
+  "yon|175d735260": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821",
+   "magaza": "Trendyol",
+   "satici": "Kuşak Bosch İstikbal",
+   "urun": "MSM6M974"
+  },
+  "yon|1fd10ba788": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=3785&pg=1481348454",
+   "magaza": "Memicioglu.com",
+   "satici": "",
+   "urun": "MSM6M974"
+  },
+  "yon|36e81b3a7c": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882",
+   "magaza": "Trendyol",
+   "satici": "HELVACIOGULLARI",
+   "urun": "MSM6M974"
+  },
+  "yon|3a142158eb": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=3544&pg=1728424227",
+   "magaza": "Gumuscudtm.com",
+   "satici": "",
+   "urun": "MSM6M974"
+  },
+  "yon|3c384d4229": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1887327198",
+   "magaza": "Pttavm",
+   "satici": "ithalpazar",
+   "urun": "MSM6M974"
+  },
+  "yon|873da9b8f9": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190",
+   "magaza": "Hepsiburada",
+   "satici": "YANARDAĞ AVM",
+   "urun": "MSM6M974"
+  },
+  "yon|8e5d14ce25": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1815835735",
+   "magaza": "Hepsiburada",
+   "satici": "AUREN GLOBAL",
+   "urun": "MSM6M974"
+  },
+  "yon|9d0c4f4793": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1719162808",
+   "magaza": "Hepsiburada",
+   "satici": "YANARDAĞ AVM",
+   "urun": "MSM6M974"
+  },
+  "yon|b74411f50e": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1812590426",
+   "magaza": "Hepsiburada",
+   "satici": "BakserLTD",
+   "urun": "MSM6M974"
+  },
+  "yon|e2aed19a14": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=13275&pg=1567882475",
+   "magaza": "idefix",
+   "satici": "senalpazar",
+   "urun": "MSM6M974"
+  },
+  "yon|f71ac184c8": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805",
+   "magaza": "Pttavm",
+   "satici": "AYMETDTM",
+   "urun": "MSM6M974"
+  }
+ }
 }
