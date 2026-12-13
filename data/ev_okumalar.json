@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-14T02:46:53+03:00",
+  "ts": "2026-12-14T02:47:42+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 70
+  "okunan": 75
  },
  "okumalar": {
   "ara|MLE.41910.LBV|hepsiburada": {
@@ -43087,6 +43087,2612 @@
        ]
       ],
       "git": []
+     }
+    }
+   ]
+  },
+  "43b77eb848": {
+   "url": "https:\/\/www.boyner.com.tr\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+   "ts": "2026-12-14T02:47:04+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Mondaine Doppio Solar Mle.41910.Lbv Erkek Kol Saati - 15794332 | Boyner",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Anasayfa\",\"item\":\"https:\/\/www.boyner.com.tr\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Saat & Aksesuar\",\"item\":\"https:\/\/www.boyner.com.tr\/saat-aksesuar-x-c340\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Saat\",\"item\":\"https:\/\/www.boyner.com.tr\/saat-x-c604\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Kol Saati\",\"item\":\"https:\/\/www.boyner.com.tr\/kol-saati-x-c43430\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati\",\"item\":\"https:\/\/www.boyner.com.tr\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332\"}]}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@graph\":[{\"@type\":\"Product\",\"@id\":\"https:\/\/www.boyner.com.tr\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332\",\"name\":\"MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati\",\"image\":[\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152222962.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152224848.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152227830.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152230347.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152232537.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152233763.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152234961.jpg?v=1769409108\",\"https:\/\/statics-mp.boyner.com.tr\/mnresize\/505\/704\/Boynerimages\/MLE.41910.LBV_3025_0_20260123152236196.jpg?v=1769409108\"],\"description\":\"Kasa Çapı: 41 mm - Kasa Şekli: Yuvarlak - Kasa Materyali: Çelik - Kasa Rengi: Metalik Gri - Kordon Materyali: Vegan Deri - Kordon Rengi: Siyah- Kadran Rengi: Beyaz - Kadran Işığı: Yok - Taş: Yok - Çalışma Şekli: Analog - Teknolojisi: Solar - Takvim: Var - Kronometre: Yok - Alarm: Yok - Cam Özelliği: Safir - Özellik: Makine: Ronda 215 - 43 gram - İsviçre Yapımı - Su Geçirmezlik: 5 ATM - Garanti Süresi: 2 YIL - Cinsiyet: Erkek\",\"sku\":\"15794332\",\"gtin13\":\"7611382669124\",\"color\":\"Siyah - Beyaz\",\"audience\":{\"@type\":\"PeopleAudience\",\"suggestedGender\":\"male\"},\"brand\":{\"@type\":\"Brand\",\"name\":\"Mondaine\"},\"url\":\"https:\/\/www.boyner.com.tr\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"Cinsiyet\",\"value\":\"Erkek\"},{\"@type\":\"PropertyValue\",\"name\":\"Renk\",\"value\":\"Siyah - Beyaz\"},{\"@type\":\"PropertyValue\",\"name\":\"Kasa Çapı\",\"value\":\"41 mm\"},{\"@type\":\"PropertyValue\",\"name\":\"Kayış Materyali\",\"value\":\"Deri\"},{\"@type\":\"PropertyValue\",\"name\":\"Ürün Materyali\",\"value\":\"Çelik\"},{\"@type\":\"PropertyValue\",\"name\":\"Beden Seçenekleri\",\"value\":\"Bedensiz\"}],\"offers\":{\"@type\":\"Offer\",\"url\":\"https:\/\/www.boyner.com.tr\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332\",\"priceCurrency\":\"TRY\",\"price\":23550,\"itemCondition\":\"https:\/\/schema.org\/NewCondition\",\"availability\":\"https:\/\/schema.org\/InStock\",\"hasMerchantReturnPolicy\":{\"@type\":\"MerchantReturnPolicy\",\"applicableCountry\":\"TR\",\"returnPolicyCategory\":\"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\"merchantReturnDays\":14,\"returnMethod\":\"https:\/\/schema.org\/ReturnByMail\",\"returnFees\":\"https:\/\/schema.org\/FreeReturn\",\"refundType\":\"https:\/\/schema.org\/FullRefund\"},\"seller\":{\"@id\":\"https:\/\/www.boyner.com.tr\/#organization\"},\"shippingDetails\":{\"@type\":\"OfferShippingDetails\",\"shippingRate\":{\"@type\":\"MonetaryAmount\",\"value\":0,\"currency\":\"TRY\"},\"shippingDestination\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"TR\"},\"deliveryTime\":{\"@type\":\"ShippingDeliveryTime\",\"businessDays\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"https:\/\/schema.org\/Monday\",\"https:\/\/schema.org\/Tuesday\",\"https:\/\/schema.org\/Wednesday\",\"https:\/\/schema.org\/Thursday\",\"https:\/\/schema.org\/Friday\",\"https:\/\/schema.org\/Saturday\",\"https:\/\/schema.org\/Sunday\"]},\"handlingTime\":{\"@type\":\"QuantitativeValue\",\"unitCode\":\"DAY\",\"minValue\":0,\"maxValue\":1},\"cutoffTime\":\"16:30:00+03:00\",\"transitTime\":{\"@type\":\"QuantitativeValue\",\"unitCode\":\"DAY\",\"minValue\":1,\"maxValue\":3}}}},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"ratingCount\":1,\"reviewCount\":1}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Sana özel ürünleri uygulamada keşfet, ilk siparişinde 200 TL indirim kazan.\nKod: APP200\nUygulamada\nAç\n\nSaat & Aksesuar\n\nSaat\n\nKol Saati\n\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\n\n01 | 08\n\nMondaine\n\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\n\n1 Değerlendirme\n\nSatıcı:\n\nGünkut Saat\n\n10.0\n14 Gün Kargo ile İade\n%100 Orijinal Ürün Garantisi\nÜrün Bilgileri\nCinsiyet\nErkek\nRenk\nSiyah - Beyaz\nKasa Çapı\n41 mm\nKayış Materyali\nDeri\nKasa Çapı: 41 mm - Kasa Şekli: Yuvarlak - Kasa Materyali: Çelik - Kasa Rengi: Metalik Gri - Kordon Materyali: Vegan Deri - Kordon Rengi: Siyah- Kadran Rengi: Beyaz - Kadran Işığı: Yok - Taş: Yok - Çalışma Şekli: Analog - Teknolojisi: Solar - Takvim: Var - Kronometre: Yok - Alarm: Yok - Cam Özelliği: Safir - Özellik: Makine: Ronda 215 - 43 gram - İsviçre Yapımı - Su Geçirmezlik: 5 ATM - Garanti Süresi: 2 YIL - Cinsiyet: Erkek\nDEVAMINI OKU\nTüm Değerlendirmeler\n\n(1)\n\nDiğer Satıcılar\n\n(2)\n\nTeslimat Bilgileri\nÖdeme Bilgileri\nİade, Değişim Bilgileri\n23.550 TL\nSEPETE EKLE\nBOYNER\n\nKurumsal\n\nMağazalar\n\nKeşfet\n\nDuyuru\n\nSosyal Sorumluluk\n\nKariyer\n\nKurumsal Satış\n\nToplu Satış\n\nSatıcılar\n\nKATEGORİLER\n\nKadın\n\nErkek\n\nÇocuk\n\nSpor\n\nKozmetik\n\nEv & Yaşam\n\nErkek Ayakkabı\n\nErkek Parfüm\n\nKadın Parfüm\n\nKadın Çanta\n\nKadın Topuklu Ayakkabı\n\nErkek Pantolon\n\nÇocuk Spor Ayakkabı\n\nErkek Sneaker\n\nKadın Sneaker\n\nGüneş Gözlüğü\n\nErkek T-Shirt\n\nKadın T-Shirt\n\nErkek Mayo\n\nPlaj Giyim\n\nMARKALAR\n\nAdidas\n\nTommy Hilfiger\n\nSkechers\n\nBirkenstock\n\nCalvin Klein\n\nNike\n\nFabrika\n\nPuma\n\nDiscovery Expedition\n\nLevis\n\nBurberry\n\nGrimelange\n\nJean Paul Gaultier\n\nShiseido\n\nUnited Colors of Benetton\n\nBuratti\n\nClinique\n\nAltınyıldız Classics\n\nTüm Markalar\n\nÖZEL SAYFALAR\n\nBlack Friday\n\nYılbaşı\n\nKelebek\n\nBabalar Günü\n\nSevgililer Günü\n\nBoyner NOW\n\nOutlet\n\nAnneler Günü\n\nOkula Dönüş\n\nDüğün & Abiye Elbise\n\nMezuniyet Elbisesi\n\nKargo Bedava\n\nHediye Kartları\n\nBOYNER MAG\n\nAğaçlar Fısıldıyor\n\nYARDIM\n\nBize Ulaşın\n\nİşlem Rehberi Ve Sıkça Sorulan Sorular\n\nMüşteri Hizmetleri\n\nKampanyalar\n\n© 2026 Boyner Büyük Mağazacılık A.Ş.\n\nÜyelik Sözleşmesi\n\nSite Kullanım ve Gizlilik Şartları\n\nKVKK Aydınlatma Metni\n\nSana daha iyi bir alışveriş deneyimi yaşatmamız için iznine ihtiyacımız var\nNeden mi? Çünkü kullandığımız çerezlerle sana daha güvenilir, gelişmiş ve ilgi alanlarına yönelik özel bir deneyim sunuyoruz. Eğer Tümünü Reddet seçeneğine tıklarsan sana özel hizmetimizi sunamayacağız. Her zaman web sitemizde yer alan “Çerez Ayarları” öğesine tıklayarak çerezlerine ilişkin onay ayarlarını değiştirebilirsin. Ayrıca Çerezler aracılığıyla hangi kişisel verilerini topladığımızı ve bu verileri nasıl kullandığımız hakkında Çerez Politikasına buradan ulaşabilirsin.”\nÇerez Ayarları\nTümünü Reddet\nTümünü Kabul Et",
+      "url": "https:\/\/www.boyner.com.tr\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+      "links": [
+       [
+        "https:\/\/www.boyner.com.tr\/uyelik",
+        ""
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/uyelik?returnUrl=\/customer\/favorites",
+        ""
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/sepet",
+        ""
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/",
+        ""
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/saat-aksesuar-x-c340",
+        "Saat & Aksesuar"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/saat-x-c604",
+        "Saat"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kol-saati-x-c43430",
+        "Kol Saati"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/mondaine-x-b18497",
+        "Mondaine"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/gunkut-saat-m-2009975675",
+        "Günkut Saat"
+       ],
+       [
+        "https:\/\/kurumsal.boyner.com.tr\/satis",
+        "Kurumsal"
+       ],
+       [
+        "https:\/\/kurumsal.boyner.com.tr\/magazalarimiz",
+        "Mağazalar"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/kesfet",
+        "Keşfet"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/duyuru-urun",
+        "Duyuru"
+       ],
+       [
+        "https:\/\/kurumsal.boyner.com.tr\/toplum-cevre-insan",
+        "Sosyal Sorumluluk"
+       ],
+       [
+        "https:\/\/kurumsal.boyner.com.tr\/kariyer-firsatlari",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/kurumsal.boyner.com.tr\/kurumsal-satis",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/kurumsal.boyner.com.tr\/toplu-satis",
+        "Toplu Satış"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/satici",
+        "Satıcılar"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kadin-x-c1",
+        "Kadın"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-x-c2",
+        "Erkek"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/cocuk-x-c3",
+        "Çocuk"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/spor-outdoor-x-c5",
+        "Spor"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kozmetik-x-c4",
+        "Kozmetik"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/ev-x-c6",
+        "Ev & Yaşam"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-ayakkabi-x-g3730-c648",
+        "Erkek Ayakkabı"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-parfum-x-g3730-c4001",
+        "Erkek Parfüm"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kadin-parfum-x-g3731-c4001",
+        "Kadın Parfüm"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kadin-canta-x-g3731-c647",
+        "Kadın Çanta"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kadin-topuklu-ayakkabi-x-g3731-c20053031",
+        "Kadın Topuklu Ayakkabı"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-pantolon-x-g3730-c23896593",
+        "Erkek Pantolon"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/sneaker-x-c43240",
+        "Çocuk Spor Ayakkabı"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-sneaker-x-g3730-c2756",
+        "Erkek Sneaker"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kadin-sneaker-x-g3731-c2756",
+        "Kadın Sneaker"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/gunes-gozlugu-x-c20040737",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-t-shirt-x-g3730-c23896620",
+        "Erkek T-Shirt"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kadin-t-shirt-x-g3731-c23896620",
+        "Kadın T-Shirt"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/erkek-sort-mayo-x-g3730-c23896640",
+        "Erkek Mayo"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/plaj-giyim-x-c23896639",
+        "Plaj Giyim"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/adidas-x-b3",
+        "Adidas"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/tommy-hilfiger-x-b543",
+        "Tommy Hilfiger"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/skechers-x-b545",
+        "Skechers"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/birkenstock-x-b737",
+        "Birkenstock"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/calvin-klein-x-b568",
+        "Calvin Klein"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/nike-x-b4",
+        "Nike"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/fabrika-x-b201",
+        "Fabrika"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/puma-x-b5",
+        "Puma"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/discovery-expedition-x-b12156",
+        "Discovery Expedition"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/levis-x-b554",
+        "Levis"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/burberry-x-b645",
+        "Burberry"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/grimelange-x-b11726",
+        "Grimelange"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/jean-paul-gaultier-x-b948",
+        "Jean Paul Gaultier"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/shiseido-x-b538",
+        "Shiseido"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/united-colors-of-benetton-x-b9382",
+        "United Colors of Benetton"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/buratti-x-b11719",
+        "Buratti"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/clinique-x-b531",
+        "Clinique"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/altinyildiz-classics-x-b549",
+        "Altınyıldız Classics"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/markalar",
+        "Tüm Markalar"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/sahane-cuma-black-friday-indirimleri-x-c3547821",
+        "Black Friday"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/yilbasi-hediyeleri-x-c23894636",
+        "Yılbaşı"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/kelebek-indirimleri-x-c3548576",
+        "Kelebek"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/babalar-gunu-x-c3340256",
+        "Babalar Günü"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/sevgililer-gunu-hediyesi-x-c3391200",
+        "Sevgililer Günü"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/boyner-now",
+        "Boyner NOW"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/outlet-x-c3357225",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/anneler-gunu-x-c20000092",
+        "Anneler Günü"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/okula-donus-x-c3546416",
+        "Okula Dönüş"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/abiye-elbise-x-c23896625",
+        "Düğün & Abiye Elbise"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/mezuniyet-kombinleri-x-c23898414",
+        "Mezuniyet Elbisesi"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/kampanya\/kargo-bedava-firsati-x-c23894431",
+        "Kargo Bedava"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/e-gift-digital-card-x-c2939",
+        "Hediye Kartları"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/mag",
+        "BOYNER MAG"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/agaclar-fisildiyor",
+        "Ağaçlar Fısıldıyor"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/yardim",
+        "Bize Ulaşın"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/sikca-sorulan-sorular",
+        "İşlem Rehberi Ve Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/kampanya",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.facebook.com\/boyneronline",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/boyner",
+        ""
+       ],
+       [
+        "https:\/\/www.youtube.com\/user\/BoynerMagazalari",
+        ""
+       ],
+       [
+        "https:\/\/x.com\/boyneronline",
+        ""
+       ],
+       [
+        "https:\/\/apps.apple.com\/tr\/app\/boyner-online-al%C4%B1%C5%9Fveri%C5%9F\/id610957461?l=tr",
+        ""
+       ],
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.mobisoft.boyner&hl=tr&gl=US",
+        ""
+       ],
+       [
+        "https:\/\/appgallery.huawei.com\/app\/C101710693",
+        ""
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/uyelik-sozlesmesi",
+        "Üyelik Sözleşmesi"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/gizlilik-kurallari-site-kullanim-sartlari",
+        "Site Kullanım ve Gizlilik Şartları"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/kisisel-verilerin-korunmasina-iliskin-aydinlatma-metni",
+        "KVKK Aydınlatma Metni"
+       ],
+       [
+        "https:\/\/www.boyner.com.tr\/content\/cerez-politikasi",
+        "Çerez Politikasına"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "5e57bc0481": {
+   "url": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=105037",
+   "ts": "2026-12-14T02:47:11+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - Fiyatı",
+      "ld": [
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"Product\",\n \"@id\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\",\n \"manufacturer\": \"MONDAINE\",\n \"image\": {\n  \"type\": \"ImageObject\",\n  \"contentUrl\": [\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/337e8d64-ad3a-330d-aa21-74cda12f4016\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/e3c3d077-0f8c-3ccb-98fa-0b932c321501\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/b986f802-4534-3ef0-9f38-029da4b08c54\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/d7a55c06-9cbf-3bd5-add9-c8ae97730394\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/bad90823-992d-31d6-9ad1-1fbb0159dab9\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/0d072d3c-e925-333e-ab6a-e7cee2879ad3\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/4a610deb-d6aa-3a41-9d5f-055d3e4da096\/1_org_zoom.jpg\"\n  ],\n  \"embeddedTextCaption\": [\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 1\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 2\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 3\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 4\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 5\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 6\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 7\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 8\"\n  ]\n },\n \"description\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"sku\": \"946566201\",\n \"color\": \"Silver\",\n \"pattern\": \"Saat\",\n \"audience\": {\n  \"@type\": \"PeopleAudience\",\n  \"suggestedGender\": \"male\"\n },\n \"brand\": {\n  \"@type\": \"Brand\",\n  \"name\": \"MONDAINE\"\n },\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"url\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n  \"priceCurrency\": \"TRY\",\n  \"price\": \"23550.00\",\n  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n  \"availability\": \"https:\/\/schema.org\/InStock\",\n  \"hasMerchantReturnPolicy\": {\n   \"@type\": \"MerchantReturnPolicy\",\n   \"applicableCountry\": \"TR\",\n   \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n   \"merchantReturnDays\": 15,\n   \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n   \"returnMethod\": [\n    \"https:\/\/schema.org\/ReturnAtKiosk\",\n    \"https:\/\/schema.org\/ReturnByMail\"\n   ],\n   \"inStoreReturnsOffered\": \"False\",\n   \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n  },\n  \"shippingDetails\": {\n   \"@context\": \"https:\/\/schema.org\/\",\n   \"@type\": \"OfferShippingDetails\",\n   \"shippingRate\": {\n    \"@type\": \"MonetaryAmount\",\n    \"value\": \"49.99\",\n    \"currency\": \"TRY\"\n   },\n   \"shippingDestination\": {\n    \"@type\": \"DefinedRegion\",\n    \"addressCountry\": \"TR\"\n   },\n   \"deliveryTime\": {\n    \"@type\": \"ShippingDeliveryTime\",\n    \"businessDays\": {\n     \"@type\": \"OpeningHoursSpecification\",\n     \"dayOfWeek\": [\n      \"https:\/\/schema.org\/Monday\",\n      \"https:\/\/schema.org\/Tuesday\",\n      \"https:\/\/schema.org\/Wednesday\",\n      \"https:\/\/schema.org\/Thursday\",\n      \"https:\/\/schema.org\/Friday\",\n      \"https:\/\/schema.org\/Saturday\",\n      \"https:\/\/schema.org\/Sunday\"\n     ]\n    },\n    \"handlingTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"0\",\n     \"maxValue\": \"2\"\n    },\n    \"cutoffTime\": \"16:30-08:30\",\n    \"transitTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"1\",\n     \"maxValue\": \"5\"\n    }\n   }\n  }\n },\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/mondaine\/mle-41240-lgv-doppio-erkek-kol-saati-p-1093161709\",\n  \"https:\/\/www.trendyol.com\/citizen\/aw1889-00e-kol-saati-p-1123206032\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-ldv-erkek-kol-saati-p-946565957\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-mle-41210-lbv-erkek-kol-saati-p-946566397\",\n  \"https:\/\/www.trendyol.com\/skagen\/skw6374-erkek-kol-saati-p-2581147\",\n  \"https:\/\/www.trendyol.com\/daniel-wellington\/classic-black-canvas-silver-dw00600944-erkek-kol-saati-p-1220232423\",\n  \"https:\/\/www.trendyol.com\/mondaine\/evo2-mse-40610-lbv-p-929578294\",\n  \"https:\/\/www.trendyol.com\/homies\/oriijinal-hediyelik-takvimli-erkek-kol-saati-gumus-renk-celik-kordon-japon-mekanizma-hme2081c1-p-1141387412\"\n ],\n \"additionalProperty\": [\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Çapı\",\n   \"unitText\": \"41 mm\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Renk\",\n   \"unitText\": \"Gümüş\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Materyali\",\n   \"unitText\": \"Çelik\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kordon Renk\",\n   \"unitText\": \"Siyah\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kordon Materyali\",\n   \"unitText\": \"Deri\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Su Geçirmezlik\",\n   \"unitText\": \"5 ATM\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Cam Tipi\",\n   \"unitText\": \"Safir\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Mekanizma\",\n   \"unitText\": \"Solar\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Cam Şekli\",\n   \"unitText\": \"Düz\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Garanti Süresi\",\n   \"unitText\": \"2 Yıl\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Materyal Bileşeni\",\n   \"unitText\": \"Çelik\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Renk\",\n   \"unitText\": \"Gümüş\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Menşei\",\n   \"unitText\": \"CH\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Bakım Talimatları (Genel)\",\n   \"unitText\": \"Nemli bir bezle silin.\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Batarya Türü\",\n   \"unitText\": \"Alkalin\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Batarya Boyutu\",\n   \"unitText\": \"Uygulanabilir Değil\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kadran Renk\",\n   \"unitText\": \"Beyaz\"\n  }\n ]\n}",
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"WebPage\",\n \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\",\n \"description\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"url\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n \"inLanguage\": \"tr-TR\",\n \"primaryImageOfPage\": \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3\/1_org_zoom.jpg\",\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/erkek-x-g2\",\n  \"https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27\",\n  \"https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34\",\n  \"https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\"\n ],\n \"breadcrumb\": {\n  \"@type\": \"BreadcrumbList\",\n  \"numberOfItems\": 6,\n  \"itemListElement\": [\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 1,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\",\n     \"name\": \"Trendyol\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-x-g2\",\n     \"name\": \"Erkek\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27\",\n     \"name\": \"Erkek Aksesuar\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34\",\n     \"name\": \"Erkek Saat\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34\",\n     \"name\": \"MONDAINE Erkek Saat\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n     \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\"\n    }\n   }\n  ]\n }\n}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nYARIN\nKAPINDA\nBAŞARILI\nSATICI\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\nPeşin Fiyatına 9 Taksit\n9x 2.616,67 TL\nSon 3 Ürün!\nKasa Çapı\n41 mm\nKasa Materyali\nÇelik\nKordon Materyali\nDeri\nSu Geçirmezlik\n5 ATM\nMekanizma\nSolar\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nKasa Çapı: 41 mm, Kasa Materyali: Çelik, Kordon Materyali: Deri, Su Geçirmezlik: 5 ATM, Mekanizma: Solar, Kasa Renk: Gümüş, Kordon Renk: Siyah, Cam Tipi: Safir, Cam Şekli: Düz, Garanti Süresi: 2 Yıl, Renk: Gümüş, Menşei: CH, Bakım Talimatları (Genel): Nemli bir bezle silin., Batarya Türü: Alkalin, Batarya Boyutu: Uygulanabilir Değil, Kadran Renk: Beyaz, Materyal Bileşeni: Çelik\n+17\nGüvenlik Bilgileri\nDetayları Gör\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\n23.550 TL\nKargo Bedava\n\nSepete Ekle\n\nSon 3 Ürün\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=105037",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fmondaine%2Fdoppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201%3FmerchantId%3D105037",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-x-b187909",
+        "MONDAINE"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27454790",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Çerez Tercihleri"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=693301",
+        "KRONOS SAAT"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true",
+        "Ürüne Git"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true",
+        "kap": "KRONOS SAAT8.321 saat 12 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo Bedava23.550 TLÜrüne Git",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=693301\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">KRONOS SAAT<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(60, 205, 125);\">8.3<\/div><\/div><\/div><div class=\"other-merchant"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "a9823cc324": {
+   "url": "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+   "ts": "2026-12-14T02:47:22+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Bosch MSM6M974-Bosch 1600 W Uzun Mikser Fiyatı ve Özellikleri - Teknosa",
+      "ld": [
+       "\n        {\n            \n                  \"@context\": \"https:\/\/schema.org\",\n                  \"@type\": \"WebPage\",\n                  \"name\": \"Bosch MSM6M974 Bosch 1600 W Uzun Mikser\",\n                  \"description\": \"Bosch MSM6M974 Bosch 1600 W Uzun Mikser özelliklerini incelemek ve en uygun fiyata satın almak için hemen tıkla!\",\n                  \"url\": \"https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555\",\n                  \"breadcrumb\": {\n                  \"@type\": \"BreadcrumbList\",\n                  \"itemListElement\": [{\n                      \"@type\": \"ListItem\",\n                      \"position\": 1,\n                      \"name\": \"Anasayfa\",\n                      \"item\": \"https:\/\/www.teknosa.com\"\n                  },\n                  \n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 2,\n                      \"name\": \"Elektrikli Ev Aletleri\",\n                      \"item\": \"https:\/\/www.teknosa.com\/elektrikli-ev-aletleri-c-117\"\n                      },\n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 3,\n                      \"name\": \"Elektrikli Mutfak Aleti\",\n                      \"item\": \"https:\/\/www.teknosa.com\/elektrikli-mutfak-aleti-c-117003\"\n                      },\n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 4,\n                      \"name\": \"Blender\",\n                      \"item\": \"https:\/\/www.teknosa.com\/blender-c-117003020\"\n                      }\n                   ]},\n                  \"@graph\":{\n                  \"@type\": \"Product\",\n                  \"name\": \"Bosch MSM6M974 Bosch 1600 W Uzun Mikser\",\n                  \"description\": \"Bosch MSM6M974 Bosch 1600 W Uzun Mikser özelliklerini incelemek ve en uygun fiyata satın almak için hemen tıkla!\",\n                  \"category\":  {\n                  \"@type\": \"Thing\",\n                  \"name\": \"Elektrikli Ev Aletleri>Elektrikli Mutfak Aleti>Blender\"\n                  },\n                  \"sku\":\"786709555\",\n          \"brand\": {\n          \"@type\": \"Brand\",\n          \"name\": \"Bosch\"\n          },\n                  \n                     \"image\":[ \n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_1_MC\/447061d7dcfa4b5d86d0540958818c0a.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/786709555\/786709555_1_MC\/447061d7dcfa4b5d86d0540958818c0a.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/786709555\/786709555_1_MC\/447061d7dcfa4b5d86d0540958818c0a.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_2_MC\/1244c5b93ade4c11b43dc78f9d193f9a.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/786709555\/786709555_2_MC\/1244c5b93ade4c11b43dc78f9d193f9a.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/786709555\/786709555_2_MC\/1244c5b93ade4c11b43dc78f9d193f9a.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_3_MC\/b626c03dc1134586b2b3345a3d675dfb.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/786709555\/786709555_3_MC\/b626c03dc1134586b2b3345a3d675dfb.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/786709555\/786709555_3_MC\/b626c03dc1134586b2b3345a3d675dfb.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_4_MC\/b8da8a5d448749b3b2ffa64272791020.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/786709555\/786709555_4_MC\/b8da8a5d448749b3b2ffa64272791020.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/786709555\/786709555_4_MC\/b8da8a5d448749b3b2ffa64272791020.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/65\/65\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\" \n                        ],\n                    \n                      \"aggregateRating\":{\n                      \"@type\":\"AggregateRating\",\n                      \"ratingValue\":\"0.0\",\n                      \"reviewCount\":\"0\"\n                      },\n                  \n                  \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"url\": \"https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555\",\n                  \n                          \"availability\": \"https:\/\/schema.org\/InStock\",\n                          \"price\": \"13500.00000000\",\n                      \n                  \"priceCurrency\": \"TRY\",\n          \n                  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n              \n                  \"seller\": {\n                  \"@type\": \"organization\",\n                  \n                          \"name\": \"Blacktech\"\n                      \n                  }\n          }}\n      \n        }\n        "
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nBlender\nBosch Blender\n8 kez kaydedildi\nÜrün Kodu: 786709555\nTüm Özellikleri Gör\n0.0\n(0)\nBosch MSM6M974- 1600 W Uzun Mikser\nPaylaş Kazan\n1-2 iş günü içinde kargoda\nTaksit Seçenekleri\nSatıcı:\nBlacktech\nSatıcıya Sor\n13.500 TL\nSepete Ekle\nFiyatı Takip Et\nKarşılaştır\nGüvenli\nAlışveriş\nÜrün Açıklaması\nTeknik Özellikler\nTeslimat ve İade Koşulları\nÖdeme Seçenekleri\nÜrün Değerlendirmeleri\nMarkaların Seçtikleri\nReklam\nGrundig KMP 4470 G Mutfak Şefi\n5.999,00 TL\nReklam\nGrundig CG1514A Tost Makinesi\n2.849,00 TL\nReklam\nGrundig CG 4306 G 2000W 6 Dilim Tost Makinesi\n3.299,00 TL\nReklam\nGrundig HBS 4421 G Cam Hazneli Blender Seti\n2.999,00 TL\nReklam\nGrundig Tb 7285 Cdx Delisia Novus Sürahi 800 W Blender\n3.199,00 TL\nKullanıcıların Baktıkları Diğer Ürünler\n5 (1 Değerlendirme)\nTefal Gc520de0 SuperGrill 3in1 XL Tost Makinesi\n9.349,00 ‪TL‬\n5 (1 Değerlendirme)\nBosch Ms6cb61v7 Ergomixx 1000 W Siyah El Blenderi\n7.623,95 ‪TL‬\nBraun Mq7087x Blender Seti Siyah\n7.999,00 ‪TL‬\nBosch Ms64m6170 Ergomixx Style 1000 W Paslanmaz Çelik El Blenderı\n10.398,96 ‪TL‬\n3.7 (12 Değerlendirme)\nPhilips Mg3946\/15 9'u 1 Arada 3000 Serisi Erkek Bakım Kiti\n2.099,00 ‪TL‬\n2.7 (3 Değerlendirme)\nShark FlexStyle 5-in-1 Saç Kurutma & Şekillendirme Sistemi - Black\/Rose Gold (Yeni)\n14.999,00 ‪TL‬\nBraun Mq7075x Blender Seti Siyah\n5.509,00 ‪TL‬\n4.9 (64 Değerlendirme)\nTefal Hb1748tr Optiblend 1000 Watt 1,5 L Siyah El Blender Seti\n4.298,00 ‪TL‬\nBosch Mesm731m Viaextract 150 W Yavaş Sıkım Siyah Katı Meyve Sıkacağı\n14.142,96 ‪TL‬\nBosch Ms6cb61v5 Ergomixx 1000 W El Blenderı Siyah\n7.140,64 ‪TL‬\n+1000 Kişi istediği ürünü Akıllı Seçim Robotu ile buldu 🥳\nAkıllı Seçim Robotu\nSana en uygun ürünü, sana özel hazırlanan sorularla birlikte bulalım!\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nDaha Fazla Blender\nDaha Fazla Bosch Blender\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=NF0A8D8XKX71",
+        "NF0A8D8XKX71×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910007562",
+        "910007562×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=L41731600",
+        "L41731600×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=55OLED810",
+        "55OLED810×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=A700W1ADF",
+        "A700W1ADF×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MLE41910LDV",
+        "MLE41910LDV×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974",
+        "MSM6M974×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/-c-117002002",
+        "Buhar Kazanlı Ütü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/-c-117002003",
+        "Buharlı Ütü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kargom-nerede",
+        "Sipariş Takibi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yardim-merkezi",
+        "Yardım Merkezi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoclub",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tekno-hizmet",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/login",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sepet",
+        "0"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/telefon-c-100",
+        "Telefon & Aksesuar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/klima-c-117007002",
+        "İklimlendirme"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bilgisayar-tablet-c-116",
+        "Bilgisayar & Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tv-ses-goruntu-sistemleri-c-101",
+        "TV, Ses ve Görüntü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/beyaz-esya-ankastre-c-103",
+        "Beyaz Eşya"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-ev-aletleri-c-117",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknosada-yenilenmis-urun-deneyimi",
+        "Yenilenmiş Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/outlet?sort=bestSellerPoint-desc",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iptal-iade",
+        "İptal & İade"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ariza-onarim-hizmetleri",
+        "Arıza ve Onarım Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurulum-hizmetleri",
+        "Kurulum Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoloji-destek-paketleri",
+        "Teknoloji Destek Paketleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kisisel-urunler",
+        "Kişiselleştirilmiş Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hizmet-uyelik-paketleri",
+        "Hizmet Üyelik Paketleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ek-garanti-ve-koruma",
+        "Ek Garanti ve Koruma"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/eskisini-getir-yeniyi-gotur",
+        "Eskisini Getir Yenisini Götür"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal-hizmet-cozumleri",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/magaza-bul",
+        "Mağazalarımız"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/pazaryeri-saticisi-ol",
+        "Pazaryeri Satıcı Ol \/ Satıcı Girişi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/eskisini-getir-yeniyi-g%C3%B6t%C3%BCr",
+        "Eskisini Getir Yenisini Götür"
+       ],
+       [
+        "https:\/\/www.facebook.com\/teknosa",
+        "facebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-mutfak-aleti-c-117003",
+        "Elektrikli Mutfak Aleti"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/blender-c-117003020",
+        "Blender"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-blender-bc-117003020",
+        "Bosch Blender"
+       ],
+       [
+        "javascript:;",
+        "(0)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-b-271",
+        "Bosch"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/magaza\/blacktech",
+        "Blacktech"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555#pdp_payment_content_1",
+        "Kredi \/ Banka Kartı"
+       ],
+       [
+        "mailto:bilgilendirme@teknosa.com",
+        "bilgilendirme@teknosa.com"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-kmp-4470-g-mutfak-sefi-p-120017384?shopId=teknosa&gowitAdId=UFJPRFVDVHwwfDB8MHwwfE1iT3w0ZWN8MXwwfDB8M3w5ajNPfHxXRUJ8Ny4wMHxjZmI0ZGNhZC1hM2Q2LTRjMTktYTVhMC04NzI3NTY1ZDkxODB8Y2ZiNGRjYWQtYTNkNi00YzE5LWE1YTAtODcyNzU2NWQ5MTgwfHwwfDIwMjYtMTItMTNUMjM6NDc6MTNafFtdfHx8fFtdv3JatMFaJO0",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-cg1514a-tost-makinesi-p-100000057863?shopId=teknosa&gowitAdId=UFJPRFVDVHwwfDB8MHwwfE1iT3w0ZWN8MXwwfDB8M3wzamZtb0h8fFdFQnw3LjAwfGNmYjRkY2FkLWEzZDYtNGMxOS1hNWEwLTg3Mjc1NjVkOTE4MHxjZmI0ZGNhZC1hM2Q2LTRjMTktYTVhMC04NzI3NTY1ZDkxODB8fDB8MjAyNi0xMi0xM1QyMzo0NzoxM1p8W118fHx8W13rwRSpVCLarQ",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-cg-4306-g-2000w-6-dilim-tost-makinesi-p-120075805?shopId=teknosa&gowitAdId=UFJPRFVDVHwwfDB8MHwwfE1iT3w0ZWN8MXwwfDB8M3w5emZzfHxXRUJ8Ny4wMHxjZmI0ZGNhZC1hM2Q2LTRjMTktYTVhMC04NzI3NTY1ZDkxODB8Y2ZiNGRjYWQtYTNkNi00YzE5LWE1YTAtODcyNzU2NWQ5MTgwfHwwfDIwMjYtMTItMTNUMjM6NDc6MTNafFtdfHx8fFtd5etGZpbRAcI",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-hbs-4421-g-cam-hazneli-blender-seti-p-100000054159?shopId=teknosa&gowitAdId=UFJPRFVDVHwwfDB8MHwwfE1iT3w0ZWN8MXwwfDB8M3wzZ0NocFF8fFdFQnw3LjAwfGNmYjRkY2FkLWEzZDYtNGMxOS1hNWEwLTg3Mjc1NjVkOTE4MHxjZmI0ZGNhZC1hM2Q2LTRjMTktYTVhMC04NzI3NTY1ZDkxODB8fDB8MjAyNi0xMi0xM1QyMzo0NzoxM1p8W118fHx8W12lcXN0yHMahg",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-tb-7285-cdx-delisia-novus-surahi-800-w-blender-p-120021114?shopId=teknosa&gowitAdId=UFJPRFVDVHwwfDB8MHwwfE1iT3w0ZWN8MXwwfDB8M3xrV0N8fFdFQnw3LjAwfGNmYjRkY2FkLWEzZDYtNGMxOS1hNWEwLTg3Mjc1NjVkOTE4MHxjZmI0ZGNhZC1hM2Q2LTRjMTktYTVhMC04NzI3NTY1ZDkxODB8fDB8MjAyNi0xMi0xM1QyMzo0NzoxM1p8W118fHx8W11ItkKKmbEijg",
+        ""
+       ],
+       [
+        "javascript:void(0);",
+        "Kullanıcıların Baktıkları Diğer Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tefal-gc520de0-supergrill-3in1-xl-tost-makinesi-p-100000057428?shopId=2581",
+        "5 (1 Değerlendirme)"
+       ],
+       [
+        "javascript:void(0)",
+        "Sepete Ekle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-ms6cb61v7-ergomixx-1000-w-siyah-el-blenderi-p-786690534?shopId=3602",
+        "5 (1 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/braun-mq7087x-blender-seti-siyah-p-120020121?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-ms64m6170-ergomixx-style-1000-w-paslanmaz-celik-el-blenderi-p-120022204?shopId=3602",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-mg394615-9u-1-arada-3000-serisi-erkek-bakim-kiti-p-100000057773?shopId=teknosa",
+        "3.7 (12 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-flexstyle-5-in-1-sac-kurutma-sekillendirme-sistemi-blackrose-gold-yeni-p-100000058109?shopId=teknosa",
+        "2.7 (3 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/braun-mq7075x-blender-seti-siyah-p-120020122?shopId=8568",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tefal-hb1748tr-optiblend-1000-watt-15-l-siyah-el-blender-seti-p-120020455?shopId=2260",
+        "4.9 (64 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-mesm731m-viaextract-150-w-yavas-sikim-siyah-kati-meyve-sikacagi-p-120102103?shopId=3602",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-ms6cb61v5-ergomixx-1000-w-el-blenderi-siyah-p-120022205?shopId=3602",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknosa-urun-bulucular",
+        "+1000 Kişi istediği ürünü Akıllı Seçim Robotu ile buldu 🥳 Akıllı Seçim Robotu Sana en uygun ürünü, sana özel hazırlanan sorularla birlikte bulalım!"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hizli-teslimat",
+        "Hızlı Teslimat İstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yardim-kargo-teslimat",
+        "Ücretsiz Kargo 2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz."
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iade",
+        "Kolay İade Ürünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz."
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555#cmr_tab_1_786709555",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555#cmr_tab_2_786709555",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/favorilerim",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/satici-sorularim",
+        "“Satıcı Sorularım”"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/satici-siparis-sorularim",
+        "“Satıcı sorularım”"
+       ],
+       [
+        "https:\/\/twitter.com\/teknosa",
+        "x"
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/teknosa\/?trk=prof-exp-company-name",
+        "linkedin"
+       ],
+       [
+        "https:\/\/www.youtube.com\/user\/TeknosaKanali",
+        "youtube"
+       ],
+       [
+        "https:\/\/www.instagram.com\/teknosa\/",
+        "instagram"
+       ],
+       [
+        "https:\/\/www.whatsapp.com\/channel\/0029VakI3L323n3hvESfOr2f",
+        "x"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-c-100001001041",
+        "iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-max-c-100001001042",
+        "iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-c-100001001034",
+        "iPhone 17"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-c-100001001036",
+        "iPhone 17 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-max-c-100001001037",
+        "iPhone 17 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-air-c-100001001035",
+        "iPhone Air"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-c-100001001029",
+        "iPhone 16"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-pro-max-c-100001001032",
+        "iPhone 16 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-plus-c-100001001030",
+        "iPhone 16 Plus"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16e-c-5471",
+        "iPhone 16E"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-15-c-100001001025",
+        "iPhone 15"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-13-c-100001001017",
+        "iPhone 13"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s26-5g-c-5935",
+        "Samsung Galaxy S26"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s25-c-5432",
+        "Samsung Galaxy S25"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s24-c-5154",
+        "Samsung Galaxy S24"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ipad-c-5157",
+        "iPad"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/playstation-oyun-konsolu-c-119007001",
+        "Playstation 5"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dyson-airwrap-c-5643",
+        "Dyson Airwrap"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-supurge-c-5635",
+        "Shark Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/roborock-robot-supurge-bc-117005003",
+        "Roborock Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karcher-buharli-temizleyici-bc-117005008",
+        "Karcher Buharlı Temizleyici"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/cep-telefonu-c-100001",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ios-telefon-c-100001001",
+        "iPhone"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yenilenmis-cep-telefonu-c-124001001",
+        "Yenilenmiş Telefon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/android-telefon-c-100001002",
+        "Android Telefonlar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-cep-telefonu-bc-100001",
+        "Samsung Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/laptop-notebook-c-116004",
+        "Laptop \/ Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/oyuncu-bilgisayari-c-116006",
+        "Oyun Bilgisayarı \/ Gaming Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lenovo-laptop-notebook-bc-116004",
+        "Lenovo Laptop"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/monster-gaming-laptop-bc-116006001",
+        "Monster Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/apple-laptop-notebook-bc-116004",
+        "Macbook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyonlar-c-101001",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lg-televizyonlar-bc-101001",
+        "LG Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-televizyon-bc-101001",
+        "Samsung Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyon-c-101001?s=%3Arelevance%3Aekran_boyutu_101-CLS-2100%3A65%2Bin%25C3%25A7%2B%2B",
+        "65 inç TV"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tablet-c-116012",
+        "Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-tablet-bc-116012",
+        "Samsung Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dikey-supurge-c-117005001",
+        "Dikey Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/akilli-saat-c-100004001",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dyson-elektrikli-supurge-bc-117005",
+        "Dyson Süpürgeler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bluetooth-kulaklik-c-10000601",
+        "Bluetooth Kulaklık"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-hava-temizleyici-c-5640",
+        "Shark Hava Temizleyici"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-scooter-c-122002001",
+        "Elektrikli Scooter"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/taksit-ve-alisveris-kredisi-kampanyalari",
+        "Taksit ve Alışveriş Kampanyaları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/preo-b-2459",
+        "Preo"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/birlikte-al-kampanyalari",
+        "Birlikte Al Kampanyaları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ceyiz-seti",
+        "Çeyiz Seti"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/outlet",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/depolari-bosaltiyoruz",
+        "Depoları Boşaltıyoruz"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/okula-donus",
+        "Okula Dönüş Kampanyası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/11-11-indirimleri",
+        "11.11 İndirimleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/black-friday",
+        "Black Friday"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sevgililer-gunu-hediyeleri",
+        "Sevgililer Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/anneler-gunu-hediyeleri",
+        "Anneler Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/paylas-kazan",
+        "Paylaş Kazan"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "Satın Alma Rehberi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/en-iyi-kahve-nasil-icilir",
+        "Kahve Deneyimi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/babalar-gunu-hediyeleri",
+        "Babalar Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurban-bayrami-indirimi",
+        "Kurban Bayramı Kampanyası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yilbasi-hediyeleri",
+        "Yılbaşı Hediyeleri"
+       ],
+       [
+        "https:\/\/blog.teknosa.com\/",
+        "Teknosa Blog"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/e-atik-teknosa",
+        "E-Atık Teknosa"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/genel-bilgi\/",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/insankaynaklari\/",
+        "İnsan Kaynakları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/cevre\/",
+        "Sürdürülebilirlik"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/islem-rehberi",
+        "İşlem Rehberi"
+       ],
+       [
+        "https:\/\/yatirimci.teknosa.com\/",
+        "Yatırımcı İlişkileri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal-satis\/",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/e-sirket.mkk.com.tr\/esir\/Dashboard.jsp#\/sirketbilgileri\/10305",
+        "Bilgi Toplumu Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bilgi-guvenligi-politikasi",
+        "Bilgi Güvenliği Politikası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kisisel-verilerin-korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kvkk-basvuru-formu",
+        "Kişisel Verilerin Korunması Kanunu Başvuru Formu"
+       ],
+       [
+        "https:\/\/partner.teknosa.com\/satici-ol-adim1",
+        "Pazaryeri Satıcı Paneli"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/urun-guvenligi-ve-urun-gericagirma-bildirimleri",
+        "ÜrünGüvenliği ve Ürün Geri Çağırma Bildirimleri"
+       ],
+       [
+        "https:\/\/www.preo.com\/yetkiliservisler\/",
+        "Preo Yetkili Servisler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknolojik-eller",
+        "TeknolojikEller"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/iletisim\/",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoloji-marketi-teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tavsiye-edilen",
+        ""
+       ],
+       [
+        "tel:08502225599",
+        "0850 222 55 99"
+       ],
+       [
+        "https:\/\/www.euronics.com\/",
+        ""
+       ],
+       [
+        "https:\/\/etbis.eticaret.gov.tr\/sitedogrulama\/E4D4706F6F4340EFA480B14917B0AA6C",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karsilastir",
+        "Karşılaştır"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ad7b37f37a": {
+   "url": "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
+   "ts": "2026-12-14T02:47:32+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Philips 55OLED810\/12 55\" 139 Ekran 4K UHD Google Ambilight TV Fiyatı ve Özellikleri - Teknosa",
+      "ld": [
+       "\n        {\n            \n                  \"@context\": \"https:\/\/schema.org\",\n                  \"@type\": \"WebPage\",\n                  \"name\": \"Philips 55OLED810 12 55 139 Ekran 4K UHD Google Ambilight TV\",\n                  \"description\": \"Philips 55OLED810 12 55 139 Ekran 4K UHD Google Ambilight TV özelliklerini incelemek ve en uygun fiyata satın almak için hemen tıkla!\",\n                  \"url\": \"https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451\",\n                  \"breadcrumb\": {\n                  \"@type\": \"BreadcrumbList\",\n                  \"itemListElement\": [{\n                      \"@type\": \"ListItem\",\n                      \"position\": 1,\n                      \"name\": \"Anasayfa\",\n                      \"item\": \"https:\/\/www.teknosa.com\"\n                  },\n                  \n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 2,\n                      \"name\": \"Televizyon, Ses ve Görüntü Sistemleri\",\n                      \"item\": \"https:\/\/www.teknosa.com\/televizyon-ses-goruntu-sistemleri-c-101\"\n                      },\n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 3,\n                      \"name\": \"Televizyon\",\n                      \"item\": \"https:\/\/www.teknosa.com\/televizyon-c-101001\"\n                      }\n                   ]},\n                  \"@graph\":{\n                  \"@type\": \"Product\",\n                  \"name\": \"Philips 55OLED810 12 55 139 Ekran 4K UHD Google Ambilight TV\",\n                  \"description\": \"Philips 55OLED810 12 55 139 Ekran 4K UHD Google Ambilight TV özelliklerini incelemek ve en uygun fiyata satın almak için hemen tıkla!\",\n                  \"category\":  {\n                  \"@type\": \"Thing\",\n                  \"name\": \"Televizyon, Ses ve Görüntü Sistemleri>Televizyon\"\n                  },\n                  \"sku\":\"100000060451\",\n          \"brand\": {\n          \"@type\": \"Brand\",\n          \"name\": \"Philips\"\n          },\n                  \n                     \"image\":[ \n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/100000060451\/100000060451_1_MC\/120337326.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/100000060451\/100000060451_1_MC\/120337326.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/100000060451\/100000060451_1_MC\/120337326.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/100000060451\/100000060451_2_MC\/120337352.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/100000060451\/100000060451_2_MC\/120337352.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/100000060451\/100000060451_2_MC\/120337352.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/65\/65\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/100000060451\/100000060451_0_MC\/120337100.jpg\" \n                        ],\n                    \n                      \"aggregateRating\":{\n                      \"@type\":\"AggregateRating\",\n                      \"ratingValue\":\"5.0\",\n                      \"reviewCount\":\"1\"\n                      },\n                  \n                  \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"url\": \"https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451\",\n                  \n                          \"availability\": \"https:\/\/schema.org\/InStock\",\n                          \"price\": \"158812.00000000\",\n                      \n                  \"priceCurrency\": \"TRY\",\n          \n                  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n              \n                  \"seller\": {\n                  \"@type\": \"organization\",\n                  \n                          \"name\": \"Blacktech\"\n                      \n                  }\n          }}\n      \n        }\n        "
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nTelevizyon\nPhilips Televizyon\n7 kez kaydedildi\nBilgi Formu\nÜrün Kodu: 100000060451\nTüm Özellikleri Gör\n5.0\n(1)\nPhilips 55OLED810\/12 55\" 139 Ekran 4K UHD Google Ambilight TV\nPaylaş Kazan\n1-2 iş günü içinde kargoda\n🚪\nTaşıma derdi yok!\nSiparişiniz katınıza kadar teslim edilir.\n🚪\nTaşıma derdi yok!\nSiparişiniz katınıza kadar teslim edilir.\nTaksit Seçenekleri\nSatıcı:\nBlacktech\nSatıcıya Sor\n158.812 TL\nSepete Ekle\nFiyatı Takip Et\nKarşılaştır\nGüvenli\nAlışveriş\nÜrün Açıklaması\nTeknik Özellikler\nTeslimat ve İade Koşulları\nÖdeme Seçenekleri\nÜrün Değerlendirmeleri\nÜrün Bilgi ve Güvenliği\nMarkaların Seçtikleri\nReklam\nLG 115QNED93B6.APDQ 115\" 292 Ekran 4K UHD WebOS Smart Miniled TV\n629.999,00 TL\nKullanıcıların Baktıkları Diğer Ürünler\n3 (3 Değerlendirme)\nTCL 50c6kgtv 50\" 127 Ekran 4K UHD Google QD-MiniLED TV\n37.999,00 ‪TL‬\nDijitsu SS 8888 32\" 80 Ekran FHD Taşınabilir Akıllı Ekran\n34.999,00 ‪TL‬\n3.3 (4 Değerlendirme)\nTCL 65'' C6K Premium QD-Mini Led TV\n69.999,00 ‪TL‬\nSamsung 65m70h 65\" 165 Ekran 4K UHD Mini Led TV\n47.999,00 ‪TL‬\n4.2 (5 Değerlendirme)\nGrundig 65 GQ 950a 65\" 165 Ekran 4K UHD Google Smart Qled TV\n46.999,00 ‪TL‬\nLG 85nu900b6la.apez 85\" 214 Ekran 4K UHD WebOS Smart LED TV\n76.999,00 ‪TL‬\n4 (1 Değerlendirme)\nTCL 75p8lgtv 75\" 190 Ekran 4K UHD Google Qled TV\n98.999,00 ‪TL‬\nGrundig 43 GQF 6600 43\" 108 Ekran FHD Google Smart Qled TV\n20.999,00 ‪TL‬\nSamsung 65m80h 65\" 165 Ekran 4K UHD Mini Led TV\n62.999,00 ‪TL‬\nTCL 98p8lgtv 98\" 248 Ekran 4K 144hz Qled Google Qledtv\n169.559,00 ‪TL‬\n+1000 Kişi istediği ürünü Akıllı Seçim Robotu ile buldu 🥳\nAkıllı Seçim Robotu\nSana en uygun ürünü, sana özel hazırlanan sorularla birlikte bulalım!\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nDaha Fazla Televizyon\nDaha Fazla Philips Televizyon\nTV Seçim Rehberi için Tıkla\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=NF0A8D8XKX71",
+        "NF0A8D8XKX71×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910007562",
+        "910007562×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=L41731600",
+        "L41731600×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=55OLED810",
+        "55OLED810×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=A700W1ADF",
+        "A700W1ADF×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MLE41910LDV",
+        "MLE41910LDV×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974",
+        "MSM6M974×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/-c-117002002",
+        "Buhar Kazanlı Ütü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/-c-117002003",
+        "Buharlı Ütü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kargom-nerede",
+        "Sipariş Takibi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yardim-merkezi",
+        "Yardım Merkezi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoclub",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tekno-hizmet",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/login",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sepet",
+        "0"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/telefon-c-100",
+        "Telefon & Aksesuar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/klima-c-117007002",
+        "İklimlendirme"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bilgisayar-tablet-c-116",
+        "Bilgisayar & Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tv-ses-goruntu-sistemleri-c-101",
+        "TV, Ses ve Görüntü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/beyaz-esya-ankastre-c-103",
+        "Beyaz Eşya"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-ev-aletleri-c-117",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknosada-yenilenmis-urun-deneyimi",
+        "Yenilenmiş Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/outlet?sort=bestSellerPoint-desc",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iptal-iade",
+        "İptal & İade"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ariza-onarim-hizmetleri",
+        "Arıza ve Onarım Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurulum-hizmetleri",
+        "Kurulum Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoloji-destek-paketleri",
+        "Teknoloji Destek Paketleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kisisel-urunler",
+        "Kişiselleştirilmiş Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hizmet-uyelik-paketleri",
+        "Hizmet Üyelik Paketleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ek-garanti-ve-koruma",
+        "Ek Garanti ve Koruma"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/eskisini-getir-yeniyi-gotur",
+        "Eskisini Getir Yenisini Götür"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal-hizmet-cozumleri",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/magaza-bul",
+        "Mağazalarımız"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/pazaryeri-saticisi-ol",
+        "Pazaryeri Satıcı Ol \/ Satıcı Girişi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/eskisini-getir-yeniyi-g%C3%B6t%C3%BCr",
+        "Eskisini Getir Yenisini Götür"
+       ],
+       [
+        "https:\/\/www.facebook.com\/teknosa",
+        "facebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyon-ses-goruntu-sistemleri-c-101",
+        "Televizyon, Ses ve Görüntü Sistemleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyon-c-101001",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-televizyon-bc-101001",
+        "Philips Televizyon"
+       ],
+       [
+        "javascript:;",
+        "(1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-b-2438",
+        "Philips"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/magaza\/blacktech",
+        "Blacktech"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_payment_content_1",
+        "Kredi \/ Banka Kartı"
+       ],
+       [
+        "mailto:bilgilendirme@teknosa.com",
+        "bilgilendirme@teknosa.com"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_safety_content_1",
+        "İthalatçı \/ Yetkili Temsilci \/ İfa Hizmet Sağlayıcı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_safety_content_2",
+        "Üretici Bilgileri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_safety_content_3",
+        "Menşei"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_safety_content_4",
+        "Güvenlik ve Ürün Kaynakları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_safety_content_5",
+        "Hayvansal İçerik Bilgisi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#pdp_safety_content_6",
+        "Satıcı Bilgileri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lg-115qned93b6apdq-115-292-ekran-4k-uhd-webos-smart-miniled-tv-p-100000064202?shopId=teknosa&gowitAdId=UFJPRFVDVHwwfDB8MHwwfExoZ3w0ZXh8MXwwfDB8M3w3ckpBeHJ8fFdFQnw1MC4wMHxjZmI0ZGNhZC1hM2Q2LTRjMTktYTVhMC04NzI3NTY1ZDkxODB8Y2ZiNGRjYWQtYTNkNi00YzE5LWE1YTAtODcyNzU2NWQ5MTgwfHwwfDIwMjYtMTItMTNUMjM6NDc6MjRafFtdfHx8fFtdILKLCtYoSNM",
+        ""
+       ],
+       [
+        "javascript:void(0);",
+        "Kullanıcıların Baktıkları Diğer Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tcl-50c6kgtv-50-127-ekran-4k-uhd-google-qd-miniled-tv-p-100000064652?shopId=teknosa",
+        "3 (3 Değerlendirme)"
+       ],
+       [
+        "javascript:void(0)",
+        "Sepete Ekle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dijitsu-ss-8888-32-80-ekran-fhd-tasinabilir-akilli-ekran-p-100000065472?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tcl-65-c6k-premium-qd-mini-led-tv-p-100000055023?shopId=teknosa",
+        "3.3 (4 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-65m70h-65-165-ekran-4k-uhd-mini-led-tv-p-100000063230?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-65-gq-950a-65-165-ekran-4k-uhd-google-smart-qled-tv-p-100000059834?shopId=teknosa",
+        "4.2 (5 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lg-85nu900b6laapez-85-214-ekran-4k-uhd-webos-smart-led-tv-p-100000063224?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tcl-75p8lgtv-75-190-ekran-4k-uhd-google-qled-tv-p-100000062749?shopId=teknosa",
+        "4 (1 Değerlendirme)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/grundig-43-gqf-6600-43-108-ekran-fhd-google-smart-qled-tv-p-100000065425?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-65m80h-65-165-ekran-4k-uhd-mini-led-tv-p-100000063196?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tcl-98p8lgtv-98-248-ekran-4k-144hz-qled-google-qledtv-p-100000063384?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknosa-urun-bulucular",
+        "+1000 Kişi istediği ürünü Akıllı Seçim Robotu ile buldu 🥳 Akıllı Seçim Robotu Sana en uygun ürünü, sana özel hazırlanan sorularla birlikte bulalım!"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hizli-teslimat",
+        "Hızlı Teslimat İstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yardim-kargo-teslimat",
+        "Ücretsiz Kargo 2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz."
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iade",
+        "Kolay İade Ürünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz."
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tv-secim-rehberi",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#cmr_tab_1_100000060451",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451#cmr_tab_2_100000060451",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/favorilerim",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/satici-sorularim",
+        "“Satıcı Sorularım”"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/satici-siparis-sorularim",
+        "“Satıcı sorularım”"
+       ],
+       [
+        "https:\/\/twitter.com\/teknosa",
+        "x"
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/teknosa\/?trk=prof-exp-company-name",
+        "linkedin"
+       ],
+       [
+        "https:\/\/www.youtube.com\/user\/TeknosaKanali",
+        "youtube"
+       ],
+       [
+        "https:\/\/www.instagram.com\/teknosa\/",
+        "instagram"
+       ],
+       [
+        "https:\/\/www.whatsapp.com\/channel\/0029VakI3L323n3hvESfOr2f",
+        "x"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-c-100001001041",
+        "iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-max-c-100001001042",
+        "iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-c-100001001034",
+        "iPhone 17"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-c-100001001036",
+        "iPhone 17 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-max-c-100001001037",
+        "iPhone 17 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-air-c-100001001035",
+        "iPhone Air"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-c-100001001029",
+        "iPhone 16"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-pro-max-c-100001001032",
+        "iPhone 16 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-plus-c-100001001030",
+        "iPhone 16 Plus"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16e-c-5471",
+        "iPhone 16E"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-15-c-100001001025",
+        "iPhone 15"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-13-c-100001001017",
+        "iPhone 13"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s26-5g-c-5935",
+        "Samsung Galaxy S26"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s25-c-5432",
+        "Samsung Galaxy S25"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s24-c-5154",
+        "Samsung Galaxy S24"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ipad-c-5157",
+        "iPad"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/playstation-oyun-konsolu-c-119007001",
+        "Playstation 5"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dyson-airwrap-c-5643",
+        "Dyson Airwrap"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-supurge-c-5635",
+        "Shark Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/roborock-robot-supurge-bc-117005003",
+        "Roborock Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karcher-buharli-temizleyici-bc-117005008",
+        "Karcher Buharlı Temizleyici"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/cep-telefonu-c-100001",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ios-telefon-c-100001001",
+        "iPhone"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yenilenmis-cep-telefonu-c-124001001",
+        "Yenilenmiş Telefon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/android-telefon-c-100001002",
+        "Android Telefonlar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-cep-telefonu-bc-100001",
+        "Samsung Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/laptop-notebook-c-116004",
+        "Laptop \/ Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/oyuncu-bilgisayari-c-116006",
+        "Oyun Bilgisayarı \/ Gaming Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lenovo-laptop-notebook-bc-116004",
+        "Lenovo Laptop"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/monster-gaming-laptop-bc-116006001",
+        "Monster Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/apple-laptop-notebook-bc-116004",
+        "Macbook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyonlar-c-101001",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lg-televizyonlar-bc-101001",
+        "LG Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-televizyon-bc-101001",
+        "Samsung Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyon-c-101001?s=%3Arelevance%3Aekran_boyutu_101-CLS-2100%3A65%2Bin%25C3%25A7%2B%2B",
+        "65 inç TV"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tablet-c-116012",
+        "Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-tablet-bc-116012",
+        "Samsung Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dikey-supurge-c-117005001",
+        "Dikey Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/akilli-saat-c-100004001",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dyson-elektrikli-supurge-bc-117005",
+        "Dyson Süpürgeler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bluetooth-kulaklik-c-10000601",
+        "Bluetooth Kulaklık"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-hava-temizleyici-c-5640",
+        "Shark Hava Temizleyici"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-scooter-c-122002001",
+        "Elektrikli Scooter"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/taksit-ve-alisveris-kredisi-kampanyalari",
+        "Taksit ve Alışveriş Kampanyaları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/preo-b-2459",
+        "Preo"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/birlikte-al-kampanyalari",
+        "Birlikte Al Kampanyaları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ceyiz-seti",
+        "Çeyiz Seti"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/outlet",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/depolari-bosaltiyoruz",
+        "Depoları Boşaltıyoruz"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/okula-donus",
+        "Okula Dönüş Kampanyası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/11-11-indirimleri",
+        "11.11 İndirimleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/black-friday",
+        "Black Friday"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sevgililer-gunu-hediyeleri",
+        "Sevgililer Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/anneler-gunu-hediyeleri",
+        "Anneler Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/paylas-kazan",
+        "Paylaş Kazan"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "Satın Alma Rehberi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/en-iyi-kahve-nasil-icilir",
+        "Kahve Deneyimi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/babalar-gunu-hediyeleri",
+        "Babalar Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurban-bayrami-indirimi",
+        "Kurban Bayramı Kampanyası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yilbasi-hediyeleri",
+        "Yılbaşı Hediyeleri"
+       ],
+       [
+        "https:\/\/blog.teknosa.com\/",
+        "Teknosa Blog"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/e-atik-teknosa",
+        "E-Atık Teknosa"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/genel-bilgi\/",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/insankaynaklari\/",
+        "İnsan Kaynakları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/cevre\/",
+        "Sürdürülebilirlik"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/islem-rehberi",
+        "İşlem Rehberi"
+       ],
+       [
+        "https:\/\/yatirimci.teknosa.com\/",
+        "Yatırımcı İlişkileri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal-satis\/",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/e-sirket.mkk.com.tr\/esir\/Dashboard.jsp#\/sirketbilgileri\/10305",
+        "Bilgi Toplumu Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bilgi-guvenligi-politikasi",
+        "Bilgi Güvenliği Politikası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kisisel-verilerin-korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kvkk-basvuru-formu",
+        "Kişisel Verilerin Korunması Kanunu Başvuru Formu"
+       ],
+       [
+        "https:\/\/partner.teknosa.com\/satici-ol-adim1",
+        "Pazaryeri Satıcı Paneli"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/urun-guvenligi-ve-urun-gericagirma-bildirimleri",
+        "ÜrünGüvenliği ve Ürün Geri Çağırma Bildirimleri"
+       ],
+       [
+        "https:\/\/www.preo.com\/yetkiliservisler\/",
+        "Preo Yetkili Servisler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknolojik-eller",
+        "TeknolojikEller"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/iletisim\/",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoloji-marketi-teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tavsiye-edilen",
+        ""
+       ],
+       [
+        "tel:08502225599",
+        "0850 222 55 99"
+       ],
+       [
+        "https:\/\/www.euronics.com\/",
+        ""
+       ],
+       [
+        "https:\/\/etbis.eticaret.gov.tr\/sitedogrulama\/E4D4706F6F4340EFA480B14917B0AA6C",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karsilastir",
+        "Karşılaştır"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "e3de7d02a5": {
+   "url": "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
+   "ts": "2026-12-14T02:47:41+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Casio Retro Dijital Kol Saati A700w-1adf Fiyatı ve Özellikleri - Teknosa",
+      "ld": [
+       "\n        {\n            \n                  \"@context\": \"https:\/\/schema.org\",\n                  \"@type\": \"WebPage\",\n                  \"name\": \"Casio Retro Dijital Kol Saati A700w 1adf\",\n                  \"description\": \"Casio Retro Dijital Kol Saati A700w 1adf özelliklerini incelemek ve en uygun fiyata satın almak için hemen tıkla!\",\n                  \"url\": \"https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979\",\n                  \"breadcrumb\": {\n                  \"@type\": \"BreadcrumbList\",\n                  \"itemListElement\": [{\n                      \"@type\": \"ListItem\",\n                      \"position\": 1,\n                      \"name\": \"Anasayfa\",\n                      \"item\": \"https:\/\/www.teknosa.com\"\n                  },\n                  \n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 2,\n                      \"name\": \"Telefon\",\n                      \"item\": \"https:\/\/www.teknosa.com\/telefon-c-100\"\n                      },\n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 3,\n                      \"name\": \"Giyilebilir Teknoloji\",\n                      \"item\": \"https:\/\/www.teknosa.com\/giyilebilir-teknoloji-c-100004\"\n                      },\n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 4,\n                      \"name\": \"Kol Saati\",\n                      \"item\": \"https:\/\/www.teknosa.com\/kol-saati-c-100004010\"\n                      },\n                      {\n                      \"@type\": \"ListItem\",\n                      \"position\": 5,\n                      \"name\": \"Kadın Kol Saati\",\n                      \"item\": \"https:\/\/www.teknosa.com\/kadin-kol-saati-c-100004010001\"\n                      }\n                   ]},\n                  \"@graph\":{\n                  \"@type\": \"Product\",\n                  \"name\": \"Casio Retro Dijital Kol Saati A700w 1adf\",\n                  \"description\": \"Casio Retro Dijital Kol Saati A700w 1adf özelliklerini incelemek ve en uygun fiyata satın almak için hemen tıkla!\",\n                  \"category\":  {\n                  \"@type\": \"Thing\",\n                  \"name\": \"Telefon>Giyilebilir Teknoloji>Kol Saati>Kadın Kol Saati\"\n                  },\n                  \"sku\":\"780177979\",\n          \"brand\": {\n          \"@type\": \"Brand\",\n          \"name\": \"Casio\"\n          },\n                  \n                     \"image\":[ \n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/65\/65\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/600\/600\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/100\/100\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" ,\n                        \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780177979\/780177979_0_MC\/675f6f7287c9426587e10cf88c3f9de1.jpg\" \n                        ],\n                    \n                      \"aggregateRating\":{\n                      \"@type\":\"AggregateRating\",\n                      \"ratingValue\":\"0.0\",\n                      \"reviewCount\":\"0\"\n                      },\n                  \n                  \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"url\": \"https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979\",\n                  \n                          \"availability\": \"https:\/\/schema.org\/InStock\",\n                          \"price\": \"3331.15000000\",\n                      \n                  \"priceCurrency\": \"TRY\",\n          \n                  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n              \n                  \"seller\": {\n                  \"@type\": \"organization\",\n                  \n                          \"name\": \"Megasaat\"\n                      \n                  }\n          }}\n      \n        }\n        "
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nKadın Kol Saati\nCasio Kadın Kol Saati\nÜrün Kodu: 780177979\nTüm Özellikleri Gör\n0.0\n(0)\nCasio Retro Dijital Kol Saati A700w-1adf\nPaylaş Kazan\n1 iş günü içinde kargoda\nTaksit Seçenekleri\nSatıcı:\nMegasaat\nSatıcıya Sor\n%6\n3.527,10 TL\n3.331,15 TL\nSepete Ekle\nFiyatı Takip Et\nKarşılaştır\nGüvenli\nAlışveriş\nÜrün Açıklaması\nTeknik Özellikler\nTeslimat ve İade Koşulları\nÖdeme Seçenekleri\nÜrün Değerlendirmeleri\nKullanıcıların Baktıkları Diğer Ürünler\nCasio Dw-5600Ue-1Dr G-Shock Erkek Kol Saati\n10.500,00 ‪TL‬\nRedmi Watch 5 Active Matte Silver (outlet)\n1.234,35 ‪TL‬\nRedmı Note 13 PRO 12+512gb Lavanta Moru\n30.999,00 ‪TL‬\nCasio F-91w-1dg Erkek Kol Saati\n1.342,15 ‪TL‬\nRose Sp-606 Şarjlı Taşınabilir Fm-aw-sw Cep Radyosu\n1.080,87 ‪TL‬\nCasio Edifice Efr-539d-1a2vudf Erkek Kol Saati\n14.219,00 ‪TL‬\nRosefield Obgsg.o83 Kadın Kol Saati\n6.999,99 ‪TL‬\nAdidas Adaost26037 Kadın Yüzük Saat\n6.879,00 ‪TL‬\nPhilips Tar3500\/00 Acil Durum - Outdoor Radyo\n6.499,00 ‪TL‬\nXiaomi Yenilenmiş 13T Pro 512 GB 12 GB RAM Mavi Cep Telefonu (1 Yıl Garantili) - A Kalite\n28.649,00 ‪TL‬\n+1000 Kişi istediği ürünü Akıllı Seçim Robotu ile buldu 🥳\nAkıllı Seçim Robotu\nSana en uygun ürünü, sana özel hazırlanan sorularla birlikte bulalım!\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nDaha Fazla Kadın Kol Saati\nDaha Fazla Casio Kadın Kol Saati\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=NF0A8D8XKX71",
+        "NF0A8D8XKX71×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910007562",
+        "910007562×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=L41731600",
+        "L41731600×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=55OLED810",
+        "55OLED810×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=A700W1ADF",
+        "A700W1ADF×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MLE41910LDV",
+        "MLE41910LDV×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974",
+        "MSM6M974×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/-c-117002002",
+        "Buhar Kazanlı Ütü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/-c-117002003",
+        "Buharlı Ütü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kargom-nerede",
+        "Sipariş Takibi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yardim-merkezi",
+        "Yardım Merkezi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoclub",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tekno-hizmet",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/login",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sepet",
+        "0"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/telefon-c-100",
+        "Telefon & Aksesuar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/klima-c-117007002",
+        "İklimlendirme"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bilgisayar-tablet-c-116",
+        "Bilgisayar & Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tv-ses-goruntu-sistemleri-c-101",
+        "TV, Ses ve Görüntü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/beyaz-esya-ankastre-c-103",
+        "Beyaz Eşya"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-ev-aletleri-c-117",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknosada-yenilenmis-urun-deneyimi",
+        "Yenilenmiş Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/outlet?sort=bestSellerPoint-desc",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iptal-iade",
+        "İptal & İade"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ariza-onarim-hizmetleri",
+        "Arıza ve Onarım Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurulum-hizmetleri",
+        "Kurulum Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoloji-destek-paketleri",
+        "Teknoloji Destek Paketleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kisisel-urunler",
+        "Kişiselleştirilmiş Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hizmet-uyelik-paketleri",
+        "Hizmet Üyelik Paketleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ek-garanti-ve-koruma",
+        "Ek Garanti ve Koruma"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/eskisini-getir-yeniyi-gotur",
+        "Eskisini Getir Yenisini Götür"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal-hizmet-cozumleri",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/magaza-bul",
+        "Mağazalarımız"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/pazaryeri-saticisi-ol",
+        "Pazaryeri Satıcı Ol \/ Satıcı Girişi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/eskisini-getir-yeniyi-g%C3%B6t%C3%BCr",
+        "Eskisini Getir Yenisini Götür"
+       ],
+       [
+        "https:\/\/www.facebook.com\/teknosa",
+        "facebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/giyilebilir-teknoloji-c-100004",
+        "Giyilebilir Teknoloji"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kol-saati-c-100004010",
+        "Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kadin-kol-saati-c-100004010001",
+        "Kadın Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-kadin-kol-saati-bc-100004010001",
+        "Casio Kadın Kol Saati"
+       ],
+       [
+        "javascript:;",
+        "(0)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-b-289",
+        "Casio"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/magaza\/megasaat",
+        "Megasaat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979#pdp_payment_content_1",
+        "Kredi \/ Banka Kartı"
+       ],
+       [
+        "mailto:bilgilendirme@teknosa.com",
+        "bilgilendirme@teknosa.com"
+       ],
+       [
+        "javascript:void(0);",
+        "Kullanıcıların Baktıkları Diğer Ürünler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-dw-5600ue-1dr-g-shock-erkek-kol-saati-p-780189575?shopId=3395",
+        ""
+       ],
+       [
+        "javascript:void(0)",
+        "Sepete Ekle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/redmi-watch-5-active-matte-silver-outlet-p-202612040111?shopId=teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/redmi-note-13-pro-12512gb-lavanta-moru-p-125079432?shopId=3736",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-f-91w-1dg-erkek-kol-saati-p-780165209?shopId=8597",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/rose-sp-606-sarjli-tasinabilir-fm-aw-sw-cep-radyosu-p-781171360?shopId=2197",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-edifice-efr-539d-1a2vudf-erkek-kol-saati-p-780220041?shopId=3395",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/rosefield-obgsgo83-kadin-kol-saati-p-780183120?shopId=2664",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/adidas-adaost26037-kadin-yuzuk-saat-p-780219154?shopId=2371",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-tar350000-acil-durum-outdoor-radyo-p-781171422?shopId=2077",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yenilenmis-xiaomi-13t-pro-512-gb-12-gb-ram-mavi-cep-telefonu-1-yil-garantili-a-kalite-p-790183317?shopId=2442",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknosa-urun-bulucular",
+        "+1000 Kişi istediği ürünü Akıllı Seçim Robotu ile buldu 🥳 Akıllı Seçim Robotu Sana en uygun ürünü, sana özel hazırlanan sorularla birlikte bulalım!"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hizli-teslimat",
+        "Hızlı Teslimat İstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yardim-kargo-teslimat",
+        "Ücretsiz Kargo 2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz."
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iade",
+        "Kolay İade Ürünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz."
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-kad%C4%B1n-kol-saati-bc-100004010001",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979#cmr_tab_1_780177979",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979#cmr_tab_2_780177979",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/favorilerim",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/satici-sorularim",
+        "“Satıcı Sorularım”"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/hesabim\/satici-siparis-sorularim",
+        "“Satıcı sorularım”"
+       ],
+       [
+        "https:\/\/twitter.com\/teknosa",
+        "x"
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/teknosa\/?trk=prof-exp-company-name",
+        "linkedin"
+       ],
+       [
+        "https:\/\/www.youtube.com\/user\/TeknosaKanali",
+        "youtube"
+       ],
+       [
+        "https:\/\/www.instagram.com\/teknosa\/",
+        "instagram"
+       ],
+       [
+        "https:\/\/www.whatsapp.com\/channel\/0029VakI3L323n3hvESfOr2f",
+        "x"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-c-100001001041",
+        "iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-max-c-100001001042",
+        "iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-c-100001001034",
+        "iPhone 17"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-c-100001001036",
+        "iPhone 17 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-max-c-100001001037",
+        "iPhone 17 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-air-c-100001001035",
+        "iPhone Air"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-c-100001001029",
+        "iPhone 16"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-pro-max-c-100001001032",
+        "iPhone 16 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-plus-c-100001001030",
+        "iPhone 16 Plus"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16e-c-5471",
+        "iPhone 16E"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-15-c-100001001025",
+        "iPhone 15"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-13-c-100001001017",
+        "iPhone 13"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s26-5g-c-5935",
+        "Samsung Galaxy S26"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s25-c-5432",
+        "Samsung Galaxy S25"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-galaxy-s24-c-5154",
+        "Samsung Galaxy S24"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ipad-c-5157",
+        "iPad"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/playstation-oyun-konsolu-c-119007001",
+        "Playstation 5"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dyson-airwrap-c-5643",
+        "Dyson Airwrap"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-supurge-c-5635",
+        "Shark Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/roborock-robot-supurge-bc-117005003",
+        "Roborock Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karcher-buharli-temizleyici-bc-117005008",
+        "Karcher Buharlı Temizleyici"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/cep-telefonu-c-100001",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ios-telefon-c-100001001",
+        "iPhone"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yenilenmis-cep-telefonu-c-124001001",
+        "Yenilenmiş Telefon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/android-telefon-c-100001002",
+        "Android Telefonlar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-cep-telefonu-bc-100001",
+        "Samsung Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/laptop-notebook-c-116004",
+        "Laptop \/ Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/oyuncu-bilgisayari-c-116006",
+        "Oyun Bilgisayarı \/ Gaming Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lenovo-laptop-notebook-bc-116004",
+        "Lenovo Laptop"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/monster-gaming-laptop-bc-116006001",
+        "Monster Notebook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/apple-laptop-notebook-bc-116004",
+        "Macbook"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyonlar-c-101001",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lg-televizyonlar-bc-101001",
+        "LG Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-televizyon-bc-101001",
+        "Samsung Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyon-c-101001?s=%3Arelevance%3Aekran_boyutu_101-CLS-2100%3A65%2Bin%25C3%25A7%2B%2B",
+        "65 inç TV"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tablet-c-116012",
+        "Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-tablet-bc-116012",
+        "Samsung Tablet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dikey-supurge-c-117005001",
+        "Dikey Süpürge"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/akilli-saat-c-100004001",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/dyson-elektrikli-supurge-bc-117005",
+        "Dyson Süpürgeler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bluetooth-kulaklik-c-10000601",
+        "Bluetooth Kulaklık"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/shark-hava-temizleyici-c-5640",
+        "Shark Hava Temizleyici"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/elektrikli-scooter-c-122002001",
+        "Elektrikli Scooter"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/taksit-ve-alisveris-kredisi-kampanyalari",
+        "Taksit ve Alışveriş Kampanyaları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/preo-b-2459",
+        "Preo"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/birlikte-al-kampanyalari",
+        "Birlikte Al Kampanyaları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ceyiz-seti",
+        "Çeyiz Seti"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/outlet",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/depolari-bosaltiyoruz",
+        "Depoları Boşaltıyoruz"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/okula-donus",
+        "Okula Dönüş Kampanyası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/11-11-indirimleri",
+        "11.11 İndirimleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/black-friday",
+        "Black Friday"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sevgililer-gunu-hediyeleri",
+        "Sevgililer Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/anneler-gunu-hediyeleri",
+        "Anneler Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/paylas-kazan",
+        "Paylaş Kazan"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "Satın Alma Rehberi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/en-iyi-kahve-nasil-icilir",
+        "Kahve Deneyimi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/babalar-gunu-hediyeleri",
+        "Babalar Günü Hediyeleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurban-bayrami-indirimi",
+        "Kurban Bayramı Kampanyası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yilbasi-hediyeleri",
+        "Yılbaşı Hediyeleri"
+       ],
+       [
+        "https:\/\/blog.teknosa.com\/",
+        "Teknosa Blog"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/e-atik-teknosa",
+        "E-Atık Teknosa"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/genel-bilgi\/",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/insankaynaklari\/",
+        "İnsan Kaynakları"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/cevre\/",
+        "Sürdürülebilirlik"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/islem-rehberi",
+        "İşlem Rehberi"
+       ],
+       [
+        "https:\/\/yatirimci.teknosa.com\/",
+        "Yatırımcı İlişkileri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal-satis\/",
+        "Kurumsal Satış"
+       ],
+       [
+        "https:\/\/e-sirket.mkk.com.tr\/esir\/Dashboard.jsp#\/sirketbilgileri\/10305",
+        "Bilgi Toplumu Hizmetleri"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bilgi-guvenligi-politikasi",
+        "Bilgi Güvenliği Politikası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kisisel-verilerin-korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kvkk-basvuru-formu",
+        "Kişisel Verilerin Korunması Kanunu Başvuru Formu"
+       ],
+       [
+        "https:\/\/partner.teknosa.com\/satici-ol-adim1",
+        "Pazaryeri Satıcı Paneli"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/urun-guvenligi-ve-urun-gericagirma-bildirimleri",
+        "ÜrünGüvenliği ve Ürün Geri Çağırma Bildirimleri"
+       ],
+       [
+        "https:\/\/www.preo.com\/yetkiliservisler\/",
+        "Preo Yetkili Servisler"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknolojik-eller",
+        "TeknolojikEller"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/kurumsal\/iletisim\/",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/teknoloji-marketi-teknosa",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/tavsiye-edilen",
+        ""
+       ],
+       [
+        "tel:08502225599",
+        "0850 222 55 99"
+       ],
+       [
+        "https:\/\/www.euronics.com\/",
+        ""
+       ],
+       [
+        "https:\/\/etbis.eticaret.gov.tr\/sitedogrulama\/E4D4706F6F4340EFA480B14917B0AA6C",
+        ""
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karsilastir",
+        "Karşılaştır"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
      }
     }
    ]
