@@ -31,10 +31,11 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T20:06:48+03:00",
+ "ev_ajan_son": "2026-12-13T20:52:10+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "A700W-1ADF": "2026-12-13T18:03+03:00",
+  "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-12T23:51+03:00"
  },
@@ -59,6 +60,16 @@
   "ara|A700W-1ADF|teknosa": "2026-12-13T17:58:35+03:00",
   "ara|A700W-1ADF|trendyol": "2026-12-13T17:57:25+03:00",
   "ara|A700W-1ADF|vatan": "2026-12-13T17:59:08+03:00",
+  "ara|L41731600|amazon": "2026-12-13T20:51:12+03:00",
+  "ara|L41731600|beymen": "2026-12-13T20:52:10+03:00",
+  "ara|L41731600|hepsiburada": "2026-12-13T20:50:58+03:00",
+  "ara|L41731600|idefix": "2026-12-13T20:52:02+03:00",
+  "ara|L41731600|mediamarkt": "2026-12-13T20:51:47+03:00",
+  "ara|L41731600|n11": "2026-12-13T20:51:20+03:00",
+  "ara|L41731600|pttavm": "2026-12-13T20:51:28+03:00",
+  "ara|L41731600|teknosa": "2026-12-13T20:51:37+03:00",
+  "ara|L41731600|trendyol": "2026-12-13T20:51:06+03:00",
+  "ara|L41731600|vatan": "2026-12-13T20:51:55+03:00",
   "ara|MLE.41910.LDV|amazon": "2026-12-12T23:49:44+03:00",
   "ara|MLE.41910.LDV|beymen": "2026-12-12T23:51:16+03:00",
   "ara|MLE.41910.LDV|hepsiburada": "2026-12-12T23:49:22+03:00",
@@ -550,7 +561,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T20:29+03:00",
+ "last_check": "2026-12-13T20:52+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -664,6 +675,16 @@
    "store": "trendyol.com",
    "title": "Casio Cas-a700w1adf Retro Kol Saati",
    "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147"
+  },
+  "08533f8220": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "08533f8220",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118"
   },
   "0a1af4c96f": {
    "added": "2026-12-12T23:27+03:00",
@@ -883,6 +904,26 @@
    "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW"
   },
+  "1cb96500cd": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "1cb96500cd",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q"
+  },
+  "21a0ae4ba9": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "21a0ae4ba9",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615"
+  },
   "26876c932d": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 0,
@@ -955,6 +996,36 @@
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377"
   },
+  "27f2a00edd": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "27f2a00edd",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0B51Y16T3"
+  },
+  "2d2a5f3d77": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "2d2a5f3d77",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR"
+  },
+  "2d2e5e0d84": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "2d2e5e0d84",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388"
+  },
   "2e573221d8": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -992,6 +1063,16 @@
    "title": "Casio A700W-1ADF Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW"
   },
+  "2f52270561": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "2f52270561",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001469"
+  },
   "2fa8cdacc9": {
    "added": "2026-12-13T20:07+03:00",
    "ev": true,
@@ -1021,7 +1102,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T20:29+03:00",
+   "last_seen": "2026-12-13T20:52+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1113,6 +1194,26 @@
    "title": "Casio A700w-1adf Erkek Kol Saati Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline"
   },
+  "35fbe1c8c2": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "35fbe1c8c2",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5"
+  },
+  "38f89cbfba": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "38f89cbfba",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/salomon-supercross-4-gtx-gore-tex-l41731600-outdoor-erkek-spor-ayakkabi-p-966981109"
+  },
   "398c0e0b0b": {
    "added": "2026-12-12T23:27+03:00",
    "cand_count": 0,
@@ -1148,6 +1249,26 @@
    "store": "amazon.com.tr",
    "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/MLE-41910-LDV-Mondaine-Doppio-Solar-Erkek/dp/B0FJ8JMD88"
+  },
+  "3d652d09f4": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "3d652d09f4",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA"
+  },
+  "3ef4e7e28a": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "3ef4e7e28a",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0BS9QP1TK"
   },
   "40fb2758bc": {
    "added": "2026-12-13T18:57+03:00",
@@ -1287,7 +1408,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:29+03:00",
+   "last_seen": "2026-12-13T20:52+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1534,6 +1655,16 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=1225226"
   },
+  "6432f10e29": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "6432f10e29",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001470"
+  },
   "67078c1018": {
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
@@ -1751,6 +1882,16 @@
    "store": "hepsiburada.com",
    "title": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186"
+  },
+  "75725e4618": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "75725e4618",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885"
   },
   "76bd679287": {
    "added": "2026-12-13T16:25+03:00",
@@ -2297,6 +2438,16 @@
    "store": "pttavm.com",
    "title": "A700W-1ADF Casio Retro Unisex Kol Saati",
    "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597"
+  },
+  "9ac608dc14": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "9ac608dc14",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLB9LCY6"
   },
   "9af3de1141": {
    "added": "2026-12-13T18:03+03:00",
@@ -3349,6 +3500,36 @@
    "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch"
   },
+  "c23f09f181": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "c23f09f181",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-siyah-95595917"
+  },
+  "c34a2d8fa9": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "c34a2d8fa9",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/supercross-4-gtx-siyah-erkek-gore-tex-kosu-ayakkabisi-l41731600-pm-HBC0000GY5WL8"
+  },
+  "c3c3850607": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "c3c3850607",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001473"
+  },
   "cfd99efcd8": {
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
@@ -3600,6 +3781,16 @@
    "title": "77OLED910/12 65OLED910/12 55OLED910/12 42OLED810/12 48OLED810/12 55OLED810/12 Mikrofonlu Google Smart Tv Kumanda",
    "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225"
   },
+  "dafa04eb7a": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "dafa04eb7a",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770"
+  },
   "dbcb0b2d93": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -3672,6 +3863,16 @@
    "store": "teknosa.com",
    "title": "Casio Retro Dijital Kol Saati A700w 1adf",
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979"
+  },
+  "e71107c220": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "e71107c220",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/salomon-supercross-4-gore-tex-siyah-erkek-kosu-antrenman-ayakkabisi-l41731600-p-2001095691"
   },
   "e86f47b809": {
    "added": "2026-12-13T18:25+03:00",
@@ -4000,6 +4201,16 @@
    "store": "amazon.com.tr",
    "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
+  "ffbd602e1c": {
+   "added": "2026-12-13T20:52+03:00",
+   "ev": true,
+   "id": "ffbd602e1c",
+   "product": "L41731600",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001467"
   }
  },
  "search_usage": {
