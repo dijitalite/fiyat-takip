@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T21:59+03:00",
+ "guncelleme": "2026-12-13T22:01+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T21:59+03:00",
+     "son": "2026-12-13T22:00+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T21:59+03:00",
+     "son": "2026-12-13T22:00+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -132,7 +132,7 @@
      "satici": "",
      "fiyat": 3136.0,
      "stokta": true,
-     "son": "2026-12-13T21:44+03:00",
+     "son": "2026-12-13T21:59+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=681490",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -327,52 +327,52 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": null,
-   "en_dusuk_magaza": "",
+   "en_dusuk": 6258.0,
+   "en_dusuk_magaza": "bizdehesapli.com",
    "magazalar": [
     {
-     "magaza": "hepsiburada.com",
+     "magaza": "bizdehesapli.com",
      "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6",
-     "durum": "ev cihazı bekleniyor",
+     "fiyat": 6258.0,
+     "stokta": true,
+     "son": "2026-12-13T22:01+03:00",
+     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "fark": 0.0
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "Ucuz Sepet",
+     "fiyat": 7421.57,
+     "stokta": true,
+     "son": "2026-12-13T21:59+03:00",
+     "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+     "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": null
+     "fark": 18.6
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 8483.79,
+     "stokta": true,
+     "son": "2026-12-13T21:59+03:00",
+     "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "fark": 35.6
     },
     {
      "magaza": "n11.com",
      "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
+     "fiyat": 8592.41,
+     "stokta": true,
+     "son": "2026-12-13T21:59+03:00",
      "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-001-156340128",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "bizdehesapli.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-     "durum": "bekliyor",
-     "en_ucuz": false,
-     "fark": null
+     "fark": 37.3
     },
     {
      "magaza": "724alsak.com",
@@ -381,7 +381,7 @@
      "stokta": null,
      "son": "",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
-     "durum": "bekliyor",
+     "durum": "eşleşmiyor",
      "en_ucuz": false,
      "fark": null
     }
