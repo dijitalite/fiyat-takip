@@ -1,106 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "ara|MLE.41910.LBV|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|trendyol",
-   "url": "https://www.trendyol.com/sr?q=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "trendyol",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|amazon",
-   "url": "https://www.amazon.com.tr/s?k=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "amazon",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|n11",
-   "url": "https://www.n11.com/arama?q=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|pttavm",
-   "url": "https://www.pttavm.com/arama?q=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "pttavm",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "teknosa",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/MLE.41910.LBV/",
-   "urun": "MLE.41910.LBV",
-   "magaza": "vatan",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|idefix",
-   "url": "https://www.idefix.com/arama?q=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "idefix",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "ara|MLE.41910.LBV|beymen",
-   "url": "https://www.beymen.com/tr/search?q=MLE.41910.LBV",
-   "urun": "MLE.41910.LBV",
-   "magaza": "beymen",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
    "id": "kara|MLE.41910.LBV|cimri",
    "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+MLE.41910.LBV",
    "urun": "MLE.41910.LBV",
@@ -121,10 +21,46 @@
    ]
   },
   {
+   "id": "387a5647ff",
+   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "edf6f49b14",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+   "urun": "MLE.41910.LBV",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "b17f8080eb",
+   "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
+   "urun": "MLE.41910.LBV",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "1a8cba0279",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "yon|3baab277f9",
+   "url": "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260",
+   "urun": "MLE.41910.LBV",
+   "magaza": "Boyner"
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|5c606448d8",
+   "url": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11"
   },
   {
    "id": "yon|6cae65f826",
@@ -145,34 +81,22 @@
    "magaza": "epey"
   },
   {
-   "id": "yon|bc011d0ca7",
-   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
-   "urun": "55OLED810",
-   "magaza": "epey"
-  },
-  {
-   "id": "yon|5c606448d8",
-   "url": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|dadc623dca",
-   "url": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11"
-  },
-  {
    "id": "yon|9610b60a5a",
    "url": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
    "urun": "MLE.41910.LBV",
    "magaza": "Hepsiburada"
   },
   {
-   "id": "yon|3baab277f9",
-   "url": "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260",
+   "id": "yon|bc011d0ca7",
+   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
+   "id": "yon|dadc623dca",
+   "url": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
    "urun": "MLE.41910.LBV",
-   "magaza": "Boyner"
+   "magaza": "n11"
   },
   {
    "id": "6bba942317",
