@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T02:42+03:00",
+ "guncelleme": "2026-12-14T02:45+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-14T02:42+03:00",
+     "son": "2026-12-14T02:43+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-14T02:42+03:00",
+     "son": "2026-12-14T02:43+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -121,7 +121,7 @@
      "satici": "en düşük (2 satıcı)",
      "fiyat": 2939.25,
      "stokta": true,
-     "son": "2026-12-14T01:56+03:00",
+     "son": "2026-12-14T02:43+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -143,7 +143,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-14T01:56+03:00",
+     "son": "2026-12-14T02:43+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -282,7 +282,7 @@
      "satici": "",
      "fiyat": 7499.9,
      "stokta": true,
-     "son": "2026-12-14T01:56+03:00",
+     "son": "2026-12-14T02:43+03:00",
      "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -335,7 +335,7 @@
      "satici": "",
      "fiyat": 6258.0,
      "stokta": true,
-     "son": "2026-12-14T02:42+03:00",
+     "son": "2026-12-14T02:43+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -392,8 +392,19 @@
    "ad": "mondaine solar",
    "hedef": 21000.0,
    "en_dusuk": 23550.0,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk_magaza": "hepsiburada.com",
    "magazalar": [
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-14T02:43+03:00",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "fark": 0.0
+    },
     {
      "magaza": "n11.com",
      "satici": "",
@@ -406,12 +417,12 @@
      "fark": 0.0
     },
     {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
+     "magaza": "boyner.com.tr",
+     "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-14T02:42+03:00",
-     "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+     "son": "2026-12-14T02:45+03:00",
+     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
      "fark": 0.0
@@ -437,17 +448,6 @@
      "durum": "izleniyor",
      "en_ucuz": true,
      "fark": 0.0
-    },
-    {
-     "magaza": "boyner.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
-     "durum": "bekliyor",
-     "en_ucuz": false,
-     "fark": null
     }
    ]
   }

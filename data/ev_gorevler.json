@@ -1,30 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "kaysf|MLE.41910.LBV|cimri",
-   "url": "https://www.cimri.com/kol-saatleri/en-ucuz-mondaine-doppio-mle-41910-lbv-solar-erkek-kol-saati-fiyatlari,2554084352",
-   "urun": "MLE.41910.LBV",
-   "magaza": "cimri"
-  },
-  {
-   "id": "0011d570f4",
-   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
-   "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "719f93c5e5",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "94a65f05e7",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11.com"
-  },
-  {
    "id": "274b884a5e",
    "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
    "urun": "MLE.41910.LBV",
@@ -65,6 +41,18 @@
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "0011d570f4",
+   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "387a5647ff",
+   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "6bba942317",
@@ -141,6 +129,12 @@
   {
    "id": "1a8cba0279",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "719f93c5e5",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
    "urun": "MLE.41910.LBV",
    "magaza": "n11.com"
   },
@@ -227,12 +221,6 @@
    "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638",
    "urun": "910-007562",
    "magaza": "n11.com"
-  },
-  {
-   "id": "387a5647ff",
-   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
-   "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "4160679e1e",
