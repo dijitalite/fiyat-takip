@@ -183,6 +183,27 @@ class MainActivity : Activity() {
             setOnClickListener { pilIzni() }
         }
         k2.ekle(pil, 10)
+        val sesDugme = Button(this).apply {
+            text = "Hedef fiyat uyarı sesi: dinle"; setTextColor(TEXT); isAllCaps = false
+            background = yuvarlak(CARD2, LINE, 10)
+            setOnClickListener {
+                hedefBildir(this@MainActivity, 1, "🎯 Deneme: hedef fiyat uyarısı", "Bir ürün hedef fiyatına indiğinde bu ses çalar.")
+            }
+        }
+        k2.ekle(sesDugme, 10)
+        if (Build.VERSION.SDK_INT >= 26) {
+            val sesSec = Button(this).apply {
+                text = "Uyarı sesini değiştir"; setTextColor(TEXT); isAllCaps = false
+                background = yuvarlak(CARD2, LINE, 10)
+                setOnClickListener {
+                    hedefKanaliOlustur(this@MainActivity)
+                    startActivity(Intent(Settings.ACTION_CHANNEL_NOTIFICATION_SETTINGS)
+                        .putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
+                        .putExtra(Settings.EXTRA_CHANNEL_ID, TakipServisi.HEDEF_KANAL))
+                }
+            }
+            k2.ekle(sesSec, 10)
+        }
         if (Build.VERSION.SDK_INT >= 31) {
             val alarm = Button(this).apply {
                 text = "Turları zamanında başlat (alarm izni)"; setTextColor(TEXT); isAllCaps = false

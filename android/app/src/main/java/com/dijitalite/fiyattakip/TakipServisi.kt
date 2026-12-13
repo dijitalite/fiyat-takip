@@ -46,6 +46,7 @@ class TakipServisi : Service() {
     companion object {
         const val KANAL = "takip"
         const val TUR = "com.dijitalite.fiyattakip.TUR"
+        const val HEDEF_KANAL = "hedef_fiyat"
         const val BILDIRIM_NO = 7
         private val gunluk = ArrayDeque<String>()
         var sonTur: String = "henüz yok"
@@ -135,8 +136,10 @@ class TakipServisi : Service() {
 
     private fun kanalOlustur() {
         if (Build.VERSION.SDK_INT >= 26) {
+            val nm = getSystemService(NotificationManager::class.java)
             val k = NotificationChannel(KANAL, "Fiyat takibi", NotificationManager.IMPORTANCE_LOW)
-            getSystemService(NotificationManager::class.java).createNotificationChannel(k)
+            nm.createNotificationChannel(k)
+            hedefKanaliOlustur(this)
         }
     }
 
@@ -151,6 +154,35 @@ class TakipServisi : Service() {
             .setContentIntent(ac)
             .setOngoing(true)
             .build()
+    }
+
+    /** data/ozet.json'a bakar; hedef fiyata inen ürün için kendi sesiyle bildirim verir.
+     *  Aynı fiyat için bir kez çalar; fiyat daha da düşerse yeniden çalar, hedefin üstüne çıkınca sıfırlanır. */
+    private fun hedefKontrol() {
+        try {
+            val metin = gh.oku("data/ozet.json") ?: return
+            val urunler = JSONObject(metin).optJSONArray("urunler") ?: return
+            val sp = getSharedPreferences("hedef_bildirim", Context.MODE_PRIVATE)
+            for (i in 0 until urunler.length()) {
+                val u = urunler.getJSONObject(i)
+                val kod = u.optString("kod")
+                if (u.isNull("hedef") || u.isNull("en_dusuk")) continue
+                val hedef = u.optDouble("hedef"); val fiyat = u.optDouble("en_dusuk")
+                val onceki = sp.getFloat(kod, -1f).toDouble()
+                if (fiyat > hedef) {
+                    if (onceki > 0) sp.edit().remove(kod).apply()
+                    continue
+                }
+                if (onceki > 0 && fiyat >= onceki * 0.99) continue
+                sp.edit().putFloat(kod, fiyat.toFloat()).apply()
+                val tl = String.format(Locale("tr"), "%,.2f TL", fiyat)
+                hedefBildir(this, kod.hashCode(), "🎯 Hedef fiyat: ${u.optString("ad")}",
+                    "$tl · ${u.optString("en_dusuk_magaza")} (hedef ${String.format(Locale("tr"), "%,.0f TL", hedef)})")
+                kayit("Hedef fiyata ulaşıldı: ${u.optString("ad")} $tl")
+            }
+        } catch (e: Exception) {
+            kayit("Hedef kontrolü yapılamadı: ${e.message}")
+        }
     }
 
     private fun bildirimGuncelle(metin: String) {
@@ -265,6 +297,7 @@ class TakipServisi : Service() {
             try {
                 gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma (tur sürüyor)")
                 gh.kontrolBaslat()
+                hedefKontrol()
                 kayit("${yapilan.size}/$toplam sayfa okundu, sonuçlar gönderildi.")
                 val yeni = gorevleriAl().filter { it.getString("id") !in yapilan }
                 ana.post {
@@ -289,6 +322,7 @@ class TakipServisi : Service() {
             try {
                 if (metin != null) gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma")
                 gh.kontrolBaslat()
+                hedefKontrol()
                 kayit("Tur bitti: " + sayac.entries.joinToString(", ") { "${it.value} ${it.key}" } + " sayfası okundu.")
                 sonTur = SimpleDateFormat("HH:mm", Locale("tr")).format(Date())
                 ana.post { bildirimGuncelle("Son tur $sonTur · ${sonuc.length()} sayfa okundu") }
