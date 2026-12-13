@@ -1,6 +1,126 @@
 {
  "gorevler": [
   {
+   "id": "ara|910-007562|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=910-007562",
+   "urun": "910-007562",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|trendyol",
+   "url": "https://www.trendyol.com/sr?q=910-007562",
+   "urun": "910-007562",
+   "magaza": "trendyol",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|amazon",
+   "url": "https://www.amazon.com.tr/s?k=910-007562",
+   "urun": "910-007562",
+   "magaza": "amazon",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|n11",
+   "url": "https://www.n11.com/arama?q=910-007562",
+   "urun": "910-007562",
+   "magaza": "n11",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|pttavm",
+   "url": "https://www.pttavm.com/arama?q=910-007562",
+   "urun": "910-007562",
+   "magaza": "pttavm",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=910-007562",
+   "urun": "910-007562",
+   "magaza": "teknosa",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=910-007562",
+   "urun": "910-007562",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/910-007562/",
+   "urun": "910-007562",
+   "magaza": "vatan",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|idefix",
+   "url": "https://www.idefix.com/arama?q=910-007562",
+   "urun": "910-007562",
+   "magaza": "idefix",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "ara|910-007562|beymen",
+   "url": "https://www.beymen.com/tr/search?q=910-007562",
+   "urun": "910-007562",
+   "magaza": "beymen",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "kara|910-007562|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+910-007562",
+   "urun": "910-007562",
+   "magaza": "cimri",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
+   "id": "kara|910-007562|epey",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+910-007562",
+   "urun": "910-007562",
+   "magaza": "epey",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -29,6 +149,18 @@
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|bc8e5c5cab",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925",
+   "urun": "910-007562",
+   "magaza": "Bizdehesapli"
+  },
+  {
+   "id": "yon|e934b548e3",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261",
+   "urun": "910-007562",
+   "magaza": "724alsak.com"
   },
   {
    "id": "6bba942317",

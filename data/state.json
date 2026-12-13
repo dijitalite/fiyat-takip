@@ -7,6 +7,12 @@
    ],
    "ts": "2026-12-13T18:17+03:00"
   },
+  "910-007562": {
+   "pages": [
+    "https://www.akakce.com/mouse/en-ucuz-logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-fiyati,1302319509.html"
+   ],
+   "ts": "2026-12-13T21:51+03:00"
+  },
   "A700W-1ADF": {
    "pages": [
     "https://www.akakce.com/kol-saati/en-ucuz-casio-a700w-1adf-fiyati,541525632.html"
@@ -159,6 +165,33 @@
     }
    ],
    "ts": "2026-12-13T18:17+03:00"
+  },
+  "910-007562": {
+   "cozulen": {
+    "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925": ""
+   },
+   "ilanlar": [
+    {
+     "baslik": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
+     "fiyat": 6386.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925",
+     "magaza": "Bizdehesapli",
+     "satici": "",
+     "url": ""
+    },
+    {
+     "baslik": "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah",
+     "fiyat": 6643.09,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261",
+     "magaza": "724alsak.com",
+     "satici": "",
+     "url": ""
+    }
+   ],
+   "ts": "2026-12-13T21:51+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -563,7 +596,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T21:49+03:00",
+ "last_check": "2026-12-13T21:51+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1379,7 +1412,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T21:49+03:00",
+   "last_seen": "2026-12-13T21:51+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1832,7 +1865,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T21:49+03:00",
+   "last_seen": "2026-12-13T21:51+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5024,6 +5057,18 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|bc8e5c5cab": {
+   "link": "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925",
+   "magaza": "Bizdehesapli",
+   "satici": "",
+   "urun": "910-007562"
+  },
+  "yon|e934b548e3": {
+   "link": "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261",
+   "magaza": "724alsak.com",
+   "satici": "",
+   "urun": "910-007562"
   }
  }
 }
