@@ -1143,8 +1143,8 @@
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-13T19:30+03:00",
-   "match": "model kodu eşleşti",
-   "mismatch": false,
+   "match": "aksesuar ilanı ('kumanda')",
+   "mismatch": true,
    "offers": [
     {
      "fiyat": 433.33,
@@ -1369,8 +1369,8 @@
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-13T19:30+03:00",
-   "match": "model kodu eşleşti",
-   "mismatch": false,
+   "match": "başlıkta başka model var (77OLED810)",
+   "mismatch": true,
    "offers": [
     {
      "fiyat": 189999.0,
@@ -1956,8 +1956,8 @@
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-13T19:30+03:00",
-   "match": "model kodu eşleşti",
-   "mismatch": false,
+   "match": "aksesuar ilanı ('kumanda')",
+   "mismatch": true,
    "offers": [
     {
      "fiyat": 999.0,
@@ -3541,8 +3541,8 @@
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-13T19:30+03:00",
-   "match": "model kodu eşleşti",
-   "mismatch": false,
+   "match": "aksesuar ilanı ('kumanda')",
+   "mismatch": true,
    "offers": [
     {
      "fiyat": 844.65,
