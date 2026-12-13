@@ -43,7 +43,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T23:04:25+03:00",
+ "ev_ajan_son": "2026-12-13T23:05:44+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -816,7 +816,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T23:05+03:00",
+ "last_check": "2026-12-13T23:08+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1375,12 +1375,36 @@
   },
   "23fee1fde6": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 8414.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "en düşük (2 satıcı)": {
+     "fiyat": 8414.0,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:05:44+03:00",
    "id": "23fee1fde6",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8414.0,
+     "satici": "en düşük (2 satıcı)",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "The North Face CLYFFE MID INSULATED WP Erkek Trekking Bot Ve Ayakkabısı NF0A8D8XKX71 Siyah : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/CLYFFE-INSULATED-Trekking-Ayakkab%C4%B1s%C4%B1-NF0A8D8XKX71/dp/B0HNWQNGZG"
   },
   "2603cbe83c": {
@@ -1744,7 +1768,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T23:05+03:00",
+   "last_seen": "2026-12-13T23:07+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2082,6 +2106,17 @@
    "title": "Salomon Supercross 4 GTX Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA"
   },
+  "3d7b83bcf1": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "3d7b83bcf1",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-40-p-1191377274?merchantId=1483"
+  },
   "3ef4e7e28a": {
    "added": "2026-12-13T20:52+03:00",
    "ev": true,
@@ -2097,12 +2132,37 @@
   },
   "405e39f2e5": {
    "added": "2026-12-13T23:05+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 8365.5,
+   "confirmed_seller": "",
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8365.5,
+     "stokta": true,
+     "zaman": "2026-12-13T23:07+03:00"
+    }
+   },
    "id": "405e39f2e5",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:08+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8365.5,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "satici_adi": "Macera Cumhuriyeti",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "idefix.com",
+   "title": "The North Face Clyffe İzolasyonlu Su Geçirmez Bot NF0A8D8XKX71",
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=6061"
   },
   "40fb2758bc": {
@@ -2299,7 +2359,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:05+03:00",
+   "last_seen": "2026-12-13T23:07+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2319,12 +2379,36 @@
   },
   "52936943d0": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 9349.15,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 9349.15,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:05:13+03:00",
    "id": "52936943d0",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9349.15,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "The North Face CLYFFE MID INSULATED WP Erkek Trekking Bot Ve Ayakkabısı NF0A8D8XKX71 Siyah",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318"
   },
   "5354bf464c": {
@@ -2585,6 +2669,17 @@
    "status": "approved",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Clyffe-%C4%B0zolasyonlu-Unisex-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0HT43DXZ4"
+  },
+  "63b37a2a36": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "63b37a2a36",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587?merchantId=587606"
   },
   "6432f10e29": {
    "added": "2026-12-13T20:52+03:00",
@@ -3307,12 +3402,86 @@
   },
   "8608329e87": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 6623.28,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6623.28,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:05:27+03:00",
    "id": "8608329e87",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9999.0,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 9199.2,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 12749.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 9179.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 8499.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 11499.0,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 11046.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 8924.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 12749.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 11729.15,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 6623.28,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "The North Face M Bergen Mid Wp Erkek Outdoor Botu NF0A8D8WW9O1 Siyah",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1216331642"
   },
   "86e14f2548": {
@@ -3496,6 +3665,28 @@
    "store": "n11.com",
    "title": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
+  },
+  "8f76dda30b": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "8f76dda30b",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=587606"
+  },
+  "917dbd1361": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "917dbd1361",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=104929"
   },
   "919a9e11fa": {
    "added": "2026-12-13T23:04+03:00",
@@ -3877,12 +4068,36 @@
   },
   "aaca913761": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 8414.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "en düşük (3 satıcı)": {
+     "fiyat": 8414.0,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:05:36+03:00",
    "id": "aaca913761",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8414.0,
+     "satici": "en düşük (3 satıcı)",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "The North Face Clyffe İzolasyonlu Su Geçirmez Bot NF0A8D8XKX71 Siyah : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/North-Clyffe-%C4%B0zolasyonlu-Ge%C3%A7irmez-NF0A8D8XKX71/dp/B0DQF47J7N"
   },
   "aae7332c41": {
@@ -4546,6 +4761,17 @@
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
    "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190"
   },
+  "b248b8b10b": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "b248b8b10b",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "tüm satıcılar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0HNWQNGZG?condition=NEW"
+  },
   "b2b9c87134": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -4657,22 +4883,70 @@
   },
   "b4f22a152c": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 10999.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 10999.0,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:04:37+03:00",
    "id": "b4f22a152c",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 10999.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Erkekler İçin The North Face Clyffe Mıd Insulated Wp Siyah Ayakkabı Yalıtımlı ve Dayanıklı",
    "url": "https://www.hepsiburada.com/erkekler-icin-the-north-face-clyffe-mid-insulated-wp-siyah-ayakkabi-yalitimli-ve-dayanikli-nf0a8d8xkx71-p-HBCV0000A3F4W9"
   },
   "b73527c42d": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 10359.07,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 10359.07,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:04:52+03:00",
    "id": "b73527c42d",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 10359.07,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "The North Face  Clyffe Mıd Insulated Su Geçirmez Ayakkabı",
    "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-su-gecirmez-ayakkabi-nf0a8d8xkx71-p-HBCV0000A3CLW3"
   },
   "b9a8746f4e": {
@@ -4955,17 +5229,43 @@
   },
   "c4f7862bdf": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 9239.16,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 9239.16,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:05:06+03:00",
    "id": "c4f7862bdf",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9239.16,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "The North Face CLYFFE MID INSULATED WP NF0A8D8XKX71",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
   },
   "cb92031f28": {
    "added": "2026-12-13T23:05+03:00",
+   "ev": true,
    "id": "cb92031f28",
+   "last_error": "veri merkezi engeli, ev cihazına devredildi",
    "product": "NF0A8D8XKX71",
    "satici_adi": "Korayspor",
    "source": "kaynak sitesi",
@@ -4975,12 +5275,38 @@
   },
   "cd7f8fa8f8": {
    "added": "2026-12-13T23:05+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 8043.75,
+   "confirmed_seller": "",
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8043.75,
+     "stokta": true,
+     "zaman": "2026-12-13T23:07+03:00"
+    }
+   },
    "id": "cd7f8fa8f8",
+   "in_stock": true,
+   "last_alert_price": 8043.75,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:08+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8043.75,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "satici_adi": "Adrenalin Outdoor",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "idefix.com",
+   "title": "The North Face Clyffe İzolasyonlu Su Geçirmez Bot NF0A8D8XKX71",
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=16429"
   },
   "ce5c70f499": {
@@ -5055,12 +5381,36 @@
   },
   "d02072a62d": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 8469.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 8469.0,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:04:44+03:00",
    "id": "d02072a62d",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8469.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "The North Face Clyffe Mıd Insulated Wp Erkek Trekking Bot ve Ayakkabısı NF0A8D8XKX71",
    "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000I58QW2"
   },
   "d0362f39cf": {
@@ -5280,13 +5630,48 @@
   },
   "d8ec3f87e3": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 9349.15,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 9349.15,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:05:20+03:00",
    "id": "d8ec3f87e3",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9349.15,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "The North Face CLYFFE MID INSULATED WP Unisex Ayakkabı NF0A8D8XKX71 Siyah-40",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-40-p-1191377274"
+  },
+  "d9a8330989": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "d9a8330989",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587?merchantId=306998"
   },
   "dafa04eb7a": {
    "added": "2026-12-13T20:52+03:00",
@@ -5371,7 +5756,9 @@
   },
   "e3316bfd3f": {
    "added": "2026-12-13T23:05+03:00",
+   "fail_count": 1,
    "id": "e3316bfd3f",
+   "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "NF0A8D8XKX71",
    "satici_adi": "Nsport",
    "source": "kaynak sitesi",
@@ -5651,6 +6038,17 @@
    "store": "idefix.com",
    "url": "https://www.idefix.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-30568715"
   },
+  "f53a035633": {
+   "added": "2026-12-13T23:06+03:00",
+   "ev": true,
+   "id": "f53a035633",
+   "product": "NF0A8D8XKX71",
+   "satici_adi": "tüm satıcılar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DQF47J7N?condition=NEW"
+  },
   "f6484dbc09": {
    "added": "2026-12-12T23:27+03:00",
    "cand_count": 0,
@@ -5799,12 +6197,36 @@
   },
   "fb50f51ff7": {
    "added": "2026-12-13T23:04+03:00",
+   "cand_count": 1,
+   "cand_price": 13748.75,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 13748.75,
+     "stokta": true,
+     "zaman": "2026-12-13T23:06+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T23:04:59+03:00",
    "id": "fb50f51ff7",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T23:06+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 13748.75,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "The North Face Clyffe Izolasyonlu Mid Unisex Su Geçirmez Bot",
    "url": "https://www.hepsiburada.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-p-HBCV0000MZNLJB"
   },
   "fd4afb17d0": {
@@ -5860,7 +6282,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:05+03:00",
+   "last_seen": "2026-12-13T23:07+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
