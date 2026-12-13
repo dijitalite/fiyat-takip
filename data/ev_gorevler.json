@@ -283,12 +283,6 @@
    "magaza": "teknosa.com"
   },
   {
-   "id": "d09ad6e071",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "f3e8538e30",
    "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
    "urun": "MSM6M974",
@@ -391,6 +385,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "f881a9f1e8",
+   "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=283302",
+   "urun": "A700W-1ADF",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "0830fc26ee",
    "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147",
    "urun": "A700W-1ADF",
@@ -407,6 +407,12 @@
    "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-pm-HBC0000QCOD3B",
    "urun": "A700W-1ADF",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "fd4afb17d0",
+   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "2e573221d8",
