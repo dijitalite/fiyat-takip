@@ -442,6 +442,108 @@ def process_seller_links(st, products, readings: dict) -> int:
     return added
 
 
+KAYNAK_SITELERI = {
+    # site: (telefonla arama adresi, ürün sayfası deseni)
+    "cimri": ("https://html.duckduckgo.com/html/?q=site%3Acimri.com+{q}", r"cimri\.com/[^/]+/en-ucuz-[^?#]*,\d+$"),
+    "epey": ("https://html.duckduckgo.com/html/?q=site%3Aepey.com+{q}", r"epey\.com/[a-z0-9\-]+/[a-z0-9\-]+\.html$"),
+}
+KAYNAK_SAYFA_EVERY_H = 24
+
+
+def source_tasks(st, products):
+    """Telefon görevleri: karşılaştırma sitelerinde ürün sayfasını bul, sayfayı oku,
+    'mağazaya git' yönlendirmelerini açıp mağazanın sayfasına var."""
+    from urllib.parse import quote
+    now = now_tr()
+    tasks = []
+    pages = st.setdefault("kaynak_sayfa", {})
+    read = st.setdefault("kaynak_sayfa_okundu", {})
+    for code, p in products.items():
+        for site, (tpl, _) in KAYNAK_SITELERI.items():
+            url = (p.get("kaynak_sayfalari") or {}).get(site) or pages.get(code, {}).get(site)
+            if not url:
+                tasks.append({"id": f"kara|{code}|{site}", "url": tpl.format(q=quote(code)), "urun": code,
+                              "magaza": site, "aranan": search_tokens(code)})
+                continue
+            ts = read.get(f"{code}|{site}")
+            if ts and (now - datetime.fromisoformat(ts)).total_seconds() < KAYNAK_SAYFA_EVERY_H * 3600:
+                continue
+            tasks.append({"id": f"kaysf|{code}|{site}", "url": url, "urun": code, "magaza": site})
+    for tid, t in (st.get("yon_gorevleri") or {}).items():
+        if t["urun"] in products:
+            tasks.append({"id": tid, "url": t["link"], "urun": t["urun"], "magaza": t["magaza"]})
+    return tasks
+
+
+def _ddg_targets(raw):
+    from urllib.parse import urlsplit, parse_qs, unquote
+    out = []
+    for a in raw.get("links") or []:
+        h = a[0] if isinstance(a, list) else a.get("h", "")
+        q = parse_qs(urlsplit(h).query)
+        out.append(unquote(q["uddg"][0]) if "uddg" in q else h)
+    return out
+
+
+def process_sources(st, products, readings: dict) -> int:
+    """Telefonun karşılaştırma sitesi okumalarını işler. Döner: takibe alınan yeni mağaza sayfası sayısı."""
+    import re as _re
+    from .kaynak import _is_aggregator
+    from .prices import code_regex
+    added = 0
+    done = st.setdefault("kaynak_islenen", {})
+    for rid, r in readings.items():
+        if not rid.startswith(("kara|", "kaysf|", "yon|")) or r.get("ts", "") <= done.get(rid, ""):
+            continue
+        raw = (r.get("passes") or [{}])[0].get("raw") or {}
+        if raw.get("hata"):
+            continue
+        done[rid] = r["ts"]
+        if rid.startswith("kara|"):
+            _, code, site = rid.split("|", 2)
+            rx = _re.compile(KAYNAK_SITELERI[site][1])
+            hits = [u.split("?")[0] for u in _ddg_targets(raw) if rx.search(u.split("?")[0])
+                    and code_regex(code).search(u.upper().replace("-", " "))]
+            if hits:
+                st.setdefault("kaynak_sayfa", {}).setdefault(code, {})[site] = hits[0]
+                print(f"kaynak sayfası bulundu {code} {site}: {hits[0]}")
+            continue
+        if rid.startswith("kaysf|"):
+            _, code, site = rid.split("|", 2)
+            st.setdefault("kaynak_sayfa_okundu", {})[f"{code}|{site}"] = r["ts"]
+            st.setdefault("kaynak_ham", {})[f"{code}|{site}"] = {"git": raw.get("git") or [],
+                                                                "text": (raw.get("text") or "")[:6000]}
+            for g in raw.get("git") or []:
+                cand = [g.get("a", "")] + [v for k, v in (g.get("at") or {}).items()
+                                           if k in ("href", "data-url", "data-href", "data-link")]
+                for c in cand:
+                    if c.startswith("http") and not c.startswith(("https://www.cimri.com/#", "https://www.epey.com/#")):
+                        tid = "yon|" + listing_id(c)
+                        st.setdefault("yon_gorevleri", {}).setdefault(
+                            tid, {"link": c, "urun": code, "magaza": site, "satici": g.get("kap", "")[:60]})
+                        break
+            continue
+        # yon|: telefon yönlendirmeyi izledi; raw.url mağazanın sayfası
+        t = (st.get("yon_gorevleri") or {}).pop(rid, None)
+        final = raw.get("url") or ""
+        if not t or not final.startswith("http") or _is_aggregator(final):
+            continue
+        url = clean_url(final)
+        code = t["urun"]
+        if code not in products or is_excluded(products[code], url):
+            continue
+        lid = listing_id(url)
+        st.setdefault("kaynak", {}).setdefault(code, {}).setdefault("cozulen", {})[t["link"]] = url
+        if lid in st["listings"]:
+            continue
+        st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
+                               "status": "approved", "source": "kaynak sitesi", "satici_adi": t.get("satici", ""),
+                               "added": now_tr().isoformat(timespec="minutes")}
+        added += 1
+        print(f"kaynaktan yeni mağaza sayfası: {t['magaza']} {t.get('satici','')} -> {url}")
+    return added
+
+
 def process_searches(st, products, readings: dict) -> int:
     """Telefonun arama sonuçlarından yeni ürün sayfalarını takibe alır."""
     added = 0
@@ -525,6 +627,7 @@ def write_home_tasks(st, products, cfg):
              and l.get("source") != "akakce"]
     if ev_enabled(cfg):
         tasks += search_tasks(st, products)
+        tasks += source_tasks(st, products)
     if not st.get("erisim_testi_bitti"):
         tasks += [{"id": k, "url": u, "urun": "", "magaza": k.removeprefix("test_")} for k, u in ERISIM_TESTI.items()]
     os.makedirs(DATA_DIR, exist_ok=True)
@@ -646,6 +749,12 @@ def run_checks(st, products, cfg):
     found = process_searches(st, products, readings)
     if found:
         print(f"Pazaryeri aramalarından {found} yeni ürün sayfası takibe alındı.")
+    try:
+        src = process_sources(st, products, readings)
+        if src:
+            print(f"Karşılaştırma sitelerinden {src} yeni mağaza sayfası takibe alındı.")
+    except Exception as e:
+        print(f"kaynak okumaları işlenemedi: {e}")
     sellers = process_seller_links(st, products, readings)
     if sellers:
         print(f"Ürün sayfalarından {sellers} diğer satıcı takibe alındı.")
@@ -804,7 +913,7 @@ def run_kaynak(st, products, cfg, force=False):
         added, rows = 0, []
         for o in offers:
             url = resolved_cache.get(o["link"])
-            if url is None:
+            if url is None or url == "":
                 try:
                     url = kaynak.store_url(o["link"], sess) or ""
                 except Exception as e:
@@ -814,7 +923,13 @@ def run_kaynak(st, products, cfg, force=False):
                 time.sleep(1)
             rows.append({**o, "url": url})
             print(f"  {o['magaza']:<18} {o['satici'][:20]:<20} {o['fiyat']:>10.2f}  {url[:90]}")
-            if not url or is_excluded(p, url):
+            if not url:
+                # Sunucudan çözülemedi: telefon bağlantıyı açıp mağazanın sayfasına varsın
+                tid = "yon|" + listing_id(o["link"])
+                st.setdefault("yon_gorevleri", {})[tid] = {"link": o["link"], "urun": code,
+                                                           "magaza": o["magaza"], "satici": o["satici"]}
+                continue
+            if is_excluded(p, url):
                 continue
             lid = listing_id(url)
             if lid in st["listings"] or url in known:

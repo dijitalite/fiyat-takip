@@ -155,7 +155,7 @@ def test_panel_comparison_and_exclusion():
     assert not pm.toggle_exclusion(p, "https://kucukdukkan.com/bosch", whole_store=True)
     text = pm.dump_products(data)
     again = pm.load_products(text)
-    assert pm.find_product(again, "MLE.41910.LDV")["barkod"] == "7611382672506"
+    assert pm.find_product(again, "MSM6M974")["barkod"] == "4242005561582"
 
 
 def test_panel_history_series():
@@ -412,3 +412,30 @@ def test_comparison_one_row_per_store_and_alert_only_cheapest():
     assert len(pm.comparison(st, p, tekil=False)) == 4
     assert m.store_cheapest(st, st["listings"]["b"], 110)
     assert not m.store_cheapest(st, st["listings"]["a"], 120)
+
+
+def test_kaynak_sources_via_phone():
+    from tracker import main as m
+    products, cfg = m.load_config()
+    st = {"listings": {}}
+    st["yon_gorevleri"] = {"yon|abc": {"link": "https://www.akakce.com/r/?pr=1&vd=2&pg=3", "urun": "MSM6M974",
+                                       "magaza": "Beymen", "satici": ""}}
+    tasks = m.source_tasks(st, products)
+    ids = [t["id"] for t in tasks]
+    assert "yon|abc" in ids and "kaysf|MSM6M974|cimri" in ids
+    readings = {
+        "yon|abc": {"ts": "2026-12-13T16:00", "passes": [{"raw": {"url": "https://www.beymen.com/tr/p_bosch-msm6m974_123?utm_source=akakce"}}]},
+        "kaysf|MSM6M974|epey": {"ts": "2026-12-13T16:00", "passes": [{"raw": {"git": [
+            {"m": "Siteye Git", "at": {"href": "https://www.epey.com/git/999/"}, "a": "https://www.epey.com/git/999/", "kap": "tunahangrup 7.173 TL"}]}}]},
+    }
+    assert m.process_sources(st, products, readings) == 1
+    l = next(iter(st["listings"].values()))
+    assert l["url"] == "https://www.beymen.com/tr/p_bosch-msm6m974_123" and l["store"] == "beymen.com"
+    assert "yon|abc" not in st["yon_gorevleri"]
+    assert any(t["link"] == "https://www.epey.com/git/999/" for t in st["yon_gorevleri"].values())
+    # DuckDuckGo sonucundan kaynak sayfası bulma
+    st2 = {"listings": {}}
+    r = {"kara|MSM6M974|cimri": {"ts": "t", "passes": [{"raw": {"links": [
+        ["https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.cimri.com%2Fblenderler%2Fen-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari%2C2590353906&rut=x", "Bosch"]]}}]}}
+    m.process_sources(st2, products, r)
+    assert st2["kaynak_sayfa"]["MSM6M974"]["cimri"].endswith(",2590353906")

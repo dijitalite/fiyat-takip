@@ -14,6 +14,9 @@ urunler:
     model_kodu: MSM6M974
     barkod: "4242005561582"
     hedef_fiyat: 6500
+    kaynak_sayfalari:   # karşılaştırma sitelerindeki sayfası (boşsa telefon arayıp bulur)
+      cimri: https://www.cimri.com/blenderler/en-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari,2590353906
+      epey: https://www.epey.com/blender/bosch-serie-6-msm6m974.html
     baglantilar:
       - https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36
 

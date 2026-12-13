@@ -18,5 +18,16 @@
     }
     if(links.length<400) links.push([h,metin]);
   });
-  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links});
+  // Karşılaştırma sitelerinde "Mağazaya Git / Siteye Git" düğmeleri: hedef adres düğmenin
+  // href'inde ya da data-* özniteliklerinde durur.
+  var git=[];
+  q('a,button,[role="button"],[data-url],[data-href],[data-link]').forEach(function(e){
+    var m=(e.innerText||'').replace(/\s+/g,' ').trim();
+    if(!/(mağazaya git|siteye git|satıcıya git|mağazaya git|satın al|ürüne git)/i.test(m) && !e.getAttribute('data-url') && !e.getAttribute('data-href') && !e.getAttribute('data-link')) return;
+    if(git.length>=60) return;
+    var at={}; for(var i=0;i<e.attributes.length;i++){var a=e.attributes[i]; if(a.value&&a.value.length<600) at[a.name]=a.value;}
+    var kap=e.closest('li,article,tr,[class*="offer"],[class*="Offer"],[class*="seller"],[class*="row"]')||e.parentElement;
+    git.push({m:m.slice(0,60), at:at, a:(e.closest('a')||{}).href||'', kap:kap?(kap.innerText||'').replace(/\s+/g,' ').trim().slice(0,240):'', html:kap?kap.outerHTML.slice(0,700):''});
+  });
+  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git});
 })
