@@ -1,5 +1,11 @@
 {
  "akakce_sayfalar": {
+  "A700W-1ADF": {
+   "pages": [
+    "https://www.akakce.com/kol-saati/en-ucuz-casio-a700w-1adf-fiyati,541525632.html"
+   ],
+   "ts": "2026-12-13T17:39+03:00"
+  },
   "MLE.41910.LDV": {
    "pages": [
     "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html"
@@ -43,6 +49,103 @@
  },
  "ev_uyarildi": false,
  "kaynak": {
+  "A700W-1ADF": {
+   "cozulen": {
+    "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903": ""
+   },
+   "ilanlar": [
+    {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
+     "fiyat": 2866.71,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363",
+     "magaza": "n11",
+     "satici": "enguru",
+     "url": ""
+    },
+    {
+     "baslik": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex",
+     "fiyat": 2939.25,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698",
+     "magaza": "Amazon Türkiye",
+     "satici": "Megasaat",
+     "url": ""
+    },
+    {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
+     "fiyat": 3033.31,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816",
+     "magaza": "n11",
+     "satici": "megasaat",
+     "url": ""
+    },
+    {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
+     "fiyat": 3213.58,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491",
+     "magaza": "n11",
+     "satici": "kumrularsaat",
+     "url": ""
+    },
+    {
+     "baslik": "Casıo A700W-1ADF Unisex Kol Saati",
+     "fiyat": 3295.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565",
+     "magaza": "Hepsiburada",
+     "satici": "DuruSaat",
+     "url": ""
+    },
+    {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
+     "fiyat": 3315.38,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580",
+     "magaza": "n11",
+     "satici": "friend-watch",
+     "url": ""
+    },
+    {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati - Standart",
+     "fiyat": 3527.1,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020",
+     "magaza": "Hepsiburada",
+     "satici": "Mega Saat Aksesuar",
+     "url": ""
+    },
+    {
+     "baslik": "A700w-1Adf Casio Retro Unisex Kol Saati",
+     "fiyat": 3723.05,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095",
+     "magaza": "Pttavm",
+     "satici": "Günkut Saat",
+     "url": ""
+    },
+    {
+     "baslik": "A700W-1ADF Casio Retro Unisex Kol Saati",
+     "fiyat": 3723.05,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903",
+     "magaza": "Boyner",
+     "satici": "",
+     "url": ""
+    }
+   ],
+   "ts": "2026-12-13T17:39+03:00"
+  },
   "MSM6M974": {
    "cozulen": {
     "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
@@ -191,7 +294,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T17:29+03:00",
+ "last_check": "2026-12-13T17:40+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -464,7 +567,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T17:29+03:00",
+   "last_seen": "2026-12-13T17:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -520,7 +623,7 @@
   },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
-   "fail_count": 3,
+   "fail_count": 4,
    "id": "462e420cb8",
    "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "MSM6M974",
@@ -580,7 +683,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T17:29+03:00",
+   "last_seen": "2026-12-13T17:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1851,5 +1954,60 @@
   "month": ""
  },
  "tg_offset": 772403603,
- "yon_gorevleri": {}
+ "yon_gorevleri": {
+  "yon|00bbf24719": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698",
+   "magaza": "Amazon Türkiye",
+   "satici": "Megasaat",
+   "urun": "A700W-1ADF"
+  },
+  "yon|316edade87": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363",
+   "magaza": "n11",
+   "satici": "enguru",
+   "urun": "A700W-1ADF"
+  },
+  "yon|4d610f7f2c": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491",
+   "magaza": "n11",
+   "satici": "kumrularsaat",
+   "urun": "A700W-1ADF"
+  },
+  "yon|74c561a809": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020",
+   "magaza": "Hepsiburada",
+   "satici": "Mega Saat Aksesuar",
+   "urun": "A700W-1ADF"
+  },
+  "yon|7de0c5423b": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903",
+   "magaza": "Boyner",
+   "satici": "",
+   "urun": "A700W-1ADF"
+  },
+  "yon|aa2e474e2c": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580",
+   "magaza": "n11",
+   "satici": "friend-watch",
+   "urun": "A700W-1ADF"
+  },
+  "yon|af90b3ed53": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565",
+   "magaza": "Hepsiburada",
+   "satici": "DuruSaat",
+   "urun": "A700W-1ADF"
+  },
+  "yon|d3abd95a06": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095",
+   "magaza": "Pttavm",
+   "satici": "Günkut Saat",
+   "urun": "A700W-1ADF"
+  },
+  "yon|d74ece9989": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816",
+   "magaza": "n11",
+   "satici": "megasaat",
+   "urun": "A700W-1ADF"
+  }
+ }
 }
