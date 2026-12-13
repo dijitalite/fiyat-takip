@@ -17,14 +17,6 @@ urunler:
     baglantilar:
       - https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36
 
-  - ad: Mondaine Doppio Solar (mavi kordon)
-    model_kodu: MLE.41910.LDV
-    barkod: "7611382672506"
-    hedef_fiyat: 20000
-    haric_kodlar: [MLE.41910.LBV, MLE.41910.LCV, MLE.41910.LQV, MLE.41910.SM]
-    baglantilar:
-      - https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-ldv-erkek-kol-saati-p-HBCV0000CDKYM8
-
 # Genel ayarlar
 ayarlar:
   min_dusus_yuzde: 3          # Bundan küçük düşüşler için bildirim gönderilmez

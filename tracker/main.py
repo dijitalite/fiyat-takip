@@ -94,6 +94,7 @@ def sync_products(st, products, cfg=None):
     for l in st["listings"].values():
         p = products.get(l["product"])
         if not p:
+            l["status"] = "pasif"  # ürün listeden çıkarıldı
             continue
         if is_excluded(p, l["url"]):
             l["status"] = "excluded"
@@ -762,6 +763,71 @@ def run_discovery(st, products, cfg, force=False):
         print(f"{code}: {len(urls)} aday, {len(added)} eşleşen yeni mağaza, {len(home_urls)} ev cihazına")
 
 
+# ---------------------------------------------------------------- kaynak keşfi (akakçe vb.)
+
+KAYNAK_EVERY_H = 24
+
+
+def run_kaynak(st, products, cfg, force=False):
+    """Karşılaştırma sitelerinin listelediği mağazaları bulur, mağazanın kendi ürün sayfasını
+    takibe ekler. Fiyat buradan alınmaz; mağaza sayfası okunarak doğrulanır."""
+    import requests as _rq
+    from . import kaynak
+    sess = _rq.Session()
+    now = now_tr()
+    info = st.setdefault("kaynak", {})
+    pages_cache = st.setdefault("akakce_sayfalar", {})
+    for code, p in products.items():
+        k = info.get(code) or {}
+        if not force and k.get("ts") and (now - datetime.fromisoformat(k["ts"])).total_seconds() < KAYNAK_EVERY_H * 3600:
+            continue
+        pages = p.get("akakce")
+        if isinstance(pages, str):
+            pages = [pages]
+        if not pages:
+            c = pages_cache.get(code) or {}
+            if not c.get("pages"):
+                try:
+                    c = {"ts": now.isoformat(timespec="minutes"), "pages": akakce.find_pages(code, sess)}
+                except Exception as e:
+                    print(f"akakçe arama hatası {code}: {e}")
+                    c = {}
+                pages_cache[code] = c
+            pages = c.get("pages") or []
+        try:
+            offers = kaynak.akakce_offers(code, p, sess, pages)
+        except Exception as e:
+            print(f"kaynak okunamadı {code}: {e}")
+            continue
+        known = {l["url"] for l in st["listings"].values()}
+        resolved_cache = k.get("cozulen") or {}
+        added, rows = 0, []
+        for o in offers:
+            url = resolved_cache.get(o["link"])
+            if url is None:
+                try:
+                    url = kaynak.store_url(o["link"], sess) or ""
+                except Exception as e:
+                    print(f"  yönlendirme hatası: {e}")
+                    url = ""
+                resolved_cache[o["link"]] = url
+                time.sleep(1)
+            rows.append({**o, "url": url})
+            print(f"  {o['magaza']:<18} {o['satici'][:20]:<20} {o['fiyat']:>10.2f}  {url[:90]}")
+            if not url or is_excluded(p, url):
+                continue
+            lid = listing_id(url)
+            if lid in st["listings"] or url in known:
+                continue
+            st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
+                                   "status": "approved", "source": f"{o['kaynak']} kaynağı",
+                                   "satici_adi": o["satici"], "added": now.isoformat(timespec="minutes")}
+            known.add(url)
+            added += 1
+        info[code] = {"ts": now.isoformat(timespec="minutes"), "ilanlar": rows, "cozulen": resolved_cache}
+        print(f"kaynak {code}: {len(offers)} ilan, {added} yeni mağaza sayfası takibe alındı")
+
+
 # ---------------------------------------------------------------- giriş
 
 def main():
@@ -772,6 +838,10 @@ def main():
     try:
         want_discover = process_updates(st, products)
         if cmd == "check":
+            try:
+                run_kaynak(st, products, cfg)
+            except Exception as e:
+                print(f"kaynak keşfi hatası: {e}")
             run_checks(st, products, cfg)
             run_discovery(st, products, cfg, force=want_discover)
             today = now_tr().strftime("%Y-%m-%d")
@@ -779,7 +849,10 @@ def main():
                 st["last_summary"] = today
                 send_summary(st, products)
         elif cmd == "discover":
+            run_kaynak(st, products, cfg, force=True)
             run_discovery(st, products, cfg, force=True)
+        elif cmd == "kaynak":
+            run_kaynak(st, products, cfg, force=True)
     finally:
         save_state(st)
 
