@@ -43,7 +43,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T23:10:24+03:00",
+ "ev_ajan_son": "2026-12-13T23:12:22+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -832,7 +832,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-13T23:11+03:00",
+ "last_check": "2026-12-13T23:13+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1856,7 +1856,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T23:11+03:00",
+   "last_seen": "2026-12-13T23:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2376,7 +2376,7 @@
    "product": "NF0A8D8XKX71",
    "satici_adi": "dalkılıçspor",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=dalkilicspor"
   },
@@ -2482,7 +2482,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:11+03:00",
+   "last_seen": "2026-12-13T23:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3554,7 +3554,7 @@
    "product": "NF0A8D8XKX71",
    "satici_adi": "The North Face Clyffe Mıd Insulated Wp Erkek Trekking Bot Ve Ayakkabısı Nf0a8d8xkx71 Siyah",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=korayspor"
   },
@@ -3565,7 +3565,7 @@
    "product": "NF0A8D8XKX71",
    "satici_adi": "Samuraysport",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=samuraysport"
   },
@@ -4985,7 +4985,7 @@
    "product": "NF0A8D8XKX71",
    "satici_adi": "The North Face Clyffe Mıd Insulated Wp Erkek Trekking Bot Ve Ayakkabısı Nf0a8d8xkx71 Siyah",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=boyner"
   },
@@ -5280,7 +5280,7 @@
    "product": "NF0A8D8XKX71",
    "satici_adi": "OUTDOORSTEPS",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-siyah-142588028?magaza=outdoorsteps"
   },
@@ -6569,7 +6569,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T23:11+03:00",
+   "last_seen": "2026-12-13T23:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
