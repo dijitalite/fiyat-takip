@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T20:59+03:00",
+ "guncelleme": "2026-12-13T21:00+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T20:59+03:00",
+     "son": "2026-12-13T21:00+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T20:59+03:00",
+     "son": "2026-12-13T21:00+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -132,7 +132,7 @@
      "satici": "",
      "fiyat": 3136.0,
      "stokta": true,
-     "son": "2026-12-13T20:07+03:00",
+     "son": "2026-12-13T21:00+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=681490",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -143,7 +143,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-13T20:07+03:00",
+     "son": "2026-12-13T21:00+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -316,8 +316,8 @@
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLBG2T4Q?condition=NEW",
-     "durum": "ev cihazı bekleniyor",
+     "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q",
+     "durum": "eşleşmiyor",
      "en_ucuz": false,
      "fark": null
     }
