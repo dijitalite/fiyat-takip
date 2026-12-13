@@ -1,5 +1,12 @@
 {
  "akakce_sayfalar": {
+  "55OLED810": {
+   "pages": [
+    "https://www.akakce.com/televizyon/en-ucuz-philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-fiyati,1077509133.html",
+    "https://www.akakce.com/tv-ekran-koruyucu/en-ucuz-bestoclass-eva-supersonic-philips-55oled810-gercek-kirilmaz-duz-flat-ekran-fiyati,1674741971.html"
+   ],
+   "ts": "2026-12-13T18:17+03:00"
+  },
   "A700W-1ADF": {
    "pages": [
     "https://www.akakce.com/kol-saati/en-ucuz-casio-a700w-1adf-fiyati,541525632.html"
@@ -60,6 +67,73 @@
  },
  "ev_uyarildi": false,
  "kaynak": {
+  "55OLED810": {
+   "cozulen": {
+    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298": "",
+    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281": "",
+    "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470": "",
+    "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851": "",
+    "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564": "",
+    "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039": ""
+   },
+   "ilanlar": [
+    {
+     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
+     "fiyat": 96234.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281",
+     "magaza": "n11",
+     "satici": "tekloji",
+     "url": ""
+    },
+    {
+     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
+     "fiyat": 97970.8,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470",
+     "magaza": "n11",
+     "satici": "evimmm",
+     "url": ""
+    },
+    {
+     "baslik": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED TV",
+     "fiyat": 99910.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039",
+     "magaza": "Hepsiburada",
+     "satici": "Tekloji",
+     "url": ""
+    },
+    {
+     "baslik": "Philips 55Oled810 55\" 127 Ekran Uydu Alıcılı 4K Ultra Hd Google Smart Oled Tv",
+     "fiyat": 120000.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851",
+     "magaza": "Pttavm",
+     "satici": "La casede tasarım",
+     "url": ""
+    },
+    {
+     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
+     "fiyat": 128800.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298",
+     "magaza": "n11",
+     "satici": "lacasedegrup",
+     "url": ""
+    },
+    {
+     "baslik": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED TV",
+     "fiyat": 140650.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564",
+     "magaza": "Hepsiburada",
+     "satici": "lacase de",
+     "url": ""
+    }
+   ],
+   "ts": "2026-12-13T18:17+03:00"
+  },
   "A700W-1ADF": {
    "cozulen": {
     "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
@@ -321,7 +395,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T18:04+03:00",
+ "last_check": "2026-12-13T18:19+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -581,7 +655,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T18:04+03:00",
+   "last_seen": "2026-12-13T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -637,7 +711,7 @@
   },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
-   "fail_count": 6,
+   "fail_count": 7,
    "id": "462e420cb8",
    "last_error": "stokta yok (fiyat gösterilmiyor)",
    "product": "MSM6M974",
@@ -664,7 +738,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T18:04+03:00",
+   "last_seen": "2026-12-13T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -684,12 +758,37 @@
   },
   "53b1cdfa43": {
    "added": "2026-12-13T18:03+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3723.05,
+   "confirmed_seller": "",
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3723.05,
+     "stokta": true,
+     "zaman": "2026-12-13T18:18+03:00"
+    }
+   },
    "id": "53b1cdfa43",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T18:19+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3723.05,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "boyner.com.tr",
+   "title": "A700W-1ADF Casio Retro Unisex Kol Saati",
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
   },
   "5aafe210d7": {
@@ -2073,5 +2172,42 @@
   "month": ""
  },
  "tg_offset": 772403603,
- "yon_gorevleri": {}
+ "yon_gorevleri": {
+  "yon|57f26c81ea": {
+   "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039",
+   "magaza": "Hepsiburada",
+   "satici": "Tekloji",
+   "urun": "55OLED810"
+  },
+  "yon|5c9f004261": {
+   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851",
+   "magaza": "Pttavm",
+   "satici": "La casede tasarım",
+   "urun": "55OLED810"
+  },
+  "yon|65004b54c6": {
+   "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564",
+   "magaza": "Hepsiburada",
+   "satici": "lacase de",
+   "urun": "55OLED810"
+  },
+  "yon|67faca48f7": {
+   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281",
+   "magaza": "n11",
+   "satici": "tekloji",
+   "urun": "55OLED810"
+  },
+  "yon|7cbf3e0d7b": {
+   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298",
+   "magaza": "n11",
+   "satici": "lacasedegrup",
+   "urun": "55OLED810"
+  },
+  "yon|9e674d363b": {
+   "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470",
+   "magaza": "n11",
+   "satici": "evimmm",
+   "urun": "55OLED810"
+  }
+ }
 }

@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T18:04+03:00",
+ "guncelleme": "2026-12-13T18:19+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T18:04+03:00",
+     "son": "2026-12-13T18:18+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T18:04+03:00",
+     "son": "2026-12-13T18:18+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -91,19 +91,19 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": null,
-   "en_dusuk": null,
-   "en_dusuk_magaza": "",
+   "en_dusuk": 3723.05,
+   "en_dusuk_magaza": "boyner.com.tr",
    "magazalar": [
     {
-     "magaza": "hepsiburada.com",
+     "magaza": "boyner.com.tr",
      "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
+     "fiyat": 3723.05,
+     "stokta": true,
+     "son": "2026-12-13T18:19+03:00",
+     "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "fark": 0.0
     },
     {
      "magaza": "trendyol.com",
@@ -111,8 +111,19 @@
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
+     "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147",
      "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+     "durum": "bekliyor",
      "en_ucuz": false,
      "fark": null
     },
@@ -122,18 +133,7 @@
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.amazon.com.tr/Casio-A700W-1ADF-Erkek-Kol-Saati/dp/B0DJ1TZ1KM",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187",
+     "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "fark": null
@@ -150,6 +150,28 @@
      "fark": null
     },
     {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.idefix.com/casio-retro-a700w-1adf-unisex-kol-saati-p-19593867",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
+     "durum": "bekliyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
      "magaza": "teknosa.com",
      "satici": "",
      "fiyat": null,
@@ -159,30 +181,16 @@
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "fark": null
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
-     "magaza": "boyner.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
-     "durum": "bekliyor",
-     "en_ucuz": false,
-     "fark": null
     }
    ]
+  },
+  {
+   "kod": "55OLED810",
+   "ad": "philips 4k 55 ince tv",
+   "hedef": 75000.0,
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
+   "magazalar": []
   }
  ]
 }
