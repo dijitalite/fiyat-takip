@@ -1,16 +1,16 @@
 {
  "gorevler": [
   {
-   "id": "274b884a5e",
-   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
+   "id": "43b77eb848",
+   "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
    "urun": "MLE.41910.LBV",
-   "magaza": "trendyol.com"
+   "magaza": "boyner.com.tr"
   },
   {
-   "id": "dd125d4097",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW",
+   "id": "5e57bc0481",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=105037",
    "urun": "MLE.41910.LBV",
-   "magaza": "amazon.com.tr"
+   "magaza": "trendyol.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -161,6 +161,18 @@
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
    "urun": "55OLED810",
    "magaza": "n11.com"
+  },
+  {
+   "id": "274b884a5e",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
+   "urun": "MLE.41910.LBV",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "edf6f49b14",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+   "urun": "MLE.41910.LBV",
+   "magaza": "trendyol.com"
   },
   {
    "id": "2799314dc3",
@@ -319,16 +331,16 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "dd125d4097",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW",
+   "urun": "MLE.41910.LBV",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "e3de7d02a5",
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
    "urun": "A700W-1ADF",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "edf6f49b14",
-   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
-   "urun": "MLE.41910.LBV",
-   "magaza": "trendyol.com"
   }
  ]
 }
