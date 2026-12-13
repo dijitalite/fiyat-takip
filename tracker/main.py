@@ -968,6 +968,7 @@ def main():
             run_discovery(st, products, cfg, force=True)
         elif cmd == "kaynak":
             run_kaynak(st, products, cfg, force=True)
+            write_home_tasks(st, products, cfg)
     finally:
         save_state(st)
 
