@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T02:36:14+03:00",
+ "ev_ajan_son": "2026-12-14T02:40:22+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -342,9 +342,9 @@
   },
   "MLE.41910.LBV": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176": "",
-    "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601": "",
-    "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108": "",
+    "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
+    "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
+    "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
     "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260": ""
    },
    "ilanlar": [
@@ -823,6 +823,8 @@
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kara|L41731600|cimri": "2026-12-13T20:52:20+03:00",
   "kara|L41731600|epey": "2026-12-13T20:52:27+03:00",
+  "kara|MLE.41910.LBV|cimri": "2026-12-14T02:36:24+03:00",
+  "kara|MLE.41910.LBV|epey": "2026-12-14T02:36:30+03:00",
   "kara|NF0A8D8XKX71|cimri": "2026-12-13T23:01:58+03:00",
   "kara|NF0A8D8XKX71|epey": "2026-12-13T23:02:05+03:00",
   "kaysf|55OLED810|epey": "2026-12-13T19:29:49+03:00",
@@ -845,6 +847,7 @@
   "yon|3f6bdf7857": "2026-12-13T23:02:51+03:00",
   "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
   "yon|57f26c81ea": "2026-12-13T18:54:58+03:00",
+  "yon|5c606448d8": "2026-12-14T02:40:07+03:00",
   "yon|5c9f004261": "2026-12-13T18:55:14+03:00",
   "yon|65004b54c6": "2026-12-13T18:55:29+03:00",
   "yon|6573d88c91": "2026-12-13T23:02:44+03:00",
@@ -857,6 +860,7 @@
   "yon|7f1fa73d95": "2026-12-13T23:03:04+03:00",
   "yon|873da9b8f9": "2026-12-13T16:24:21+03:00",
   "yon|8e5d14ce25": "2026-12-13T16:24:32+03:00",
+  "yon|9610b60a5a": "2026-12-14T02:40:22+03:00",
   "yon|9bc3077d2d": "2026-12-13T23:02:36+03:00",
   "yon|9beb4a20c9": "2026-12-13T23:03:48+03:00",
   "yon|9d0c4f4793": "2026-12-13T16:24:44+03:00",
@@ -870,6 +874,7 @@
   "yon|bc8e5c5cab": "2026-12-13T21:57:51+03:00",
   "yon|d3abd95a06": "2026-12-13T18:02:35+03:00",
   "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
+  "yon|dadc623dca": "2026-12-14T02:40:14+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
   "yon|e934b548e3": "2026-12-13T21:57:59+03:00",
   "yon|eedaa99dbf": "2026-12-13T23:02:13+03:00",
@@ -884,6 +889,9 @@
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-casio-a700w-1adf-kol-saati-fiyatlari,272206299",
    "epey": "https://www.epey.com/saat/casio-a700w-1adf.html"
   },
+  "MLE.41910.LBV": {
+   "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-mondaine-doppio-mle-41910-lbv-solar-erkek-kol-saati-fiyatlari,2554084352"
+  },
   "NF0A8D8XKX71": {
    "cimri": "https://www.cimri.com/bot/en-ucuz-the-north-face-clyfee-mid-nf0a8d8xkx71-siyah-unisex-bot-fiyatlari,2645936066"
   }
@@ -896,10 +904,20 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T02:37+03:00",
+ "last_check": "2026-12-14T02:41+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
+  "0011d570f4": {
+   "added": "2026-12-14T02:40+03:00",
+   "id": "0011d570f4",
+   "product": "MLE.41910.LBV",
+   "satici_adi": "Günkut Saat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+  },
   "03dd0aebd9": {
    "added": "2026-12-13T00:56+03:00",
    "cand_count": 0,
@@ -1930,7 +1948,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T02:37+03:00",
+   "last_seen": "2026-12-14T02:41+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2601,7 +2619,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T02:37+03:00",
+   "last_seen": "2026-12-14T02:41+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3185,6 +3203,16 @@
    "store": "hepsiburada.com",
    "title": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED",
    "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ"
+  },
+  "719f93c5e5": {
+   "added": "2026-12-14T02:40+03:00",
+   "id": "719f93c5e5",
+   "product": "MLE.41910.LBV",
+   "satici_adi": "gunkutsaat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
   },
   "73e6ea99dc": {
    "added": "2026-12-12T23:51+03:00",
@@ -4044,6 +4072,16 @@
    "store": "n11.com",
    "title": "The North Face Clyffe Mıd Insulated Wp Unisex Ayakkabı Nf0a8d8xkx71 Siyah 36 2/3 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-134956421"
+  },
+  "94a65f05e7": {
+   "added": "2026-12-14T02:40+03:00",
+   "id": "94a65f05e7",
+   "product": "MLE.41910.LBV",
+   "satici_adi": "kronossaat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
   },
   "94e94f3c86": {
    "added": "2026-12-13T00:56+03:00",
@@ -6743,7 +6781,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T02:37+03:00",
+   "last_seen": "2026-12-14T02:41+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6814,12 +6852,6 @@
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
   },
-  "yon|5c606448d8": {
-   "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
-   "magaza": "n11",
-   "satici": "kronossaat",
-   "urun": "MLE.41910.LBV"
-  },
   "yon|6cae65f826": {
    "link": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
    "magaza": "epey",
@@ -6838,23 +6870,11 @@
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
   },
-  "yon|9610b60a5a": {
-   "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
-   "magaza": "Hepsiburada",
-   "satici": "Günkut Saat",
-   "urun": "MLE.41910.LBV"
-  },
   "yon|bc011d0ca7": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|dadc623dca": {
-   "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
-   "magaza": "n11",
-   "satici": "gunkutsaat",
-   "urun": "MLE.41910.LBV"
   }
  }
 }
