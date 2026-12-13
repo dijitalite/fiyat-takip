@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T21:51+03:00",
+ "guncelleme": "2026-12-13T21:54+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T21:51+03:00",
+     "son": "2026-12-13T21:54+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T21:51+03:00",
+     "son": "2026-12-13T21:54+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -329,7 +329,41 @@
    "hedef": 4000.0,
    "en_dusuk": null,
    "en_dusuk_magaza": "",
-   "magazalar": []
+   "magazalar": [
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    }
+   ]
   }
  ]
 }
