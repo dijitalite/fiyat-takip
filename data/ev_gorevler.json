@@ -313,6 +313,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "bb5e61ce11",
+   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?merchantId=818237",
+   "urun": "55OLED810",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "bca7d49f9b",
    "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-pm-HBC0000QCOD3B",
    "urun": "A700W-1ADF",
@@ -427,12 +433,6 @@
    "magaza": "amazon.com.tr"
   },
   {
-   "id": "bb5e61ce11",
-   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?merchantId=818237",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "kara|55OLED810|cimri",
    "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+55OLED810",
    "urun": "55OLED810",
@@ -442,26 +442,26 @@
    ]
   },
   {
-   "id": "yon|6cae65f826",
-   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
-   "urun": "55OLED810",
-   "magaza": "epey"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
    "magaza": "epey"
   },
   {
-   "id": "yon|8dc942a17b",
-   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Devimmm",
+   "id": "yon|6cae65f826",
+   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
    "urun": "55OLED810",
    "magaza": "epey"
   },
   {
    "id": "yon|80a103439a",
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
+   "id": "yon|8dc942a17b",
+   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Devimmm",
    "urun": "55OLED810",
    "magaza": "epey"
   },
