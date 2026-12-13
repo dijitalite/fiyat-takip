@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T16:33+03:00",
+ "guncelleme": "2026-12-13T17:29+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-13T16:31+03:00",
+     "son": "2026-12-13T17:29+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-13T16:33+03:00",
+     "son": "2026-12-13T17:29+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -35,7 +35,7 @@
      "satici": "",
      "fiyat": 8999.0,
      "stokta": true,
-     "son": "2026-12-13T16:25+03:00",
+     "son": "2026-12-13T17:29+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -46,7 +46,7 @@
      "satici": "AYMETDTM",
      "fiyat": 9503.04,
      "stokta": true,
-     "son": "2026-12-13T16:25+03:00",
+     "son": "2026-12-13T17:29+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -57,8 +57,8 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-13T16:25+03:00",
-     "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
+     "son": "2026-12-13T17:29+03:00",
+     "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36?magaza=BakserLTD",
      "durum": "izleniyor",
      "en_ucuz": false,
      "fark": 19.4
@@ -68,7 +68,7 @@
      "satici": "Blacktech",
      "fiyat": 13500.0,
      "stokta": true,
-     "son": "2026-12-13T16:25+03:00",
+     "son": "2026-12-13T17:29+03:00",
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -81,7 +81,7 @@
      "stokta": null,
      "son": "",
      "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
-     "durum": "bekliyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "fark": null
     }
