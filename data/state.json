@@ -31,7 +31,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-13T20:56:16+03:00",
+ "ev_ajan_son": "2026-12-13T20:57:40+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "A700W-1ADF": "2026-12-13T18:03+03:00",
@@ -563,7 +563,7 @@
   "MSM6M974|cimri": "2026-12-13T16:22:48+03:00",
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00"
  },
- "last_check": "2026-12-13T20:57+03:00",
+ "last_check": "2026-12-13T20:58+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -909,7 +909,10 @@
   "1cb96500cd": {
    "added": "2026-12-13T20:52+03:00",
    "ev": true,
+   "home_ts": "2026-12-13T20:57:07+03:00",
    "id": "1cb96500cd",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -918,13 +921,48 @@
   },
   "21a0ae4ba9": {
    "added": "2026-12-13T20:52+03:00",
+   "cand_count": 1,
+   "cand_price": 7499.9,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 7499.9,
+     "stokta": true,
+     "zaman": "2026-12-13T20:58+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T20:57:32+03:00",
    "id": "21a0ae4ba9",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T20:58+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7499.9,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615"
+  },
+  "2603cbe83c": {
+   "added": "2026-12-13T20:58+03:00",
+   "ev": true,
+   "id": "2603cbe83c",
+   "product": "L41731600",
+   "satici_adi": "tüm satıcılar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLBG2T4Q?condition=NEW"
   },
   "26876c932d": {
    "added": "2026-12-13T18:57+03:00",
@@ -961,6 +999,17 @@
    "store": "n11.com",
    "title": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951"
+  },
+  "26d77995e5": {
+   "added": "2026-12-13T20:58+03:00",
+   "ev": true,
+   "id": "26d77995e5",
+   "product": "L41731600",
+   "satici_adi": "tüm satıcılar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLB9LCY6?condition=NEW"
   },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
@@ -1001,21 +1050,59 @@
   "27f2a00edd": {
    "added": "2026-12-13T20:52+03:00",
    "ev": true,
+   "home_ts": "2026-12-13T20:56:58+03:00",
    "id": "27f2a00edd",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0B51Y16T3"
   },
+  "2b3c7d75d4": {
+   "added": "2026-12-13T20:58+03:00",
+   "ev": true,
+   "id": "2b3c7d75d4",
+   "product": "L41731600",
+   "satici_adi": "Sporvol",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sporvol"
+  },
   "2d2a5f3d77": {
    "added": "2026-12-13T20:52+03:00",
+   "cand_count": 1,
+   "cand_price": 10499.99,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 10499.99,
+     "stokta": true,
+     "zaman": "2026-12-13T20:58+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T20:56:42+03:00",
    "id": "2d2a5f3d77",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T20:58+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 10499.99,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Salomon Supercross 4 Gtx Erkek Ayakkabı -",
    "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR"
   },
   "2d2e5e0d84": {
@@ -1107,7 +1194,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-13T20:57+03:00",
+   "last_seen": "2026-12-13T20:58+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1201,12 +1288,36 @@
   },
   "35fbe1c8c2": {
    "added": "2026-12-13T20:52+03:00",
+   "cand_count": 1,
+   "cand_price": 15224.99,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 15224.99,
+     "stokta": true,
+     "zaman": "2026-12-13T20:58+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T20:56:49+03:00",
    "id": "35fbe1c8c2",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T20:58+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 15224.99,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Salomon Supercross 4 Gtx Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5"
   },
   "38f89cbfba": {
@@ -1257,18 +1368,45 @@
   },
   "3d652d09f4": {
    "added": "2026-12-13T20:52+03:00",
+   "cand_count": 1,
+   "cand_price": 12074.99,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 12074.99,
+     "stokta": true,
+     "zaman": "2026-12-13T20:58+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T20:56:26+03:00",
    "id": "3d652d09f4",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T20:58+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 12074.99,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Salomon Supercross 4 GTX Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA"
   },
   "3ef4e7e28a": {
    "added": "2026-12-13T20:52+03:00",
    "ev": true,
+   "home_ts": "2026-12-13T20:57:15+03:00",
    "id": "3ef4e7e28a",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -1413,7 +1551,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:57+03:00",
+   "last_seen": "2026-12-13T20:58+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1890,12 +2028,36 @@
   },
   "75725e4618": {
    "added": "2026-12-13T20:52+03:00",
+   "cand_count": 1,
+   "cand_price": 7614.8,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 7614.8,
+     "stokta": true,
+     "zaman": "2026-12-13T20:58+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T20:57:39+03:00",
    "id": "75725e4618",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T20:58+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7614.8,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 43 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885"
   },
   "76bd679287": {
@@ -2187,6 +2349,17 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=109050"
   },
+  "814478a0f5": {
+   "added": "2026-12-13T20:58+03:00",
+   "ev": true,
+   "id": "814478a0f5",
+   "product": "L41731600",
+   "satici_adi": "tüm satıcılar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0B51Y16T3?condition=NEW"
+  },
   "826b61ccdd": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -2223,6 +2396,17 @@
    "store": "n11.com",
    "title": "Casio A700w-1adf Erkek Kol Saati Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi"
+  },
+  "829cbcf627": {
+   "added": "2026-12-13T20:58+03:00",
+   "ev": true,
+   "id": "829cbcf627",
+   "product": "L41731600",
+   "satici_adi": "dalkılıçspor",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=dalkilicspor"
   },
   "875dec4587": {
    "added": "2026-12-13T18:25+03:00",
@@ -2447,7 +2631,10 @@
   "9ac608dc14": {
    "added": "2026-12-13T20:52+03:00",
    "ev": true,
+   "home_ts": "2026-12-13T20:57:23+03:00",
    "id": "9ac608dc14",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -3382,6 +3569,17 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=240323"
   },
+  "b32e12cd09": {
+   "added": "2026-12-13T20:58+03:00",
+   "ev": true,
+   "id": "b32e12cd09",
+   "product": "L41731600",
+   "satici_adi": "pointspor",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=pointspor"
+  },
   "b4230d709e": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -3517,12 +3715,36 @@
   },
   "c34a2d8fa9": {
    "added": "2026-12-13T20:52+03:00",
+   "cand_count": 1,
+   "cand_price": 10499.99,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 10499.99,
+     "stokta": true,
+     "zaman": "2026-12-13T20:58+03:00"
+    }
+   },
+   "home_ts": "2026-12-13T20:56:34+03:00",
    "id": "c34a2d8fa9",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-13T20:58+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 10499.99,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Salomon Supercross 4 Gtx Siyah Erkek Gore-Tex Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/supercross-4-gtx-siyah-erkek-gore-tex-kosu-ayakkabisi-l41731600-pm-HBC0000GY5WL8"
   },
   "c3c3850607": {

@@ -7,30 +7,6 @@
    "magaza": "pttavm.com"
   },
   {
-   "id": "1cb96500cd",
-   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q",
-   "urun": "L41731600",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "21a0ae4ba9",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "27f2a00edd",
-   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0B51Y16T3",
-   "urun": "L41731600",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "2d2a5f3d77",
-   "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR",
-   "urun": "L41731600",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "2d2e5e0d84",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388",
    "urun": "L41731600",
@@ -43,28 +19,10 @@
    "magaza": "idefix.com"
   },
   {
-   "id": "35fbe1c8c2",
-   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5",
-   "urun": "L41731600",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "38f89cbfba",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-gore-tex-l41731600-outdoor-erkek-spor-ayakkabi-p-966981109",
    "urun": "L41731600",
    "magaza": "pttavm.com"
-  },
-  {
-   "id": "3d652d09f4",
-   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA",
-   "urun": "L41731600",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "3ef4e7e28a",
-   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0BS9QP1TK",
-   "urun": "L41731600",
-   "magaza": "amazon.com.tr"
   },
   {
    "id": "6432f10e29",
@@ -73,28 +31,10 @@
    "magaza": "idefix.com"
   },
   {
-   "id": "75725e4618",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "9ac608dc14",
-   "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLB9LCY6",
-   "urun": "L41731600",
-   "magaza": "amazon.com.tr"
-  },
-  {
    "id": "c23f09f181",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-siyah-95595917",
    "urun": "L41731600",
    "magaza": "n11.com"
-  },
-  {
-   "id": "c34a2d8fa9",
-   "url": "https://www.hepsiburada.com/supercross-4-gtx-siyah-erkek-gore-tex-kosu-ayakkabisi-l41731600-pm-HBC0000GY5WL8",
-   "urun": "L41731600",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "c3c3850607",
@@ -119,6 +59,42 @@
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001467",
    "urun": "L41731600",
    "magaza": "idefix.com"
+  },
+  {
+   "id": "814478a0f5",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0B51Y16T3?condition=NEW",
+   "urun": "L41731600",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "2603cbe83c",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLBG2T4Q?condition=NEW",
+   "urun": "L41731600",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "26d77995e5",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLB9LCY6?condition=NEW",
+   "urun": "L41731600",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "2b3c7d75d4",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sporvol",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "829cbcf627",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=dalkilicspor",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "b32e12cd09",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=pointspor",
+   "urun": "L41731600",
+   "magaza": "n11.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -199,6 +175,18 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "21a0ae4ba9",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "75725e4618",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
    "id": "26876c932d",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
    "urun": "55OLED810",
@@ -221,6 +209,18 @@
    "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
    "urun": "MSM6M974",
    "magaza": "pttavm.com"
+  },
+  {
+   "id": "2d2a5f3d77",
+   "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR",
+   "urun": "L41731600",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "35fbe1c8c2",
+   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5",
+   "urun": "L41731600",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "aae7332c41",
