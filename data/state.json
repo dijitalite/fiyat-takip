@@ -23,6 +23,12 @@
    "pages": [],
    "ts": "2026-12-13T20:25+03:00"
   },
+  "MLE.41910.LBV": {
+   "pages": [
+    "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-lbv-siyah-gumus-erkek-fiyati,1637705645.html"
+   ],
+   "ts": "2026-12-14T02:33+03:00"
+  },
   "MLE.41910.LDV": {
    "pages": [
     "https://www.akakce.com/kol-saati/en-ucuz-mondaine-doppio-solar-mle-41910-erkek-fiyati,1637705624.html"
@@ -322,6 +328,53 @@
    "cozulen": {},
    "ilanlar": [],
    "ts": "2026-12-13T20:25+03:00"
+  },
+  "MLE.41910.LBV": {
+   "cozulen": {
+    "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176": "",
+    "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601": "",
+    "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108": "",
+    "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260": ""
+   },
+   "ilanlar": [
+    {
+     "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
+     "fiyat": 23550.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
+     "magaza": "n11",
+     "satici": "kronossaat",
+     "url": ""
+    },
+    {
+     "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
+     "fiyat": 23550.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
+     "magaza": "n11",
+     "satici": "gunkutsaat",
+     "url": ""
+    },
+    {
+     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
+     "fiyat": 23550.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
+     "magaza": "Hepsiburada",
+     "satici": "Günkut Saat",
+     "url": ""
+    },
+    {
+     "baslik": "MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati",
+     "fiyat": 23550.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260",
+     "magaza": "Boyner",
+     "satici": "",
+     "url": ""
+    }
+   ],
+   "ts": "2026-12-14T02:33+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -832,7 +885,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T02:07+03:00",
+ "last_check": "2026-12-14T02:34+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1856,7 +1909,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T02:07+03:00",
+   "last_seen": "2026-12-14T02:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2517,7 +2570,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T02:07+03:00",
+   "last_seen": "2026-12-14T02:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6639,7 +6692,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T02:07+03:00",
+   "last_seen": "2026-12-14T02:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6698,11 +6751,23 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
+  "yon|3baab277f9": {
+   "link": "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260",
+   "magaza": "Boyner",
+   "satici": "",
+   "urun": "MLE.41910.LBV"
+  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|5c606448d8": {
+   "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
+   "magaza": "n11",
+   "satici": "kronossaat",
+   "urun": "MLE.41910.LBV"
   },
   "yon|6cae65f826": {
    "link": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
@@ -6722,11 +6787,23 @@
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
   },
+  "yon|9610b60a5a": {
+   "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
+   "magaza": "Hepsiburada",
+   "satici": "Günkut Saat",
+   "urun": "MLE.41910.LBV"
+  },
   "yon|bc011d0ca7": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|dadc623dca": {
+   "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
+   "magaza": "n11",
+   "satici": "gunkutsaat",
+   "urun": "MLE.41910.LBV"
   }
  }
 }
