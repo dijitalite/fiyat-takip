@@ -7,34 +7,10 @@
    "magaza": "cimri"
   },
   {
-   "id": "1a8cba0279",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "387a5647ff",
-   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "id": "0011d570f4",
+   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
    "urun": "MLE.41910.LBV",
    "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "b17f8080eb",
-   "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
-   "urun": "MLE.41910.LBV",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "edf6f49b14",
-   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
-   "urun": "MLE.41910.LBV",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "94a65f05e7",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11.com"
   },
   {
    "id": "719f93c5e5",
@@ -43,16 +19,22 @@
    "magaza": "n11.com"
   },
   {
-   "id": "0011d570f4",
-   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
+   "id": "94a65f05e7",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
    "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada.com"
+   "magaza": "n11.com"
   },
   {
-   "id": "yon|3baab277f9",
-   "url": "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260",
+   "id": "274b884a5e",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
    "urun": "MLE.41910.LBV",
-   "magaza": "Boyner"
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "dd125d4097",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW",
+   "urun": "MLE.41910.LBV",
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -157,6 +139,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "1a8cba0279",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
    "id": "2a09763820",
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
    "urun": "910-007562",
@@ -239,6 +227,12 @@
    "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638",
    "urun": "910-007562",
    "magaza": "n11.com"
+  },
+  {
+   "id": "387a5647ff",
+   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "4160679e1e",
@@ -331,10 +325,22 @@
    "magaza": "teknosa.com"
   },
   {
+   "id": "b17f8080eb",
+   "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
+   "urun": "MLE.41910.LBV",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "e3de7d02a5",
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
    "urun": "A700W-1ADF",
    "magaza": "teknosa.com"
+  },
+  {
+   "id": "edf6f49b14",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+   "urun": "MLE.41910.LBV",
+   "magaza": "trendyol.com"
   }
  ]
 }

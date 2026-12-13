@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T02:40:22+03:00",
+ "ev_ajan_son": "2026-12-14T02:41:40+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -345,7 +345,7 @@
     "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
     "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
     "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
-    "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260": ""
+    "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
    },
    "ilanlar": [
     {
@@ -843,6 +843,7 @@
   "yon|316edade87": "2026-12-13T18:00:48+03:00",
   "yon|36e81b3a7c": "2026-12-13T16:23:43+03:00",
   "yon|3a142158eb": "2026-12-13T16:23:57+03:00",
+  "yon|3baab277f9": "2026-12-14T02:41:05+03:00",
   "yon|3c384d4229": "2026-12-13T16:24:09+03:00",
   "yon|3f6bdf7857": "2026-12-13T23:02:51+03:00",
   "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
@@ -904,7 +905,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T02:41+03:00",
+ "last_check": "2026-12-14T02:42+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -1326,11 +1327,11 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-14T01:53:52+03:00",
+   "home_ts": "2026-12-14T02:41:26+03:00",
    "id": "14d8acadac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T01:54+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1459,12 +1460,36 @@
   },
   "1a8cba0279": {
    "added": "2026-12-14T02:36+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-14T02:42+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T02:40:58+03:00",
    "id": "1a8cba0279",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T02:42+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LBV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943"
   },
   "1cb96500cd": {
@@ -1651,6 +1676,17 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLB9LCY6?condition=NEW"
   },
+  "274b884a5e": {
+   "added": "2026-12-14T02:42+03:00",
+   "ev": true,
+   "id": "274b884a5e",
+   "product": "MLE.41910.LBV",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301"
+  },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
    "cand_count": 0,
@@ -1814,7 +1850,7 @@
    "confirmed_price": 9869.99,
    "confirmed_seller": "ADRENALİN",
    "ev": true,
-   "fail_count": 1,
+   "fail_count": 0,
    "hist_last": {
     "ADRENALİN": {
      "fiyat": 9869.99,
@@ -1822,11 +1858,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T01:54:06+03:00",
+   "home_ts": "2026-12-14T02:41:40+03:00",
    "id": "2d2e5e0d84",
    "in_stock": true,
-   "last_error": "HTTP 403",
-   "last_seen": "2026-12-14T00:45+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1948,7 +1984,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T02:41+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1981,11 +2017,11 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-14T01:53:59+03:00",
+   "home_ts": "2026-12-14T02:41:33+03:00",
    "id": "332d31135b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T01:54+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2114,12 +2150,36 @@
   },
   "387a5647ff": {
    "added": "2026-12-14T02:36+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-14T02:42+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T02:40:32+03:00",
    "id": "387a5647ff",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T02:42+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LBV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF"
   },
   "38f89cbfba": {
@@ -2496,6 +2556,16 @@
    "title": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
    "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683"
   },
+  "43b77eb848": {
+   "added": "2026-12-14T02:42+03:00",
+   "id": "43b77eb848",
+   "product": "MLE.41910.LBV",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "boyner.com.tr",
+   "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
+  },
   "43ea7dcea5": {
    "added": "2026-12-13T23:05+03:00",
    "id": "43ea7dcea5",
@@ -2619,7 +2689,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T02:41+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3133,14 +3203,14 @@
     "-": {
      "fiyat": 8999.0,
      "stokta": true,
-     "zaman": "2026-12-13T02:13+03:00"
+     "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T01:53:37+03:00",
+   "home_ts": "2026-12-14T02:41:12+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T01:54+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4289,11 +4359,11 @@
      "zaman": "2026-12-14T00:45+03:00"
     }
    },
-   "home_ts": "2026-12-14T01:53:45+03:00",
+   "home_ts": "2026-12-14T02:41:19+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T01:54+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5183,12 +5253,36 @@
   },
   "b17f8080eb": {
    "added": "2026-12-14T02:36+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "en düşük (2 satıcı)": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-14T02:42+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T02:40:49+03:00",
    "id": "b17f8080eb",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T02:42+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "en düşük (2 satıcı)",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LBV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "MLE.41910.LBV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9"
   },
   "b248b8b10b": {
@@ -6219,6 +6313,17 @@
    "title": "The North Face Clyffe Mıd Insulated Wp Erkek Trekking Bot Ve Ayakkabısı Nf0a8d8xkx71 Siyah 40 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285"
   },
+  "dd125d4097": {
+   "added": "2026-12-14T02:42+03:00",
+   "ev": true,
+   "id": "dd125d4097",
+   "product": "MLE.41910.LBV",
+   "satici_adi": "tüm satıcılar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW"
+  },
   "e3316bfd3f": {
    "added": "2026-12-13T23:05+03:00",
    "fail_count": 1,
@@ -6412,12 +6517,36 @@
   },
   "edf6f49b14": {
    "added": "2026-12-14T02:36+03:00",
+   "cand_count": 1,
+   "cand_price": 23550.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 23550.0,
+     "stokta": true,
+     "zaman": "2026-12-14T02:42+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T02:40:40+03:00",
    "id": "edf6f49b14",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T02:42+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 23550.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "MLE.41910.LBV",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati",
    "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201"
   },
   "f2f2a2f037": {
@@ -6781,7 +6910,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T02:41+03:00",
+   "last_seen": "2026-12-14T02:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6840,12 +6969,6 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
-  "yon|3baab277f9": {
-   "link": "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260",
-   "magaza": "Boyner",
-   "satici": "",
-   "urun": "MLE.41910.LBV"
-  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
