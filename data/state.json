@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T15:29:36+03:00",
+ "ev_ajan_son": "2026-12-14T15:30:37+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -936,7 +936,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T15:30+03:00",
+ "last_check": "2026-12-14T15:31+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2078,7 +2078,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T15:30+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2822,7 +2822,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:30+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3495,11 +3495,11 @@
      "zaman": "2026-12-14T02:07+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:48:00+03:00",
+   "home_ts": "2026-12-14T15:30:29+03:00",
    "id": "73e6ea99dc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -3566,11 +3566,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:47:46+03:00",
+   "home_ts": "2026-12-14T15:30:13+03:00",
    "id": "76bd679287",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -3944,11 +3944,11 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:47:22+03:00",
+   "home_ts": "2026-12-14T15:29:49+03:00",
    "id": "826b61ccdd",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4933,11 +4933,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:48:08+03:00",
+   "home_ts": "2026-12-14T15:30:36+03:00",
    "id": "ab9ba9a719",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6279,11 +6279,11 @@
      "zaman": "2026-12-14T02:07+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:47:31+03:00",
+   "home_ts": "2026-12-14T15:29:57+03:00",
    "id": "d0362f39cf",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -6424,11 +6424,11 @@
      "zaman": "2026-12-14T02:07+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:47:53+03:00",
+   "home_ts": "2026-12-14T15:30:21+03:00",
    "id": "d4ce10b2a2",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -6972,11 +6972,11 @@
      "zaman": "2026-12-13T17:29+03:00"
     }
    },
-   "home_ts": "2026-12-14T08:47:39+03:00",
+   "home_ts": "2026-12-14T15:30:05+03:00",
    "id": "f48c2881ee",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T08:48+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -7282,7 +7282,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:30+03:00",
+   "last_seen": "2026-12-14T15:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
