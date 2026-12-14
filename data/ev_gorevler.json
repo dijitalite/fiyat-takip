@@ -1,116 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "ara|BULOVA 98K112|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|trendyol",
-   "url": "https://www.trendyol.com/sr?q=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "trendyol",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|amazon",
-   "url": "https://www.amazon.com.tr/s?k=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "amazon",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|n11",
-   "url": "https://www.n11.com/arama?q=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "n11",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|pttavm",
-   "url": "https://www.pttavm.com/arama?q=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "pttavm",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "teknosa",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/BULOVA%2098K112/",
-   "urun": "BULOVA 98K112",
-   "magaza": "vatan",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|idefix",
-   "url": "https://www.idefix.com/arama?q=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "idefix",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "ara|BULOVA 98K112|beymen",
-   "url": "https://www.beymen.com/tr/search?q=BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "beymen",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
    "id": "kara|BULOVA 98K112|cimri",
    "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+BULOVA%2098K112",
    "urun": "BULOVA 98K112",
@@ -131,6 +21,24 @@
     "bulova",
     "bulova98k112"
    ]
+  },
+  {
+   "id": "f963953124",
+   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
+   "urun": "BULOVA 98K112",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "5255dec168",
+   "url": "https://www.n11.com/urun/bulova-98k112-erkek-kol-saati-39946308",
+   "urun": "BULOVA 98K112",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "9f46681515",
+   "url": "https://www.beymen.com/tr/p_bulova-98k112-gri-celik-erkek-kol-saati_1889492",
+   "urun": "BULOVA 98K112",
+   "magaza": "beymen.com"
   },
   {
    "id": "yon|0e258969ef",

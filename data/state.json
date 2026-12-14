@@ -56,11 +56,12 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T23:38:48+03:00",
+ "ev_ajan_son": "2026-12-14T23:40:15+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
   "A700W-1ADF": "2026-12-13T18:03+03:00",
+  "BULOVA 98K112": "2026-12-14T23:40+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LBV": "2026-12-14T02:36+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
@@ -98,6 +99,16 @@
   "ara|A700W-1ADF|teknosa": "2026-12-13T17:58:35+03:00",
   "ara|A700W-1ADF|trendyol": "2026-12-13T17:57:25+03:00",
   "ara|A700W-1ADF|vatan": "2026-12-13T17:59:08+03:00",
+  "ara|BULOVA 98K112|amazon": "2026-12-14T23:39:17+03:00",
+  "ara|BULOVA 98K112|beymen": "2026-12-14T23:40:15+03:00",
+  "ara|BULOVA 98K112|hepsiburada": "2026-12-14T23:39:02+03:00",
+  "ara|BULOVA 98K112|idefix": "2026-12-14T23:40:07+03:00",
+  "ara|BULOVA 98K112|mediamarkt": "2026-12-14T23:39:52+03:00",
+  "ara|BULOVA 98K112|n11": "2026-12-14T23:39:24+03:00",
+  "ara|BULOVA 98K112|pttavm": "2026-12-14T23:39:31+03:00",
+  "ara|BULOVA 98K112|teknosa": "2026-12-14T23:39:40+03:00",
+  "ara|BULOVA 98K112|trendyol": "2026-12-14T23:39:10+03:00",
+  "ara|BULOVA 98K112|vatan": "2026-12-14T23:40:00+03:00",
   "ara|L41731600|amazon": "2026-12-13T20:51:12+03:00",
   "ara|L41731600|beymen": "2026-12-13T20:52:10+03:00",
   "ara|L41731600|hepsiburada": "2026-12-13T20:50:58+03:00",
@@ -1022,7 +1033,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T23:39+03:00",
+ "last_check": "2026-12-14T23:41+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2164,7 +2175,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T23:39+03:00",
+   "last_seen": "2026-12-14T23:41+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2967,7 +2978,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:39+03:00",
+   "last_seen": "2026-12-14T23:41+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2984,6 +2995,16 @@
    "store": "memicioglu.com",
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
+  },
+  "5255dec168": {
+   "added": "2026-12-14T23:40+03:00",
+   "ev": true,
+   "id": "5255dec168",
+   "product": "BULOVA 98K112",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/bulova-98k112-erkek-kol-saati-39946308"
   },
   "52936943d0": {
    "added": "2026-12-13T23:04+03:00",
@@ -4876,6 +4897,16 @@
    "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/dp/B0DQF23WPD?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
+  "9f46681515": {
+   "added": "2026-12-14T23:40+03:00",
+   "ev": true,
+   "id": "9f46681515",
+   "product": "BULOVA 98K112",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "beymen.com",
+   "url": "https://www.beymen.com/tr/p_bulova-98k112-gri-celik-erkek-kol-saati_1889492"
   },
   "a121d6a6f1": {
    "added": "2026-12-13T23:05+03:00",
@@ -7446,6 +7477,16 @@
    "title": "Casio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=283302"
   },
+  "f963953124": {
+   "added": "2026-12-14T23:40+03:00",
+   "ev": true,
+   "id": "f963953124",
+   "product": "BULOVA 98K112",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT"
+  },
   "f9f24791b5": {
    "added": "2026-12-13T00:56+03:00",
    "cand_count": 0,
@@ -7575,7 +7616,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:39+03:00",
+   "last_seen": "2026-12-14T23:41+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
