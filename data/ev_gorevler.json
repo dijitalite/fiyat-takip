@@ -349,12 +349,6 @@
    "magaza": "pttavm.com"
   },
   {
-   "id": "08533f8220",
-   "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118",
-   "urun": "L41731600",
-   "magaza": "pttavm.com"
-  },
-  {
    "id": "75725e4618",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885",
    "urun": "L41731600",
@@ -373,6 +367,12 @@
    "magaza": "n11.com"
   },
   {
+   "id": "b32e12cd09",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=pointspor",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
    "id": "3a2918f5c4",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=kocamanlar-ayakkabi",
    "urun": "L41731600",
@@ -385,14 +385,20 @@
    "magaza": "n11.com"
   },
   {
-   "id": "17389545c7",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=atlaskamp",
+   "id": "7b85f2afca",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=vakanakamp",
    "urun": "L41731600",
    "magaza": "n11.com"
   },
   {
-   "id": "7b85f2afca",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=vakanakamp",
+   "id": "c23f09f181",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-siyah-95595917",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "dafa04eb7a",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770",
    "urun": "L41731600",
    "magaza": "n11.com"
   },
@@ -403,22 +409,22 @@
    "magaza": "n11.com"
   },
   {
-   "id": "20dc7ab2db",
-   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6",
-   "urun": "910-007562",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "35fbe1c8c2",
-   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5",
+   "id": "3d652d09f4",
+   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA",
    "urun": "L41731600",
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "4220d1078e",
-   "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
-   "urun": "910-007562",
-   "magaza": "pttavm.com"
+   "id": "c3c3850607",
+   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001473",
+   "urun": "L41731600",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "ffbd602e1c",
+   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001467",
+   "urun": "L41731600",
+   "magaza": "idefix.com"
   }
  ]
 }
