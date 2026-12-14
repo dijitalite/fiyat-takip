@@ -1,6 +1,12 @@
 {
  "gorevler": [
   {
+   "id": "eeb62100c6",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -91,28 +97,16 @@
    "magaza": "hepsiburada.com"
   },
   {
+   "id": "75725e4618",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
    "id": "21a0ae4ba9",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615",
    "urun": "L41731600",
    "magaza": "n11.com"
-  },
-  {
-   "id": "86e14f2548",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sportive",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "181fe1cc75",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
-   "urun": "A700W-1ADF",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "2e573221d8",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW",
-   "urun": "A700W-1ADF",
-   "magaza": "amazon.com.tr"
   },
   {
    "id": "1a8cba0279",
@@ -185,6 +179,18 @@
    "url": "https://www.hepsiburada.com/supercross-4-gtx-siyah-erkek-gore-tex-kosu-ayakkabisi-l41731600-pm-HBC0000GY5WL8",
    "urun": "L41731600",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "2e573221d8",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "67078c1018",
+   "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "6432f10e29",
