@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "cbe6c4ee7f",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -405,6 +399,12 @@
   {
    "id": "3d13ab1630",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=spx",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "fe798a38cc",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885?magaza=sporset",
    "urun": "L41731600",
    "magaza": "n11.com"
   },
