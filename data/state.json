@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T16:25:12+03:00",
+ "ev_ajan_son": "2026-12-14T16:26:40+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -930,7 +930,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T16:26+03:00",
+ "last_check": "2026-12-14T16:27+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2065,14 +2065,14 @@
     "-": {
      "fiyat": 8499.0,
      "stokta": true,
-     "zaman": "2026-12-13T16:27+03:00"
+     "zaman": "2026-12-14T16:27+03:00"
     }
    },
    "id": "325390d69c",
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T16:26+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2816,7 +2816,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:26+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3357,12 +3357,36 @@
   },
   "6ba5f31a21": {
    "added": "2026-12-14T16:24+03:00",
+   "cand_count": 1,
+   "cand_price": 18945.12,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 18945.12,
+     "stokta": true,
+     "zaman": "2026-12-14T16:27+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T16:25:24+03:00",
    "id": "6ba5f31a21",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T16:27+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 18945.12,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "BiTechnology",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A"
   },
   "6bba942317": {
@@ -3753,11 +3777,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:14+03:00",
+   "home_ts": "2026-12-14T16:25:45+03:00",
    "id": "7c215481ce",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:25+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4510,11 +4534,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:23:55+03:00",
+   "home_ts": "2026-12-14T16:25:31+03:00",
    "id": "97d4b4a094",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:24+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4758,12 +4782,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:02+03:00",
+   "home_ts": "2026-12-14T16:25:38+03:00",
    "id": "a5a6b119dd",
    "in_stock": true,
    "last_alert_price": 2856.0,
    "last_error": "",
-   "last_seen": "2026-12-14T15:24+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4787,7 +4811,7 @@
    "confirmed_price": 13500.0,
    "confirmed_seller": "Blacktech",
    "ev": true,
-   "fail_count": 3,
+   "fail_count": 0,
    "hist_last": {
     "Blacktech": {
      "fiyat": 13500.0,
@@ -4795,11 +4819,11 @@
      "zaman": "2026-12-14T00:50+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:21+03:00",
+   "home_ts": "2026-12-14T16:25:56+03:00",
    "id": "a9823cc324",
    "in_stock": true,
-   "last_error": "HTTP 403",
-   "last_seen": "2026-12-14T12:24+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4983,11 +5007,11 @@
      "zaman": "2026-12-14T10:00+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:32+03:00",
+   "home_ts": "2026-12-14T16:26:06+03:00",
    "id": "ad7b37f37a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:25+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5537,11 +5561,11 @@
      "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:41+03:00",
+   "home_ts": "2026-12-14T16:26:15+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:25+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6650,11 +6674,11 @@
      "zaman": "2026-12-14T02:47+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:47+03:00",
+   "home_ts": "2026-12-14T16:26:22+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:25+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6691,7 +6715,7 @@
    "confirmed_price": 3331.15,
    "confirmed_seller": "Megasaat",
    "ev": true,
-   "fail_count": 6,
+   "fail_count": 7,
    "hist_last": {
     "Megasaat": {
      "fiyat": 3331.15,
@@ -6699,7 +6723,7 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:24:57+03:00",
+   "home_ts": "2026-12-14T16:26:32+03:00",
    "id": "e3de7d02a5",
    "in_stock": true,
    "last_error": "stokta yok (fiyat gösterilmiyor)",
@@ -7286,7 +7310,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:26+03:00",
+   "last_seen": "2026-12-14T16:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
