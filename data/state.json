@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T17:23:35+03:00",
+ "ev_ajan_son": "2026-12-14T17:25:06+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -930,7 +930,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T17:24+03:00",
+ "last_check": "2026-12-14T17:26+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1494,11 +1494,11 @@
      "zaman": "2026-12-13T21:10+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:29+03:00",
+   "home_ts": "2026-12-14T17:24:21+03:00",
    "id": "18a4196101",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1873,11 +1873,11 @@
      "zaman": "2026-12-13T21:00+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:10:56+03:00",
+   "home_ts": "2026-12-14T17:23:48+03:00",
    "id": "2b3c7d75d4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2072,7 +2072,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T17:24+03:00",
+   "last_seen": "2026-12-14T17:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2396,11 +2396,11 @@
      "zaman": "2026-12-13T21:07+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:20+03:00",
+   "home_ts": "2026-12-14T17:24:13+03:00",
    "id": "3a2918f5c4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2420,9 +2420,9 @@
   },
   "3d13ab1630": {
    "added": "2026-12-13T21:00+03:00",
-   "cand_count": 1,
-   "cand_price": 9974.99,
-   "confirmed_price": 10499.99,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 9974.99,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
@@ -2433,11 +2433,12 @@
      "zaman": "2026-12-14T11:14+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:12:01+03:00",
+   "home_ts": "2026-12-14T17:24:57+03:00",
    "id": "3d13ab1630",
    "in_stock": true,
+   "last_alert_price": 9974.99,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2452,7 +2453,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 49.5 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=spx"
   },
   "3d652d09f4": {
@@ -2816,7 +2817,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:24+03:00",
+   "last_seen": "2026-12-14T17:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3668,11 +3669,11 @@
      "zaman": "2026-12-13T21:12+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:37+03:00",
+   "home_ts": "2026-12-14T17:24:29+03:00",
    "id": "7b85f2afca",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3687,7 +3688,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 42.5 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 41.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=vakanakamp"
   },
   "7ba5b1e135": {
@@ -4009,11 +4010,11 @@
      "zaman": "2026-12-13T21:00+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:03+03:00",
+   "home_ts": "2026-12-14T17:23:57+03:00",
    "id": "829cbcf627",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4028,7 +4029,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 42.5 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=dalkilicspor"
   },
   "834d528e4a": {
@@ -4452,8 +4453,10 @@
   },
   "95deaea2af": {
    "added": "2026-12-14T11:05+03:00",
-   "cand_count": 1,
-   "cand_price": 8899.99,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 8899.99,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -4463,11 +4466,11 @@
      "zaman": "2026-12-14T11:08+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:06:46+03:00",
+   "home_ts": "2026-12-14T17:25:06+03:00",
    "id": "95deaea2af",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:08+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4482,7 +4485,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 2/3 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 45.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=maxioutlet"
   },
   "973c892ddc": {
@@ -5645,11 +5648,11 @@
      "zaman": "2026-12-13T21:00+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:12+03:00",
+   "home_ts": "2026-12-14T17:24:05+03:00",
    "id": "b32e12cd09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5664,7 +5667,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46.5 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 40 1/2 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=pointspor"
   },
   "b4230d709e": {
@@ -5940,11 +5943,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:45+03:00",
+   "home_ts": "2026-12-14T17:24:38+03:00",
    "id": "c23f09f181",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6567,11 +6570,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T11:11:53+03:00",
+   "home_ts": "2026-12-14T17:24:48+03:00",
    "id": "dafa04eb7a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T11:14+03:00",
+   "last_seen": "2026-12-14T17:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6585,7 +6588,7 @@
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 46 Fiyatları ve Özellikleri",
+   "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 44.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770"
   },
   "dbcb0b2d93": {
@@ -7067,6 +7070,17 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DQF47J7N?condition=NEW"
   },
+  "f645a577c7": {
+   "added": "2026-12-14T17:25+03:00",
+   "ev": true,
+   "id": "f645a577c7",
+   "product": "L41731600",
+   "satici_adi": "Monosport",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=monosport"
+  },
   "f6484dbc09": {
    "added": "2026-12-12T23:27+03:00",
    "cand_count": 0,
@@ -7310,7 +7324,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:24+03:00",
+   "last_seen": "2026-12-14T17:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
