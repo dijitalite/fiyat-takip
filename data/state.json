@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T17:16:48+03:00",
+ "ev_ajan_son": "2026-12-14T17:18:07+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -930,7 +930,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T17:18+03:00",
+ "last_check": "2026-12-14T17:19+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1378,11 +1378,11 @@
      "zaman": "2026-12-14T16:22+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:19:49+03:00",
+   "home_ts": "2026-12-14T17:16:59+03:00",
    "id": "14d8acadac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:22+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1531,11 +1531,11 @@
      "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:40+03:00",
+   "home_ts": "2026-12-14T17:17:43+03:00",
    "id": "1a8cba0279",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1616,12 +1616,12 @@
      "zaman": "2026-12-14T11:05+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:31+03:00",
+   "home_ts": "2026-12-14T17:17:35+03:00",
    "id": "21a0ae4ba9",
    "in_stock": true,
    "last_alert_price": 7499.9,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1837,11 +1837,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:55+03:00",
+   "home_ts": "2026-12-14T17:17:59+03:00",
    "id": "2a09763820",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1938,7 +1938,7 @@
    "confirmed_price": 9869.99,
    "confirmed_seller": "ADRENALİN",
    "ev": true,
-   "fail_count": 1,
+   "fail_count": 2,
    "hist_last": {
     "ADRENALİN": {
      "fiyat": 9869.99,
@@ -1946,7 +1946,7 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:08+03:00",
+   "home_ts": "2026-12-14T17:17:12+03:00",
    "id": "2d2e5e0d84",
    "in_stock": true,
    "last_error": "HTTP 403",
@@ -2072,7 +2072,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T17:18+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2105,11 +2105,11 @@
      "zaman": "2026-12-14T16:23+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:00+03:00",
+   "home_ts": "2026-12-14T17:17:06+03:00",
    "id": "332d31135b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2816,7 +2816,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:18+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3486,11 +3486,11 @@
      "zaman": "2026-12-14T02:46+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:47+03:00",
+   "home_ts": "2026-12-14T17:17:51+03:00",
    "id": "719f93c5e5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3559,11 +3559,11 @@
      "zaman": "2026-12-14T11:11+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:23+03:00",
+   "home_ts": "2026-12-14T17:17:28+03:00",
    "id": "75725e4618",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6048,11 +6048,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:21:03+03:00",
+   "home_ts": "2026-12-14T17:18:07+03:00",
    "id": "c487084b40",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6795,11 +6795,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:20:14+03:00",
+   "home_ts": "2026-12-14T17:17:19+03:00",
    "id": "e71107c220",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T16:23+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7310,7 +7310,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:18+03:00",
+   "last_seen": "2026-12-14T17:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
