@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T17:25:46+03:00",
+ "ev_ajan_son": "2026-12-14T18:15:02+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -243,12 +243,14 @@
     "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775": "",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
     "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
     "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
     "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
-    "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
+    "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
+    "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261": ""
    },
    "ilanlar": [
     {
@@ -258,24 +260,15 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363",
      "magaza": "n11",
      "satici": "enguru",
-     "url": ""
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru"
     },
     {
-     "baslik": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex",
-     "fiyat": 2939.25,
+     "baslik": "Casio Retro A700W-1ADF Digital Unisex Kol Saati",
+     "fiyat": 2999.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698",
-     "magaza": "Amazon Türkiye",
-     "satici": "Megasaat",
-     "url": ""
-    },
-    {
-     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 3033.31,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816",
-     "magaza": "n11",
-     "satici": "megasaat",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261",
+     "magaza": "Sönmez Saat",
+     "satici": "",
      "url": ""
     },
     {
@@ -285,7 +278,7 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491",
      "magaza": "n11",
      "satici": "kumrularsaat",
-     "url": ""
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat"
     },
     {
      "baslik": "Casıo A700W-1ADF Unisex Kol Saati",
@@ -294,25 +287,25 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565",
      "magaza": "Hepsiburada",
      "satici": "DuruSaat",
+     "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T"
+    },
+    {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
+     "fiyat": 3523.47,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775",
+     "magaza": "n11",
+     "satici": "sislisaatcisi",
      "url": ""
     },
     {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 3315.38,
+     "fiyat": 3527.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580",
      "magaza": "n11",
      "satici": "friend-watch",
-     "url": ""
-    },
-    {
-     "baslik": "Casio A700W-1ADF Erkek Kol Saati - Standart",
-     "fiyat": 3527.1,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020",
-     "magaza": "Hepsiburada",
-     "satici": "Mega Saat Aksesuar",
-     "url": ""
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch"
     },
     {
      "baslik": "A700w-1Adf Casio Retro Unisex Kol Saati",
@@ -321,7 +314,7 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095",
      "magaza": "Pttavm",
      "satici": "Günkut Saat",
-     "url": ""
+     "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597"
     },
     {
      "baslik": "A700W-1ADF Casio Retro Unisex Kol Saati",
@@ -330,10 +323,10 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903",
      "magaza": "Boyner",
      "satici": "",
-     "url": ""
+     "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
     }
    ],
-   "ts": "2026-12-13T17:39+03:00"
+   "ts": "2026-12-14T18:15+03:00"
   },
   "L41731600": {
    "cozulen": {},
@@ -389,7 +382,7 @@
   },
   "MSM6M974": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912": "",
+    "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020",
     "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
     "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1887327198": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
     "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
@@ -900,6 +893,7 @@
   "yon|d3abd95a06": "2026-12-13T18:02:35+03:00",
   "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
   "yon|dadc623dca": "2026-12-14T02:40:14+03:00",
+  "yon|db4a83d639": "2026-12-14T18:14:37+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
   "yon|e934b548e3": "2026-12-13T21:57:59+03:00",
   "yon|eedaa99dbf": "2026-12-13T23:02:13+03:00",
@@ -930,7 +924,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T17:27+03:00",
+ "last_check": "2026-12-14T18:16+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -948,11 +942,11 @@
      "zaman": "2026-12-14T02:46+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:16:23+03:00",
+   "home_ts": "2026-12-14T18:14:46+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:17+03:00",
+   "last_seen": "2026-12-14T18:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2072,7 +2066,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T18:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2251,11 +2245,11 @@
      "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:16:31+03:00",
+   "home_ts": "2026-12-14T18:14:54+03:00",
    "id": "387a5647ff",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:17+03:00",
+   "last_seen": "2026-12-14T18:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2817,7 +2811,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T18:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3392,9 +3386,9 @@
   },
   "6bba942317": {
    "added": "2026-12-13T01:02+03:00",
-   "cand_count": 1,
-   "cand_price": 9249.0,
-   "confirmed_price": 8999.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 9249.0,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
@@ -3405,11 +3399,11 @@
      "zaman": "2026-12-14T17:17+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:16:41+03:00",
+   "home_ts": "2026-12-14T18:15:02+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:17+03:00",
+   "last_seen": "2026-12-14T18:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6106,6 +6100,16 @@
    "title": "The North Face CLYFFE MID INSULATED WP NF0A8D8XKX71",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
   },
+  "c999a3543d": {
+   "added": "2026-12-14T18:16+03:00",
+   "id": "c999a3543d",
+   "product": "MSM6M974",
+   "satici_adi": "Blacktech",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020"
+  },
   "cb92031f28": {
    "added": "2026-12-13T23:05+03:00",
    "ev": true,
@@ -7072,13 +7076,37 @@
   },
   "f645a577c7": {
    "added": "2026-12-14T17:27+03:00",
+   "cand_count": 1,
+   "cand_price": 7796.71,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 7796.71,
+     "stokta": true,
+     "zaman": "2026-12-14T18:16+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T18:11:01+03:00",
    "id": "f645a577c7",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T18:16+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7796.71,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "L41731600",
    "satici_adi": "Monosport",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=monosport"
   },
   "f6484dbc09": {
@@ -7324,7 +7352,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T18:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7422,6 +7450,12 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
+  "yon|51b3b6bddd": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775",
+   "magaza": "n11",
+   "satici": "sislisaatcisi",
+   "urun": "A700W-1ADF"
+  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
@@ -7452,11 +7486,11 @@
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
   },
-  "yon|db4a83d639": {
-   "link": "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912",
-   "magaza": "Teknosa",
-   "satici": "Blacktech",
-   "urun": "MSM6M974"
+  "yon|de7074077d": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261",
+   "magaza": "Sönmez Saat",
+   "satici": "",
+   "urun": "A700W-1ADF"
   }
  }
 }
