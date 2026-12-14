@@ -1,10 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "c999a3543d",
-   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020",
-   "urun": "MSM6M974",
-   "magaza": "teknosa.com"
+   "id": "35b39ec4eb",
+   "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
+   "urun": "A700W-1ADF",
+   "magaza": "sonmezsaat.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -327,6 +327,12 @@
   {
    "id": "a9823cc324",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+   "urun": "MSM6M974",
+   "magaza": "teknosa.com"
+  },
+  {
+   "id": "c999a3543d",
+   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020",
    "urun": "MSM6M974",
    "magaza": "teknosa.com"
   },
