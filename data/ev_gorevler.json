@@ -1,32 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "kara|BULOVA 98K112|cimri",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+BULOVA%2098K112",
+   "id": "kaysf|BULOVA 98K112|cimri",
+   "url": "https://www.cimri.com/kol-saatleri/en-ucuz-bulova-98k112-erkek-kol-saati-fiyatlari,2198678059",
    "urun": "BULOVA 98K112",
-   "magaza": "cimri",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "kara|BULOVA 98K112|epey",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+BULOVA%2098K112",
-   "urun": "BULOVA 98K112",
-   "magaza": "epey",
-   "aranan": [
-    "98k112",
-    "bulova",
-    "bulova98k112"
-   ]
-  },
-  {
-   "id": "f963953124",
-   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
-   "urun": "BULOVA 98K112",
-   "magaza": "hepsiburada.com"
+   "magaza": "cimri"
   },
   {
    "id": "5255dec168",
@@ -41,10 +19,16 @@
    "magaza": "beymen.com"
   },
   {
-   "id": "yon|0e258969ef",
-   "url": "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657",
+   "id": "f963953124",
+   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
    "urun": "BULOVA 98K112",
-   "magaza": "Hepsiburada"
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "1f023597d1",
+   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-p-HBCV00007HHMQU",
+   "urun": "BULOVA 98K112",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -111,12 +95,6 @@
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "urun": "55OLED810",
    "magaza": "epey"
-  },
-  {
-   "id": "yon|d150f47426",
-   "url": "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091",
-   "urun": "BULOVA 98K112",
-   "magaza": "Boyner"
   },
   {
    "id": "0011d570f4",
@@ -441,42 +419,6 @@
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
    "urun": "A700W-1ADF",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "95deaea2af",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=maxioutlet",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "3a2918f5c4",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=kocamanlar-ayakkabi",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "18a4196101",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=yildizayakkabi62",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "7b85f2afca",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=vakanakamp",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "3d13ab1630",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=spx",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "c23f09f181",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-siyah-95595917",
-   "urun": "L41731600",
-   "magaza": "n11.com"
   },
   {
    "id": "dafa04eb7a",

@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T23:41+03:00",
+ "guncelleme": "2026-12-14T23:42+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-14T23:41+03:00",
+     "son": "2026-12-14T23:42+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-14T23:41+03:00",
+     "son": "2026-12-14T23:42+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -346,7 +346,7 @@
      "satici": "",
      "fiyat": 6265.0,
      "stokta": true,
-     "son": "2026-12-14T23:41+03:00",
+     "son": "2026-12-14T23:42+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -470,17 +470,6 @@
    "en_dusuk_magaza": "",
    "magazalar": [
     {
-     "magaza": "hepsiburada.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "fark": null
-    },
-    {
      "magaza": "n11.com",
      "satici": "",
      "fiyat": null,
@@ -499,6 +488,28 @@
      "son": "",
      "url": "https://www.beymen.com/tr/p_bulova-98k112-gri-celik-erkek-kol-saati_1889492",
      "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "fark": null
+    },
+    {
+     "magaza": "boyner.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.boyner.com.tr/bulova-98k112-kol-saati-p-15967645",
+     "durum": "bekliyor",
      "en_ucuz": false,
      "fark": null
     }

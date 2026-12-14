@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T23:40:15+03:00",
+ "ev_ajan_son": "2026-12-14T23:41:40+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -286,8 +286,8 @@
   },
   "BULOVA 98K112": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657": "",
-    "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091": ""
+    "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657": "https://www.hepsiburada.com/bulova-98k112-kol-saati-p-HBCV00007HHMQU",
+    "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091": "https://www.boyner.com.tr/bulova-98k112-kol-saati-p-15967645"
    },
    "ilanlar": [
     {
@@ -941,6 +941,8 @@
   "kara|910-007562|epey": "2026-12-13T21:54:15+03:00",
   "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
+  "kara|BULOVA 98K112|cimri": "2026-12-14T23:40:27+03:00",
+  "kara|BULOVA 98K112|epey": "2026-12-14T23:40:34+03:00",
   "kara|L41731600|cimri": "2026-12-13T20:52:20+03:00",
   "kara|L41731600|epey": "2026-12-13T20:52:27+03:00",
   "kara|MLE.41910.LBV|cimri": "2026-12-14T02:36:24+03:00",
@@ -956,6 +958,7 @@
   "kaysf|NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "yon|00a3dd56df": "2026-12-13T23:03:15+03:00",
   "yon|00bbf24719": "2026-12-13T18:00:31+03:00",
+  "yon|0e258969ef": "2026-12-14T23:40:41+03:00",
   "yon|175d735260": "2026-12-13T16:23:14+03:00",
   "yon|1fd10ba788": "2026-12-13T16:23:33+03:00",
   "yon|258ee49ac5": "2026-12-13T23:03:25+03:00",
@@ -997,6 +1000,7 @@
   "yon|b74411f50e": "2026-12-13T16:24:54+03:00",
   "yon|bc8e5c5cab": "2026-12-13T21:57:51+03:00",
   "yon|cb98a1dd45": "2026-12-14T18:20:37+03:00",
+  "yon|d150f47426": "2026-12-14T23:40:48+03:00",
   "yon|d23d2f50da": "2026-12-14T18:20:46+03:00",
   "yon|d3abd95a06": "2026-12-13T18:02:35+03:00",
   "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
@@ -1017,6 +1021,9 @@
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-casio-a700w-1adf-kol-saati-fiyatlari,272206299",
    "epey": "https://www.epey.com/saat/casio-a700w-1adf.html"
   },
+  "BULOVA 98K112": {
+   "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-bulova-98k112-erkek-kol-saati-fiyatlari,2198678059"
+  },
   "MLE.41910.LBV": {
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-mondaine-doppio-mle-41910-lbv-solar-erkek-kol-saati-fiyatlari,2554084352"
   },
@@ -1033,7 +1040,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T23:41+03:00",
+ "last_check": "2026-12-14T23:42+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1594,14 +1601,14 @@
     "-": {
      "fiyat": 9344.11,
      "stokta": true,
-     "zaman": "2026-12-13T21:10+03:00"
+     "zaman": "2026-12-14T23:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:24:21+03:00",
+   "home_ts": "2026-12-14T23:41:14+03:00",
    "id": "18a4196101",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1667,6 +1674,16 @@
    "status": "approved",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q"
+  },
+  "1f023597d1": {
+   "added": "2026-12-14T23:42+03:00",
+   "id": "1f023597d1",
+   "product": "BULOVA 98K112",
+   "satici_adi": "Coşkun Tech Store",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-p-HBCV00007HHMQU"
   },
   "20dc7ab2db": {
    "added": "2026-12-13T21:54+03:00",
@@ -2175,7 +2192,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T23:41+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2533,14 +2550,14 @@
     "-": {
      "fiyat": 8999.99,
      "stokta": true,
-     "zaman": "2026-12-13T21:07+03:00"
+     "zaman": "2026-12-14T23:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:24:13+03:00",
+   "home_ts": "2026-12-14T23:41:06+03:00",
    "id": "3a2918f5c4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2573,12 +2590,12 @@
      "zaman": "2026-12-14T11:14+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:24:57+03:00",
+   "home_ts": "2026-12-14T23:41:30+03:00",
    "id": "3d13ab1630",
    "in_stock": true,
    "last_alert_price": 9974.99,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2593,7 +2610,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 49.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=spx"
   },
   "3d652d09f4": {
@@ -2978,7 +2995,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:41+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3718,6 +3735,16 @@
    "title": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186"
   },
+  "74cb1039e1": {
+   "added": "2026-12-14T23:42+03:00",
+   "id": "74cb1039e1",
+   "product": "BULOVA 98K112",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "boyner.com.tr",
+   "url": "https://www.boyner.com.tr/bulova-98k112-kol-saati-p-15967645"
+  },
   "75725e4618": {
    "added": "2026-12-13T20:52+03:00",
    "cand_count": 0,
@@ -3839,14 +3866,14 @@
     "-": {
      "fiyat": 9344.99,
      "stokta": true,
-     "zaman": "2026-12-13T21:12+03:00"
+     "zaman": "2026-12-14T23:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:24:29+03:00",
+   "home_ts": "2026-12-14T23:41:22+03:00",
    "id": "7b85f2afca",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4639,11 +4666,11 @@
      "zaman": "2026-12-14T11:08+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:25:06+03:00",
+   "home_ts": "2026-12-14T23:40:57+03:00",
    "id": "95deaea2af",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4658,7 +4685,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 45.5 Fiyatları ve Özellikleri",
+   "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=maxioutlet"
   },
   "973c892ddc": {
@@ -6124,14 +6151,14 @@
     "-": {
      "fiyat": 10499.0,
      "stokta": true,
-     "zaman": "2026-12-13T20:59+03:00"
+     "zaman": "2026-12-14T23:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:24:38+03:00",
+   "home_ts": "2026-12-14T23:41:40+03:00",
    "id": "c23f09f181",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7616,7 +7643,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:41+03:00",
+   "last_seen": "2026-12-14T23:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7714,12 +7741,6 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
-  "yon|0e258969ef": {
-   "link": "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657",
-   "magaza": "Hepsiburada",
-   "satici": "Coşkun Tech Store",
-   "urun": "BULOVA 98K112"
-  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
@@ -7785,12 +7806,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|d150f47426": {
-   "link": "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091",
-   "magaza": "Boyner",
-   "satici": "",
-   "urun": "BULOVA 98K112"
   }
  }
 }
