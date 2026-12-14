@@ -43,6 +43,18 @@
    "magaza": "n11"
   },
   {
+   "id": "yon|cb98a1dd45",
+   "url": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1894813912",
+   "urun": "55OLED810",
+   "magaza": "Pttavm"
+  },
+  {
+   "id": "yon|d23d2f50da",
+   "url": "https://www.akakce.com/r/?pr=1077509133&vd=5460&pg=1892471166",
+   "urun": "55OLED810",
+   "magaza": "MediaMarkt Pazaryeri"
+  },
+  {
    "id": "0011d570f4",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
    "urun": "MLE.41910.LBV",
@@ -55,14 +67,14 @@
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "9cbdd448fc",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
+   "id": "d09ad6e071",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
    "urun": "MSM6M974",
    "magaza": "trendyol.com"
   },
   {
-   "id": "d09ad6e071",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
+   "id": "f3e8538e30",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
    "urun": "MSM6M974",
    "magaza": "trendyol.com"
   },
@@ -359,6 +371,12 @@
    "url": "https://www.epey.com/blender/bosch-serie-6-msm6m974.html",
    "urun": "MSM6M974",
    "magaza": "epey"
+  },
+  {
+   "id": "86e14f2548",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sportive",
+   "urun": "L41731600",
+   "magaza": "n11.com"
   }
  ]
 }
