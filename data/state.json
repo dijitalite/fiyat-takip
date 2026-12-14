@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T04:00:09+03:00",
+ "ev_ajan_son": "2026-12-14T04:00:50+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -936,7 +936,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T04:01+03:00",
+ "last_check": "2026-12-14T04:02+03:00",
  "last_discover": {},
  "last_summary": "2026-12-13",
  "listings": {
@@ -2073,7 +2073,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2399,7 +2399,7 @@
    "id": "3a2918f5c4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2436,7 +2436,7 @@
    "id": "3d13ab1630",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2473,7 +2473,7 @@
    "id": "3d652d09f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2815,7 +2815,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3528,7 +3528,7 @@
    "id": "75725e4618",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3637,7 +3637,7 @@
    "id": "7b85f2afca",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3976,7 +3976,7 @@
    "id": "829cbcf627",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4119,7 +4119,7 @@
    "id": "86e14f2548",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5575,7 +5575,7 @@
    "id": "b32e12cd09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5870,7 +5870,7 @@
    "id": "c23f09f181",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5889,8 +5889,10 @@
   },
   "c34a2d8fa9": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 10499.99,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 10499.99,
+   "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -5900,11 +5902,11 @@
      "zaman": "2026-12-13T20:58+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:56:34+03:00",
+   "home_ts": "2026-12-14T04:00:27+03:00",
    "id": "c34a2d8fa9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:58+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5923,8 +5925,10 @@
   },
   "c3c3850607": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 7559.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 7559.1,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -5934,11 +5938,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:58:34+03:00",
+   "home_ts": "2026-12-14T04:00:34+03:00",
    "id": "c3c3850607",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:59+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5957,8 +5961,10 @@
   },
   "c487084b40": {
    "added": "2026-12-13T21:54+03:00",
-   "cand_count": 1,
-   "cand_price": 8891.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 8891.0,
+   "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -5968,11 +5974,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:58:34+03:00",
+   "home_ts": "2026-12-14T04:00:20+03:00",
    "id": "c487084b40",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T22:02+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6073,8 +6079,10 @@
   },
   "ce5c70f499": {
    "added": "2026-12-13T21:54+03:00",
-   "cand_count": 1,
-   "cand_price": 9305.27,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 9305.27,
+   "confirmed_seller": "ELECTROLAB TEKNOLOJİ",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -6084,11 +6092,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-13T21:59:15+03:00",
+   "home_ts": "2026-12-14T04:00:48+03:00",
    "id": "ce5c70f499",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T22:02+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6454,7 +6462,7 @@
    "id": "dafa04eb7a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7167,7 +7175,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T04:01+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7186,7 +7194,7 @@
    "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562"
   },
   "fe798a38cc": {
-   "added": "2026-12-14T04:01+03:00",
+   "added": "2026-12-14T04:02+03:00",
    "ev": true,
    "id": "fe798a38cc",
    "product": "L41731600",
@@ -7198,8 +7206,10 @@
   },
   "ffbd602e1c": {
    "added": "2026-12-13T20:52+03:00",
-   "cand_count": 1,
-   "cand_price": 7559.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 7559.1,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -7209,11 +7219,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-13T20:58:55+03:00",
+   "home_ts": "2026-12-14T04:00:42+03:00",
    "id": "ffbd602e1c",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-13T20:59+03:00",
+   "last_seen": "2026-12-14T04:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
