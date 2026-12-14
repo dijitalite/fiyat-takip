@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T18:17:34+03:00",
+ "ev_ajan_son": "2026-12-14T18:18:55+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -190,14 +190,14 @@
     "https://www.akakce.com/r/?pr=541525632&vd=10001&pg=1880172698": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1870352363": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru",
-    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
     "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
     "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1855652565": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
     "https://www.akakce.com/r/?pr=541525632&vd=12088&pg=1875132020": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
     "https://www.akakce.com/r/?pr=541525632&vd=335&pg=1880155903": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
-    "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261": ""
+    "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101"
    },
    "ilanlar": [
     {
@@ -810,6 +810,7 @@
   "yon|3c384d4229": "2026-12-13T16:24:09+03:00",
   "yon|3f6bdf7857": "2026-12-13T23:02:51+03:00",
   "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
+  "yon|51b3b6bddd": "2026-12-14T18:17:54+03:00",
   "yon|57f26c81ea": "2026-12-13T18:54:58+03:00",
   "yon|5c606448d8": "2026-12-14T02:40:07+03:00",
   "yon|5c9f004261": "2026-12-13T18:55:14+03:00",
@@ -841,6 +842,7 @@
   "yon|d74ece9989": "2026-12-13T18:02:55+03:00",
   "yon|dadc623dca": "2026-12-14T02:40:14+03:00",
   "yon|db4a83d639": "2026-12-14T18:14:37+03:00",
+  "yon|de7074077d": "2026-12-14T18:17:46+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
   "yon|e934b548e3": "2026-12-13T21:57:59+03:00",
   "yon|eedaa99dbf": "2026-12-13T23:02:13+03:00",
@@ -871,7 +873,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T18:19+03:00",
+ "last_check": "2026-12-14T18:20+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1646,7 +1648,7 @@
    "id": "26876c932d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1696,7 +1698,7 @@
    "id": "274b884a5e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1733,7 +1735,7 @@
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1855,7 +1857,7 @@
    "id": "2d2a5f3d77",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1927,7 +1929,7 @@
    "id": "2e573221d8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1960,11 +1962,11 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:19:48+03:00",
+   "home_ts": "2026-12-14T18:18:25+03:00",
    "id": "2f52270561",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:22+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2013,7 +2015,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T18:19+03:00",
+   "last_seen": "2026-12-14T18:20+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2105,6 +2107,16 @@
    "title": "Casio A700w-1adf Erkek Kol Saati Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline"
   },
+  "35b39ec4eb": {
+   "added": "2026-12-14T18:19+03:00",
+   "id": "35b39ec4eb",
+   "product": "A700W-1ADF",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "sonmezsaat.com",
+   "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101"
+  },
   "35d14d2d91": {
    "added": "2026-12-13T21:54+03:00",
    "cand_count": 0,
@@ -2120,11 +2132,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:20:12+03:00",
+   "home_ts": "2026-12-14T18:18:48+03:00",
    "id": "35d14d2d91",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:22+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2416,7 +2428,7 @@
    "id": "3d652d09f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2758,7 +2770,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:19+03:00",
+   "last_seen": "2026-12-14T18:20+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3078,7 +3090,7 @@
    "id": "5e57bc0481",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3156,12 +3168,12 @@
      "zaman": "2026-12-13T20:59+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:19:42+03:00",
+   "home_ts": "2026-12-14T18:18:18+03:00",
    "id": "6432f10e29",
    "in_stock": true,
    "last_alert_price": 7087.43,
    "last_error": "",
-   "last_seen": "2026-12-14T17:22+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3193,11 +3205,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:19:27+03:00",
+   "home_ts": "2026-12-14T18:18:10+03:00",
    "id": "67078c1018",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4245,7 +4257,7 @@
    "id": "8f69d591cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4832,11 +4844,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:19:56+03:00",
+   "home_ts": "2026-12-14T18:18:32+03:00",
    "id": "aae7332c41",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:22+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5996,7 +6008,7 @@
    "id": "c487084b40",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6048,7 +6060,7 @@
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
   },
   "c999a3543d": {
-   "added": "2026-12-14T18:16+03:00",
+   "added": "2026-12-14T18:17+03:00",
    "ev": true,
    "id": "c999a3543d",
    "last_error": "veri merkezi engeli, ev cihazına devredildi",
@@ -6286,29 +6298,29 @@
   },
   "d09ad6e071": {
    "added": "2026-12-13T00:56+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 9249.0,
    "confirmed_price": 8999.0,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 8999.0,
+     "fiyat": 9249.0,
      "stokta": true,
-     "zaman": "2026-12-14T02:00+03:00"
+     "zaman": "2026-12-14T18:19+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:25:06+03:00",
+   "home_ts": "2026-12-14T18:18:01+03:00",
    "id": "d09ad6e071",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:25+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 8999.0,
+     "fiyat": 9249.0,
      "satici": "",
      "stokta": true
     }
@@ -6372,11 +6384,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:20:04+03:00",
+   "home_ts": "2026-12-14T18:18:40+03:00",
    "id": "d336f45857",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:22+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6715,11 +6727,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:20:21+03:00",
+   "home_ts": "2026-12-14T18:18:55+03:00",
    "id": "e4671a0ee0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:22+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7077,7 +7089,7 @@
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:18+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7301,7 +7313,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:19+03:00",
+   "last_seen": "2026-12-14T18:20+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7399,12 +7411,6 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
-  "yon|51b3b6bddd": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775",
-   "magaza": "n11",
-   "satici": "sislisaatcisi",
-   "urun": "A700W-1ADF"
-  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
@@ -7446,12 +7452,6 @@
    "magaza": "MediaMarkt Pazaryeri",
    "satici": "",
    "urun": "55OLED810"
-  },
-  "yon|de7074077d": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261",
-   "magaza": "Sönmez Saat",
-   "satici": "",
-   "urun": "A700W-1ADF"
   }
  }
 }
