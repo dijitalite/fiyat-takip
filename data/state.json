@@ -19,6 +19,13 @@
    ],
    "ts": "2026-12-13T17:39+03:00"
   },
+  "BULOVA 98K112": {
+   "pages": [
+    "https://www.akakce.com/kol-saati/en-ucuz-bulova-archive-lunar-pilot-98k112-erkek-fiyati,1171350794.html",
+    "https://www.akakce.com/kol-saati/en-ucuz-bulova-surveyor-96b429-erkek-fiyati,877665223.html"
+   ],
+   "ts": "2026-12-14T23:36+03:00"
+  },
   "L41731600": {
    "pages": [],
    "ts": "2026-12-14T21:15+03:00"
@@ -265,6 +272,33 @@
     }
    ],
    "ts": "2026-12-14T18:17+03:00"
+  },
+  "BULOVA 98K112": {
+   "cozulen": {
+    "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657": "",
+    "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091": ""
+   },
+   "ilanlar": [
+    {
+     "baslik": "Bulova 98K112 Kol Saati",
+     "fiyat": 40699.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091",
+     "magaza": "Boyner",
+     "satici": "",
+     "url": ""
+    },
+    {
+     "baslik": "Bulova 98K112 Kol Saati",
+     "fiyat": 40865.01,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657",
+     "magaza": "Hepsiburada",
+     "satici": "Coşkun Tech Store",
+     "url": ""
+    }
+   ],
+   "ts": "2026-12-14T23:36+03:00"
   },
   "L41731600": {
    "cozulen": {},
@@ -988,7 +1022,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T23:35+03:00",
+ "last_check": "2026-12-14T23:37+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1972,7 +2006,7 @@
    "id": "2d2a5f3d77",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2044,7 +2078,7 @@
    "id": "2e573221d8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2081,7 +2115,7 @@
    "id": "2f52270561",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2130,7 +2164,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2241,7 +2275,7 @@
    "id": "35b39ec4eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2570,7 +2604,7 @@
    "id": "3d652d09f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2933,7 +2967,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3336,7 +3370,7 @@
    "in_stock": true,
    "last_alert_price": 7087.43,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3372,7 +3406,7 @@
    "id": "67078c1018",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4815,7 +4849,7 @@
    "in_stock": true,
    "last_alert_price": 2866.71,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5014,7 +5048,7 @@
    "id": "aae7332c41",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7317,7 +7351,7 @@
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7541,7 +7575,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:35+03:00",
+   "last_seen": "2026-12-14T23:37+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7639,6 +7673,12 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
+  "yon|0e258969ef": {
+   "link": "https://www.akakce.com/r/?pr=1171350794&vd=12088&pg=1882163657",
+   "magaza": "Hepsiburada",
+   "satici": "Coşkun Tech Store",
+   "urun": "BULOVA 98K112"
+  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
@@ -7704,6 +7744,12 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|d150f47426": {
+   "link": "https://www.akakce.com/r/?pr=1171350794&vd=335&pg=1643127091",
+   "magaza": "Boyner",
+   "satici": "",
+   "urun": "BULOVA 98K112"
   }
  }
 }
