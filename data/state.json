@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T18:16:18+03:00",
+ "ev_ajan_son": "2026-12-14T18:17:34+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -155,81 +155,8 @@
     "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
     "https://www.akakce.com/r/?pr=1077509133&vd=5460&pg=1892471166": ""
    },
-   "ilanlar": [
-    {
-     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
-     "fiyat": 95271.66,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281",
-     "magaza": "n11",
-     "satici": "tekloji",
-     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
-    },
-    {
-     "baslik": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED TV",
-     "fiyat": 97850.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039",
-     "magaza": "Hepsiburada",
-     "satici": "Tekloji",
-     "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
-    },
-    {
-     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
-     "fiyat": 97970.8,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470",
-     "magaza": "n11",
-     "satici": "evimmm",
-     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm"
-    },
-    {
-     "baslik": "Philips 55Oled810 55\" 127 Ekran Uydu Alıcılı 4K Ultra Hd Google Smart Oled Tv",
-     "fiyat": 120000.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851",
-     "magaza": "Pttavm",
-     "satici": "La casede tasarım",
-     "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074"
-    },
-    {
-     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
-     "fiyat": 128800.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298",
-     "magaza": "n11",
-     "satici": "lacasedegrup",
-     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup"
-    },
-    {
-     "baslik": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED TV",
-     "fiyat": 137750.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564",
-     "magaza": "Hepsiburada",
-     "satici": "lacase de",
-     "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
-    },
-    {
-     "baslik": "Philips 55Oled810 4K Ultra Hd 55\" 127 Ekran Uydu Alıcılı Google Smart Oled Tv",
-     "fiyat": 157934.74,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1894813912",
-     "magaza": "Pttavm",
-     "satici": "Bizegel",
-     "url": ""
-    },
-    {
-     "baslik": "PHILIPS 55OLED810/12 SS5 55 inç 139 cm Dahili Uydu Alıcılı 4K UHD SMART TV OLED",
-     "fiyat": 162864.84,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=5460&pg=1892471166",
-     "magaza": "MediaMarkt Pazaryeri",
-     "satici": "",
-     "url": ""
-    }
-   ],
-   "ts": "2026-12-14T18:17+03:00"
+   "ilanlar": [],
+   "ts": "2026-12-14T18:18+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -944,7 +871,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T18:17+03:00",
+ "last_check": "2026-12-14T18:19+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1396,7 +1323,7 @@
    "id": "14d8acadac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1549,7 +1476,7 @@
    "id": "1a8cba0279",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1715,11 +1642,11 @@
      "zaman": "2026-12-14T09:56+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:20+03:00",
+   "home_ts": "2026-12-14T18:16:37+03:00",
    "id": "26876c932d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1765,11 +1692,11 @@
      "zaman": "2026-12-14T02:47+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:34+03:00",
+   "home_ts": "2026-12-14T18:16:51+03:00",
    "id": "274b884a5e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1802,11 +1729,11 @@
      "zaman": "2026-12-14T00:48+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:47+03:00",
+   "home_ts": "2026-12-14T18:17:05+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1855,7 +1782,7 @@
    "id": "2a09763820",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1924,11 +1851,11 @@
      "zaman": "2026-12-13T20:58+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:19:02+03:00",
+   "home_ts": "2026-12-14T18:17:20+03:00",
    "id": "2d2a5f3d77",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1964,7 +1891,7 @@
    "id": "2d2e5e0d84",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1996,11 +1923,11 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:19:19+03:00",
+   "home_ts": "2026-12-14T18:17:34+03:00",
    "id": "2e573221d8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2086,7 +2013,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2123,7 +2050,7 @@
    "id": "332d31135b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2485,11 +2412,11 @@
      "zaman": "2026-12-13T20:58+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:22:20+03:00",
+   "home_ts": "2026-12-14T18:17:27+03:00",
    "id": "3d652d09f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:24+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2831,7 +2758,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3147,11 +3074,11 @@
      "zaman": "2026-12-14T02:48+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:41+03:00",
+   "home_ts": "2026-12-14T18:16:58+03:00",
    "id": "5e57bc0481",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3505,7 +3432,7 @@
    "id": "719f93c5e5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3578,7 +3505,7 @@
    "id": "75725e4618",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4314,11 +4241,11 @@
      "zaman": "2026-12-14T09:56+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:27+03:00",
+   "home_ts": "2026-12-14T18:16:45+03:00",
    "id": "8f69d591cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4675,7 +4602,7 @@
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6065,11 +5992,11 @@
      "zaman": "2026-12-13T22:02+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:07+03:00",
+   "home_ts": "2026-12-14T18:16:30+03:00",
    "id": "c487084b40",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:20+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6121,8 +6048,10 @@
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
   },
   "c999a3543d": {
-   "added": "2026-12-14T18:17+03:00",
+   "added": "2026-12-14T18:16+03:00",
+   "ev": true,
    "id": "c999a3543d",
+   "last_error": "veri merkezi engeli, ev cihazına devredildi",
    "product": "MSM6M974",
    "satici_adi": "Blacktech",
    "source": "kaynak sitesi",
@@ -6826,7 +6755,7 @@
    "id": "e71107c220",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7144,11 +7073,11 @@
      "zaman": "2026-12-14T00:48+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:18:54+03:00",
+   "home_ts": "2026-12-14T18:17:12+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:21+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7372,7 +7301,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:19+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7409,7 +7338,7 @@
    "id": "fe798a38cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:17+03:00",
+   "last_seen": "2026-12-14T18:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
