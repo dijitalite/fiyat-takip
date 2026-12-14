@@ -21,7 +21,10 @@ Kişisel fiyat takip sistemi. İki parçadan oluşur:
   aksesuar uyarı üretmez. Diğer mağazalardan %30'dan fazla ucuz fiyat "şüpheli" etiketiyle gelir.
 - **Gösterim:** Her mağazadan (pazaryerinden) yalnızca en ucuz satıcı gösterilir; uyarı da yalnızca o mağazanın
   en ucuz fiyatı değiştiğinde gelir.
-- Fiyat geçmişi `data/history.csv` dosyasında birikir. Her sabah 09:00'dan sonra "sistem çalışıyor" özeti gelir.
+- **Telegram uyarıları yalnızca iki durumda gelir:** ürünün hedef fiyatı varsa fiyat hedefe ya da altına indiğinde;
+  hedef fiyat yoksa ürünün tüm mağazalardaki en düşük fiyatı düştüğünde. Günlük özet, yeni mağaza, okunamayan sayfa
+  ya da telefon bağlantısı mesajları gönderilmez.
+- Fiyat geçmişi `data/history.csv` dosyasında birikir.
 
 ## Dosyalar
 
@@ -48,8 +51,7 @@ Kişisel fiyat takip sistemi. İki parçadan oluşur:
 
 ## Sınırlar
 
-- Telefon kapalıysa ya da internete bağlı değilse pazaryerleri okunamaz; 45 dakikadan uzun süre veri gelmezse
-  Telegram'dan haber gelir.
+- Telefon kapalıysa ya da internete bağlı değilse pazaryerleri okunamaz (bunun için Telegram mesajı gelmez).
 - Web sitesi olmayan, yalnızca Instagram ya da sahibinden.com üzerinden satan mağazalar bulunamaz.
 - cimri'nin "mağazaya git" bağlantıları sayfada hazır durmadığı için cimri'den mağaza bulma henüz sınırlı;
   epey telefonu da engelliyor.

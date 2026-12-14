@@ -7,4 +7,3 @@ ayarlar:
   supheli_dusus_yuzde: 30     # Diğer mağazaların ortancasından bu kadar ucuzsa "şüpheli" etiketi
   onay_okuma_sayisi: 2        # Yeni fiyat kaç ardışık okumada görülürse geçerli sayılır
   aylik_arama_siniri: 800     # Brave aramalarının aylık üst sınırı (ücretsiz kredi ~1000)
-  gunluk_ozet_saati: 9        # Günlük "sistem çalışıyor" özeti (Türkiye saati)

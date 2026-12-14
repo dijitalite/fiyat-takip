@@ -240,9 +240,6 @@ def apply_pass(st, products, cfg, l, ps, history, events, notify_fail=True):
     if not ps["ok"]:
         l["fail_count"] = (l.get("fail_count") or 0) + 1
         l["last_error"] = ps["error"]
-        if notify_fail and l["fail_count"] == FAIL_NOTIFY_AFTER and l.get("source") == "elle":
-            tg.send(f"⚠️ <b>{esc(p['ad'])}</b>\n{esc(l['store'])} sayfası art arda {FAIL_NOTIFY_AFTER} kez "
-                    f"okunamadı ({esc(ps['error'])}).\n{esc(l['url'])}", silent=True)
         return
     l["match"] = ps["match_why"]
     if not ps["match_ok"]:
@@ -283,6 +280,31 @@ def store_cheapest(st, l, price) -> bool:
         if cp and cp < price - 0.01:
             return False
     return True
+
+
+def alert_blocked(st, l, p, ev) -> str | None:
+    """Telegram'a yalnızca şu durumlarda uyarı gider:
+    - Ürünün hedef fiyatı varsa: fiyat hedefe ya da altına indiğinde (hedefin altında daha da düşerse yine).
+    - Hedef fiyat yoksa: ürünün tüm mağazalardaki en düşük fiyatı düştüğünde.
+    Döner: engellenme sebebi ya da None (gönder)."""
+    price = ev.new
+    if not price:
+        return "fiyat yok"
+    target = p.get("hedef_fiyat")
+    if target:
+        if price > target:
+            return "hedef fiyatın üstünde"
+    else:
+        if ev.kind not in ("dusus", "yeni"):
+            return f"{ev.kind} uyarısı kapalı"
+        others = [x.get("confirmed_price") for x in product_listings(st, l["product"])
+                  if x["id"] != l["id"] and x.get("confirmed_price") and x.get("in_stock") is not False
+                  and not x.get("mismatch")]
+        if others and price >= min(others) - 0.01:
+            return "ürünün en düşük fiyatı düşmedi"
+    if not store_cheapest(st, l, price):
+        return f"{l['store']} içinde daha ucuz satıcı var"
+    return None
 
 
 def send_event(st, l, p, ev, med):
@@ -726,11 +748,10 @@ def check_home_agent(st, home: dict, has_home_listings: bool):
     if stale and not st.get("ev_uyarildi"):
         st["ev_uyarildi"] = True
         when = f"{int(age)} dakikadır" if age is not None else "hiç"
-        tg.send(f"📵 <b>Telefon uygulaması {when} veri göndermiyor.</b>\nHepsiburada, Trendyol gibi siteler şu an izlenemiyor. "
-                "Telefonda Fiyat Takip uygulamasının çalıştığını ve internete bağlı olduğunu kontrol et.", silent=True)
+        print(f"Telefon uygulaması {when} veri göndermiyor (Telegram bildirimi kapalı).")
     elif not stale and st.get("ev_uyarildi"):
         st["ev_uyarildi"] = False
-        tg.send("📶 Ev cihazı yeniden veri gönderiyor.", silent=True)
+        print("Telefon yeniden veri gönderiyor.")
 
 
 def akakce_listing_id(code, magaza, satici):
@@ -873,10 +894,10 @@ def run_checks(st, products, cfg):
 
     append_history(history)
     for l, p, ev, med in events:
-        if ev.kind != "stok" or ev.new:
-            if not store_cheapest(st, l, ev.new):
-                print(f"uyarı atlandı ({l['store']} içinde daha ucuz satıcı var): {ev.kind} {ev.new}")
-                continue
+        why = alert_blocked(st, l, p, ev)
+        if why:
+            print(f"uyarı gönderilmedi ({why}): {l['store']} {ev.kind} {ev.new}")
+            continue
         send_event(st, l, p, ev, med)
     write_home_tasks(st, products, cfg)
     try:
@@ -939,12 +960,6 @@ def run_discovery(st, products, cfg, force=False):
                 "in_stock": best["stokta"], "last_seen": stamp, "offers": ps["offers"],
             }
             added.append((u, best))
-        if added:
-            cheapest = min((b["fiyat"] for _, b in added if b["stokta"]), default=None)
-            extra = ""
-            tg.send(f"🔎 <b>{esc(p['ad'])}</b>: {len(added)} yeni mağaza takibe alındı{extra}"
-                    + (f" (en düşüğü {tl(cheapest)})" if cheapest else "")
-                    + ". Daha ucuz olan varsa doğrulanınca ayrıca haber vereceğim.", silent=True)
         print(f"{code}: {len(urls)} aday, {len(added)} eşleşen yeni mağaza, {len(home_urls)} ev cihazına")
 
 
@@ -1035,10 +1050,6 @@ def main():
                 print(f"kaynak keşfi hatası: {e}")
             run_checks(st, products, cfg)
             run_discovery(st, products, cfg, force=want_discover)
-            today = now_tr().strftime("%Y-%m-%d")
-            if now_tr().hour >= int(cfg.get("gunluk_ozet_saati", 9)) and st["last_summary"] != today:
-                st["last_summary"] = today
-                send_summary(st, products)
         elif cmd == "discover":
             run_kaynak(st, products, cfg, force=True)
             run_discovery(st, products, cfg, force=True)

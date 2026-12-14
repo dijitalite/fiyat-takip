@@ -210,7 +210,7 @@ def test_home_agent_flow(tmp_path, monkeypatch):
     monkeypatch.setattr(m, "fetch_pages", lambda urls: {u: FetchResult(u, error="engellendi/hata (HTTP 403)") for u in urls})
     m.run_checks(st, products, CFG)
     assert st["listings"]["w"]["ev"] is True          # 403 -> ev cihazına
-    assert any("veri göndermiyor" in t for t in sent)  # ajan yok uyarısı
+    assert not any("veri göndermiyor" in t for t in sent)  # telefon uyarısı artık Telegram'a gitmiyor
     ps = {"ok": True, "error": "", "title": "Bosch MSM6M974", "offers": [{"satici": "x", "fiyat": 7900.0, "stokta": True}],
           "match_ok": True, "match_why": "barkod eşleşti", "currency_ok": True}
     now = m.now_tr().isoformat(timespec="seconds")
@@ -218,7 +218,7 @@ def test_home_agent_flow(tmp_path, monkeypatch):
     sent.clear()
     m.run_checks(st, products, CFG)
     assert any("Fiyat düştü" in t and "7.900,00 TL" in t for t in sent)
-    assert any("yeniden veri gönderiyor" in t for t in sent)
+    assert not any("yeniden veri gönderiyor" in t for t in sent)
     sent.clear()
     m.run_checks(st, products, CFG)                    # aynı okuma ikinci kez işlenmez
     assert not any("Fiyat düştü" in t for t in sent)
@@ -407,3 +407,23 @@ def test_accessory_and_sibling_model_rejected():
     assert make_pass(html("Philips 55OLED810/12 4K OLED TV"), "https://x.com/a", p)["match_ok"]
     assert sibling_in_title("PHILIPS 77OLED810/12 77 inç", "55OLED810") == "77OLED810"
     assert sibling_in_title("Bosch MSM6M974", "MSM6M974") is None
+
+
+
+def test_alert_only_target_or_product_low():
+    from tracker import main as m
+    from tracker.alerts import Event
+    def L(i, store, price):
+        return {"id": i, "product": "X", "store": store, "url": f"https://{store}/{i}", "status": "approved",
+                "confirmed_price": price, "in_stock": True}
+    st = {"listings": {"a": L("a", "a.com", 1000), "b": L("b", "b.com", 900)}}
+    a = st["listings"]["a"]
+    # Hedef yok: ürünün en düşüğünü (900) geçmeyen düşüş uyarı üretmez, geçen üretir
+    p = {"ad": "x", "hedef_fiyat": None}
+    assert m.alert_blocked(st, a, p, Event("dusus", 1000, 950, "", False))
+    assert m.alert_blocked(st, a, p, Event("dusus", 1000, 850, "", False)) is None
+    assert m.alert_blocked(st, a, p, Event("stok", None, 850, "", False))
+    # Hedef var: yalnızca hedef ve altı
+    p = {"ad": "x", "hedef_fiyat": 800}
+    assert m.alert_blocked(st, a, p, Event("dusus", 1000, 850, "", False))
+    assert m.alert_blocked(st, a, p, Event("hedef", 1000, 790, "", False)) is None
