@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T18:23:05+03:00",
+ "ev_ajan_son": "2026-12-14T19:14:30+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -981,7 +981,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T18:24+03:00",
+ "last_check": "2026-12-14T19:15+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2123,7 +2123,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T18:24+03:00",
+   "last_seen": "2026-12-14T19:15+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2903,7 +2903,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:24+03:00",
+   "last_seen": "2026-12-14T19:15+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7015,14 +7015,37 @@
   },
   "ed5c3a7f34": {
    "added": "2026-12-14T18:22+03:00",
+   "cand_count": 1,
+   "cand_price": 157934.74,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "Bizegel": {
+     "fiyat": 157934.74,
+     "stokta": true,
+     "zaman": "2026-12-14T19:15+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T19:08:19+03:00",
    "id": "ed5c3a7f34",
-   "last_error": "veri merkezi engeli, ev cihazına devredildi",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T19:15+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 157934.74,
+     "satici": "Bizegel",
+     "stokta": true
+    }
+   ],
    "product": "55OLED810",
    "satici_adi": "Bizegel",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "Philips 55OLED810 4K Ultra HD 55\" 127 Ekran Uydu Alıcılı Google Smart OLED TV",
    "url": "https://www.pttavm.com/philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083"
   },
   "edf6f49b14": {
@@ -7481,7 +7504,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T18:24+03:00",
+   "last_seen": "2026-12-14T19:15+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
