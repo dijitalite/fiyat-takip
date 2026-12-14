@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T22:21:53+03:00",
+ "ev_ajan_son": "2026-12-14T22:23:25+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -972,7 +972,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T22:22+03:00",
+ "last_check": "2026-12-14T22:24+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -990,11 +990,11 @@
      "zaman": "2026-12-14T02:46+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:15:15+03:00",
+   "home_ts": "2026-12-14T22:22:03+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1420,11 +1420,11 @@
      "zaman": "2026-12-14T16:22+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:15:46+03:00",
+   "home_ts": "2026-12-14T22:22:35+03:00",
    "id": "14d8acadac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1988,11 +1988,11 @@
      "zaman": "2026-12-14T21:17+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:16:00+03:00",
+   "home_ts": "2026-12-14T22:22:51+03:00",
    "id": "2d2e5e0d84",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2114,7 +2114,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T22:22+03:00",
+   "last_seen": "2026-12-14T22:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2147,11 +2147,11 @@
      "zaman": "2026-12-14T16:23+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:15:54+03:00",
+   "home_ts": "2026-12-14T22:22:43+03:00",
    "id": "332d31135b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2330,11 +2330,11 @@
      "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:15:23+03:00",
+   "home_ts": "2026-12-14T22:22:10+03:00",
    "id": "387a5647ff",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2917,7 +2917,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T22:22+03:00",
+   "last_seen": "2026-12-14T22:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3505,11 +3505,11 @@
      "zaman": "2026-12-14T17:17+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:15:31+03:00",
+   "home_ts": "2026-12-14T22:22:18+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3660,11 +3660,11 @@
      "zaman": "2026-12-14T11:11+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:16:22+03:00",
+   "home_ts": "2026-12-14T22:23:14+03:00",
    "id": "75725e4618",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3678,7 +3678,7 @@
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 42 Fiyatları ve Özellikleri",
+   "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885"
   },
   "76bd679287": {
@@ -4757,11 +4757,11 @@
      "zaman": "2026-12-14T17:17+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:15:39+03:00",
+   "home_ts": "2026-12-14T22:22:26+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6935,11 +6935,11 @@
      "zaman": "2026-12-14T21:17+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:16:08+03:00",
+   "home_ts": "2026-12-14T22:22:59+03:00",
    "id": "e71107c220",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7522,7 +7522,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T22:22+03:00",
+   "last_seen": "2026-12-14T22:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7555,11 +7555,11 @@
      "zaman": "2026-12-14T11:14+03:00"
     }
    },
-   "home_ts": "2026-12-14T21:16:34+03:00",
+   "home_ts": "2026-12-14T22:23:25+03:00",
    "id": "fe798a38cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T21:17+03:00",
+   "last_seen": "2026-12-14T22:23+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7574,7 +7574,7 @@
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 42 Fiyatları ve Özellikleri",
+   "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885?magaza=sporset"
   },
   "ffbd602e1c": {
