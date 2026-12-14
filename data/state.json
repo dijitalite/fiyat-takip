@@ -49,7 +49,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T15:30:37+03:00",
+ "ev_ajan_son": "2026-12-14T16:19:49+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -389,6 +389,7 @@
   },
   "MSM6M974": {
    "cozulen": {
+    "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912": "",
     "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
     "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1887327198": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
     "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
@@ -396,6 +397,7 @@
     "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1719162808": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS",
     "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1812590426": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
     "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1815835735": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
+    "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532": "",
     "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
     "https://www.akakce.com/r/?pr=1320811476&vd=13275&pg=1567882475": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
     "https://www.akakce.com/r/?pr=1320811476&vd=3544&pg=1728424227": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
@@ -409,34 +411,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=3544&pg=1728424227",
      "magaza": "Gumuscudtm.com",
      "satici": "",
-     "url": ""
-    },
-    {
-     "baslik": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
-     "fiyat": 8553.09,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1812590426",
-     "magaza": "Hepsiburada",
-     "satici": "BakserLTD",
-     "url": ""
-    },
-    {
-     "baslik": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
-     "fiyat": 8660.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=3785&pg=1481348454",
-     "magaza": "Memicioglu.com",
-     "satici": "",
-     "url": ""
-    },
-    {
-     "baslik": "Bosch MSM6M974 Serie İnox Blender Seti",
-     "fiyat": 8740.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=13275&pg=1567882475",
-     "magaza": "idefix",
-     "satici": "senalpazar",
-     "url": ""
+     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
     },
     {
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
@@ -445,7 +420,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821",
      "magaza": "Trendyol",
      "satici": "Kuşak Bosch İstikbal",
-     "url": ""
+     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716"
     },
     {
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
@@ -454,7 +429,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882",
      "magaza": "Trendyol",
      "satici": "HELVACIOGULLARI",
-     "url": ""
+     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716"
     },
     {
      "baslik": "Bosch Serie 6 Ergomaster Msm6m974 1600 W El Blender Seti",
@@ -463,7 +438,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1728432805",
      "magaza": "Pttavm",
      "satici": "AYMETDTM",
-     "url": ""
+     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377"
     },
     {
      "baslik": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974",
@@ -472,7 +447,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1884786190",
      "magaza": "Hepsiburada",
      "satici": "YANARDAĞ AVM",
-     "url": ""
+     "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36"
     },
     {
      "baslik": "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600 W - Inox",
@@ -481,6 +456,15 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1719162808",
      "magaza": "Hepsiburada",
      "satici": "YANARDAĞ AVM",
+     "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS"
+    },
+    {
+     "baslik": "Bosch MSM6M974-Bosch 1600 W Uzun Mikser",
+     "fiyat": 13500.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912",
+     "magaza": "Teknosa",
+     "satici": "Blacktech",
      "url": ""
     },
     {
@@ -490,7 +474,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1815835735",
      "magaza": "Hepsiburada",
      "satici": "AUREN GLOBAL",
-     "url": ""
+     "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY"
     },
     {
      "baslik": "Bosch Msm6m974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah",
@@ -499,10 +483,19 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=11281&pg=1887327198",
      "magaza": "Pttavm",
      "satici": "ithalpazar",
+     "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075"
+    },
+    {
+     "baslik": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974 - Gümüş",
+     "fiyat": 18592.15,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532",
+     "magaza": "Hepsiburada",
+     "satici": "BiTechnology",
      "url": ""
     }
    ],
-   "ts": "2026-12-13T16:06+03:00"
+   "ts": "2026-12-14T16:20+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -936,7 +929,7 @@
   "MSM6M974|epey": "2026-12-13T17:28:28+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T15:31+03:00",
+ "last_check": "2026-12-14T16:21+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -954,11 +947,11 @@
      "zaman": "2026-12-14T02:46+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:18:09+03:00",
+   "home_ts": "2026-12-14T16:19:18+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:19+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1379,21 +1372,21 @@
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 3104.0,
+     "fiyat": 3100.0,
      "stokta": true,
-     "zaman": "2026-12-14T14:23+03:00"
+     "zaman": "2026-12-14T16:21+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:18:39+03:00",
+   "home_ts": "2026-12-14T16:19:49+03:00",
    "id": "14d8acadac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:19+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 3104.0,
+     "fiyat": 3100.0,
      "satici": "",
      "stokta": true
     }
@@ -2078,7 +2071,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T15:31+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2257,11 +2250,11 @@
      "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:18:17+03:00",
+   "home_ts": "2026-12-14T16:19:26+03:00",
    "id": "387a5647ff",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:19+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2822,7 +2815,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:31+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3376,11 +3369,11 @@
      "zaman": "2026-12-14T02:42+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:18:25+03:00",
+   "home_ts": "2026-12-14T16:19:35+03:00",
    "id": "6bba942317",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:19+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4626,11 +4619,11 @@
      "zaman": "2026-12-14T00:45+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:18:32+03:00",
+   "home_ts": "2026-12-14T16:19:42+03:00",
    "id": "9cbdd448fc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:19+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7282,7 +7275,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T15:31+03:00",
+   "last_seen": "2026-12-14T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7402,11 +7395,23 @@
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
   },
+  "yon|aa55d660b2": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532",
+   "magaza": "Hepsiburada",
+   "satici": "BiTechnology",
+   "urun": "MSM6M974"
+  },
   "yon|bc011d0ca7": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|db4a83d639": {
+   "link": "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912",
+   "magaza": "Teknosa",
+   "satici": "Blacktech",
+   "urun": "MSM6M974"
   }
  }
 }

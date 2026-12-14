@@ -31,6 +31,18 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|db4a83d639",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912",
+   "urun": "MSM6M974",
+   "magaza": "Teknosa"
+  },
+  {
+   "id": "yon|aa55d660b2",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532",
+   "urun": "MSM6M974",
+   "magaza": "Hepsiburada"
+  },
+  {
    "id": "0011d570f4",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
    "urun": "MLE.41910.LBV",
@@ -335,6 +347,42 @@
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
    "urun": "A700W-1ADF",
    "magaza": "teknosa.com"
+  },
+  {
+   "id": "08533f8220",
+   "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118",
+   "urun": "L41731600",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "17389545c7",
+   "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=atlaskamp",
+   "urun": "L41731600",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "20dc7ab2db",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "35fbe1c8c2",
+   "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5",
+   "urun": "L41731600",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "fd4afb17d0",
+   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "4220d1078e",
+   "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
   }
  ]
 }
