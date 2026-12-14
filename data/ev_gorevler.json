@@ -7,24 +7,6 @@
    "magaza": "cimri"
   },
   {
-   "id": "5255dec168",
-   "url": "https://www.n11.com/urun/bulova-98k112-erkek-kol-saati-39946308",
-   "urun": "BULOVA 98K112",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "9f46681515",
-   "url": "https://www.beymen.com/tr/p_bulova-98k112-gri-celik-erkek-kol-saati_1889492",
-   "urun": "BULOVA 98K112",
-   "magaza": "beymen.com"
-  },
-  {
-   "id": "f963953124",
-   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
-   "urun": "BULOVA 98K112",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "1f023597d1",
    "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-p-HBCV00007HHMQU",
    "urun": "BULOVA 98K112",
@@ -319,6 +301,12 @@
    "magaza": "idefix.com"
   },
   {
+   "id": "5255dec168",
+   "url": "https://www.n11.com/urun/bulova-98k112-erkek-kol-saati-39946308",
+   "urun": "BULOVA 98K112",
+   "magaza": "n11.com"
+  },
+  {
    "id": "53b1cdfa43",
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
    "urun": "A700W-1ADF",
@@ -385,6 +373,12 @@
    "magaza": "idefix.com"
   },
   {
+   "id": "9f46681515",
+   "url": "https://www.beymen.com/tr/p_bulova-98k112-gri-celik-erkek-kol-saati_1889492",
+   "urun": "BULOVA 98K112",
+   "magaza": "beymen.com"
+  },
+  {
    "id": "a9823cc324",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
@@ -421,28 +415,10 @@
    "magaza": "teknosa.com"
   },
   {
-   "id": "dafa04eb7a",
-   "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770",
-   "urun": "L41731600",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "c3c3850607",
-   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001473",
-   "urun": "L41731600",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "ffbd602e1c",
-   "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001467",
-   "urun": "L41731600",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "cbe6c4ee7f",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
+   "id": "f963953124",
+   "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT",
+   "urun": "BULOVA 98K112",
+   "magaza": "hepsiburada.com"
   }
  ]
 }

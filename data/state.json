@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-14T23:41:40+03:00",
+ "ev_ajan_son": "2026-12-14T23:42:39+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -1040,7 +1040,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T23:42+03:00",
+ "last_check": "2026-12-14T23:44+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2192,7 +2192,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T23:42+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2995,7 +2995,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:42+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3015,12 +3015,36 @@
   },
   "5255dec168": {
    "added": "2026-12-14T23:40+03:00",
+   "cand_count": 1,
+   "cand_price": 41000.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 41000.0,
+     "stokta": true,
+     "zaman": "2026-12-14T23:43+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T23:41:59+03:00",
    "id": "5255dec168",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T23:43+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 41000.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "BULOVA 98K112",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Bulova 98k112 Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/bulova-98k112-erkek-kol-saati-39946308"
   },
   "52936943d0": {
@@ -3737,12 +3761,37 @@
   },
   "74cb1039e1": {
    "added": "2026-12-14T23:42+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 40699.0,
+   "confirmed_seller": "",
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 40699.0,
+     "stokta": true,
+     "zaman": "2026-12-14T23:43+03:00"
+    }
+   },
    "id": "74cb1039e1",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T23:44+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 40699.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "BULOVA 98K112",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "boyner.com.tr",
+   "title": "Bulova 98K112 Kol Saati",
    "url": "https://www.boyner.com.tr/bulova-98k112-kol-saati-p-15967645"
   },
   "75725e4618": {
@@ -4928,7 +4977,10 @@
   "9f46681515": {
    "added": "2026-12-14T23:40+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-14T23:42:07+03:00",
    "id": "9f46681515",
+   "last_error": "fiyat bulunamadı",
    "product": "BULOVA 98K112",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -6223,14 +6275,14 @@
     "-": {
      "fiyat": 7559.1,
      "stokta": true,
-     "zaman": "2026-12-13T20:59+03:00"
+     "zaman": "2026-12-14T23:43+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:25:28+03:00",
+   "home_ts": "2026-12-14T23:42:22+03:00",
    "id": "c3c3850607",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6368,8 +6420,10 @@
   },
   "cbe6c4ee7f": {
    "added": "2026-12-14T09:59+03:00",
-   "cand_count": 1,
-   "cand_price": 3523.47,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3523.47,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -6379,11 +6433,11 @@
      "zaman": "2026-12-14T17:27+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:25:44+03:00",
+   "home_ts": "2026-12-14T23:42:37+03:00",
    "id": "cbe6c4ee7f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6815,14 +6869,14 @@
     "-": {
      "fiyat": 10499.0,
      "stokta": true,
-     "zaman": "2026-12-13T20:59+03:00"
+     "zaman": "2026-12-14T23:43+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:24:48+03:00",
+   "home_ts": "2026-12-14T23:42:14+03:00",
    "id": "dafa04eb7a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6836,7 +6890,7 @@
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
-   "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 44.5 Fiyatları ve Özellikleri",
+   "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770"
   },
   "dbcb0b2d93": {
@@ -7506,12 +7560,36 @@
   },
   "f963953124": {
    "added": "2026-12-14T23:40+03:00",
+   "cand_count": 1,
+   "cand_price": 40865.01,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 40865.01,
+     "stokta": true,
+     "zaman": "2026-12-14T23:43+03:00"
+    }
+   },
+   "home_ts": "2026-12-14T23:41:51+03:00",
    "id": "f963953124",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-14T23:43+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 40865.01,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "BULOVA 98K112",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bulova 98K112 Kol",
    "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT"
   },
   "f9f24791b5": {
@@ -7643,7 +7721,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:42+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7710,14 +7788,14 @@
     "-": {
      "fiyat": 7559.1,
      "stokta": true,
-     "zaman": "2026-12-13T20:59+03:00"
+     "zaman": "2026-12-14T23:43+03:00"
     }
    },
-   "home_ts": "2026-12-14T17:25:35+03:00",
+   "home_ts": "2026-12-14T23:42:29+03:00",
    "id": "ffbd602e1c",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T17:27+03:00",
+   "last_seen": "2026-12-14T23:43+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
