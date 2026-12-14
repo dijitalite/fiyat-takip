@@ -1040,7 +1040,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-14T23:44+03:00",
+ "last_check": "2026-12-15T00:26+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1681,7 +1681,7 @@
    "product": "BULOVA 98K112",
    "satici_adi": "Coşkun Tech Store",
    "source": "kaynak sitesi",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-p-HBCV00007HHMQU"
   },
@@ -2192,7 +2192,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-14T23:43+03:00",
+   "last_seen": "2026-12-15T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2995,7 +2995,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:43+03:00",
+   "last_seen": "2026-12-15T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3042,7 +3042,7 @@
    ],
    "product": "BULOVA 98K112",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Bulova 98k112 Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/bulova-98k112-erkek-kol-saati-39946308"
@@ -3789,7 +3789,7 @@
    "product": "BULOVA 98K112",
    "satici_adi": "",
    "source": "kaynak sitesi",
-   "status": "approved",
+   "status": "pasif",
    "store": "boyner.com.tr",
    "title": "Bulova 98K112 Kol Saati",
    "url": "https://www.boyner.com.tr/bulova-98k112-kol-saati-p-15967645"
@@ -4983,7 +4983,7 @@
    "last_error": "fiyat bulunamadı",
    "product": "BULOVA 98K112",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "beymen.com",
    "url": "https://www.beymen.com/tr/p_bulova-98k112-gri-celik-erkek-kol-saati_1889492"
   },
@@ -7587,7 +7587,7 @@
    ],
    "product": "BULOVA 98K112",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "title": "Bulova 98K112 Kol",
    "url": "https://www.hepsiburada.com/bulova-98k112-kol-saati-pm-HBC00007HHMQT"
@@ -7721,7 +7721,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-14T23:43+03:00",
+   "last_seen": "2026-12-15T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
