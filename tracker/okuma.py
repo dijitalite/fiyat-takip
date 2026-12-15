@@ -80,10 +80,22 @@ def make_pass(html: str, url: str, product: dict) -> dict:
                     "offers": [], "match_ok": True, "match_why": f"ürün satışta değil ('{gone}')",
                     "currency_ok": True, "satista_degil": True}
         offers, why_multi = main_product_offers(html, r, product["model_kodu"])
-        if why_multi:
-            return {"ok": False, "error": why_multi, "title": _page_title(html)[:150], "offers": [],
-                    "match_ok": False, "match_why": "", "currency_ok": r.currency_ok}
         r.offers = offers
+        # Yapısal verideki fiyat sayfada müşteriye gösterilen fiyatla aynı olmalı. Trendyol gibi
+        # sayfalarda yapısal veri başka renk/model çeşitlerinin fiyatlarını da taşıyor; görünmeyen
+        # fiyat alınmaz. Hiçbiri görünmüyorsa "Sepete Ekle" yanındaki fiyat kullanılır.
+        from .prices import visible_prices, price_is_visible, cart_price, Offer
+        vt = visible_text(html)
+        vp = visible_prices(vt)
+        seen = [o for o in r.offers if price_is_visible(o.price, vp)] if vp else r.offers
+        if vp and (why_multi or not seen):
+            cp = cart_price(vt, vp)
+            seen = [Offer(cp, r.offers[0].seller if r.offers else "", True)] if cp else []
+        if not seen:
+            return {"ok": False, "error": why_multi or "yapısal verideki fiyat sayfada görünmüyor",
+                    "title": _page_title(html)[:150], "offers": [], "match_ok": False,
+                    "match_why": "", "currency_ok": r.currency_ok}
+        r.offers = seen
     if not r.ok:
         return {"ok": False, "error": r.error, "title": r.title[:150], "offers": [],
                 "match_ok": False, "match_why": "", "currency_ok": r.currency_ok}

@@ -268,7 +268,7 @@ def apply_pass(st, products, cfg, l, ps, history, events, notify_fail=True):
 
     best = best_offer(ps["offers"])
     others = [x["confirmed_price"] for x in product_listings(st, l["product"])
-              if x["id"] != l["id"] and x.get("in_stock") is not False and x.get("confirmed_price")]
+              if x["id"] != l["id"] and x.get("in_stock") is not False and x.get("confirmed_price") and is_fresh(x)]
     target = float(p["hedef_fiyat"]) if p.get("hedef_fiyat") else None
     med = market_median(others)
     ev = decide(l, best["fiyat"], best["satici"], best["stokta"], cfg, target, med, min(others) if others else None)
@@ -282,11 +282,17 @@ def fetch_pass(fetch, l, products) -> dict:
     return make_pass(fetch.html, l["url"], products[l["product"]])
 
 
+def is_fresh(x) -> bool:
+    """Son okuması başarılı ve 8 saatten yeni ilan (eski/okunamayan fiyat karşılaştırmaya girmez)."""
+    from panel.model import _age_hours, STALE_HOURS
+    return not (x.get("fail_count") or 0) and _age_hours(x.get("last_seen")) <= STALE_HOURS
+
+
 def store_cheapest(st, l, price) -> bool:
     """Bu fiyat, aynı üründe aynı mağazadaki (pazaryerindeki) en ucuz stoktaki fiyat mı?
     Her pazaryerinden yalnızca en ucuz satıcı için uyarı gönderilir."""
     for x in product_listings(st, l["product"]):
-        if x["id"] == l["id"] or x["store"] != l["store"] or x.get("in_stock") is False:
+        if x["id"] == l["id"] or x["store"] != l["store"] or x.get("in_stock") is False or not is_fresh(x):
             continue
         cp = x.get("confirmed_price")
         if cp and cp < price - 0.01:
@@ -311,7 +317,7 @@ def alert_blocked(st, l, p, ev) -> str | None:
             return f"{ev.kind} uyarısı kapalı"
         others = [x.get("confirmed_price") for x in product_listings(st, l["product"])
                   if x["id"] != l["id"] and x.get("confirmed_price") and x.get("in_stock") is not False
-                  and not x.get("mismatch")]
+                  and not x.get("mismatch") and is_fresh(x)]
         if others and price >= min(others) - 0.01:
             return "ürünün en düşük fiyatı düşmedi"
     if not store_cheapest(st, l, price):
@@ -454,9 +460,7 @@ def seller_links(raw: dict, l: dict) -> list[tuple[str, str]]:
         u = urlsplit(href)
         q = parse_qs(u.query)
         same = href.split("?")[0].split("#")[0] == base
-        if l["store"] == "trendyol.com" and same and "merchantId" in q:
-            out.append((f"{base}?merchantId={q['merchantId'][0]}", ""))
-        elif l["store"] == "n11.com" and same and q.get("magaza", [""])[0] and "#" not in href:
+        if l["store"] == "n11.com" and same and q.get("magaza", [""])[0] and "#" not in href:
             out.append((f"{base}?magaza={q['magaza'][0]}", _re.sub(r"\s*\d+([.,]\d)?$", "", text).strip()))
         elif l["store"] == "amazon.com.tr" and "/gp/offer-listing/" in href:
             asin = href.split("/gp/offer-listing/")[1].split("/")[0].split("?")[0]
@@ -535,7 +539,8 @@ def _ddg_targets(raw):
 
 # Hepsiburada'da ?magaza= telefonda satıcıyı değiştirmiyor (sayfa yine öne çıkan satıcıyı gösteriyor),
 # bu yüzden orada parametre atılır ve aynı sayfa bir kez okunur.
-SELLER_PARAMS = {"trendyol.com": "merchantId", "idefix.com": "vendorId", "n11.com": "magaza"}
+# Trendyol'da da ?merchantId= telefonda sayfayı değiştirmiyor (aynı sayfa okunuyor): atılır.
+SELLER_PARAMS = {"idefix.com": "vendorId", "n11.com": "magaza"}
 
 
 def keep_seller(url: str) -> str:

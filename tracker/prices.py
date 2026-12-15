@@ -317,3 +317,42 @@ def code_regex(model_code: str) -> re.Pattern:
     parts = re.findall(r"[A-Z0-9]+", model_code.upper())
     body = r"[\s.\-_/]*".join(re.escape(p) for p in parts)
     return re.compile(r"(?<![A-Z0-9])" + body + r"(?![A-Z0-9])")
+
+
+# ---------------------------------------------------------------- görünür fiyat denetimi
+
+_PRICE_RX = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{2}))?\s*(?:TL|₺)|₺\s*(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{2}))?")
+_CART_RX = re.compile(r"sepete ekle|hemen al|satın al|add to cart|buy now|sepete at", re.I)
+
+
+def visible_prices(text: str) -> list[tuple[float, int, int]]:
+    """Metinde yazılı TL fiyatları: (fiyat, başlangıç, bitiş). Taksit tutarları ('6x 1.319,83 TL') hariç."""
+    out = []
+    for m in _PRICE_RX.finditer(text):
+        whole = m.group(1) or m.group(3)
+        dec = m.group(2) or m.group(4) or "00"
+        before = text[max(0, m.start() - 8):m.start()].lower()
+        if re.search(r"\d\s*x\s*$", before) or "taksit" in text[m.end():m.end() + 25].lower():
+            continue
+        try:
+            out.append((float(whole.replace(".", "") + "." + dec), m.start(), m.end()))
+        except ValueError:
+            pass
+    return out
+
+
+def price_is_visible(price: float, prices: list[tuple[float, int, int]]) -> bool:
+    return any(abs(p - price) < 0.011 or abs(p - round(price)) < 0.011 and abs(price - round(price)) < 0.011
+               for p, _, _ in prices)
+
+
+def cart_price(text: str, prices: list[tuple[float, int, int]]) -> float | None:
+    """'Sepete Ekle' düğmesinin hemen önündeki fiyat (çoğu mağazada satış fiyatı orada yazar)."""
+    best = None
+    for m in _CART_RX.finditer(text):
+        cands = [(m.start() - e, p) for p, s_, e in prices if 0 <= m.start() - e <= 160 and p > 20]
+        if cands:
+            d, p = min(cands)
+            if best is None or d < best[0]:
+                best = (d, p)
+    return best[1] if best else None

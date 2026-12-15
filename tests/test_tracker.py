@@ -127,16 +127,18 @@ from panel import model as pm
 
 
 def _state():
-    return {"last_check": "2026-12-12T14:30+03:00", "listings": {
+    from tracker.store import now_tr
+    fresh = now_tr().isoformat(timespec="minutes")
+    return {"last_check": fresh, "listings": {
         "a": {"id": "a", "product": "MSM6M974", "url": "https://www.hepsiburada.com/x", "store": "hepsiburada.com",
-              "status": "approved", "last_seen": "2026-12-12T14:30+03:00", "confirmed_price": 8544.9,
+              "status": "approved", "last_seen": fresh, "confirmed_price": 8544.9,
               "offers": [{"satici": "öne çıkan satıcı", "fiyat": 8544.9, "stokta": True},
                          {"satici": "BakserLTD", "fiyat": 8553.09, "stokta": True}]},
         "b": {"id": "b", "product": "MSM6M974", "url": "https://kucukdukkan.com/bosch", "store": "kucukdukkan.com",
-              "status": "approved", "last_seen": "2026-12-12T14:30+03:00",
+              "status": "approved", "last_seen": fresh,
               "offers": [{"satici": "", "fiyat": 6999.0, "stokta": True}]},
         "c": {"id": "c", "product": "MSM6M974", "url": "https://stoksuz.com/b", "store": "stoksuz.com",
-              "status": "approved", "offers": [{"satici": "", "fiyat": 5000.0, "stokta": False}]},
+              "status": "approved", "last_seen": fresh, "offers": [{"satici": "", "fiyat": 5000.0, "stokta": False}]},
     }}
 
 
@@ -304,7 +306,7 @@ def test_run_akakce_alerts(monkeypatch, tmp_path):
 def test_raw_to_pass():
     import tracker.main as m
     raw = {"title": "Bosch Serie 6 MSM6M974 Fiyatı", "ld": [json.dumps(HB_LD)],
-           "mn": ["BakserLTD"], "mp": ["8.553,09 TL"], "text": "Sepete ekle MSM6M974"}
+           "mn": ["BakserLTD"], "mp": ["8.553,09 TL"], "text": "MSM6M974 8.544,90 TL Sepete ekle"}
     l = {"url": HB_URL, "product": "MSM6M974"}
     ps = m.raw_to_pass(raw, l, {"MSM6M974": {"model_kodu": "MSM6M974", "barkod": "4242005561582"}})
     assert ps["ok"] and ps["match_ok"] and sorted(o["fiyat"] for o in ps["offers"]) == [8544.9, 8553.09]
@@ -361,7 +363,7 @@ def test_comparison_one_row_per_store_and_alert_only_cheapest():
     def L(i, store, price, stok=True):
         return {"id": i, "product": "X1", "store": store, "url": f"https://{store}/{i}", "status": "approved",
                 "offers": [{"satici": i, "fiyat": price, "stokta": stok}], "confirmed_price": price,
-                "in_stock": stok, "last_seen": "t"}
+                "in_stock": stok, "last_seen": __import__("tracker.store", fromlist=["now_tr"]).now_tr().isoformat(timespec="minutes")}
     st = {"listings": {i: L(i, s, pr, sk) for i, s, pr, sk in [
         ("a", "hb.com", 120, True), ("b", "hb.com", 110, True), ("c", "hb.com", 90, False),
         ("d", "ty.com", 130, True)]}}
@@ -414,8 +416,9 @@ def test_alert_only_target_or_product_low():
     from tracker import main as m
     from tracker.alerts import Event
     def L(i, store, price):
+        from tracker.store import now_tr
         return {"id": i, "product": "X", "store": store, "url": f"https://{store}/{i}", "status": "approved",
-                "confirmed_price": price, "in_stock": True}
+                "confirmed_price": price, "in_stock": True, "last_seen": now_tr().isoformat(timespec="minutes")}
     st = {"listings": {"a": L("a", "a.com", 1000), "b": L("b", "b.com", 900)}}
     a = st["listings"]["a"]
     # Hedef yok: ürünün en düşüğünü (900) geçmeyen düşüş uyarı üretmez, geçen üretir
@@ -456,3 +459,32 @@ def test_multi_product_page_and_not_for_sale():
     html3 = "<html><head><title>Casio A700W-1ADF</title>" + ld("Casio A700W-1ADF", "1175") + "</head><body>Casio A700W-1ADF Bu ürün satışta değil</body></html>"
     ps3 = make_pass(html3, "https://x.com/y", p)
     assert ps3.get("satista_degil") and not ps3["offers"]
+
+
+
+def test_price_must_be_visible_variants_ignored():
+    """Trendyol: yapısal veride başka renk/model çeşitlerinin fiyatları var; ekranda 7.919 TL yazıyor."""
+    from tracker.okuma import make_pass
+    p = {"model_kodu": "910-007562", "ad": "Logitech MX Master 4"}
+    ld = ('<script type="application/ld+json">{"@type":"ProductGroup","name":"MX Master 4 Koyu Gri 910-007562",'
+          '"hasVariant":[{"@type":"Product","name":"MX Master 4 Açık Gri - 910-007563","offers":{"@type":"Offer","price":"5779","priceCurrency":"TRY"}},'
+          '{"@type":"Product","name":"MX Master 4 Mac 910-007576","offers":{"@type":"Offer","price":"5739","priceCurrency":"TRY"}}]}</script>')
+    html = ("<html><head><title>logitech MX Master 4 Koyu Gri 910-007562 - Fiyatı</title>" + ld + "</head><body>"
+            "MX Master 4 Koyu Gri 910-007562 Peşin Fiyatına 6 Taksit 6x 1.319,83 TL 350 TL ve Üzeri Kargo Bedava "
+            "7.919 TL Kargo Bedava Sepete Ekle</body></html>")
+    ps = make_pass(html, "https://www.trendyol.com/x-p-1", p)
+    assert ps["ok"] and [o["fiyat"] for o in ps["offers"]] == [7919.0]
+
+
+def test_failed_or_stale_listing_not_cheapest():
+    st = _state()
+    st["listings"]["b"]["fail_count"] = 1           # son okuma başarısız -> 6999 artık geçerli değil
+    import json as _json
+    p = pm.find_product({"urunler": _json.load(open("urunler.json", encoding="utf-8"))["urunler"]}, "MSM6M974")
+    rows = pm.comparison(st, p)
+    best = [r for r in rows if r.is_best][0]
+    assert best.store == "hepsiburada.com"
+    st["listings"]["b"]["fail_count"] = 0
+    st["listings"]["b"]["last_seen"] = "2026-12-01T10:00+03:00"   # çok eski
+    best = [r for r in pm.comparison(st, p) if r.is_best][0]
+    assert best.store == "hepsiburada.com"

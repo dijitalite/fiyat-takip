@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T19:38+03:00",
+ "guncelleme": "2026-12-15T19:43+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -69,12 +69,12 @@
      "fiyat": 9249.0,
      "stokta": true,
      "son": "2026-12-15T18:35+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
+     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
       "fiyat": 8999.0,
-      "ts": "2026-12-14T02:42"
+      "ts": "2026-12-14T00:45"
      },
      "fark": 6.8
     },
@@ -202,12 +202,12 @@
      "fiyat": 3100.0,
      "stokta": true,
      "son": "2026-12-15T17:35+03:00",
-     "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=681490",
+     "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
       "fiyat": 3104.0,
-      "ts": "2026-12-14T14:23"
+      "ts": "2026-12-14T15:29"
      },
      "fark": 8.5
     },
@@ -237,15 +237,15 @@
     },
     {
      "magaza": "pttavm.com",
-     "satici": "Duru Saat",
-     "fiyat": 3919.0,
-     "stokta": true,
-     "son": "2026-12-15T06:23+03:00",
-     "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
+     "satici": "Megasaat",
+     "fiyat": 3527.1,
+     "stokta": false,
+     "son": "2026-12-15T18:40+03:00",
+     "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-2005744320",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 37.2
+     "fark": 23.5
     },
     {
      "magaza": "boyner.com.tr",
@@ -430,7 +430,7 @@
      ],
      [
       "2026-12-15T11:27",
-      5739.0
+      5950.0
      ],
      [
       "2026-12-15T11:32",
@@ -457,21 +457,6 @@
       "ts": "2026-12-15T11:32"
      },
      "fark": 0.0
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 5739.0,
-     "stokta": true,
-     "son": "2026-12-15T11:34+03:00",
-     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=118442",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 5779.0,
-      "ts": "2026-12-15T11:31"
-     },
-     "fark": 3.4
     },
     {
      "magaza": "ucuzbudur.com",
@@ -588,6 +573,18 @@
      "fark": 52.8
     },
     {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-15T11:27+03:00",
+     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+     "durum": "bekliyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
      "magaza": "amazon.com.tr",
      "satici": "",
      "fiyat": null,
@@ -649,18 +646,6 @@
      "fark": 0.0
     },
     {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-15T18:36+03:00",
-     "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
      "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 23550.0,
@@ -679,6 +664,18 @@
      "stokta": true,
      "son": "2026-12-15T18:40+03:00",
      "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-15T17:39+03:00",
+     "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
