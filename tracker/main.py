@@ -241,6 +241,12 @@ def apply_pass(st, products, cfg, l, ps, history, events, notify_fail=True):
         l["fail_count"] = (l.get("fail_count") or 0) + 1
         l["last_error"] = ps["error"]
         return
+    if (not ps["match_ok"] and ps["match_why"] == "model kodu sayfada yok"
+            and str(l.get("source", "")).startswith(("kaynak", "akakçe"))):
+        # Bu sayfa, karşılaştırma sitesinin (akakçe vb.) tam bu ürüne ait sayfasından geldi; site
+        # ürünü zaten eşleştirmiş. Mağaza başlığına model kodu yazmamış olabilir (ör. Amazon).
+        # Aksesuar ve başka model denetimleri yine de geçerlidir (onlar farklı gerekçe üretir).
+        ps["match_ok"], ps["match_why"] = True, "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)"
     l["match"] = ps["match_why"]
     if not ps["match_ok"]:
         l["mismatch"] = True

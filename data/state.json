@@ -1745,13 +1745,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T15:27:50+03:00",
    "id": "1352bfb022",
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-14T08:46+03:00",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "match": "yeniden değerlendirilecek",
    "offers": [
     {
      "fiyat": 3527.1,
@@ -5595,10 +5593,8 @@
   },
   "a646d4dd10": {
    "added": "2026-12-15T11:21+03:00",
-   "home_ts": "2026-12-15T11:22:43+03:00",
    "id": "a646d4dd10",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "match": "yeniden değerlendirilecek",
    "product": "910-007562",
    "satici_adi": "Nefes Bilgisayar",
    "source": "kaynak sitesi",
@@ -5855,8 +5851,7 @@
   "afbdc0c333": {
    "added": "2026-12-13T21:59+03:00",
    "id": "afbdc0c333",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "match": "yeniden değerlendirilecek",
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -7455,10 +7450,8 @@
   },
   "d85c73b48f": {
    "added": "2026-12-15T11:21+03:00",
-   "home_ts": "2026-12-15T11:22:28+03:00",
    "id": "d85c73b48f",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "match": "yeniden değerlendirilecek",
    "product": "910-007562",
    "satici_adi": "Nepal Bilişim",
    "source": "kaynak sitesi",
@@ -8428,13 +8421,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-14T16:27:24+03:00",
    "id": "fd4afb17d0",
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-14T09:54+03:00",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "match": "yeniden değerlendirilecek",
    "offers": [
     {
      "fiyat": 4235.27,

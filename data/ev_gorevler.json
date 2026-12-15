@@ -1,20 +1,8 @@
 {
  "gorevler": [
   {
-   "id": "e343b736d4",
-   "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
-   "urun": "910-007562",
-   "magaza": "ucuzbudur.com"
-  },
-  {
-   "id": "7b823d2f2e",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "418d0b5f76",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=968",
+   "id": "04d28a6363",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=107870",
    "urun": "910-007562",
    "magaza": "trendyol.com"
   },
@@ -25,22 +13,34 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "2e31e7d426",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=118442",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "418d0b5f76",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=968",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "6afd870330",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=105290",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "7a479b4ac2",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1301975",
    "urun": "910-007562",
    "magaza": "trendyol.com"
   },
   {
-   "id": "ba90f19172",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836017",
+   "id": "7b823d2f2e",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
    "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "b162eaa282",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=749763",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
+   "magaza": "n11.com"
   },
   {
    "id": "90bd1a1f34",
@@ -55,26 +55,38 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "a646d4dd10",
+   "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "a8f1e987a2",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=624588",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "ac2ffcbb47",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=bilsoyteknoloji",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "b162eaa282",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=749763",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "b19a24d63b",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=220053",
    "urun": "910-007562",
    "magaza": "trendyol.com"
   },
   {
-   "id": "2e31e7d426",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=118442",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "04d28a6363",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=107870",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "a8f1e987a2",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=624588",
+   "id": "ba90f19172",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836017",
    "urun": "910-007562",
    "magaza": "trendyol.com"
   },
@@ -85,14 +97,20 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "e6e3f21d94",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=109465",
+   "id": "d85c73b48f",
+   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
    "urun": "910-007562",
-   "magaza": "trendyol.com"
+   "magaza": "amazon.com.tr"
   },
   {
-   "id": "6afd870330",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=105290",
+   "id": "e343b736d4",
+   "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
+   "urun": "910-007562",
+   "magaza": "ucuzbudur.com"
+  },
+  {
+   "id": "e6e3f21d94",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=109465",
    "urun": "910-007562",
    "magaza": "trendyol.com"
   },
@@ -111,12 +129,6 @@
   {
    "id": "f4e04c9061",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "ac2ffcbb47",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=bilsoyteknoloji",
    "urun": "910-007562",
    "magaza": "n11.com"
   },
@@ -233,6 +245,18 @@
    "url": "https://www.pttavm.com/salomon-supercross-4-gore-tex-siyah-erkek-kosu-antrenman-ayakkabisi-l41731600-p-2001095691",
    "urun": "L41731600",
    "magaza": "pttavm.com"
+  },
+  {
+   "id": "5aafe210d7",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "9af3de1141",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "75725e4618",
@@ -413,18 +437,6 @@
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
    "urun": "A700W-1ADF",
    "magaza": "boyner.com.tr"
-  },
-  {
-   "id": "5aafe210d7",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "9af3de1141",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "6479291392",
@@ -637,6 +649,12 @@
    "magaza": "pttavm.com"
   },
   {
+   "id": "1352bfb022",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "17389545c7",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=atlaskamp",
    "urun": "L41731600",
@@ -689,6 +707,12 @@
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5",
    "urun": "L41731600",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "fd4afb17d0",
+   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "d336f45857",
