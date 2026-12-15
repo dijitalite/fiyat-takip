@@ -28,7 +28,7 @@
   },
   "L41731600": {
    "pages": [],
-   "ts": "2026-12-14T21:15+03:00"
+   "ts": "2026-12-15T11:16+03:00"
   },
   "MLE.41910.LBV": {
    "pages": [
@@ -173,8 +173,81 @@
     "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
     "https://www.akakce.com/r/?pr=1077509133&vd=5460&pg=1892471166": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
    },
-   "ilanlar": [],
-   "ts": "2026-12-14T18:18+03:00"
+   "ilanlar": [
+    {
+     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
+     "fiyat": 94790.49,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281",
+     "magaza": "n11",
+     "satici": "tekloji",
+     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
+    },
+    {
+     "baslik": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED TV",
+     "fiyat": 97850.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1844777039",
+     "magaza": "Hepsiburada",
+     "satici": "Tekloji",
+     "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
+    },
+    {
+     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
+     "fiyat": 97970.8,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470",
+     "magaza": "n11",
+     "satici": "evimmm",
+     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm"
+    },
+    {
+     "baslik": "Philips 55Oled810 55\" 127 Ekran Uydu Alıcılı 4K Ultra Hd Google Smart Oled Tv",
+     "fiyat": 120000.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851",
+     "magaza": "Pttavm",
+     "satici": "La casede tasarım",
+     "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074"
+    },
+    {
+     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
+     "fiyat": 128800.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1634374298",
+     "magaza": "n11",
+     "satici": "lacasedegrup",
+     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup"
+    },
+    {
+     "baslik": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED TV",
+     "fiyat": 137750.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=12088&pg=1700919564",
+     "magaza": "Hepsiburada",
+     "satici": "lacase de",
+     "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
+    },
+    {
+     "baslik": "Philips 55Oled810 4K Ultra Hd 55\" 127 Ekran Uydu Alıcılı Google Smart Oled Tv",
+     "fiyat": 158713.76,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1894813912",
+     "magaza": "Pttavm",
+     "satici": "Bizegel",
+     "url": "https://www.pttavm.com/philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083"
+    },
+    {
+     "baslik": "PHILIPS 55OLED810/12 SS5 55 inç 139 cm Dahili Uydu Alıcılı 4K UHD SMART TV OLED",
+     "fiyat": 163672.73,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1077509133&vd=5460&pg=1892471166",
+     "magaza": "MediaMarkt Pazaryeri",
+     "satici": "",
+     "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
+    }
+   ],
+   "ts": "2026-12-15T11:16+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -184,7 +257,7 @@
    "ilanlar": [
     {
      "baslik": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
-     "fiyat": 6393.0,
+     "fiyat": 6396.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925",
      "magaza": "Bizdehesapli",
@@ -192,7 +265,7 @@
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562"
     }
    ],
-   "ts": "2026-12-14T22:22+03:00"
+   "ts": "2026-12-15T11:16+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -225,7 +298,7 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=5861&pg=1872336261",
      "magaza": "Sönmez Saat",
      "satici": "",
-     "url": ""
+     "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101"
     },
     {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
@@ -252,7 +325,7 @@
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775",
      "magaza": "n11",
      "satici": "sislisaatcisi",
-     "url": ""
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi"
     },
     {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
@@ -282,7 +355,7 @@
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565"
     }
    ],
-   "ts": "2026-12-14T18:17+03:00"
+   "ts": "2026-12-15T11:16+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -314,7 +387,7 @@
   "L41731600": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2026-12-14T21:15+03:00"
+   "ts": "2026-12-15T11:16+03:00"
   },
   "MLE.41910.LBV": {
    "cozulen": {
@@ -324,6 +397,15 @@
     "https://www.akakce.com/r/?pr=1637705645&vd=335&pg=1691472260": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
    },
    "ilanlar": [
+    {
+     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
+     "fiyat": 23550.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
+     "magaza": "Hepsiburada",
+     "satici": "Günkut Saat",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+    },
     {
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
@@ -343,15 +425,6 @@
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
     },
     {
-     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
-     "fiyat": 23550.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
-     "magaza": "Hepsiburada",
-     "satici": "Günkut Saat",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
-    },
-    {
      "baslik": "MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
@@ -361,7 +434,7 @@
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
     }
    ],
-   "ts": "2026-12-15T03:05+03:00"
+   "ts": "2026-12-15T11:16+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -391,7 +464,7 @@
     },
     {
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
-     "fiyat": 8999.0,
+     "fiyat": 9249.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1844625821",
      "magaza": "Trendyol",
@@ -441,7 +514,7 @@
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912",
      "magaza": "Teknosa",
      "satici": "Blacktech",
-     "url": ""
+     "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020"
     },
     {
      "baslik": "MSM6M974-BOSCH Uzun Mikser",
@@ -463,15 +536,15 @@
     },
     {
      "baslik": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974 - Gümüş",
-     "fiyat": 18592.15,
+     "fiyat": 19205.4,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532",
      "magaza": "Hepsiburada",
      "satici": "BiTechnology",
-     "url": ""
+     "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A"
     }
    ],
-   "ts": "2026-12-14T16:22+03:00"
+   "ts": "2026-12-15T11:16+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
