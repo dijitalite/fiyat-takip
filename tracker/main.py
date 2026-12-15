@@ -228,6 +228,12 @@ def ev_enabled(cfg) -> bool:
 
 
 def is_home(l, cfg) -> bool:
+    """Bu ilan telefondan mı okunur? Varsayılan: EVET, hepsi.
+    GitHub'ın sunucuları yurt dışında; bazı mağazalar yurt dışı ziyaretçiye fiyatı KDV'siz gösteriyor
+    (ör. 724alsak: sunucu 5.551,58 TL, Türkiye'den 6.661,89 TL = %20 KDV). Telefon, alıcının gördüğü
+    fiyatı görür. (tum_sayfalar_telefondan: false yapılırsa eski davranışa döner.)"""
+    if ev_enabled(cfg) and cfg.get("tum_sayfalar_telefondan", True):
+        return True
     d = l["store"]
     return bool(l.get("ev")) or any(d == x or d.endswith("." + x) for x in home_domains(cfg))
 

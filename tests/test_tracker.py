@@ -210,8 +210,9 @@ def test_home_agent_flow(tmp_path, monkeypatch):
               "status": "approved", "confirmed_price": 8544.9, "in_stock": True},
     }, "search_usage": {}, "last_discover": {}}
     monkeypatch.setattr(m, "fetch_pages", lambda urls: {u: FetchResult(u, error="engellendi/hata (HTTP 403)") for u in urls})
-    m.run_checks(st, products, CFG)
+    m.run_checks(st, products, {**CFG, "tum_sayfalar_telefondan": False})
     assert st["listings"]["w"]["ev"] is True          # 403 -> ev cihazına
+    assert m.is_home({"store": "kucuk.com"}, CFG)     # varsayılan: tüm sayfalar telefondan
     assert not any("veri göndermiyor" in t for t in sent)  # telefon uyarısı artık Telegram'a gitmiyor
     ps = {"ok": True, "error": "", "title": "Bosch MSM6M974", "offers": [{"satici": "x", "fiyat": 7900.0, "stokta": True}],
           "match_ok": True, "match_why": "barkod eşleşti", "currency_ok": True}

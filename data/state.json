@@ -1331,7 +1331,7 @@
    "added": "2026-12-15T11:21+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 6147.66,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
@@ -1348,13 +1348,7 @@
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 6150.65,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -2336,7 +2330,7 @@
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 9099.0,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "fail_count": 1,
    "hist_last": {
@@ -2353,13 +2347,7 @@
    "last_seen": "2026-12-15T19:38+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 9099.0,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -2859,7 +2847,7 @@
    "added": "2026-12-15T11:24+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 6524.99,
+   "confirmed_price": null,
    "confirmed_seller": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
    "fail_count": 0,
    "hist_last": {
@@ -2875,13 +2863,7 @@
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 6524.99,
-     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -3165,7 +3147,7 @@
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 8660.0,
+   "confirmed_price": null,
    "confirmed_seller": "sayfa metni",
    "fail_count": 0,
    "hist_last": {
@@ -3181,13 +3163,7 @@
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 8660.0,
-     "satici": "sayfa metni",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -4516,7 +4492,7 @@
    "added": "2026-12-15T11:24+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 6768.22,
+   "confirmed_price": null,
    "confirmed_seller": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
    "fail_count": 0,
    "hist_last": {
@@ -4532,13 +4508,7 @@
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 6768.22,
-     "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -5234,7 +5204,7 @@
    "added": "2026-12-13T21:59+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 5548.88,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
@@ -5251,13 +5221,7 @@
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 5551.58,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -7577,7 +7541,7 @@
    "added": "2026-12-13T21:59+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 6258.0,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
@@ -7593,13 +7557,7 @@
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 6268.0,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
