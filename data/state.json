@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T23:08:41+03:00",
+ "ev_ajan_son": "2026-12-15T23:11:10+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T23:09+03:00",
+ "last_check": "2026-12-15T23:12+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1305,11 +1305,11 @@
      "zaman": "2026-12-15T03:07+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:04:14+03:00",
+   "home_ts": "2026-12-15T23:10:25+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T22:05+03:00",
+   "last_seen": "2026-12-15T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1333,7 +1333,7 @@
    "cand_price": null,
    "confirmed_price": null,
    "confirmed_seller": "",
-   "fail_count": 3,
+   "fail_count": 4,
    "hist_last": {
     "-": {
      "fiyat": 6150.65,
@@ -1341,7 +1341,7 @@
      "zaman": "2026-12-15T16:55+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:04:32+03:00",
+   "home_ts": "2026-12-15T23:10:43+03:00",
    "id": "00939c3c7a",
    "in_stock": true,
    "last_alert_price": 6147.66,
@@ -1441,15 +1441,15 @@
     "-": {
      "fiyat": 3331.15,
      "stokta": true,
-     "zaman": "2026-12-14T22:35+03:00"
+     "zaman": "2026-12-15T23:12+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:04:48+03:00",
+   "home_ts": "2026-12-15T23:11:10+03:00",
    "id": "0830fc26ee",
    "in_stock": true,
    "last_alert_price": 3331.15,
    "last_error": "",
-   "last_seen": "2026-12-15T22:05+03:00",
+   "last_seen": "2026-12-15T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2612,11 +2612,11 @@
      "zaman": "2026-12-15T03:07+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:04:21+03:00",
+   "home_ts": "2026-12-15T23:10:33+03:00",
    "id": "387a5647ff",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T22:05+03:00",
+   "last_seen": "2026-12-15T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3150,13 +3150,37 @@
   },
   "42ae402542": {
    "added": "2026-12-15T23:02+03:00",
+   "cand_count": 1,
+   "cand_price": 8371.44,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8371.44,
+     "stokta": true,
+     "zaman": "2026-12-15T23:12+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:08:54+03:00",
    "id": "42ae402542",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:12+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8371.44,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "Parnet",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech 910-007562 Mz Master 4 8 Tuşlu 8000dpi Bluetooth Kablosuz Performans Mouse 00301 Siyah Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=parnet"
   },
   "43b77eb848": {
@@ -6215,14 +6239,14 @@
     "Ucuz Sepet": {
      "fiyat": 7421.57,
      "stokta": true,
-     "zaman": "2026-12-14T22:28+03:00"
+     "zaman": "2026-12-15T23:12+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:07:55+03:00",
+   "home_ts": "2026-12-15T23:10:49+03:00",
    "id": "b9a8746f4e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T22:08+03:00",
+   "last_seen": "2026-12-15T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6520,6 +6544,17 @@
    "title": "The North Face CLYFFE MID INSULATED WP NF0A8D8XKX71",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
   },
+  "c90874a6b6": {
+   "added": "2026-12-15T23:12+03:00",
+   "ev": true,
+   "id": "c90874a6b6",
+   "product": "910-007562",
+   "satici_adi": "Azomik",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=azomik"
+  },
   "c999a3543d": {
    "added": "2026-12-14T18:17+03:00",
    "cand_count": 0,
@@ -6657,11 +6692,11 @@
      "zaman": "2026-12-15T17:30+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:08:02+03:00",
+   "home_ts": "2026-12-15T23:10:56+03:00",
    "id": "ce5c70f499",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T22:08+03:00",
+   "last_seen": "2026-12-15T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6690,14 +6725,14 @@
     "-": {
      "fiyat": 3100.0,
      "stokta": true,
-     "zaman": "2026-12-14T22:33+03:00"
+     "zaman": "2026-12-15T23:12+03:00"
     }
    },
-   "home_ts": "2026-12-15T22:04:41+03:00",
+   "home_ts": "2026-12-15T23:11:03+03:00",
    "id": "cfd99efcd8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T22:05+03:00",
+   "last_seen": "2026-12-15T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
