@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T14:56+03:00",
+ "guncelleme": "2026-12-15T15:50+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -41,7 +41,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -53,7 +53,7 @@
      "satici": "",
      "fiyat": 9099.0,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -481,17 +481,17 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": 5548.88,
+   "en_dusuk": 5551.58,
    "en_dusuk_magaza": "724alsak.com",
    "gecmis": {
     "ilk": 6258.0,
     "ilk_ts": "2026-12-13T22:02",
-    "simdi": 5548.88,
+    "simdi": 5551.58,
     "en_dusuk": 5548.88,
     "en_dusuk_ts": "2026-12-15T11:32",
     "en_yuksek": 6268.0,
     "dun": 6265.0,
-    "degisim_sayisi": 6,
+    "degisim_sayisi": 7,
     "seri": [
      [
       "2026-12-13T22:02",
@@ -520,6 +520,10 @@
      [
       "2026-12-15T11:32",
       5548.88
+     ],
+     [
+      "2026-12-15T15:50",
+      5551.58
      ]
     ]
    },
@@ -527,13 +531,16 @@
     {
      "magaza": "724alsak.com",
      "satici": "",
-     "fiyat": 5548.88,
+     "fiyat": 5551.58,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "izleniyor",
      "en_ucuz": true,
-     "onceki": null,
+     "onceki": {
+      "fiyat": 5548.88,
+      "ts": "2026-12-15T11:32"
+     },
      "fark": 0.0
     },
     {
@@ -568,19 +575,19 @@
      "satici": "",
      "fiyat": 6147.66,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.8
+     "fark": 10.7
     },
     {
      "magaza": "bizdehesapli.com",
      "satici": "",
      "fiyat": 6268.0,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -588,7 +595,7 @@
       "fiyat": 6265.0,
       "ts": "2026-12-14T11:04"
      },
-     "fark": 13.0
+     "fark": 12.9
     },
     {
      "magaza": "n11.com",
@@ -607,12 +614,12 @@
      "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
      "fiyat": 6524.99,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 17.6
+     "fark": 17.5
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -631,12 +638,12 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-15T14:56+03:00",
+     "son": "2026-12-15T15:50+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 22.0
+     "fark": 21.9
     },
     {
      "magaza": "pttavm.com",
@@ -660,7 +667,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 52.9
+     "fark": 52.8
     },
     {
      "magaza": "amazon.com.tr",
