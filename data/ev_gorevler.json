@@ -1,6 +1,54 @@
 {
  "gorevler": [
   {
+   "id": "yon|04ec6f91ba",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=795&pg=1696999413",
+   "urun": "910-007562",
+   "magaza": "Sinerji Bilgisayar"
+  },
+  {
+   "id": "yon|0da3afc11f",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=6098&pg=1880116369",
+   "urun": "910-007562",
+   "magaza": "Xaser Bilgisayar"
+  },
+  {
+   "id": "yon|153208fe5c",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|2228535e1d",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=5547&pg=1792633278",
+   "urun": "910-007562",
+   "magaza": "exbilisim.com"
+  },
+  {
+   "id": "yon|22cee8b3a5",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|2a653ee11c",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|36ee0927c9",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1869541985",
+   "urun": "910-007562",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|568ca0e15f",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380",
+   "urun": "910-007562",
+   "magaza": "Hepsiburada"
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -25,6 +73,12 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|811818780a",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
+   "urun": "910-007562",
+   "magaza": "Amazon Türkiye"
+  },
+  {
    "id": "yon|8a7ad98928",
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
@@ -37,10 +91,22 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|8f4a1c0db4",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746",
+   "urun": "910-007562",
+   "magaza": "Ucuzbudur.com"
+  },
+  {
    "id": "yon|957581d5da",
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|966690be94",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=3215&pg=1857108554",
+   "urun": "910-007562",
+   "magaza": "Gamemar.com"
   },
   {
    "id": "yon|9fd23f2c31",
@@ -55,6 +121,18 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|a9a20ce728",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190",
+   "urun": "910-007562",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|af4b793ba8",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
    "id": "yon|b88c82944b",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36%3Fmagaza%3DYANARDA%C4%9E+AVM",
    "urun": "MSM6M974",
@@ -67,94 +145,16 @@
    "magaza": "epey"
   },
   {
-   "id": "yon|8f4a1c0db4",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746",
-   "urun": "910-007562",
-   "magaza": "Ucuzbudur.com"
-  },
-  {
-   "id": "yon|2228535e1d",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=5547&pg=1792633278",
-   "urun": "910-007562",
-   "magaza": "exbilisim.com"
-  },
-  {
-   "id": "yon|e6e52647ea",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1891861660",
-   "urun": "910-007562",
-   "magaza": "Trendyol"
-  },
-  {
-   "id": "yon|811818780a",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
-   "urun": "910-007562",
-   "magaza": "Amazon Türkiye"
-  },
-  {
-   "id": "yon|153208fe5c",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510",
-   "urun": "910-007562",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|568ca0e15f",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380",
-   "urun": "910-007562",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|36ee0927c9",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1869541985",
-   "urun": "910-007562",
-   "magaza": "Hepsiburada"
-  },
-  {
    "id": "yon|cb6de19c37",
    "url": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1882073937",
    "urun": "910-007562",
    "magaza": "Trendyol"
   },
   {
-   "id": "yon|af4b793ba8",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913",
+   "id": "yon|e6e52647ea",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1891861660",
    "urun": "910-007562",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|22cee8b3a5",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406",
-   "urun": "910-007562",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|966690be94",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=3215&pg=1857108554",
-   "urun": "910-007562",
-   "magaza": "Gamemar.com"
-  },
-  {
-   "id": "yon|a9a20ce728",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190",
-   "urun": "910-007562",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|04ec6f91ba",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=795&pg=1696999413",
-   "urun": "910-007562",
-   "magaza": "Sinerji Bilgisayar"
-  },
-  {
-   "id": "yon|2a653ee11c",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159",
-   "urun": "910-007562",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|0da3afc11f",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=6098&pg=1880116369",
-   "urun": "910-007562",
-   "magaza": "Xaser Bilgisayar"
+   "magaza": "Trendyol"
   },
   {
    "id": "0011d570f4",
@@ -311,18 +311,6 @@
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001469",
    "urun": "L41731600",
    "magaza": "idefix.com"
-  },
-  {
-   "id": "2fa8cdacc9",
-   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?merchantId=1253623",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "bb5e61ce11",
-   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?merchantId=818237",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
   },
   {
    "id": "9d2e747509",
