@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-15T22:12:13+03:00",
+  "ts": "2026-12-15T22:13:20+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 70
+  "okunan": 78
  },
  "okumalar": {
   "yon|5a43aa9eba": {
@@ -40517,6 +40517,647 @@
        ]
       ],
       "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|pttavm": {
+   "url": "https:\/\/www.pttavm.com\/arama?q=910-007562",
+   "ts": "2026-12-15T22:12:24+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 - PttAVM.com",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/153\/324\/b73ba068-2cf0-467e-adf1-de945f7667a2.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858\",\"offers\":{\"@type\":\"Offer\",\"price\":\"7039\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"Logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse Koyu Gri 910-007562\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/153\/555\/8028618c-9a7d-4a67-90ff-833364f15ca6.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954\",\"offers\":{\"@type\":\"Offer\",\"price\":\"7499\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"Logitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/157\/505\/8e736a57-bb44-4472-bfb0-9fd75ed9dad4.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704\",\"offers\":{\"@type\":\"Offer\",\"price\":\"7421.57\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/200\/197\/3dd16f01-e313-41e2-b665-1275fbaa19a4.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683\",\"offers\":{\"@type\":\"Offer\",\"price\":\"13123.49\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"Logitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/165\/175\/f35c1673-e3a4-42f5-a98d-0e69daed1ca1.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-1651756129\",\"offers\":{\"@type\":\"Offer\",\"price\":\"10028\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/200\/941\/56488acf-9210-429a-a538-0644879ba749.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-2009416231\",\"offers\":{\"@type\":\"Offer\",\"price\":\"8815.72\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"ShakkkMarket Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/200\/186\/899e776c-c9dc-46f9-9106-7a3050384773.webp\",\"url\":\"https:\/\/www.pttavm.com\/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-2001864124\",\"offers\":{\"@type\":\"Offer\",\"price\":\"8326.32\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/000\/a293c36f-c423-43a1-8c1f-c70b0d2e83db.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2010005280\",\"offers\":{\"@type\":\"Offer\",\"price\":\"9330.67\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH (910-007562)\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/382\/ac44f2fc-d41e-4496-974c-9f8421fe136c.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-2013825492\",\"offers\":{\"@type\":\"Offer\",\"price\":\"10032\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/672\/f88cd6b2-ac4e-4b35-a73d-6b968eaea633.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-2016724011\",\"offers\":{\"@type\":\"Offer\",\"price\":\"9043.93\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/708\/4e7c41ea-b6cc-476d-91e1-eae0f468452c.webp\",\"url\":\"https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-2017087449\",\"offers\":{\"@type\":\"Offer\",\"price\":\"9195.54\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "910-007562(11 ürün)\nFiltrele\nSırala\nLOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)\n7.039\nTL\nLogitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse Koyu Gri 910-007562\n7.499\nTL\nLogitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562\n7.421\n,57\nTL\nLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\n13.123\n,49\nTL\nLogitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562\n10.028\nTL\nLogitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\n8.815\n,72\nTL\nShakkkMarket Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\n8.326\n,32\nTL\nLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\n9.330\n,67\nTL\nLOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH (910-007562)\n10.032\nTL\nLOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562\n9.043\n,93\nTL\nLOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562\n9.195\n,54\nTL\n1\npttavm.com\nBlog Sayfamız\nHakkımızda\nSite Haritası\nGüvenli E-Ticaret\nKVKK Politikamız\nÜyelik Sözleşmesi\nSatıcı Ol\nTelevizyon Kurulum Rehberi\nAraç KM Sorgulama\nMağazalar\nMTV Ödeme\nHasar Sorgula\nKargomat'a Teslimat\nYatırımcı İlişkileri\nPopüler Sayfalar\nKozmetik & Sağlık\nSüpermarket\nKampanyalar\nCep Telefonu\nBebek Bezi\nKuruyemiş\nTelevizyon\nModa\nKadın Giyim ve Aksesuar\nErkek Giyim ve Aksesuar\nBavul ve Valiz\nTakı ve Mücevher\nZiynet ve Külçe Altın\nGözlük\nKol Saatleri\nOtomobil & Motosiklet\nOto Lastik ve Jant\nOto Bakım Ürünleri\nOto Ses ve Görüntü Sistemleri\nModifiye ve Tuning\nOto Aksesuar\n4x4 Off Road\nMotosiklet, Utv ve Atv\nYenilenmiş Ürünler\nYenilenmiş İkinci El Bilgisayar\nYenilenmiş İkinci El Tablet\nTeknoloji\nCep Telefonu\nMasaüstü Bilgisayar\nLaptop\nAkıllı Saat\nTablet\nBeyaz Eşya\nAnkastre Set\nOcak\nBuzdolabı\nFırın\nDavlumbaz\nÇamaşır Makinesi\nBulaşık Makinesi\nKurutma Makineleri\nDerin Dondurucu\nMikrodalga Fırın\nDestek Hattı\nİletişim\nSıkça Sorulan Sorular\nÜrün İade\nÇerez Politikası\nİşlem Rehberi\nHediye Çeki Kullanım Kılavuzu\npttavm Mobil Uygulamalar\nHGS Mobil Uygulamalar\nBizi Takip Edin\n© 2026 Ptt A.Ş. Genel Müdürlüğü - Tüm hakları saklıdır. PtteM Teknoloji ve Elektronik Hizmetleri A.Ş. tarafından geliştirilmiştir.\nAna sayfam\nFavorilerim\nSepetim\nKampanyalar\nGiriş yap\nPttAVM.com'da bulunan çerezler (cookies); alışveriş deneyiminizi iyileştirmek için yasal mevzuata uygun olarak düzenlenmiştir. Detaylı bilgiye ulaşmak için Çerez Politikası sayfasını ziyaret edebilirsiniz.\nANLADIM",
+      "url": "https:\/\/www.pttavm.com\/arama?q=910-007562",
+      "links": [
+       [
+        "https:\/\/www.pttavm.com\/arama?q=910-007562&category=elektronik-c-1",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
+        "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562) 7.039 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954",
+        "Logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse Koyu Gri 910-007562 7.499 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+        "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562 7.421 ,57 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
+        "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse 13.123 ,49 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-1651756129",
+        "Logitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562 10.028 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-2009416231",
+        "Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse 8.815 ,72 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-2001864124",
+        "ShakkkMarket Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse 8.326 ,32 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2010005280",
+        "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse 9.330 ,67 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-2013825492",
+        "LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH (910-007562) 10.032 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-2016724011",
+        "LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562 9.043 ,93 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-2017087449",
+        "LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562 9.195 ,54 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=910-007562",
+        "1"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=910-007562",
+   "ts": "2026-12-15T22:12:33+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=910-007562\",\n        \"name\": \"910 007562\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"D'Addario J910-MM Prelude Viyola Teli\" ,\n    \"brand\": \"D'Addario\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789510347\/789510347_0_MC\/b89330cccd5446a4896b12d3b762d6f4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2709.11,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/daddario-j910-mm-prelude-viyola-teli-p-789510347\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Samsung Power GSP-910ECO Otomatik Yağlamalı Akülü Testere\" ,\n    \"brand\": \"Samsung Power\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784174114\/784174114_0_MC\/5093bf95fe714ef6866b78608bad5613.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9650.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/samsung-power-gsp-910eco-otomatik-yaglamali-akulu-testere-p-784174114\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazarkasa POS - 910SF İletişim ve Şarj Ünitesi\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788926203\/788926203_0_MC\/55e987eeed8f40c1aac740ced3a96063.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 14500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasa-pos-910sf-iletisim-sarj-unitesi-p-788926203\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"MXL 910 Condenser Mikrofon\" ,\n    \"brand\": \"MXL\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789721484\/789721484_0_MC\/6f0ea8d96612494fbdc9601fcdd82d54.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 6987.44,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mxl-910-condenser-mikrofon-p-789721484\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Adore Gaming KTP-910-AK-1 10 Raflı Dekoratif Kitaplık Antrasit Kırmızı\" ,\n    \"brand\": \"Adore Mobilya\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/110019520\/110019520_0_MC\/44072314.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 8249.25,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/adore-gaming-ktp-910-ak-1-10-rafli-dekoratif-kitaplik-antrasit-kirmizi-p-110019520\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Adore Gaming  KTP-910-BK-1 10 Raflı Dekoratif Kitaplık Kırmızı Beyaz\" ,\n    \"brand\": \"Adore Mobilya\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/110019521\/110019521_0_MC\/44072269.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 8249.25,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/adore-gaming-ktp-910-bk-1-10-rafli-dekoratif-kitaplik-kirmizi-beyaz-p-110019521\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM6M910-Bosch 1600 W Uzun Mikser\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786707694\/786707694_0_MC\/629fd278f48942758ddf50619a96c25e.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 5500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm6m910-bosch-1600-w-uzun-mikser-p-786707694\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Jinbao JB910HT Tamburin\" ,\n    \"brand\": \"Jinbao\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789517430\/789517430_0_MC\/4ead4be56c5c448da65cdd5bb20dd7e4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1546.79,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/jinbao-jb910ht-tamburin-p-789517430\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android YazarkasaPOS - S210 Pinpad ve B910sf İletişim ve Şarj Ünitesi\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788926200\/788926200_0_MC\/b9635d243f4b409c8038f82bed350973.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 22500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasapos-s210-pinpad-b910sf-iletisim-sarj-unitesi-p-788926200\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Logitech 910-005931 Yeni USB Unifying Siyah Alıcı\" ,\n    \"brand\": \"Logitech\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/785230757\/785230757_0_MC\/58cc8eff18ee4a299039a79d84e36625.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 799.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/logitech-910-005931-yeni-usb-unifying-siyah-alici-p-785230757\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Grundig GSB 910 S Black Bluetooth Soundbar\" ,\n    \"brand\": \"Grundig\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/110106089\/110106089_0_MC\/ca97ca00.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \n    \"price\": 5999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 4.1,\n        \"reviewCount\": 9\n        },\n    \n    \"url\": \"\/grundig-gsb-910-s-black-bluetooth-soundbar-p-110106089\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"D'Addario EZ910 Gitar Teli\" ,\n    \"brand\": \"D'Addario\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789522714\/789522714_0_MC\/2a9fda824a6e4a48b94f05c931fbeac8.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 603.76,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/daddario-ez910-gitar-teli-p-789522714\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"GP GP910A Süper Alkalin 1.5 V LR1\/N\/910A Boy 2'li Yarım Kalem Pil\" ,\n    \"brand\": \"GP\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788921447\/788921447_0_MC\/46d4def1d25f44b281dc1df712362b13.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 300.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/gp-gp910a-super-alkalin-15-v-lr1n910a-boy-2li-yarim-kalem-pil-p-788921447\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Krups EA910A Otomatik Espresso Makinesi\" ,\n    \"brand\": \"Krups\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786920979\/786920979_0_MC\/884945b3bbea413abc5be6552afd0d81.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 27967.05,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/krups-ea910a-otomatik-espresso-makinesi-p-786920979\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazarkasa POS\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788923744\/788923744_0_MC\/73f59688017243a8a5078bbeee8834e5.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasa-pos-p-788923744\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazar Kasa POS\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788923658\/788923658_0_MC\/27826253ae974cc7bf9c7e3bada327f4.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 3\n        },\n    \n    \"url\": \"\/pax-a910sf-android-yazar-kasa-pos-p-788923658\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazarkasa POS - 20 Adet Rulo\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788926205\/788926205_0_MC\/dcbe80eea0294c7b825fa6b202ab1458.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 11500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasa-pos-20-adet-rulo-p-788926205\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch GHP 5-75 X Basınçlı Yıkama 0.600.910.800\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784554663\/784554663_0_MC\/b66674aac0a646c1a7e99b42600fce85.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 38359.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-ghp-5-75-x-basincli-yikama-0600910800-p-784554663\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Empero EMP.T.2.6191 Tel Raf Inox 610x910\" ,\n    \"brand\": \"Empero\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786706573\/786706573_0_MC\/ee0229e452624bc89c097e8f84493b59.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 4014.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/empero-empt26191-tel-raf-inox-610x910-p-786706573\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Empero EMP.T.2.3691 Tel Raf Inox 360x910\" ,\n    \"brand\": \"Empero\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786706614\/786706614_0_MC\/ee0229e452624bc89c097e8f84493b59.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2935.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/empero-empt23691-tel-raf-inox-360x910-p-786706614\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nAna Sayfa\n910-007562\n\"910-007562\"  için arama sonuçları\n183 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nTeknosa(49)\nonlinealisverisyap(44)\nkuralay(38)\nMavilim Elektronik(31)\nNetsipariş(30)\nKraft Online(29)\nTeknook(27)\nRotamNet(20)\nGpnTeknoloji(17)\nexbilisim(15)\ninfostar(14)\nGTI BİLİŞİM(11)\nBetaplus(10)\nMiniöde(10)\neMutfak(9)\nHepsiMutfak(9)\nİSTShop(9)\nNethouse(7)\nTNG(6)\nDiyez Müzik Park(5)\nProte(5)\nNexpay360.com(5)\nBitmeyenKartuş(4)\nDecide(4)\nDEY ELEKTRONİK(4)\nbaykodpos(4)\nGhostbastır Design(4)\nAntenci(3)\nThink24(3)\nelitstore(3)\nPer4mance(3)\nERATEKNOLOJİ(3)\nAdore Mobilya(2)\nmetroshop(2)\nBlacktech(2)\nValkyrie(2)\nYEDİGÜN STORE(2)\nEbrar Bilgisayar(1)\nTeknoavantaj(1)\nUzman Teknoloji(1)\nElatae(1)\nİntros(1)\nGP BATTERIES(1)\nSND Bilisim(1)\nPopüler Ev Aletleri(1)\nTechnoavm(1)\nHausport(1)\nParosteknoloji(1)\nKarakaya Bilişim(1)\nTonerKapında(1)\nVEGAS TEKNOLOJİ(1)\nsenalpazar(1)\nAEB Bilişim(1)\nMertel(1)\nRast Enterprise(1)\nCG İTHALAT(1)\nTotality(1)\nComputeryum(1)\nZendar(1)\nmyIPG(1)\nMir Bilişim(1)\nDikey Teknoloji(1)\nJOY TEKNOLOJİ(1)\nBAHÇESTORE(1)\nAlt Kategoriler\nBilgisayar & Tablet  (117)\nKonsol, Oyun ve Oyuncu Ekipmanları  (15)\nTelevizyon, Ses ve Görüntü Sistemleri  (14)\nOfis Malzeme ve Mobilyaları  (13)\nElektrikli Ev Aletleri  (11)\nHobi ve Eğlence  (5)\nSpor Outdoor  (3)\nFotoğraf Makinesi ve Kamera  (2)\nEv ve Yaşam  (2)\nBeyaz Eşya ve Ankastre  (1)\nMarka\nLogitech(80)\nİnfostar(14)\nUgreen(9)\nEmpero(9)\nPax(8)\nTrust(6)\nRapoo(4)\nGhostbastır Design(4)\nRedragon(3)\nD'Addario(3)\nElectroon(3)\nA4-Tech(2)\nAyex(2)\nDell(2)\nAsus(2)\nPhilips(2)\nValkyrie(2)\nAdore Mobilya(2)\nBosch(2)\nJinbao(1)\nElatae(1)\nMXL(1)\nGP(1)\nGrundig(1)\nXaser(1)\nPopüler(1)\nJBL(1)\nKrups(1)\nLenovo(1)\nPreo-Teknosa Markasıdır. (1)\nRicoh(1)\nPowprint(1)\nZuidid(1)\nSamsung Power(1)\nKlevv(1)\nMchose(1)\nIPG(1)\nProtoArc(1)\nBrother(1)\nHator(1)\nCanon(1)\nJoyy(1)\nPhotoink(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(19)\n500 - 1000 TL arası(45)\n1.000 - 2.000 TL arası(38)\n2.000 - 5.000 TL arası(37)\n5.000 - 10.000 TL arası(30)\n10.000 – 25.000 TL arası(6)\n25.000 – 50.000 TL arası(3)\n100.000 TL üzeri(5)\nMüşteri Değerlendirmesi\n4 ve 4+ puanlı ürünler(39)\n3- 3,9 puanlı ürünler(6)\n1- 1,9 puanlı ürünler(3)\nRenk\nSiyah (16)\nBeyaz (10)\nGri (7)\nMavi (6)\nGrafit (5)\nKırmızı (4)\nÇok Renkli (4)\nPembe (3)\nAçık Gri (1)\nKoyu Gri (1)\nBağlantı Teknolojisi\nKablosuz (6)\nKablolu (2)\nKablolu - Kablosuz (2)\nGaranti Tipi\nİthalatçı Garantili (2)\nResmi Distribütör Garantili (1)\nÜrün Rengi\nBeyaz (1)\nHardal (1)\nSiyah, Metalik, Doğal ahşap, İslenmiş ahşap, Boz kahverengi, Transparan, Beyaz (1)\nŞampanya (1)\nEkran Kartı Modeli\nIntel UHD Graphics (3)\nNVIDIA GeForce RTX 4060 Ti (1)\nDerinlik\n12,1 (2)\n123,6 (1)\n13,5 (1)\n27,4 (1)\nGaranti Tipi\nÜretici Garantili (1)\nİthalatçı Garantili (1)\nGaranti Tipi\nResmi Distribütör Garantili (68)\nİthalatçı Garantili (14)\nYok (4)\nRam\n48 GB (3)\n32 GB (1)\nAğırlık\n49,2 (2)\n48,4 (1)\n55 (1)\n57 (1)\nGrafik İşlemci\nIntel UHD Graphics (3)\nNVIDIA GeForce RTX 4060 Ti (1)\nGaranti Süresi\n1 Yıl(3)\n2 Yıl(2)\nİşlemci\nIntel Core i7 (3)\nIntel Core i5 (1)\nD'Addario J910-MM Prelude Viyola Teli\nPeşin fiyatına 2 x\n1.354,56 TL\n2.709,11 TL\nSepete Ekle\nSamsung Power GSP-910ECO Otomatik Yağlamalı Akülü Testere\nPeşin fiyatına 3 x\n3.216,67 TL\n9.650 TL\nSepete Ekle\nPax A910SF Android Yazarkasa POS - 910SF İletişim ve Şarj Ünitesi\n14.500 TL\nSepete Ekle\nMXL 910 Condenser Mikrofon\nPeşin fiyatına 3 x\n2.329,15 TL\n6.987,44 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nAdore Gaming KTP-910-AK-1 10 Raflı Dekoratif Kitaplık Antrasit Kırmızı\nPeşin fiyatına 3 x\n2.749,75 TL\n8.249,25 TL\nSepete Ekle\nAdore Gaming KTP-910-BK-1 10 Raflı Dekoratif Kitaplık Kırmızı Beyaz\nPeşin fiyatına 3 x\n2.749,75 TL\n8.249,25 TL\nSepete Ekle\nBosch MSM6M910-Bosch 1600 W Uzun Mikser\nPeşin fiyatına 3 x\n1.833,33 TL\n5.500 TL\nSepete Ekle\nJinbao JB910HT Tamburin\nPeşin fiyatına 2 x\n773,39 TL\n1.546,79 TL\nSepete Ekle\nPax A910SF Android YazarkasaPOS - S210 Pinpad ve B910sf İletişim ve Şarj Ünitesi\n22.500 TL\nSepete Ekle\nÇok Satanlar\nLogitech 910-005931 Yeni USB Unifying Siyah Alıcı\n799 TL\nSepete Ekle\n4.1\n(9 Değerlendirme)\nGrundig GSB 910 S Black Bluetooth Soundbar\nPeşin fiyatına 3 x\n1.999,67 TL\n5.999 TL\nSepete Ekle\nD'Addario EZ910 Gitar Teli\n603,76 TL\nSepete Ekle\nGP GP910A Süper Alkalin 1.5 V LR1\/N\/910A Boy 2'li Yarım Kalem Pil\n300 TL\nSepete Ekle\nKrups EA910A Otomatik Espresso Makinesi\nPeşin fiyatına 4 x\n6.991,76 TL\n27.967,05 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nPax A910SF Android Yazarkasa POS\n9.950 TL\nSepete Ekle\n5.0\n(3 Değerlendirme)\nPax A910SF Android Yazar Kasa POS\n9.950 TL\nSepete Ekle\nPax A910SF Android Yazarkasa POS - 20 Adet Rulo\n11.500 TL\nSepete Ekle\nBosch GHP 5-75 X Basınçlı Yıkama 0.600.910.800\nPeşin fiyatına 4 x\n9.592,25 TL\n38.359 TL\nSepete Ekle\nEmpero EMP.T.2.6191 Tel Raf Inox 610x910\nPeşin fiyatına 2 x\n1.459,00 TL\n4.014 TL\nSepete Ekle\nEmpero EMP.T.2.3691 Tel Raf Inox 360x910\nPeşin fiyatına 2 x\n1.066,50 TL\n2.935 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 10)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nWhatsApp Destek\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=910-007562",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910007562",
+        "910007562×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (117)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A119",
+        "Konsol, Oyun ve Oyuncu Ekipmanları (15)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (14)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A121",
+        "Ofis Malzeme ve Mobilyaları (13)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (11)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (5)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A122",
+        "Spor Outdoor (3)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A107",
+        "Fotoğraf Makinesi ve Kamera (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A103",
+        "Beyaz Eşya ve Ankastre (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789510347",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789510347",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_784174114",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_784174114",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788926203",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788926203",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789721484",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789721484",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_110019520",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_110019520",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_110019521",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_110019521",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786707694",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786707694",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789517430",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789517430",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788926200",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788926200",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_785230757",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_785230757",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_110106089",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_110106089",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789522714",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789522714",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788921447",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788921447",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786920979",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786920979",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788923744",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788923744",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788923658",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788923658",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788926205",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788926205",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_784554663",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_784554663",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786706573",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786706573",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786706614",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786706614",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 10)"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|910-007562|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562",
+   "ts": "2026-12-15T22:12:42+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"910-007562\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX Master 4 Şarj Edilebilir Kablosuz Mouse Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_189821629\",\"offers\":{\"@type\":\"Offer\",\"price\":8980.91,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_logitech-mx-master-4-sarj-edilebilir-kablosuz-mouse-siyah-189821076.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX Master 4 Performans Kablosuz Mouse Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_171586903\",\"offers\":{\"@type\":\"Offer\",\"price\":6999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nApp Özel Puanların 2 Kat Değerli\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\n910-007562 için 2 arama sonucu\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nLOGITECH MX Master 4 Şarj Edilebilir Kablosuz Mouse Siyah\nAdrese teslimata uygun.\nTahmini teslimat 18.12.2026 - 22.12.2026\n₺8.980,91\n₺8980,91\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.993,64\n\nSatış ve sevkiyat Yedigün Bilişim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nLOGITECH MX Master 4 Performans Kablosuz Mouse Siyah\nAdrese teslimata uygun.\nTahmini teslimat 18.12.2026 - 22.12.2026\n₺6.999,–\n₺6999,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.333,–\n\nSatış ve sevkiyat TNG Bilişim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#mms-search-sort",
+        "Sıralamaya atla"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/",
+   "ts": "2026-12-15T22:12:50+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\n910-007562 aramasıyla ilgili 1 adet ürün bulundu.\nFiltrele\nSırala\n2,9\n910-007562\nLOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE-GRAFİT\n7.919\nTL\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2F910-007562%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2F910-007562%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#filterContent",
+        "Stok Durumu"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#4-Content",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/bilgisayar-mouse\/",
+        "Mouse (1)"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#1-Content",
+        "Markalar"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/logitech\/",
+        "LOGITECH (1)"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#priceContent",
+        "Fiyat Aralığı"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/5000-10000-tl-arasi\/",
+        "5000 - 9999 TL (1)"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+        "2,9 910-007562 LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE-GRAFİT 7.919 TL"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|910-007562|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=910-007562",
+   "ts": "2026-12-15T22:12:56+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=910-007562\",\"query-input\":\"required name=910-007562\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\n910-007562 arama sonuçları\n5 sonuç listeleniyor\nSepette İndirim\nMagicool Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\nSepette\n10.560,\n06 TL\n11.234,11 TL\nLogitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562\n7.199,\n00 TL\nLogitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562\nSepette\n8.587,\n75 TL\n9.135,90 TL\nLogitech LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH (910-007562)\nSepette\n9.104,\n84 TL\n9.686,00 TL\nLogitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse (KDO)\nSepette\n6.719,\n04 TL\n6.999,00 TL\n5 üründen 5 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=910-007562",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217#sortId=33797217",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436#sortId=33190436",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190#sortId=34953190",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774#sortId=36904774",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-kdo-p-30899487#sortId=30899487",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-kdo-p-30899487",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=910-007562",
+   "ts": "2026-12-15T22:13:04+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"910-007562\" için 1 ürün bulundu\nTümünü Gör\nMouse\nSırala\nFiltrele (1)\nLogitech\nMX Master 4 Siyah Kablosuz Performans Mouse 910-007562\n7.499 TL\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Blog\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=910-007562",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3D910-007562&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "kara|910-007562|cimri": {
+   "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Acimri.com+910-007562",
+   "ts": "2026-12-15T22:13:12+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "site:cimri.com 910-007562 at DuckDuckGo",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "All Regions\nArgentina\nAustralia\nAustria\nBelgium (fr)\nBelgium (nl)\nBrazil\nBulgaria\nCanada (en)\nCanada (fr)\nCatalonia\nChile\nChina\nColombia\nCroatia\nCzech Republic\nDenmark\nEstonia\nFinland\nFrance\nGermany\nGreece\nHong Kong\nHungary\nIceland\nIndia (en)\nIndonesia (en)\nIreland\nIsrael (en)\nItaly\nJapan\nKorea\nLatvia\nLithuania\nMalaysia (en)\nMexico\nNetherlands\nNew Zealand\nNorway\nPakistan (en)\nPeru\nPhilippines (en)\nPoland\nPortugal\nRomania\nRussia\nSaudi Arabia\nSingapore\nSlovakia\nSlovenia\nSouth Africa\nSpain (ca)\nSpain (es)\nSweden\nSwitzerland (de)\nSwitzerland (fr)\nTaiwan\nThailand (en)\nTurkey\nUS (English)\nUS (Spanish)\nUkraine\nUnited Kingdom\nVietnam (en)\nAny Time\nPast Day\nPast Week\nPast Month\nPast Year\nLogitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse ...\n www.cimri.com\/mouse\/en-ucuz-logitech-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-fiyatlari,2583441253\nEn ucuz Logitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse fiyatları 5.599,00 TL'den başlayan tekliflerle Cimri'de! Logitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse özelliklerini incele, avantajlı fırsatları kaçırma!☝🏻.\nLogitech MX Master 4 Şarjlı Sessiz Kablosuz Mouse Fiyatları | Cimri\n www.cimri.com\/mouse\/en-ucuz-logitech-mx-master-4-sarjli-sessiz-kablosuz-mouse-fiyatlari,a2584868297\nEn ucuz Logitech MX Master 4 Şarjlı Sessiz Kablosuz Mouse fiyatları 5.663,42 TL'den başlayan tekliflerle Cimri'de! Logitech MX Master 4 Şarjlı Sessiz Kablosuz Mouse özelliklerini incele, avantajlı fırsatları kaçırma!☝🏻.\nLogitech Mouse Fiyatları | Cimri\n www.cimri.com\/mouse\/en-ucuz-logitech-mouse-fiyatlari\nLogitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse 26 fiyatı incele En Ucuz 5.912,60 TL\nLogitech Fiyatları | Cimri\n www.cimri.com\/marka\/logitech\nTürkiye'nin en kapsamlı ürün fiyatı ve mağaza karşılaştırma sitesinde milyonlarca kişiye ulaşın! Logitech markalı ürünler Cimri'de! Logitech ürünlerini inceleyerek en iyi fiyatları yakalamak için indirim ve kampanyaları kaçırma!\nSessiz Mouse Fiyatları | Cimri\n www.cimri.com\/sessiz-mouse\nSiz de en uygun Sessiz Mouse modelini Cimri.com üzerinden kolayca karşılaştırabilir ve satın alabilirsiniz. Sessiz Mouse Modellerini Cimri'de Karşılaştır! Cimri.com, Sessiz Mouse modellerini birçok farklı satıcıdan gelen fiyatlarla listeler ve size en uygun fiyatı bulmanızı sağlar.\nLogitech Mouse Fiyatları | Cimri - Sayfa 10\n www.cimri.com\/mouse\/en-ucuz-logitech-mouse-fiyatlari?page=10\nLogitech Mx Master 4 Performans 8000Dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562) Mağazaya git En Ucuz 7.067,07 TL\nÇevre Birimleri Fiyatları | Cimri\n www.cimri.com\/cevre-birimleri\nTürkiye'nin en kapsamlı ürün fiyatı ve mağaza karşılaştırma sitesinde milyonlarca kişiye ulaşın!\nLogitech 910-004362 MX Master Mouse Fiyatları | Cimri\n www.cimri.com\/oyuncu-mouse\/en-ucuz-logitech-910-004362-mx-master-mouse-fiyatlari,12677373     2025-10-15T00:00:00.0000000\nLogitech 910-004362 MX Master Mouse için güncel teklifleri Cimri ile takip et! Son fiyat bilgisi 4.249,00 TL olarak kaydedilen en ucuz Logitech 910-004362 MX Master Mouse fiyatları için fiyat alarmı kur, fırsatları kaçırma!☝🏻\nMouse Fiyatları ve Modelleri | Cimri\n www.cimri.com\/mouse\nTürkiye'nin en kapsamlı ürün fiyatı ve mağaza karşılaştırma sitesinde milyonlarca kişiye ulaşın!\nLogitech M720 910-004791 Mouse Fiyatları | Cimri\n www.cimri.com\/klavye-mouse\/en-ucuz-logitech-m720-910-004791-mouse-fiyatlari,32808158\nEn ucuz Logitech M720 Triathlon 910-004791 Optik Kablosuz Mouse fiyatları 2.011,88 TL'den başlayan tekliflerle Cimri'de! Logitech M720 Triathlon 910-004791 Optik Kablosuz Mouse özelliklerini incele, avantajlı fırsatları kaçırma!☝🏻.\nFeedback",
+      "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Acimri.com+910-007562",
+      "links": [
+       [
+        "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmx%2Dmaster%2D4%2Dsiyah%2Dsarjli%2Dsessiz%2Dkablosuz%2Dmouse%2Dfiyatlari%2C2583441253&rut=8dfae94216a8e1b4d64061f79747de5ac882ca5773397ab8f8d2b4f3c1709b2f",
+        "Logitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse ..."
+       ]
+      ],
+      "git": [
+       {
+        "m": "Siz de en uygun Sessiz Mouse modelini Cimri.com üzerinden ko",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fsessiz%2Dmouse&rut=eafb13a15db0683c355106c085f9eca3731710c2f2ed38660cc594e26fcae4d2"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fsessiz%2Dmouse&rut=eafb13a15db0683c355106c085f9eca3731710c2f2ed38660cc594e26fcae4d2",
+        "kap": "Sessiz Mouse Fiyatları | Cimri www.cimri.com\/sessiz-mouse Siz de en uygun Sessiz Mouse modelini Cimri.com üzerinden kolayca karşılaştırabilir ve satın alabilirsiniz. Sessiz Mouse Modellerini Cimri'de Karşılaştır! Cimri.com, Sessiz Mouse mod",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fsessiz%2Dmouse&amp;rut=eafb13a15db0683c355106c085f9eca3731710c2f2ed38660cc594e26fcae4d2\">Sessiz Mouse Fiyatları | Cimri<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n                          <span class=\"result__icon\">\n                            <a rel=\"nofollow\" href=\"\/\/duckduckgo.co"
+       },
+       {
+        "m": "Logitech Mx Master 4 Performans 8000Dpi Optik Sensörlü Sessi",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmouse%2Dfiyatlari%3Fpage%3D10&rut=03e8c7024d892b4c8dc7e2478053a5d8feb5d747ec0e5a36b3ebdd191dcf0194"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmouse%2Dfiyatlari%3Fpage%3D10&rut=03e8c7024d892b4c8dc7e2478053a5d8feb5d747ec0e5a36b3ebdd191dcf0194",
+        "kap": "Logitech Mouse Fiyatları | Cimri - Sayfa 10 www.cimri.com\/mouse\/en-ucuz-logitech-mouse-fiyatlari?page=10 Logitech Mx Master 4 Performans 8000Dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562) Mağazaya git En Ucuz 7.067,07 TL",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmouse%2Dfiyatlari%3Fpage%3D10&amp;rut=03e8c7024d892b4c8dc7e2478053a5d8feb5d747ec0e5a36b3ebdd191dcf0194\">Logitech Mouse Fiyatları | Cimri - Sayfa 10<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n                          <span class=\"result__icon\">\n        "
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "kara|910-007562|epey": {
+   "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Aepey.com+910-007562",
+   "ts": "2026-12-15T22:13:18+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "site:epey.com 910-007562 at DuckDuckGo",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "All Regions\nArgentina\nAustralia\nAustria\nBelgium (fr)\nBelgium (nl)\nBrazil\nBulgaria\nCanada (en)\nCanada (fr)\nCatalonia\nChile\nChina\nColombia\nCroatia\nCzech Republic\nDenmark\nEstonia\nFinland\nFrance\nGermany\nGreece\nHong Kong\nHungary\nIceland\nIndia (en)\nIndonesia (en)\nIreland\nIsrael (en)\nItaly\nJapan\nKorea\nLatvia\nLithuania\nMalaysia (en)\nMexico\nNetherlands\nNew Zealand\nNorway\nPakistan (en)\nPeru\nPhilippines (en)\nPoland\nPortugal\nRomania\nRussia\nSaudi Arabia\nSingapore\nSlovakia\nSlovenia\nSouth Africa\nSpain (ca)\nSpain (es)\nSweden\nSwitzerland (de)\nSwitzerland (fr)\nTaiwan\nThailand (en)\nTurkey\nUS (English)\nUS (Spanish)\nUkraine\nUnited Kingdom\nVietnam (en)\nAny Time\nPast Day\nPast Week\nPast Month\nPast Year\nLogitech MX Master 4 Mouse (910-007562) Fiyatı ve Özellikleri - Epey\n www.epey.com\/klavye-mouse\/logitech-mx-master-4.html\nLogitech MX Master 4 Mouse 910-007562 detaylı özelliklerini inceleyin, benzer ürünlerle karşılaştırın, ürün yorumlarını okuyun ve en uygun fiyatı bulun.\nLogitech Signature M650 - Logitech MX Master 4 Karşılaştırması\n www.epey.com\/klavye-mouse\/karsilastir\/755549-1029240\/logitech-signature-m650_logitech-mx-master-4\/\nAna Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech Signature M650 - Logitech MX Master 4 Karşılaştırması ... Logitech Signature M650 (910-006253) Logitech MX Master 4 (910-007562) 1.227,59 TL Ücretsiz Kargo Satıcı: saytekteknoloji | Logitech M650 910-006255 Signature Kablosuz Sessiz Optik Mouse beyaz Siteye Git\nLogitech MX Master 4 - Philips SPK7858 Karşılaştırması - Epey\n www.epey.com\/klavye-mouse\/karsilastir\/1029240-1035882\/logitech-mx-master-4_philips-spk7858\/\nAna Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech MX Master 4 - Philips SPK7858 Karşılaştırması ... Logitech MX Master 4 (910-007562) Philips SPK7858 6.499,00 TL Ücretsiz Kargo Satıcı: VATAN BİLGİSAYAR | Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse-Grafit - G Siteye Git\nLogitech MX Master 4 - Throne Elite M1 Karşılaştırması - Epey\n www.epey.com\/klavye-mouse\/karsilastir\/1029240-1080351\/logitech-mx-master-4_throne-elite-m1\/\nLogitech MX Master 4 (910-007562) Throne Elite M1 5.299,00 TL Ücretsiz Kargo Satıcı: Teknosa | Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli Kablosuz Mouse, Bluetoo Siteye Git 5.099,00 TL Ücretsiz Kargo Satıcı: FsGaming | logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Blueto Siteye Git 5.232,00 TL\nLogitech G305 Lightspeed - Logitech MX Master 4 Karşılaştırması\n www.epey.com\/klavye-mouse\/karsilastir\/174454-1029240\/logitech-g305_logitech-mx-master-4\/\nLogitech G305 Lightspeed - Logitech MX Master 4 Karşılaştırması ... Logitech G305 Lightspeed (910-005283) Logitech MX Master 4 (910-007562) 1.629,00 TL Ücretsiz Kargo Satıcı: Hepsiburada | 2967 yorum | Logitech G G305 LIGHTSPEED 12.000 DPI Kablosuz Oyuncu Mouse - Siya Siteye Git\nLogitech MX Serisi Ürünler - Epey\n www.epey.com\/klavye-mouse\/urun-serisi\/logitech-mx\/\nPixArt PAW 3370 Optik Sensör Mouse Fiyat... Epey - Logitech MX Serisi Ürünler.\nLogitech Klavye ve Mouse Fiyatları - Epey\n www.epey.com\/klavye-mouse\/logitech\/\nLogitech G Pro X Superlight 2 910-006631 Karşılaştır 6.790,00 TL 11 site, 23 fiyat Var Oyun \/ E-Spor Kablosuz Mouse Logitech MX Master 4 910-007562 Karşılaştır 5.779,00 TL 14 site, 29 fiyat Var Genel Kullanım Kablosuz Mouse Logitech Signature M650 L 910-006236\nErgonomik Tip Mouse Modelleri - Epey\n www.epey.com\/klavye-mouse\/mouse-tipi\/ergonomik\/\nEpey - Ergonomik Tip Mouse Modelleri .\nMetal Kaydırma Tekerleği Özellikli Mouse - Epey\n www.epey.com\/klavye-mouse\/mouse-diger-ozellikler\/metal-kaydirma-tekerlegi\/\nEpey - Metal Kaydırma Tekerleği Özellikli Mouse.\n8 adet Tuşlu Mouse Fiyatları - Epey\n www.epey.com\/klavye-mouse\/mouse-tuslari\/8\/\nEpey - 8 adet Tuşlu Mouse Fiyatları.\nFeedback",
+      "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Aepey.com+910-007562",
+      "links": [
+       [
+        "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Flogitech%2Dmx%2Dmaster%2D4.html&rut=0160b0eca8d29581ba85cd7a0d69ed77ff41c3f7cdf23fabed5e7c1fdfc461c6",
+        "Logitech MX Master 4 Mouse (910-007562) Fiyatı ve Özellikleri - Epey"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları ",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F755549%2D1029240%2Flogitech%2Dsignature%2Dm650_logitech%2Dmx%2Dmaster%2D4%2F&rut=ae062341a5fb6c52e47669a7113b4fc56bf85a2913a6ec9108e5be9e660f2f66"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F755549%2D1029240%2Flogitech%2Dsignature%2Dm650_logitech%2Dmx%2Dmaster%2D4%2F&rut=ae062341a5fb6c52e47669a7113b4fc56bf85a2913a6ec9108e5be9e660f2f66",
+        "kap": "Logitech Signature M650 - Logitech MX Master 4 Karşılaştırması www.epey.com\/klavye-mouse\/karsilastir\/755549-1029240\/logitech-signature-m650_logitech-mx-master-4\/ Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech Signature",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F755549%2D1029240%2Flogitech%2Dsignature%2Dm650_logitech%2Dmx%2Dmaster%2D4%2F&amp;rut=ae062341a5fb6c52e47669a7113b4fc56bf85a2913a6ec9108e5be9e660f2f66\">Logitech Signature M650 - Logitech MX Master 4 Karşılaştırması<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url"
+       },
+       {
+        "m": "Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları ",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1035882%2Flogitech%2Dmx%2Dmaster%2D4_philips%2Dspk7858%2F&rut=0d9b01f5832581505380014b509466afef10226f11d4c2243c377e753c7d65ea"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1035882%2Flogitech%2Dmx%2Dmaster%2D4_philips%2Dspk7858%2F&rut=0d9b01f5832581505380014b509466afef10226f11d4c2243c377e753c7d65ea",
+        "kap": "Logitech MX Master 4 - Philips SPK7858 Karşılaştırması - Epey www.epey.com\/klavye-mouse\/karsilastir\/1029240-1035882\/logitech-mx-master-4_philips-spk7858\/ Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech MX Master 4 - Phi",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1035882%2Flogitech%2Dmx%2Dmaster%2D4_philips%2Dspk7858%2F&amp;rut=0d9b01f5832581505380014b509466afef10226f11d4c2243c377e753c7d65ea\">Logitech MX Master 4 - Philips SPK7858 Karşılaştırması - Epey<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n       "
+       },
+       {
+        "m": "Logitech MX Master 4 (910-007562) Throne Elite M1 5.299,00 T",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1080351%2Flogitech%2Dmx%2Dmaster%2D4_throne%2Delite%2Dm1%2F&rut=edff32a6493846f7ca70de4bd723da44b5081396402d5762fd83457e1868eae8"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1080351%2Flogitech%2Dmx%2Dmaster%2D4_throne%2Delite%2Dm1%2F&rut=edff32a6493846f7ca70de4bd723da44b5081396402d5762fd83457e1868eae8",
+        "kap": "Logitech MX Master 4 - Throne Elite M1 Karşılaştırması - Epey www.epey.com\/klavye-mouse\/karsilastir\/1029240-1080351\/logitech-mx-master-4_throne-elite-m1\/ Logitech MX Master 4 (910-007562) Throne Elite M1 5.299,00 TL Ücretsiz Kargo Satıcı: T",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1080351%2Flogitech%2Dmx%2Dmaster%2D4_throne%2Delite%2Dm1%2F&amp;rut=edff32a6493846f7ca70de4bd723da44b5081396402d5762fd83457e1868eae8\">Logitech MX Master 4 - Throne Elite M1 Karşılaştırması - Epey<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n     "
+       },
+       {
+        "m": "Logitech G305 Lightspeed - Logitech MX Master 4 Karşılaştırm",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F174454%2D1029240%2Flogitech%2Dg305_logitech%2Dmx%2Dmaster%2D4%2F&rut=dd26d137c9eafa27ecb82f09727e014addb29cef9e0c468ec1f7332b28db100d"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F174454%2D1029240%2Flogitech%2Dg305_logitech%2Dmx%2Dmaster%2D4%2F&rut=dd26d137c9eafa27ecb82f09727e014addb29cef9e0c468ec1f7332b28db100d",
+        "kap": "Logitech G305 Lightspeed - Logitech MX Master 4 Karşılaştırması www.epey.com\/klavye-mouse\/karsilastir\/174454-1029240\/logitech-g305_logitech-mx-master-4\/ Logitech G305 Lightspeed - Logitech MX Master 4 Karşılaştırması ... Logitech G305 Light",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F174454%2D1029240%2Flogitech%2Dg305_logitech%2Dmx%2Dmaster%2D4%2F&amp;rut=dd26d137c9eafa27ecb82f09727e014addb29cef9e0c468ec1f7332b28db100d\">Logitech G305 Lightspeed - Logitech MX Master 4 Karşılaştırması<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n        "
+       }
+      ]
      }
     }
    ]
