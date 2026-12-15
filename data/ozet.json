@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T11:33+03:00",
+ "guncelleme": "2026-12-15T11:36+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -37,7 +37,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-15T11:32+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -49,7 +49,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-15T11:32+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -128,25 +128,44 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": 2300.0,
-   "en_dusuk": 2856.0,
-   "en_dusuk_magaza": "idefix.com",
+   "en_dusuk": 1175.0,
+   "en_dusuk_magaza": "hepsiburada.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 2856.0,
-    "en_dusuk": 2856.0,
-    "en_dusuk_ts": "2026-12-13T18:18",
+    "simdi": 1175.0,
+    "en_dusuk": 2032.0,
+    "en_dusuk_ts": "2026-12-15T11:34",
     "en_yuksek": 2856.0,
     "dun": 2856.0,
-    "degisim_sayisi": 0,
+    "degisim_sayisi": 1,
     "seri": [
      [
       "2026-12-13T18:18",
       2856.0
+     ],
+     [
+      "2026-12-15T11:34",
+      2032.0
      ]
     ]
    },
    "magazalar": [
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 1175.0,
+     "stokta": true,
+     "son": "2026-12-15T11:34+03:00",
+     "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": {
+      "fiyat": 1691.0,
+      "ts": "2026-12-15T11:34"
+     },
+     "fark": 0.0
+    },
     {
      "magaza": "idefix.com",
      "satici": "",
@@ -155,9 +174,9 @@
      "son": "2026-12-15T11:29+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": null,
-     "fark": 0.0
+     "fark": 143.1
     },
     {
      "magaza": "n11.com",
@@ -172,14 +191,14 @@
       "fiyat": 3033.31,
       "ts": "2026-12-13T18:25"
      },
-     "fark": 0.4
+     "fark": 144.0
     },
     {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 3100.0,
      "stokta": true,
-     "son": "2026-12-15T05:15+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=681490",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -187,19 +206,7 @@
       "fiyat": 3104.0,
       "ts": "2026-12-14T14:23"
      },
-     "fark": 8.5
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 3295.0,
-     "stokta": true,
-     "son": "2026-12-15T11:29+03:00",
-     "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 15.4
+     "fark": 163.8
     },
     {
      "magaza": "boyner.com.tr",
@@ -211,7 +218,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 30.4
+     "fark": 216.9
     },
     {
      "magaza": "pttavm.com",
@@ -223,7 +230,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 30.4
+     "fark": 216.9
     },
     {
      "magaza": "amazon.com.tr",
@@ -235,7 +242,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 37.2
+     "fark": 233.5
     },
     {
      "magaza": "sonmezsaat.com",
@@ -247,7 +254,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 37.2
+     "fark": 233.5
     },
     {
      "magaza": "teknosa.com",
@@ -259,7 +266,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 16.6
+     "fark": 183.5
     }
    ]
   },
@@ -477,7 +484,7 @@
     "ilk_ts": "2026-12-13T22:02",
     "simdi": 5548.88,
     "en_dusuk": 5548.88,
-    "en_dusuk_ts": "2026-12-15T11:32",
+    "en_dusuk_ts": "2026-12-15T11:34",
     "en_yuksek": 6268.0,
     "dun": 6265.0,
     "degisim_sayisi": 6,
@@ -499,15 +506,11 @@
       6268.0
      ],
      [
-      "2026-12-15T11:23",
-      6147.66
-     ],
-     [
-      "2026-12-15T11:27",
+      "2026-12-15T11:24",
       5739.0
      ],
      [
-      "2026-12-15T11:32",
+      "2026-12-15T11:34",
       5548.88
      ]
     ]
@@ -518,7 +521,7 @@
      "satici": "",
      "fiyat": 5548.88,
      "stokta": true,
-     "son": "2026-12-15T11:33+03:00",
+     "son": "2026-12-15T11:36+03:00",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -530,13 +533,13 @@
      "satici": "",
      "fiyat": 5739.0,
      "stokta": true,
-     "son": "2026-12-15T11:31+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=107870",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
       "fiyat": 5779.0,
-      "ts": "2026-12-15T11:31"
+      "ts": "2026-12-15T11:34"
      },
      "fark": 3.4
     },
@@ -557,7 +560,7 @@
      "satici": "",
      "fiyat": 6147.66,
      "stokta": true,
-     "son": "2026-12-15T11:32+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -569,7 +572,7 @@
      "satici": "",
      "fiyat": 6268.0,
      "stokta": true,
-     "son": "2026-12-15T11:32+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -584,7 +587,7 @@
      "satici": "",
      "fiyat": 6417.0,
      "stokta": true,
-     "son": "2026-12-15T11:31+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=bilsoyteknoloji",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -596,7 +599,7 @@
      "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
      "fiyat": 6524.99,
      "stokta": true,
-     "son": "2026-12-15T11:32+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -608,7 +611,7 @@
      "satici": "sayfa metni",
      "fiyat": 6678.0,
      "stokta": true,
-     "son": "2026-12-15T11:31+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -620,7 +623,7 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-15T11:32+03:00",
+     "son": "2026-12-15T11:34+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
