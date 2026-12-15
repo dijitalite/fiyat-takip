@@ -302,7 +302,7 @@ class MainActivity : Activity() {
             basSol.addView(etiket(p.optString("ad").ifBlank { kod }, 16f, TEXT, true))
             basSol.addView(etiket(if (enDusuk0 != null) u.optString("en_dusuk_magaza") else "mağazalar aranıyor", 12f))
             val g = u.optJSONObject("gecmis")
-            if (g != null && enDusuk0 != null) basSol.addView(degisimEtiketi(g.optDouble("ilk"), enDusuk0, "eklendiğinde", 12f))
+            if (g != null && enDusuk0 != null) basSol.addView(degisimEtiketi(g.optDouble("ilk"), enDusuk0, "eklendiğinde en düşük", 12f))
             bas.addView(basSol, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
             bas.addView(etiket(para(enDusuk0), 18f, if (hit0) Color.parseColor("#7CC96B") else ORANGE, true))
             k.addView(bas)
@@ -325,13 +325,20 @@ class MainActivity : Activity() {
                 val seri = g.optJSONArray("seri") ?: JSONArray()
                 ayrinti.addView(FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi")),
                     LinearLayout.LayoutParams(MATCH_PARENT, dp(110)).apply { topMargin = dp(12) })
-                val dun = if (g.isNull("dun")) null else g.optDouble("dun")
+                val simdi = enDusuk0 ?: g.optDouble("simdi")
                 val bilgi = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-                bilgi.addView(etiket("Eklendiğinde ${para(g.optDouble("ilk"))} (${gun(g.optString("ilk_ts"))})  →  şimdi ${para(enDusuk0 ?: g.optDouble("simdi"))}", 12f, TEXT))
-                if (dun != null && enDusuk0 != null) bilgi.addView(degisimEtiketi(dun, enDusuk0, "dün", 12f))
-                bilgi.addView(etiket("Görülen en düşük ${para(g.optDouble("en_dusuk"))} (${gun(g.optString("en_dusuk_ts"))})  ·  en yüksek ${para(g.optDouble("en_yuksek"))}", 12f))
-                val n = g.optInt("degisim_sayisi")
-                bilgi.addView(etiket(if (n == 0) "Eklendiğinden beri en düşük fiyat değişmedi." else "En düşük fiyat $n kez değişti.", 12f))
+                bilgi.addView(etiket("EN DÜŞÜK FİYATIN SEYRİ", 11f, MUTED, true))
+                bilgi.addView(etiket("Eklendiğinde (${gun(g.optString("ilk_ts"))}): ${para(g.optDouble("ilk"))}", 13f, TEXT))
+                bilgi.addView(etiket("Şimdi: ${para(simdi)}", 13f, TEXT, true))
+                bilgi.addView(degisimEtiketi(g.optDouble("ilk"), simdi, "eklendiğine göre", 13f))
+                val n = seri.length()
+                if (n >= 2) {
+                    val a2 = seri.getJSONArray(n - 2); val b2 = seri.getJSONArray(n - 1)
+                    bilgi.addView(etiket("Son değişim ${gun(b2.getString(0))}: ${para(a2.getDouble(1))} → ${para(b2.getDouble(1))}", 12f))
+                    bilgi.addView(etiket("Takip boyunca en düşük fiyat ${n - 1} kez değişti; en az ${para(g.optDouble("en_dusuk"))}, en çok ${para(g.optDouble("en_yuksek"))}.", 12f))
+                } else {
+                    bilgi.addView(etiket("Eklendiğinden beri en düşük fiyat hiç değişmedi.", 12f))
+                }
                 ayrinti.ekle(bilgi, 8)
             }
             val mg = u.optJSONArray("magazalar")
@@ -479,7 +486,7 @@ class MainActivity : Activity() {
     private fun degisimEtiketi(once: Double, simdi: Double, neye: String, boy: Float, kisa: Boolean = false): TextView {
         val fark = simdi - once
         val yuzde = if (once > 0) Math.abs(fark) / once * 100 else 0.0
-        if (Math.abs(fark) < 0.01) return etiket(if (kisa) "" else "= $neye ile aynı", boy)
+        if (Math.abs(fark) < 0.01) return etiket(if (kisa) "" else "= değişmedi ($neye ${para(once)})", boy)
         val ok = if (fark < 0) "▼" else "▲"
         val tl = String.format(Locale("tr"), "%,.2f TL", Math.abs(fark))
         val yz = String.format(Locale("tr"), "%%%.1f", yuzde)
@@ -523,10 +530,7 @@ class MainActivity : Activity() {
             else -> ""
         }
         if (farkMetin.isNotEmpty()) sag.addView(etiket(farkMetin, 11f).apply { gravity = Gravity.END })
-        val onc = m.optJSONObject("onceki")
-        if (onc != null && fiyat != null) {
-            sag.addView(degisimEtiketi(onc.optDouble("fiyat"), fiyat, gun(onc.optString("ts")), 11f, kisa = true).apply { gravity = Gravity.END })
-        }
+
         satir.addView(sag)
         return satir
     }
