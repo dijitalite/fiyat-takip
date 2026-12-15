@@ -56,10 +56,10 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T22:10:48+03:00",
+ "ev_ajan_son": "2026-12-15T22:13:20+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
-  "910-007562": "2026-12-13T21:54+03:00",
+  "910-007562": "2026-12-15T22:13+03:00",
   "A700W-1ADF": "2026-12-15T18:43+03:00",
   "BULOVA 98K112": "2026-12-14T23:40+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
@@ -79,16 +79,16 @@
   "ara|55OLED810|teknosa": "2026-12-15T20:02:48+03:00",
   "ara|55OLED810|trendyol": "2026-12-15T20:02:01+03:00",
   "ara|55OLED810|vatan": "2026-12-15T20:03:09+03:00",
-  "ara|910-007562|amazon": "2026-12-13T21:53:04+03:00",
-  "ara|910-007562|beymen": "2026-12-13T21:53:59+03:00",
-  "ara|910-007562|hepsiburada": "2026-12-13T21:52:50+03:00",
-  "ara|910-007562|idefix": "2026-12-13T21:53:51+03:00",
-  "ara|910-007562|mediamarkt": "2026-12-13T21:53:37+03:00",
-  "ara|910-007562|n11": "2026-12-13T21:53:12+03:00",
-  "ara|910-007562|pttavm": "2026-12-13T21:53:19+03:00",
-  "ara|910-007562|teknosa": "2026-12-13T21:53:28+03:00",
-  "ara|910-007562|trendyol": "2026-12-13T21:52:58+03:00",
-  "ara|910-007562|vatan": "2026-12-13T21:53:44+03:00",
+  "ara|910-007562|amazon": "2026-12-15T22:12:04+03:00",
+  "ara|910-007562|beymen": "2026-12-15T22:13:04+03:00",
+  "ara|910-007562|hepsiburada": "2026-12-15T22:11:50+03:00",
+  "ara|910-007562|idefix": "2026-12-15T22:12:56+03:00",
+  "ara|910-007562|mediamarkt": "2026-12-15T22:12:42+03:00",
+  "ara|910-007562|n11": "2026-12-15T22:12:13+03:00",
+  "ara|910-007562|pttavm": "2026-12-15T22:12:24+03:00",
+  "ara|910-007562|teknosa": "2026-12-15T22:12:33+03:00",
+  "ara|910-007562|trendyol": "2026-12-15T22:11:58+03:00",
+  "ara|910-007562|vatan": "2026-12-15T22:12:50+03:00",
   "ara|A700W-1ADF|amazon": "2026-12-15T18:40:33+03:00",
   "ara|A700W-1ADF|beymen": "2026-12-15T18:41:34+03:00",
   "ara|A700W-1ADF|hepsiburada": "2026-12-15T18:40:20+03:00",
@@ -1169,8 +1169,8 @@
  "kaynak_islenen": {
   "kara|55OLED810|cimri": "2026-12-15T20:04:19+03:00",
   "kara|55OLED810|epey": "2026-12-13T18:54:43+03:00",
-  "kara|910-007562|cimri": "2026-12-13T21:54:09+03:00",
-  "kara|910-007562|epey": "2026-12-13T21:54:15+03:00",
+  "kara|910-007562|cimri": "2026-12-15T22:13:12+03:00",
+  "kara|910-007562|epey": "2026-12-15T22:13:18+03:00",
   "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kara|BULOVA 98K112|cimri": "2026-12-14T23:40:27+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T22:12+03:00",
+ "last_check": "2026-12-15T22:13+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1357,6 +1357,16 @@
    "store": "exbilisim.com",
    "title": "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)| EX Bilişim",
    "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562"
+  },
+  "00aee56bbd": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "00aee56bbd",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858"
   },
   "0709a07c61": {
    "added": "2026-12-13T00:56+03:00",
@@ -2254,6 +2264,16 @@
    "title": "Salomon SUPERCROSS 4 GTX Erkek Koşu Ayakkabısı L41731600",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388"
   },
+  "2dd64b97e7": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "2dd64b97e7",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190"
+  },
   "2e573221d8": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -2369,6 +2389,16 @@
    "store": "gumuscudtm.com",
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
+  },
+  "3453b68a72": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "3453b68a72",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "beymen.com",
+   "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093"
   },
   "35b150a474": {
    "added": "2026-12-13T18:57+03:00",
@@ -2822,6 +2852,16 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0BS9QP1TK"
   },
+  "3fefe99039": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "3fefe99039",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "vatanbilgisayar.com",
+   "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html"
+  },
   "405e39f2e5": {
    "added": "2026-12-13T23:05+03:00",
    "cand_count": 0,
@@ -2856,6 +2896,16 @@
    "store": "idefix.com",
    "title": "The North Face Clyffe İzolasyonlu Su Geçirmez Bot NF0A8D8XKX71",
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=6061"
+  },
+  "4076ecca70": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "4076ecca70",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774"
   },
   "40ce036388": {
    "added": "2026-12-15T11:24+03:00",
@@ -3396,6 +3446,16 @@
    "store": "trendyol.com",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-unisex-siyah-outdoor-ayakkabi-p-1198589788"
   },
+  "5ef5f82a85": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "5ef5f82a85",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000OK27N7"
+  },
   "627765cd54": {
    "added": "2026-12-13T23:04+03:00",
    "cand_count": 1,
@@ -3703,6 +3763,16 @@
    "store": "n11.com",
    "title": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
+  },
+  "72f2d83e28": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "72f2d83e28",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-diger-145788828"
   },
   "73e6ea99dc": {
    "added": "2026-12-12T23:51+03:00",
@@ -4562,6 +4632,16 @@
    "store": "xaser.com.tr",
    "title": "Logitech MX Master 4 Grafit Kablosu Mouse",
    "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse"
+  },
+  "93cff73fb2": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "93cff73fb2",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436"
   },
   "94a65f05e7": {
    "added": "2026-12-14T02:40+03:00",
@@ -5804,11 +5884,11 @@
      "zaman": "2026-12-15T03:13+03:00"
     }
    },
-   "home_ts": "2026-12-15T21:07:28+03:00",
+   "home_ts": "2026-12-15T22:11:00+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T21:09+03:00",
+   "last_seen": "2026-12-15T22:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6796,11 +6876,11 @@
      "zaman": "2026-12-15T03:13+03:00"
     }
    },
-   "home_ts": "2026-12-15T21:07:37+03:00",
+   "home_ts": "2026-12-15T22:11:08+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T21:09+03:00",
+   "last_seen": "2026-12-15T22:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6837,7 +6917,7 @@
    "confirmed_price": 5950.0,
    "confirmed_seller": "Ucuzbudur.com",
    "ev": true,
-   "fail_count": 2,
+   "fail_count": 3,
    "hist_last": {
     "Ucuzbudur.com": {
      "fiyat": 5950.0,
@@ -6845,7 +6925,7 @@
      "zaman": "2026-12-15T11:29+03:00"
     }
    },
-   "home_ts": "2026-12-15T21:07:45+03:00",
+   "home_ts": "2026-12-15T22:11:17+03:00",
    "id": "e343b736d4",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -6874,7 +6954,7 @@
    "confirmed_price": 3331.15,
    "confirmed_seller": "Megasaat",
    "ev": true,
-   "fail_count": 35,
+   "fail_count": 36,
    "hist_last": {
     "Megasaat": {
      "fiyat": 3331.15,
@@ -6882,7 +6962,7 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-15T21:08:02+03:00",
+   "home_ts": "2026-12-15T22:11:26+03:00",
    "id": "e3de7d02a5",
    "in_stock": true,
    "last_error": "stokta yok (fiyat gösterilmiyor)",
@@ -7082,6 +7162,16 @@
    "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji"
   },
+  "ed07976661": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "ed07976661",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217"
+  },
   "ed5c3a7f34": {
    "added": "2026-12-14T18:22+03:00",
    "cand_count": 0,
@@ -7134,11 +7224,11 @@
      "zaman": "2026-12-15T05:18+03:00"
     }
    },
-   "home_ts": "2026-12-15T21:08:10+03:00",
+   "home_ts": "2026-12-15T22:11:34+03:00",
    "id": "edf6f49b14",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T21:09+03:00",
+   "last_seen": "2026-12-15T22:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7168,6 +7258,16 @@
    "status": "approved",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW"
+  },
+  "eed9b4fb9f": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "eed9b4fb9f",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954"
   },
   "efea605b8e": {
    "added": "2026-12-15T11:27+03:00",
@@ -7444,6 +7544,16 @@
    "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/Casio-A700W-1ADF-Erkek-Kol-Saati/dp/B0DJ1TZ1KM"
   },
+  "f73d9f9c96": {
+   "added": "2026-12-15T22:13+03:00",
+   "ev": true,
+   "id": "f73d9f9c96",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945"
+  },
   "f963953124": {
    "added": "2026-12-14T23:40+03:00",
    "cand_count": 1,
@@ -7604,12 +7714,12 @@
      "zaman": "2026-12-15T09:16+03:00"
     }
    },
-   "home_ts": "2026-12-15T21:08:18+03:00",
+   "home_ts": "2026-12-15T22:11:41+03:00",
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_alert_price": 6268.0,
    "last_error": "",
-   "last_seen": "2026-12-15T21:09+03:00",
+   "last_seen": "2026-12-15T22:13+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
