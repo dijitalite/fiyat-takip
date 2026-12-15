@@ -15,7 +15,7 @@ from __future__ import annotations
 import html
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import yaml
 
@@ -649,25 +649,52 @@ def write_summary(st, products):
     import os
     from panel import model as pm
     from .store import DATA_DIR
-    data = {"urunler": list(products.values())}
+    hist_path = os.path.join(DATA_DIR, "history.csv")
+    csv_text = open(hist_path, encoding="utf-8").read() if os.path.exists(hist_path) else None
     out = []
     for p in products.values():
         rows = pm.comparison(st, p)
         best = next((r for r in rows if r.is_best), None)
+        valid = [r for r in pm.comparison(st, p, tekil=False) if r.status == "izleniyor"]
+        h = pm.price_history(csv_text, valid)
+        seri = h["seri"]
+        if seri:
+            # Ürün eklendikten sonraki ilk 6 saatte mağazalar bulunurken en düşük fiyat hızla değişir;
+            # bu "keşif" dönemi tek bir başlangıç fiyatı sayılır (eklendiğindeki fiyat).
+            t0 = datetime.fromisoformat(seri[0][0])
+            end = (t0 + timedelta(hours=6)).isoformat(timespec="minutes")[:16]
+            ilk = [x for x in seri if x[0] <= end]
+            seri = [(seri[0][0], ilk[-1][1])] + [x for x in seri if x[0] > end]
+        gecmis = None
+        if seri:
+            now_p = best.price if best else seri[-1][1]
+            low = min(seri, key=lambda x: x[1])
+            day_ago = (now_tr() - timedelta(hours=24)).isoformat(timespec="minutes")[:16]
+            dun = next((v for t, v in reversed(seri) if t <= day_ago), None)
+            gecmis = {"ilk": seri[0][1], "ilk_ts": seri[0][0], "simdi": now_p,
+                      "en_dusuk": low[1], "en_dusuk_ts": low[0], "en_yuksek": max(v for _, v in seri),
+                      "dun": dun, "degisim_sayisi": len(seri) - 1,
+                      "seri": [[t, v] for t, v in seri[-80:]]}
+
+        def onceki(r):
+            v = h["onceki"].get((r.url, r.seller))
+            return {"fiyat": v[0], "ts": v[1][:16]} if v else None
+
         out.append({
             "kod": p["model_kodu"], "ad": p["ad"],
             "hedef": float(p["hedef_fiyat"]) if p.get("hedef_fiyat") else None,
             "en_dusuk": best.price if best else None,
             "en_dusuk_magaza": best.store if best else "",
+            "gecmis": gecmis,
             "magazalar": [{"magaza": r.store, "satici": r.seller, "fiyat": r.price, "stokta": r.in_stock,
                            "son": r.last_seen, "url": r.url, "durum": r.status, "en_ucuz": r.is_best,
+                           "onceki": onceki(r),
                            "fark": round(r.diff_pct, 1) if r.diff_pct is not None else None} for r in rows],
         })
     doc = {"guncelleme": now_tr().isoformat(timespec="minutes"), "urunler": out}
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(os.path.join(DATA_DIR, "ozet.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
-    del data
 
 
 HOME_REREAD_H = 6        # en ucuz olmayan ilanlar en fazla bu sıklıkta okunur

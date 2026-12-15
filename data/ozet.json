@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T09:24+03:00",
+ "guncelleme": "2026-12-15T09:33+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -7,6 +7,30 @@
    "hedef": 6500.0,
    "en_dusuk": 8499.0,
    "en_dusuk_magaza": "gumuscudtm.com",
+   "gecmis": {
+    "ilk": 8544.9,
+    "ilk_ts": "2026-12-12T22:35",
+    "simdi": 8499.0,
+    "en_dusuk": 8499.0,
+    "en_dusuk_ts": "2026-12-13T16:27",
+    "en_yuksek": 8999.0,
+    "dun": 8499.0,
+    "degisim_sayisi": 2,
+    "seri": [
+     [
+      "2026-12-12T22:35",
+      8544.9
+     ],
+     [
+      "2026-12-13T16:25",
+      8999.0
+     ],
+     [
+      "2026-12-13T16:27",
+      8499.0
+     ]
+    ]
+   },
    "magazalar": [
     {
      "magaza": "gumuscudtm.com",
@@ -17,6 +41,7 @@
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -28,6 +53,7 @@
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 1.9
     },
     {
@@ -39,6 +65,10 @@
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=1022611",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 8999.0,
+      "ts": "2026-12-14T02:42"
+     },
      "fark": 8.8
     },
     {
@@ -50,6 +80,7 @@
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 11.8
     },
     {
@@ -61,6 +92,10 @@
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 8544.9,
+      "ts": "2026-12-12T22:35"
+     },
      "fark": 19.4
     },
     {
@@ -72,6 +107,7 @@
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 58.8
     },
     {
@@ -83,6 +119,7 @@
      "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
      "durum": "okunamıyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": -96.5
     }
    ]
@@ -93,6 +130,22 @@
    "hedef": 2300.0,
    "en_dusuk": 2856.0,
    "en_dusuk_magaza": "idefix.com",
+   "gecmis": {
+    "ilk": 2856.0,
+    "ilk_ts": "2026-12-13T18:18",
+    "simdi": 2856.0,
+    "en_dusuk": 2856.0,
+    "en_dusuk_ts": "2026-12-13T18:18",
+    "en_yuksek": 2856.0,
+    "dun": 2856.0,
+    "degisim_sayisi": 0,
+    "seri": [
+     [
+      "2026-12-13T18:18",
+      2856.0
+     ]
+    ]
+   },
    "magazalar": [
     {
      "magaza": "idefix.com",
@@ -103,6 +156,7 @@
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -114,6 +168,10 @@
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 3033.31,
+      "ts": "2026-12-13T18:25"
+     },
      "fark": 0.4
     },
     {
@@ -125,6 +183,10 @@
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097?merchantId=681490",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 3104.0,
+      "ts": "2026-12-14T14:23"
+     },
      "fark": 8.5
     },
     {
@@ -136,6 +198,7 @@
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 15.4
     },
     {
@@ -147,6 +210,7 @@
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 30.4
     },
     {
@@ -158,6 +222,7 @@
      "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 30.4
     },
     {
@@ -169,6 +234,7 @@
      "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 37.2
     },
     {
@@ -180,6 +246,7 @@
      "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 37.2
     },
     {
@@ -191,6 +258,7 @@
      "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
      "durum": "okunamıyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 16.6
     }
    ]
@@ -201,6 +269,30 @@
    "hedef": 75000.0,
    "en_dusuk": 96234.0,
    "en_dusuk_magaza": "n11.com",
+   "gecmis": {
+    "ilk": 96234.0,
+    "ilk_ts": "2026-12-13T19:30",
+    "simdi": 96234.0,
+    "en_dusuk": 95271.66,
+    "en_dusuk_ts": "2026-12-14T09:56",
+    "en_yuksek": 96234.0,
+    "dun": 96234.0,
+    "degisim_sayisi": 2,
+    "seri": [
+     [
+      "2026-12-13T19:30",
+      96234.0
+     ],
+     [
+      "2026-12-14T09:56",
+      95271.66
+     ],
+     [
+      "2026-12-15T00:37",
+      96234.0
+     ]
+    ]
+   },
    "magazalar": [
     {
      "magaza": "n11.com",
@@ -211,6 +303,10 @@
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": {
+      "fiyat": 95271.66,
+      "ts": "2026-12-14T09:56"
+     },
      "fark": 0.0
     },
     {
@@ -222,6 +318,7 @@
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 1.7
     },
     {
@@ -233,6 +330,7 @@
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 24.7
     },
     {
@@ -244,6 +342,10 @@
      "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 157934.73,
+      "ts": "2026-12-14T17:24"
+     },
      "fark": 64.9
     },
     {
@@ -255,6 +357,7 @@
      "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
      "durum": "eşleşmiyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": -99.5
     },
     {
@@ -266,6 +369,7 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html",
      "durum": "eşleşmiyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": -9.3
     }
    ]
@@ -276,6 +380,22 @@
    "hedef": null,
    "en_dusuk": 7087.43,
    "en_dusuk_magaza": "idefix.com",
+   "gecmis": {
+    "ilk": 7087.43,
+    "ilk_ts": "2026-12-13T20:58",
+    "simdi": 7087.43,
+    "en_dusuk": 7087.43,
+    "en_dusuk_ts": "2026-12-13T20:58",
+    "en_yuksek": 7087.43,
+    "dun": 7087.43,
+    "degisim_sayisi": 0,
+    "seri": [
+     [
+      "2026-12-13T20:58",
+      7087.43
+     ]
+    ]
+   },
    "magazalar": [
     {
      "magaza": "idefix.com",
@@ -286,6 +406,7 @@
      "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001470",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -297,6 +418,10 @@
      "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 7614.8,
+      "ts": "2026-12-13T20:58"
+     },
      "fark": 5.1
     },
     {
@@ -308,6 +433,7 @@
      "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 39.3
     },
     {
@@ -319,6 +445,7 @@
      "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 48.1
     },
     {
@@ -330,6 +457,7 @@
      "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q",
      "durum": "eşleşmiyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": null
     }
    ]
@@ -340,6 +468,34 @@
    "hedef": 4000.0,
    "en_dusuk": 6268.0,
    "en_dusuk_magaza": "bizdehesapli.com",
+   "gecmis": {
+    "ilk": 6258.0,
+    "ilk_ts": "2026-12-13T22:02",
+    "simdi": 6268.0,
+    "en_dusuk": 6258.0,
+    "en_dusuk_ts": "2026-12-13T22:02",
+    "en_yuksek": 6268.0,
+    "dun": 6258.0,
+    "degisim_sayisi": 3,
+    "seri": [
+     [
+      "2026-12-13T22:02",
+      6258.0
+     ],
+     [
+      "2026-12-14T09:54",
+      6261.0
+     ],
+     [
+      "2026-12-14T11:04",
+      6265.0
+     ],
+     [
+      "2026-12-15T09:16",
+      6268.0
+     ]
+    ]
+   },
    "magazalar": [
     {
      "magaza": "bizdehesapli.com",
@@ -350,6 +506,10 @@
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": {
+      "fiyat": 6265.0,
+      "ts": "2026-12-14T11:04"
+     },
      "fark": 0.0
     },
     {
@@ -361,6 +521,7 @@
      "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 18.4
     },
     {
@@ -372,6 +533,7 @@
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": 35.4
     },
     {
@@ -383,6 +545,10 @@
      "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-001-156340128",
      "durum": "izleniyor",
      "en_ucuz": false,
+     "onceki": {
+      "fiyat": 8592.41,
+      "ts": "2026-12-14T22:27"
+     },
      "fark": 37.4
     },
     {
@@ -394,6 +560,7 @@
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "eşleşmiyor",
      "en_ucuz": false,
+     "onceki": null,
      "fark": null
     }
    ]
@@ -404,6 +571,22 @@
    "hedef": 21000.0,
    "en_dusuk": 23550.0,
    "en_dusuk_magaza": "hepsiburada.com",
+   "gecmis": {
+    "ilk": 23550.0,
+    "ilk_ts": "2026-12-14T02:42",
+    "simdi": 23550.0,
+    "en_dusuk": 23550.0,
+    "en_dusuk_ts": "2026-12-14T02:42",
+    "en_yuksek": 23550.0,
+    "dun": 23550.0,
+    "degisim_sayisi": 0,
+    "seri": [
+     [
+      "2026-12-14T02:42",
+      23550.0
+     ]
+    ]
+   },
    "magazalar": [
     {
      "magaza": "hepsiburada.com",
@@ -414,6 +597,7 @@
      "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -425,6 +609,7 @@
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -436,6 +621,7 @@
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -447,6 +633,7 @@
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     },
     {
@@ -458,6 +645,7 @@
      "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
      "fark": 0.0
     }
    ]

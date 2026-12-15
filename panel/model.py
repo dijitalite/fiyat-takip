@@ -237,3 +237,47 @@ def lowest_price_series(csv_text: str | None, p: dict, state: dict) -> list[tupl
         elif not series or abs(series[-1][1] - m) > 0.009:
             series.append((t, m))
     return series
+
+
+def price_history(csv_text: str | None, valid: list["Row"]) -> dict:
+    """Ürünün fiyat geçmişi, yalnızca şu an geçerli sayılan ilanlardan (aksesuar, başka model,
+    hariç tutulan ilanlar sayılmaz):
+      seri   : zaman içinde en düşük stoklu fiyat [(zaman, fiyat)]
+      onceki : her ilanın (url, satıcı) bir önceki farklı fiyatı -> (fiyat, zaman)
+    """
+    out = {"seri": [], "onceki": {}}
+    if not csv_text or not valid:
+        return out
+    urls = {r.url for r in valid}
+    prices = sorted(r.price for r in valid if r.price)
+    floor = prices[len(prices) // 2] * 0.4 if prices else 0
+    rows = [r for r in csv.DictReader(io.StringIO(csv_text)) if r.get("url") in urls]
+    rows.sort(key=lambda r: r["zaman"])
+    current: dict[tuple, tuple[float, bool]] = {}
+    last: dict[tuple, tuple[float, str]] = {}
+    prev: dict[tuple, tuple[float, str]] = {}
+    series: list[tuple[str, float]] = []
+    for r in rows:
+        try:
+            price = float(r["fiyat"])
+        except (ValueError, KeyError):
+            continue
+        if price < floor:
+            continue
+        key = (r["url"], r.get("satici", ""))
+        if key in last and abs(last[key][0] - price) > 0.009:
+            prev[key] = last[key]
+        last[key] = (price, r["zaman"])
+        current[key] = (price, r.get("stokta") in ("1", "True", "true"))
+        stocked = [v[0] for v in current.values() if v[1]]
+        if not stocked:
+            continue
+        m = min(stocked)
+        t = r["zaman"][:16]
+        if series and series[-1][0] == t:
+            series[-1] = (t, m)
+        elif not series or abs(series[-1][1] - m) > 0.009:
+            series.append((t, m))
+    out["seri"] = series
+    out["onceki"] = prev
+    return out
