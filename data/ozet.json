@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T20:05+03:00",
+ "guncelleme": "2026-12-15T20:06+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -233,6 +233,18 @@
      "fark": 37.2
     },
     {
+     "magaza": "pttavm.com",
+     "satici": "Duru Saat",
+     "fiyat": 3919.0,
+     "stokta": true,
+     "son": "2026-12-15T20:06+03:00",
+     "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 37.2
+    },
+    {
      "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 3723.05,
@@ -255,18 +267,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 16.6
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "Duru Saat",
-     "fiyat": 3919.0,
-     "stokta": true,
-     "son": "2026-12-15T06:23+03:00",
-     "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 37.2
     }
    ]
   },
