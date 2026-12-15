@@ -1,48 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "00939c3c7a",
-   "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
-   "urun": "910-007562",
-   "magaza": "exbilisim.com"
-  },
-  {
-   "id": "325390d69c",
-   "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-   "urun": "MSM6M974",
-   "magaza": "gumuscudtm.com"
-  },
-  {
-   "id": "40ce036388",
-   "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-   "urun": "910-007562",
-   "magaza": "gamemar.com"
-  },
-  {
-   "id": "4f376642f9",
-   "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-   "urun": "MSM6M974",
-   "magaza": "memicioglu.com"
-  },
-  {
-   "id": "92787bc1ac",
-   "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
-   "urun": "910-007562",
-   "magaza": "xaser.com.tr"
-  },
-  {
-   "id": "afbdc0c333",
-   "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
-   "urun": "910-007562",
-   "magaza": "724alsak.com"
-  },
-  {
-   "id": "fd53dfc64f",
-   "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-   "urun": "910-007562",
-   "magaza": "bizdehesapli.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -119,6 +77,12 @@
    "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
    "urun": "MLE.41910.LBV",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "00939c3c7a",
+   "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
+   "urun": "910-007562",
+   "magaza": "exbilisim.com"
   },
   {
    "id": "cfd99efcd8",
@@ -205,6 +169,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "325390d69c",
+   "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+   "urun": "MSM6M974",
+   "magaza": "gumuscudtm.com"
+  },
+  {
    "id": "9d2e747509",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
    "urun": "A700W-1ADF",
@@ -241,6 +211,12 @@
    "magaza": "sinerji.gen.tr"
   },
   {
+   "id": "40ce036388",
+   "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
+   "urun": "910-007562",
+   "magaza": "gamemar.com"
+  },
+  {
    "id": "4160679e1e",
    "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
    "urun": "55OLED810",
@@ -275,6 +251,12 @@
    "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
    "urun": "MSM6M974",
    "magaza": "idefix.com"
+  },
+  {
+   "id": "4f376642f9",
+   "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+   "urun": "MSM6M974",
+   "magaza": "memicioglu.com"
   },
   {
    "id": "53b1cdfa43",
@@ -349,6 +331,12 @@
    "magaza": "idefix.com"
   },
   {
+   "id": "92787bc1ac",
+   "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
+   "urun": "910-007562",
+   "magaza": "xaser.com.tr"
+  },
+  {
    "id": "a9823cc324",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
@@ -365,6 +353,12 @@
    "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
    "urun": "55OLED810",
    "magaza": "teknosa.com"
+  },
+  {
+   "id": "afbdc0c333",
+   "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
+   "urun": "910-007562",
+   "magaza": "724alsak.com"
   },
   {
    "id": "b17f8080eb",
@@ -395,6 +389,12 @@
    "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
    "urun": "MLE.41910.LBV",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "fd53dfc64f",
+   "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+   "urun": "910-007562",
+   "magaza": "bizdehesapli.com"
   },
   {
    "id": "ara|55OLED810|hepsiburada",
@@ -497,6 +497,15 @@
    "url": "https://www.epey.com/saat/casio-a700w-1adf.html",
    "urun": "A700W-1ADF",
    "magaza": "epey"
+  },
+  {
+   "id": "kara|55OLED810|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+55OLED810",
+   "urun": "55OLED810",
+   "magaza": "cimri",
+   "aranan": [
+    "55oled810"
+   ]
   },
   {
    "id": "1352bfb022",

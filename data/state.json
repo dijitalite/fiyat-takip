@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T19:51:45+03:00",
+ "ev_ajan_son": "2026-12-15T19:54:20+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T19:52+03:00",
+ "last_check": "2026-12-15T20:02+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1305,11 +1305,11 @@
      "zaman": "2026-12-15T03:07+03:00"
     }
    },
-   "home_ts": "2026-12-15T18:33:38+03:00",
+   "home_ts": "2026-12-15T19:54:20+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T18:35+03:00",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1333,7 +1333,7 @@
    "cand_price": null,
    "confirmed_price": null,
    "confirmed_seller": "",
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "-": {
      "fiyat": 6150.65,
@@ -1341,10 +1341,11 @@
      "zaman": "2026-12-15T16:55+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:51:57+03:00",
    "id": "00939c3c7a",
    "in_stock": true,
    "last_alert_price": 6147.66,
-   "last_error": "",
+   "last_error": "fiyat bulunamadı",
    "last_seen": "2026-12-15T19:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -2328,26 +2329,38 @@
   },
   "325390d69c": {
    "added": "2026-12-13T16:25+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 9099.0,
    "confirmed_price": null,
    "confirmed_seller": "",
-   "fail_count": 1,
+   "fail_count": 0,
    "hist_last": {
     "-": {
      "fiyat": 9099.0,
      "stokta": true,
      "zaman": "2026-12-15T12:27+03:00"
+    },
+    "sayfa metni": {
+     "fiyat": 9099.0,
+     "stokta": true,
+     "zaman": "2026-12-15T20:02+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:52:05+03:00",
    "id": "325390d69c",
    "in_stock": true,
    "last_alert_price": 8499.0,
-   "last_error": "engellendi/hata (HTTP 504)",
-   "last_seen": "2026-12-15T19:38+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 9099.0,
+     "satici": "sayfa metni",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -2845,8 +2858,8 @@
   },
   "40ce036388": {
    "added": "2026-12-15T11:24+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 6524.99,
    "confirmed_price": null,
    "confirmed_seller": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
    "fail_count": 0,
@@ -2857,13 +2870,20 @@
      "zaman": "2026-12-15T11:29+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:52:14+03:00",
    "id": "40ce036388",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T19:46+03:00",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 6524.99,
+     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -3145,8 +3165,8 @@
   },
   "4f376642f9": {
    "added": "2026-12-13T16:25+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 8660.0,
    "confirmed_price": null,
    "confirmed_seller": "sayfa metni",
    "fail_count": 0,
@@ -3157,13 +3177,20 @@
      "zaman": "2026-12-15T17:25+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:52:23+03:00",
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T19:46+03:00",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 8660.0,
+     "satici": "sayfa metni",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -4497,8 +4524,8 @@
   },
   "92787bc1ac": {
    "added": "2026-12-15T11:24+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 6768.22,
    "confirmed_price": null,
    "confirmed_seller": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
    "fail_count": 0,
@@ -4509,13 +4536,20 @@
      "zaman": "2026-12-15T11:29+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:52:31+03:00",
    "id": "92787bc1ac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T19:46+03:00",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 6768.22,
+     "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -5209,26 +5243,33 @@
   },
   "afbdc0c333": {
    "added": "2026-12-13T21:59+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 6661.89,
    "confirmed_price": null,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 5551.58,
+     "fiyat": 6661.89,
      "stokta": true,
-     "zaman": "2026-12-15T15:50+03:00"
+     "zaman": "2026-12-15T20:02+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:52:38+03:00",
    "id": "afbdc0c333",
    "in_stock": true,
    "last_alert_price": 5548.88,
    "last_error": "",
-   "last_seen": "2026-12-15T19:46+03:00",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 6661.89,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -7546,8 +7587,8 @@
   },
   "fd53dfc64f": {
    "added": "2026-12-13T21:59+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 6268.0,
    "confirmed_price": null,
    "confirmed_seller": "",
    "fail_count": 0,
@@ -7558,13 +7599,20 @@
      "zaman": "2026-12-15T09:16+03:00"
     }
    },
+   "home_ts": "2026-12-15T19:52:45+03:00",
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T19:46+03:00",
+   "last_seen": "2026-12-15T20:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 6268.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
