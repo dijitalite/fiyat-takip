@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T11:19:17+03:00",
+ "ev_ajan_son": "2026-12-15T11:20:44+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -251,20 +251,20 @@
   },
   "910-007562": {
    "cozulen": {
-    "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1882073937": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1891861660": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1869541985": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji",
+    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
+    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng",
+    "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1882073937": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503",
+    "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1891861660": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
+    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
+    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1869541985": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190": "",
-    "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
     "https://www.akakce.com/r/?pr=1302319509&vd=3215&pg=1857108554": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
-    "https://www.akakce.com/r/?pr=1302319509&vd=5547&pg=1792633278": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=5547&pg=1792633278": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
     "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
     "https://www.akakce.com/r/?pr=1302319509&vd=6098&pg=1880116369": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=795&pg=1696999413": ""
@@ -1191,19 +1191,24 @@
   "yon|00a3dd56df": "2026-12-13T23:03:15+03:00",
   "yon|00bbf24719": "2026-12-13T18:00:31+03:00",
   "yon|0e258969ef": "2026-12-14T23:40:41+03:00",
+  "yon|153208fe5c": "2026-12-15T11:20:03+03:00",
   "yon|175d735260": "2026-12-13T16:23:14+03:00",
   "yon|1fd10ba788": "2026-12-13T16:23:33+03:00",
+  "yon|2228535e1d": "2026-12-15T11:19:40+03:00",
+  "yon|22cee8b3a5": "2026-12-15T11:20:44+03:00",
   "yon|258ee49ac5": "2026-12-13T23:03:25+03:00",
   "yon|26f1584572": "2026-12-13T23:03:33+03:00",
   "yon|2d7815580a": "2026-12-13T23:02:29+03:00",
   "yon|316edade87": "2026-12-13T18:00:48+03:00",
   "yon|36e81b3a7c": "2026-12-13T16:23:43+03:00",
+  "yon|36ee0927c9": "2026-12-15T11:20:18+03:00",
   "yon|3a142158eb": "2026-12-13T16:23:57+03:00",
   "yon|3baab277f9": "2026-12-14T02:41:05+03:00",
   "yon|3c384d4229": "2026-12-13T16:24:09+03:00",
   "yon|3f6bdf7857": "2026-12-13T23:02:51+03:00",
   "yon|4d610f7f2c": "2026-12-13T18:01:05+03:00",
   "yon|51b3b6bddd": "2026-12-14T18:17:54+03:00",
+  "yon|568ca0e15f": "2026-12-15T11:20:11+03:00",
   "yon|57f26c81ea": "2026-12-13T18:54:58+03:00",
   "yon|5c606448d8": "2026-12-14T02:40:07+03:00",
   "yon|5c9f004261": "2026-12-13T18:55:14+03:00",
@@ -1216,8 +1221,10 @@
   "yon|7d917446f5": "2026-12-13T23:02:57+03:00",
   "yon|7de0c5423b": "2026-12-13T18:01:40+03:00",
   "yon|7f1fa73d95": "2026-12-13T23:03:04+03:00",
+  "yon|811818780a": "2026-12-15T11:19:54+03:00",
   "yon|873da9b8f9": "2026-12-13T16:24:21+03:00",
   "yon|8e5d14ce25": "2026-12-13T16:24:32+03:00",
+  "yon|8f4a1c0db4": "2026-12-15T11:19:30+03:00",
   "yon|9610b60a5a": "2026-12-14T02:40:22+03:00",
   "yon|9bc3077d2d": "2026-12-13T23:02:36+03:00",
   "yon|9beb4a20c9": "2026-12-13T23:03:48+03:00",
@@ -1228,9 +1235,11 @@
   "yon|aa2e474e2c": "2026-12-13T18:02:00+03:00",
   "yon|aa55d660b2": "2026-12-14T16:22:49+03:00",
   "yon|ade2f5d4d6": "2026-12-13T23:04:12+03:00",
+  "yon|af4b793ba8": "2026-12-15T11:20:36+03:00",
   "yon|af90b3ed53": "2026-12-13T18:02:18+03:00",
   "yon|b74411f50e": "2026-12-13T16:24:54+03:00",
   "yon|bc8e5c5cab": "2026-12-13T21:57:51+03:00",
+  "yon|cb6de19c37": "2026-12-15T11:20:27+03:00",
   "yon|cb98a1dd45": "2026-12-14T18:20:37+03:00",
   "yon|d150f47426": "2026-12-14T23:40:48+03:00",
   "yon|d23d2f50da": "2026-12-14T18:20:46+03:00",
@@ -1240,6 +1249,7 @@
   "yon|db4a83d639": "2026-12-14T18:14:37+03:00",
   "yon|de7074077d": "2026-12-14T18:17:46+03:00",
   "yon|e2aed19a14": "2026-12-13T16:25:06+03:00",
+  "yon|e6e52647ea": "2026-12-15T11:19:48+03:00",
   "yon|e934b548e3": "2026-12-13T21:57:59+03:00",
   "yon|eedaa99dbf": "2026-12-13T23:02:13+03:00",
   "yon|f71ac184c8": "2026-12-13T16:25:18+03:00",
@@ -1272,7 +1282,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T11:21+03:00",
+ "last_check": "2026-12-15T11:22+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1311,6 +1321,16 @@
    "store": "hepsiburada.com",
    "title": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+  },
+  "00939c3c7a": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "00939c3c7a",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "exbilisim.com",
+   "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562"
   },
   "03dd0aebd9": {
    "added": "2026-12-13T00:56+03:00",
@@ -2266,7 +2286,7 @@
    "id": "2d2a5f3d77",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2338,7 +2358,7 @@
    "id": "2e573221d8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2375,7 +2395,7 @@
    "id": "2f52270561",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2424,7 +2444,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-15T11:21+03:00",
+   "last_seen": "2026-12-15T11:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2864,7 +2884,7 @@
    "id": "3d652d09f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3227,7 +3247,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:21+03:00",
+   "last_seen": "2026-12-15T11:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3664,7 +3684,7 @@
    "in_stock": true,
    "last_alert_price": 7087.43,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3680,6 +3700,16 @@
    "store": "idefix.com",
    "title": "Salomon Supercross 4 Gtx Erkek Siyah Koşu & Antrenman Ayakkabı L41731600",
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001470"
+  },
+  "6479291392": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "6479291392",
+   "product": "910-007562",
+   "satici_adi": "3Devat",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503"
   },
   "67078c1018": {
    "added": "2026-12-13T18:03+03:00",
@@ -3700,7 +3730,7 @@
    "id": "67078c1018",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4062,6 +4092,16 @@
    "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 42 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885"
   },
+  "7600c54cca": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "7600c54cca",
+   "product": "910-007562",
+   "satici_adi": "techofuniverse",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse"
+  },
   "76bd679287": {
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
@@ -4350,6 +4390,16 @@
    "store": "trendyol.com",
    "title": "Philips 77OLED910/12 65OLED910/12 55OLED910/12 42OLED810/12 48OLED810/12 55OLED810/12 Mikrofonlu Google Smart Tv Kumanda",
    "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753"
+  },
+  "7d60773d3b": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "7d60773d3b",
+   "product": "910-007562",
+   "satici_adi": "tng",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng"
   },
   "8049d3e12f": {
    "added": "2026-12-13T18:25+03:00",
@@ -5183,7 +5233,7 @@
    "in_stock": true,
    "last_alert_price": 2866.71,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5306,6 +5356,16 @@
    "store": "idefix.com",
    "title": "Casio Unisex Retro Kol Saati A700W-1ADF",
    "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550"
+  },
+  "a646d4dd10": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "a646d4dd10",
+   "product": "910-007562",
+   "satici_adi": "Nefes Bilgisayar",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
   },
   "a9823cc324": {
    "added": "2026-12-12T23:27+03:00",
@@ -6084,6 +6144,16 @@
    "store": "amazon.com.tr",
    "title": "MLE.41910.LBV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9"
+  },
+  "b1f9c9a92e": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "b1f9c9a92e",
+   "product": "910-007562",
+   "satici_adi": "Tech Of Universe",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939"
   },
   "b248b8b10b": {
    "added": "2026-12-13T23:08+03:00",
@@ -7049,6 +7119,16 @@
    "title": "77OLED910/12 65OLED910/12 55OLED910/12 42OLED810/12 48OLED810/12 55OLED810/12 Mikrofonlu Google Smart Tv Kumanda",
    "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225"
   },
+  "d85c73b48f": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "d85c73b48f",
+   "product": "910-007562",
+   "satici_adi": "Nepal Bilişim",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
   "d8ec3f87e3": {
    "added": "2026-12-13T23:04+03:00",
    "cand_count": 1,
@@ -7250,6 +7330,16 @@
    "store": "idefix.com",
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610267?vendorId=11153"
   },
+  "e343b736d4": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "e343b736d4",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "ucuzbudur.com",
+   "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse"
+  },
   "e3de7d02a5": {
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
@@ -7430,6 +7520,16 @@
    "store": "hepsiburada.com",
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"
+  },
+  "ecaf4958b8": {
+   "added": "2026-12-15T11:21+03:00",
+   "id": "ecaf4958b8",
+   "product": "910-007562",
+   "satici_adi": "bilsoyteknoloji",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji"
   },
   "ed5c3a7f34": {
    "added": "2026-12-14T18:22+03:00",
@@ -7702,7 +7802,7 @@
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:20+03:00",
+   "last_seen": "2026-12-15T11:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7960,7 +8060,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:21+03:00",
+   "last_seen": "2026-12-15T11:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8070,40 +8170,10 @@
    "satici": "",
    "urun": "910-007562"
   },
-  "yon|153208fe5c": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510",
-   "magaza": "n11",
-   "satici": "bilsoyteknoloji",
-   "urun": "910-007562"
-  },
-  "yon|2228535e1d": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=5547&pg=1792633278",
-   "magaza": "exbilisim.com",
-   "satici": "",
-   "urun": "910-007562"
-  },
-  "yon|22cee8b3a5": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406",
-   "magaza": "n11",
-   "satici": "techofuniverse",
-   "urun": "910-007562"
-  },
   "yon|2a653ee11c": {
    "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159",
    "magaza": "n11",
    "satici": "nepalbilisim",
-   "urun": "910-007562"
-  },
-  "yon|36ee0927c9": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1869541985",
-   "magaza": "Hepsiburada",
-   "satici": "Hira Teknoloji",
-   "urun": "910-007562"
-  },
-  "yon|568ca0e15f": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380",
-   "magaza": "Hepsiburada",
-   "satici": "Nefes Bilgisayar",
    "urun": "910-007562"
   },
   "yon|5a43aa9eba": {
@@ -8130,12 +8200,6 @@
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
   },
-  "yon|811818780a": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
-   "magaza": "Amazon Türkiye",
-   "satici": "Nepal Bilişim",
-   "urun": "910-007562"
-  },
   "yon|8a7ad98928": {
    "link": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "magaza": "epey",
@@ -8147,12 +8211,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|8f4a1c0db4": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746",
-   "magaza": "Ucuzbudur.com",
-   "satici": "",
-   "urun": "910-007562"
   },
   "yon|957581d5da": {
    "link": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
@@ -8184,12 +8242,6 @@
    "satici": "TNG",
    "urun": "910-007562"
   },
-  "yon|af4b793ba8": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913",
-   "magaza": "n11",
-   "satici": "tng",
-   "urun": "910-007562"
-  },
   "yon|b88c82944b": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36%3Fmagaza%3DYANARDA%C4%9E+AVM",
    "magaza": "epey",
@@ -8201,18 +8253,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|cb6de19c37": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1882073937",
-   "magaza": "Trendyol",
-   "satici": "3Devat",
-   "urun": "910-007562"
-  },
-  "yon|e6e52647ea": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1891861660",
-   "magaza": "Trendyol",
-   "satici": "Tech Of Universe",
-   "urun": "910-007562"
   }
  }
 }
