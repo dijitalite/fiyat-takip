@@ -1,13 +1,612 @@
 {
  "ajan": {
-  "ts": "2026-12-15T19:44:58+03:00",
+  "ts": "2026-12-15T19:51:45+03:00",
   "cihaz": "android SM-S926B",
   "okunan": 10
  },
  "okumalar": {
+  "6479291392": {
+   "url": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+   "ts": "2026-12-15T19:45:32+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - Fiyatı",
+      "ld": [
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"ProductGroup\",\n \"productGroupID\": \"1030384257\",\n \"@id\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\",\n \"name\": \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562\",\n \"manufacturer\": \"logitech\",\n \"image\": {\n  \"type\": \"ImageObject\",\n  \"contentUrl\": [\n   \"https:\/\/cdn.dsmcdn.com\/ty1000409\/product\/media\/images\/prod\/PIM\/20260618\/13\/a48c4362-d595-40a1-aa39-77380536fa95\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000410\/product\/media\/images\/prod\/PIM\/20260618\/13\/055770f4-5138-428e-b761-dd00dbc360c4\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000411\/product\/media\/images\/prod\/PIM\/20260618\/13\/0213431e-9c99-44e2-902a-facc915a91cb\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000411\/product\/media\/images\/prod\/PIM\/20260618\/13\/45c34d63-2239-4f74-9af2-3d69ee3f300e\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000411\/product\/media\/images\/prod\/PIM\/20260618\/13\/0d658eb5-7d01-4080-b9ce-6321dded905a\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000410\/product\/media\/images\/prod\/PIM\/20260618\/13\/bedc084a-1638-4687-8881-7931f904ef19\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000409\/product\/media\/images\/prod\/PIM\/20260618\/13\/459b2cc0-28eb-4498-8638-df9223e3bb34\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000411\/product\/media\/images\/prod\/PIM\/20260618\/13\/080e84f3-c592-441b-b442-aeb62d357822\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000411\/product\/media\/images\/prod\/PIM\/20260618\/13\/c74fdd58-332b-4b1e-bd2e-639caafffce1\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000409\/product\/media\/images\/prod\/PIM\/20260618\/13\/401014c4-f0cf-408b-b4d2-254967bd47d8\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000409\/product\/media\/images\/prod\/PIM\/20260618\/13\/b4b6fd58-f144-49f3-90e1-fc3076ad1d2e\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000410\/product\/media\/images\/prod\/PIM\/20260618\/13\/5b020e2e-8f2c-4578-ae15-852dddafaeef\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000409\/product\/media\/images\/prod\/PIM\/20260618\/13\/fa7beace-8212-41eb-82f4-401c10e8fa4a\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1000410\/product\/media\/images\/prod\/PIM\/20260618\/13\/cae744eb-54f1-408d-9d6f-2d2c4fa0670d\/1_org_zoom.jpg\"\n  ],\n  \"embeddedTextCaption\": [\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 1\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 2\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 3\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 4\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 5\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 6\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 7\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 8\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 9\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 10\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 11\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 12\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 13\",\n   \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 - 14\"\n  ]\n },\n \"description\": \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"sku\": \"1030384257\",\n \"color\": \"Renkli\",\n \"pattern\": \"Mouse\",\n \"audience\": {\n  \"@type\": \"PeopleAudience\",\n  \"suggestedGender\": \"unisex\"\n },\n \"brand\": {\n  \"@type\": \"Brand\",\n  \"name\": \"logitech\"\n },\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"url\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\",\n  \"priceCurrency\": \"TRY\",\n  \"price\": \"6364.05\",\n  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n  \"availability\": \"https:\/\/schema.org\/InStock\",\n  \"hasMerchantReturnPolicy\": {\n   \"@type\": \"MerchantReturnPolicy\",\n   \"applicableCountry\": \"TR\",\n   \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n   \"merchantReturnDays\": 15,\n   \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n   \"returnMethod\": [\n    \"https:\/\/schema.org\/ReturnAtKiosk\",\n    \"https:\/\/schema.org\/ReturnByMail\"\n   ],\n   \"inStoreReturnsOffered\": \"False\",\n   \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n  },\n  \"shippingDetails\": {\n   \"@context\": \"https:\/\/schema.org\/\",\n   \"@type\": \"OfferShippingDetails\",\n   \"shippingRate\": {\n    \"@type\": \"MonetaryAmount\",\n    \"value\": \"49.99\",\n    \"currency\": \"TRY\"\n   },\n   \"shippingDestination\": {\n    \"@type\": \"DefinedRegion\",\n    \"addressCountry\": \"TR\"\n   },\n   \"deliveryTime\": {\n    \"@type\": \"ShippingDeliveryTime\",\n    \"businessDays\": {\n     \"@type\": \"OpeningHoursSpecification\",\n     \"dayOfWeek\": [\n      \"https:\/\/schema.org\/Monday\",\n      \"https:\/\/schema.org\/Tuesday\",\n      \"https:\/\/schema.org\/Wednesday\",\n      \"https:\/\/schema.org\/Thursday\",\n      \"https:\/\/schema.org\/Friday\",\n      \"https:\/\/schema.org\/Saturday\",\n      \"https:\/\/schema.org\/Sunday\"\n     ]\n    },\n    \"handlingTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"0\",\n     \"maxValue\": \"1\"\n    },\n    \"cutoffTime\": \"16:30-08:30\",\n    \"transitTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"1\",\n     \"maxValue\": \"2\"\n    }\n   }\n  }\n },\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-kablosuz-mouse-acik-gri-910-007563-p-1087271636\",\n  \"https:\/\/www.trendyol.com\/daxi\/mx900-studio-pro-ergonomik-kablosuz-bluetooth-mouse-4800-dpi-flyingwheel-kaydirma-p-1042969356\",\n  \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-bluetooth-mouse-grafit-koruma-kilifi-p-1205946588\",\n  \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-mac-icin-8000-dpi-sessiz-kablosuz-mouse-acik-gri-910-007576-p-1103809629\",\n  \"https:\/\/www.trendyol.com\/daxi\/mx800-vertigo-ergonomik-dikey-mouse-bluetooth-ve-2-4ghz-baglanti-4800-dpi-p-1045170639\",\n  \"https:\/\/www.trendyol.com\/logitech\/mx-master-3s-bluetooth-edition-performans-8000-dpi-optik-sessiz-kablosuz-mouse-siyah-910-007501-p-1096005608\",\n  \"https:\/\/www.trendyol.com\/logitech\/lift-sessiz-kablosuz-ergonomik-dikey-mouse-siyah-910-006473-p-322945539\",\n  \"https:\/\/www.trendyol.com\/daxi\/mx1-pro-yuksek-performansli-ergonomik-kablosuz-mouse-ozellestirilebilir-tuslar-6000-dpi-flyingwheel-teknolojisi-p-1215762287\"\n ],\n \"additionalProperty\": [\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Bağlantılar\",\n   \"unitText\": \"Bluetooth\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Garanti Tipi\",\n   \"unitText\": \"Resmi Distribütör Garantili\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Renk\",\n   \"unitText\": \"Çok Renkli\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Garanti Süresi\",\n   \"unitText\": \"2 Yıl\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Buton Sayısı\",\n   \"unitText\": \"7\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Menşei\",\n   \"unitText\": \"CN\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Tamir Edilebilirlik\",\n   \"unitText\": \"Yetkili Servis ile Tamiri Gerekir.\"\n  }\n ],\n \"variesBy\": [\n  \"https:\/\/schema.org\/size\",\n  \"https:\/\/schema.org\/color\"\n ],\n \"hasVariant\": [\n  {\n   \"@type\": \"Product\",\n   \"name\": \"logitech MX Master 4 Kablosuz Mouse Açık Gri - 910-007563\",\n   \"description\": \"logitech MX Master 4 Kablosuz Mouse Açık Gri - 910-007563 yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n   \"image\": \"https:\/\/cdn.dsmcdn.com\/ty1000422\/product\/media\/images\/prod\/PIM\/20260731\/15\/1cd9ec13-52b0-4dbb-9c7e-ee1f7f4c5b63\/1_org_zoom.jpg\",\n   \"sku\": \"1087271636\",\n   \"brand\": {\n    \"@type\": \"Brand\",\n    \"name\": \"logitech\"\n   },\n   \"color\": \"gri\",\n   \"isVariantOf\": {\n    \"@id\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\"\n   },\n   \"offers\": {\n    \"@type\": \"Offer\",\n    \"url\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-kablosuz-mouse-acik-gri-910-007563-p-1087271636\",\n    \"priceCurrency\": \"TRY\",\n    \"price\": \"5779.00\",\n    \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \"hasMerchantReturnPolicy\": {\n     \"@type\": \"MerchantReturnPolicy\",\n     \"applicableCountry\": \"TR\",\n     \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n     \"merchantReturnDays\": 15,\n     \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n     \"returnMethod\": [\n      \"https:\/\/schema.org\/ReturnAtKiosk\",\n      \"https:\/\/schema.org\/ReturnByMail\"\n     ],\n     \"inStoreReturnsOffered\": \"False\",\n     \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n    },\n    \"shippingDetails\": {\n     \"@context\": \"https:\/\/schema.org\/\",\n     \"@type\": \"OfferShippingDetails\",\n     \"shippingRate\": {\n      \"@type\": \"MonetaryAmount\",\n      \"value\": \"49.99\",\n      \"currency\": \"TRY\"\n     },\n     \"shippingDestination\": {\n      \"@type\": \"DefinedRegion\",\n      \"addressCountry\": \"TR\"\n     },\n     \"deliveryTime\": {\n      \"@type\": \"ShippingDeliveryTime\",\n      \"businessDays\": {\n       \"@type\": \"OpeningHoursSpecification\",\n       \"dayOfWeek\": [\n        \"https:\/\/schema.org\/Monday\",\n        \"https:\/\/schema.org\/Tuesday\",\n        \"https:\/\/schema.org\/Wednesday\",\n        \"https:\/\/schema.org\/Thursday\",\n        \"https:\/\/schema.org\/Friday\",\n        \"https:\/\/schema.org\/Saturday\",\n        \"https:\/\/schema.org\/Sunday\"\n       ]\n      },\n      \"handlingTime\": {\n       \"@type\": \"QuantitativeValue\",\n       \"unitCode\": \"Day\",\n       \"minValue\": \"0\",\n       \"maxValue\": \"1\"\n      },\n      \"cutoffTime\": \"16:30-08:30\",\n      \"transitTime\": {\n       \"@type\": \"QuantitativeValue\",\n       \"unitCode\": \"Day\",\n       \"minValue\": \"1\",\n       \"maxValue\": \"2\"\n      }\n     }\n    }\n   }\n  },\n  {\n   \"@type\": \"Product\",\n   \"name\": \"logitech MX Master 4 Mac İçin 8000 DPI Sessiz Kablosuz Mouse Açık Gri 910-007576\",\n   \"description\": \"logitech MX Master 4 Mac İçin 8000 DPI Sessiz Kablosuz Mouse Açık Gri 910-007576 yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n   \"image\": \"https:\/\/cdn.dsmcdn.com\/ty1857\/prod\/QC_PREP\/20260420\/00\/29a7852e-35f6-3255-883e-6b1063a6b814\/1_org_zoom.jpg\",\n   \"sku\": \"1103809629\",\n   \"brand\": {\n    \"@type\": \"Brand\",\n    \"name\": \"logitech\"\n   },\n   \"color\": \"jasnoszary\",\n   \"isVariantOf\": {\n    \"@id\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\"\n   },\n   \"offers\": {\n    \"@type\": \"Offer\",\n    \"url\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-mac-icin-8000-dpi-sessiz-kablosuz-mouse-acik-gri-910-007576-p-1103809629\",\n    \"priceCurrency\": \"TRY\",\n    \"price\": \"5764.86\",\n    \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \"hasMerchantReturnPolicy\": {\n     \"@type\": \"MerchantReturnPolicy\",\n     \"applicableCountry\": \"TR\",\n     \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n     \"merchantReturnDays\": 15,\n     \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n     \"returnMethod\": [\n      \"https:\/\/schema.org\/ReturnAtKiosk\",\n      \"https:\/\/schema.org\/ReturnByMail\"\n     ],\n     \"inStoreReturnsOffered\": \"False\",\n     \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n    },\n    \"shippingDetails\": {\n     \"@context\": \"https:\/\/schema.org\/\",\n     \"@type\": \"OfferShippingDetails\",\n     \"shippingRate\": {\n      \"@type\": \"MonetaryAmount\",\n      \"value\": \"49.99\",\n      \"currency\": \"TRY\"\n     },\n     \"shippingDestination\": {\n      \"@type\": \"DefinedRegion\",\n      \"addressCountry\": \"TR\"\n     },\n     \"deliveryTime\": {\n      \"@type\": \"ShippingDeliveryTime\",\n      \"businessDays\": {\n       \"@type\": \"OpeningHoursSpecification\",\n       \"dayOfWeek\": [\n        \"https:\/\/schema.org\/Monday\",\n        \"https:\/\/schema.org\/Tuesday\",\n        \"https:\/\/schema.org\/Wednesday\",\n        \"https:\/\/schema.org\/Thursday\",\n        \"https:\/\/schema.org\/Friday\",\n        \"https:\/\/schema.org\/Saturday\",\n        \"https:\/\/schema.org\/Sunday\"\n       ]\n      },\n      \"handlingTime\": {\n       \"@type\": \"QuantitativeValue\",\n       \"unitCode\": \"Day\",\n       \"minValue\": \"0\",\n       \"maxValue\": \"1\"\n      },\n      \"cutoffTime\": \"16:30-08:30\",\n      \"transitTime\": {\n       \"@type\": \"QuantitativeValue\",\n       \"unitCode\": \"Day\",\n       \"minValue\": \"1\",\n       \"maxValue\": \"2\"\n      }\n     }\n    }\n   }\n  }\n ],\n \"aggregateRating\": {\n  \"@type\": \"AggregateRating\",\n  \"ratingValue\": 4.6,\n  \"ratingCount\": 104,\n  \"reviewCount\": 32\n },\n \"review\": [\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"**** ****\"\n   },\n   \"datePublished\": \"2026-02-21\",\n   \"reviewBody\": \"Erkek arkadaşı alınabilecek en iyi hediye mükemmel bir ürün daha iyi bir mouse yok zaten kargosu vesaire hem hızlıydı hem de sağlamdı\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eren C. B.\"\n   },\n   \"datePublished\": \"2026-09-30\",\n   \"reviewBody\": \"mükemmel bir mouse. eğer mouse'u aktif ve fonksiyonel kullanmanız gereken bir iş yapıyorsanız kesinlikle satın alın.\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"S** Ö**\"\n   },\n   \"datePublished\": \"2026-08-25\",\n   \"reviewBody\": \"Ürün sıfır kapalı kutuda, doğru renkle geldi. Mx Keys S ile çok güzel bir kombin oldu, öncesinde Apple sayısal tuş takımlı magic keyboard ve magic mouse 2 kullanıyordum. Apple cihazlar için jest hareketleri vs. desteklediği için başka alternatifi pek yoktu. Bu mouse alındıktan sonra üzerindeki butonları özelleştirdiğinizde gerçekten ne kadar kaliteli bir ürün olduğunu anlıyorsunuz, piyasada alternatifsiz diyebilirim. daha önce Mx serilerinin her jenerasyonunu kullanmış biri olarak bu fareyi çok beğendiğimi söyleyebilirim.  Mouse biraz ağır bu yüzden Logi Options+ üzerinden biraz dpi ayarını yükseltip hafif hareketlerle kolay hareket etmesini sağlamanızı tavsiye ederim. Baş parmağı koyduğumuz yerdeki butonun altında bir titreşim motoru mevcut, çeşitli aksiyonlara göre titreyerek geri bildirim veriyor. Buranın titreşimini ayrı, basmak için gerekli olan kuvveti ayrı özelleştirebiliyorsunuz. Bunların hepsini ayarlamak için Logi Options+ uygulamasını kurcalayın, kutudan çıktığı gibi %70 işinizi görür ama özelleştirince deneyiminiz %100 olacaktır. Farenin kutusundan Type-C uçlu Logitech Bolt alıcı çıkıyor, Mx Keys S klavye de dahil olmak üzere cihazları bu alıcıyla eşleştirebiliyorsunuz. Bluetooth haricinde Usb alıcı üzerinden de kullanım mümkün. Klavye de Fare de 3 adet cihaza bağlanıp tek tuşla cihazlar arası geçişe izin veriyor. Masaüstünde tablet yada birden fazla cihaz kullananlar için bence çok iyi bir özellik.\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"**** ****\"\n   },\n   \"datePublished\": \"2026-06-29\",\n   \"reviewBody\": \"Şahane! Müthiş! Efsane!\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"A** K**\"\n   },\n   \"datePublished\": \"2026-02-20\",\n   \"reviewBody\": \"Ürün çok kaliteli\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"**** ****\"\n   },\n   \"datePublished\": \"2026-08-18\",\n   \"reviewBody\": \"bi kaç ay oldu gerçekten diyecek laf yok 10 numara ürün almak isteyenlerin tereddüt etmesine bile gerek yok\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"B** k**\"\n   },\n   \"datePublished\": \"2026-10-16\",\n   \"reviewBody\": \"Satıcı Vatan bilgisayar güzel paketlemiş, ürün gayet güzel, elime çok oturuyor, zaten 3S modelini kullanıyordum. Bunu da gayet beğendim\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"E** T**\"\n   },\n   \"datePublished\": \"2026-06-22\",\n   \"reviewBody\": \"Güzel ürün hemen kargolandı\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"**** ****\"\n   },\n   \"datePublished\": \"2026-12-04\",\n   \"reviewBody\": \"Macbook Air M4 ile kullanıyorum ve kolaylıkla diyebilirim ki ömnceden mouse kullanmıyormuşum. Bütün tuşlarını uygulamasından özelleştirebiliyorsunuz, harika bir ürün.\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"M** S**\"\n   },\n   \"datePublished\": \"2026-11-14\",\n   \"reviewBody\": \"Ürün yeni eline geçti ama deneyimi çok iyi hissettirdi\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"K** Ç**\"\n   },\n   \"datePublished\": \"2026-12-02\",\n   \"reviewBody\": \"Şimdiye kadar mouse falan kullanmamışım. Dokunma ve kısayol olarak inanılmaz iyi. Tavsiye ederim. Ayarlaması ve pc ile uyumu biraz uğraşyırıyor\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"G** T**\"\n   },\n   \"datePublished\": \"2026-08-05\",\n   \"reviewBody\": \"Yemin ederim ki biz şimdiye kadar mouse kullanmıyormuşuz. Kendinize yapacağınız en iyi şeylerden birisi bu olur.\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"H** K**\"\n   },\n   \"datePublished\": \"2026-04-01\",\n   \"reviewBody\": \"evet ürün hakikaten kaliteli fonksyonel faydalı bir ürün güzel daha öncede yine bu markanın çok eski modelini en az 10 yıl kullandım çokta menmundum ama bu muhteşem\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"E** M**\"\n   },\n   \"datePublished\": \"2026-10-12\",\n   \"reviewBody\": \"MacBookum için aldım . ortada ki döndürme tuşu fonksiyonu benim için efsane . ilk aldığınızda biraz ağır alışması zor gelebilir bugune kadar basit mouse kullandıysanız ancak ortalama bir el boyutunuz var ise 1 haftaya uyum sağlıyorsunuz.\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"O** B**\"\n   },\n   \"datePublished\": \"2026-03-09\",\n   \"reviewBody\": \"Kusursuz bir ürün.\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"M** K** Ö**\"\n   },\n   \"datePublished\": \"2026-10-27\",\n   \"reviewBody\": \"Ürün sorunsuz geldi teşekkürler\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"M** K**\"\n   },\n   \"datePublished\": \"2026-07-14\",\n   \"reviewBody\": \"Ürünü sipariş veriyorum özellikle aksilik yaşamamak için mesaj atıyorum “doğru ürün olduğu kontrol edilsin” ama ne yazık ki hem farklı renk geliyor hem kutu açılmış hem de kullanılmış bir daha kesinlikle tercih etmem beş yıldızı öne çıksın diye verdim\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"B** A** Ü**\"\n   },\n   \"datePublished\": \"2026-08-26\",\n   \"reviewBody\": \"İlk aşamada alışma süreci var ama sonrasında tabi lojistik kalitesi\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"**** ****\"\n   },\n   \"datePublished\": \"2026-10-23\",\n   \"reviewBody\": \"MX 3 ve MX3S kullanan biri olarak söylüyorum MX4 gerçekten çok güzel olmuş özellikle dokusunu değiştirmeleri çok iyi olmuş diğer modellerde silerken soyulmalar oluyordu bu modelde böyle bir şey olmayacağını düşünüyorum. Tek olumsuz yönü içinden şarj kablosunun çıkmaması beni şaşırttı\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  },\n  {\n   \"@type\": \"Review\",\n   \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Alper G.\"\n   },\n   \"datePublished\": \"2026-12-08\",\n   \"reviewBody\": \"İlk kez bir Mouse 1 senedir kullanıyorum ve tekerleği bozulmadı  ve bozulacak gibi de durmuyor. daha önce yoğun kullandığım için en uzun ömürlü olanını 6 ay kullanabilmiştim. şarjı çok uzun gidiyor. biraz ağır (gramaj anlamında) olması haricinde hiç bir problemi yok. daha önce denk gelip almadığım için pişmanım\",\n   \"reviewRating\": {\n    \"@type\": \"Rating\",\n    \"bestRating\": 5,\n    \"ratingValue\": 5,\n    \"worstRating\": 1\n   }\n  }\n ]\n}",
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"WebPage\",\n \"name\": \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562\",\n \"description\": \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562 yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"url\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\",\n \"inLanguage\": \"tr-TR\",\n \"primaryImageOfPage\": \"https:\/\/cdn.dsmcdn.com\/ty1000409\/product\/media\/images\/prod\/PIM\/20260618\/13\/a48c4362-d595-40a1-aa39-77380536fa95\/1_org_zoom.jpg\",\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/elektronik-x-c104024\",\n  \"https:\/\/www.trendyol.com\/bilgisayar-tablet-x-c103660\",\n  \"https:\/\/www.trendyol.com\/bilgisayar-tablet-aksesuar-x-c104568\",\n  \"https:\/\/www.trendyol.com\/cevre-birimleri-x-c108657\",\n  \"https:\/\/www.trendyol.com\/mouse-x-c108664\",\n  \"https:\/\/www.trendyol.com\/logitech-mouse-x-b104963-c108664\",\n  \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\"\n ],\n \"breadcrumb\": {\n  \"@type\": \"BreadcrumbList\",\n  \"numberOfItems\": 8,\n  \"itemListElement\": [\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 1,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\",\n     \"name\": \"Trendyol\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/elektronik-x-c104024\",\n     \"name\": \"Elektronik\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/bilgisayar-tablet-x-c103660\",\n     \"name\": \"Bilgisayar&Tablet\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/bilgisayar-tablet-aksesuar-x-c104568\",\n     \"name\": \"Bilgisayar & Tablet Aksesuar\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/cevre-birimleri-x-c108657\",\n     \"name\": \"Çevre Birimleri\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mouse-x-c108664\",\n     \"name\": \"Mouse\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/logitech-mouse-x-b104963-c108664\",\n     \"name\": \"logitech Mouse\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\",\n     \"name\": \"logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562\"\n    }\n   }\n  ]\n }\n}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nPERŞEMBE\nKAPINDA\nKAMPANYA\nÜRÜNÜ\nÜrün Videosunu İzle\nSepette %5 İndirim\nSepette Uygulanacak!\nlogitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562\nPeşin Fiyatına 6 Taksit\n6x 1.060,68 TL\n4.6\n104 Değerlendirme\n\nKullanıcılar Beğeniyor!\nYorumları İncele\n\nSon 2 Ürün!\n\nSevilen ürün! 2,1B kişi favoriledi!\n\nRenk:\nRenkli\nÜcretsiz Kargo\nTeslimat Adresi\nŞişli, İstanbul\n\n4 saat 14 dakika içinde sipariş verirsen Yarın kargoda\n\nTahmini 2 gün içerisinde kapında\nAdresini seç ne zaman teslim edileceğini öğren!\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nSepette %5 İndirim\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nBağlantılar: Bluetooth, Garanti Tipi: Resmi Distribütör Garantili, Renk: Çok Renkli, Garanti Süresi: 2 Yıl, Buton Sayısı: 7, Menşei: CN, Tamir Edilebilirlik: Yetkili Servis ile Tamiri Gerekir.\n+7\nGüvenlik Bilgileri\nDetayları Gör\nBu Ürünü Alanlar Bunları da Aldı\nHızlı Teslimat\nlogitechMx Keys Mını Q Tr Klavye Sıyah 920-010504\n\n4.8\n\n(152)\n\nSon 14 Günün En Düşük Fiyatı!\n\n5.737,74 TL\n4.399 TL\nNet %10 İndirim\nDaxiMK650 Mechanical Pro Combo 2.4GHz Kablosuz Mekanik Klavye ve Mouse Seti, Türkçe Q, Red Switch\n\n5.0\n\n(6)\n\nNet %10 İndirim\n\nSepette\n\n2.331 TL\n\n2.590 TL\n\nTükeniyor\nlogitechMx Keys Aydınlatmalı Tam Boyutlu Kablosuz Bluetooth Türkçe Q Klavye - Siyah\n\n4.6\n\n(31)\n\nSon 10 Günün En Düşük Fiyatı!\n\n7.299 TL\n6.999 TL\nSon 1 Ürün\nlogitechMX Keys Mini Mac İçin Minimalist Kablosuz Aydınlatmalı İngilizce Q Klavye, Beyaz 920-010526\n\n4.8\n\n(52)\n\n4.799 TL\nNet %10 İndirim\nDaxiMK550 Pro Keys Comfort Combo Kablosuz Bluetooth Klavye Mouse Seti, Scissor-Switch Klavye, Türkçe Q\n\n4.4\n\n(8)\n\nNet %10 İndirim\n\nSepette\n\n2.871 TL\n\n3.190 TL\n\nTükeniyor\nlogitechK580 Ultra İnce Bluetooth Kablosuz Çoklu Cihaz Özellikli Türkçe Q Klavye, Siyah 920-010624\n\n4.8\n\n(75)\n\nSon 10 Günün En Düşük Fiyatı!\n\n2.389 TL\n2.151,16 TL\nTükeniyor\nlogitechG G502 LIGHTSPEED 25.600 DPI Yüksek Performanslı Kablosuz Oyuncu Mouse - Siyah 910-005568\n\n4.8\n\n(93)\n\n6.999 TL\nSon 1 Ürün\nlogitechG G305 LIGHTSPEED 12.000 DPI Kablosuz Oyuncu Mouse, Siyah 910-005283\n\n4.6\n\n(1322)\n\n1.539 TL\nİlgini Çekebilecek Koleksiyonlar\nErgonomik Mouse Koleksiyonu\n\n16 Ürün\n\n36\n\nKoleksiyona Git\nKullanıcıların Seçtikleri\n\n12 Ürün\n\n44\n\nKoleksiyona Git\nBirlikte Alınan İndirimli Ürünler\n\n15 Ürün\n\nKoleksiyona Git\nAynı Renkli Benzer Ürünler\n\n17 Ürün\n\n68\n\nKoleksiyona Git\nSevebileceğin Renkteki Benzer Ürünler\n\n6 Ürün\n\n1\n\nKoleksiyona Git\nFiyatı Düşen Benzer Ürünleri Keşfet\n\n6 Ürün\n\n9\n\nKoleksiyona Git\nSevebileceğin İndirimli Benzer Ürünler\n\n10 Ürün\n\n13\n\nKoleksiyona Git\nBenzer Renkli Diğer Ürünleri Keşfet\n\n6 Ürün\n\n1\n\nKoleksiyona Git\nPopüler Ürünler\nEn çok satılan 1.\nKUMTEL2300 Watt Kule Tipi Dik Isıtıcı MH-2300\n\n4.5\n\n(9906)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n2.399 TL\n\n2.449 TL\n\nEn çok satılan 1.\nKUMTEL2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331\n\n4.0\n\n(16702)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n899 TL\n\n949 TL\n\nEn çok satılan 1.\nFantomPratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit\n\n4.6\n\n(41808)\n\n2.639 TL\nEn çok satılan 1.\nAppleiPhone 18 Pro 256GB Burgundy\n\n4.6\n\n(80)\n\n130.899 TL\nEn çok satılan 2.\nSonyPlaystation 5 Slim Digital 825 GB İthalatçı Garantili\n\n4.7\n\n(696)\n\n52.989 TL\nEn çok satılan 2.\nAppleiPhone 15 128 GB Siyah\n\n4.7\n\n(2009)\n\n56.404,40 TL\nEn çok satılan 2.\nKUMTEL2200 Watt Siyah Çift Taraflı Elektrikli Şömine Isıtıcı KS-2760\n\n4.1\n\n(2370)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n1.798 TL\n\n1.848 TL\n\nEn çok ziyaret edilen 2.\nKiwiKHT-8407 Quartz Isıtıcı | 5 Yönlü Isıtma & Enerji Tasarruflu Kuvars Tüp & Taşınabilir Tasarım\n\n4.3\n\n(1814)\n\n1.499,91 TL\nBu Ürünleri Beğenebilirsin\nEn çok ziyaret edilen 5.\nHavitMS48GT Kablosuz Sessiz Mouse - 1600 DPI, Hafif Tasarım\n\n4.5\n\n(705)\n\n269 TL\nEn çok satılan 3.\nHavitMS48GT Kablosuz Sessiz Mouse - 1600 DPI, Hafif Tasarım\n\n4.4\n\n(1115)\n\n269 TL\nSepette 200 TL İndirim\nDaxiMK390 Ultimate Slim Combo Kablosuz Bluetooth Klavye Mouse Seti, Scissor-Switch Klavye, Türkçe Q\n\n4.4\n\n(9)\n\nSepette 200 TL İndirim\n\nSepette\n\n1.590 TL\n\n1.790 TL\n\nEn çok ziyaret edilen 1.\nHavitGamenote MS1043WB Kablosuz Gaming Mouse – 24K DPI, 2.4GHz + BT5.3 + Type-C, Hafif Tasarım, RGB\n\n4.5\n\n(446)\n\n1.399 TL\nEn çok satılan 2.\nHavitGamenote Houyi-M4 Pro X Standlı Kablosuz Gaming Mouse - 22.000 DPI, 68g, Kablolu, 2.4Ghz, BT 5.4\n\n4.8\n\n(144)\n\n1.199 TL\nEn çok ziyaret edilen 1.\nHELİXSUN70x30 Cm Gaming Oyuncu Mouse Pad Kaymaz Taban Büyük Klavye Fare Altlığı Mousepad Silmarillion\n\n4.5\n\n(1923)\n\n351,99 TL\nEn çok favorilenen 1.\nVOOKATrol Red Switch Mini Rgb Oyun Klavyesi Gaming Mekanik 62 Tuşlu 18 Led Usb Type-c Kablosu Beyaz LCD\n\n4.4\n\n(5219)\n\nTrendyol Plus'a Özel\nSepette\n1.058,40 TL\n1.080 TL\nHızlı Teslimat\nRampageRM-K87 Zeron Siyah Kablosuz RGB Oyuncu Klavyesi 2.4G + Bluetooth 75% Q Türkçe Gaming Klavye\nTrendyol Plus'a Özel\nSepette\n1.304,10 TL\n1.449 TL\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\n\nSepette %5 İndirim\n\nSepette\n\n6.364,05 TL\n\n6.699 TL\n\nSepete Ekle\n\nSon 2 Ürün\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Flogitech%2Fmx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech-x-b104963",
+        "logitech"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257\/yorumlar?boutiqueId=61&merchantId=836939",
+        "4.6 104 Değerlendirme"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27398223",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=32103382",
+        "Sepette %5 İndirim Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-keys-mini-q-tr-klavye-siyah-920-010504-p-719288187",
+        "Hızlı Teslimat logitechMx Keys Mını Q Tr Klavye Sıyah 920-010504 4.8 (152) Son 14 Günün En Düşük Fiyatı! 5.737,74 TL 4.399 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/daxi\/mk650-mechanical-pro-combo-2-4ghz-kablosuz-mekanik-klavye-ve-mouse-seti-turkce-q-red-switch-p-1062938991",
+        "Net %10 İndirim DaxiMK650 Mechanical Pro Combo 2.4GHz Kablosuz Mekanik Klavye ve Mouse Seti, Türkçe Q, Red Switch 5.0 (6) Net %10 İndirim Sepette 2.331 TL 2.590"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-keys-aydinlatmali-tam-boyutlu-kablosuz-bluetooth-turkce-q-klavye-siyah-p-736192816",
+        "Tükeniyor logitechMx Keys Aydınlatmalı Tam Boyutlu Kablosuz Bluetooth Türkçe Q Klavye - Siyah 4.6 (31) Son 10 Günün En Düşük Fiyatı! 7.299 TL 6.999 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-keys-mini-mac-icin-minimalist-kablosuz-aydinlatmali-ingilizce-q-klavye-beyaz-920-010526-p-800101353",
+        "Son 1 Ürün logitechMX Keys Mini Mac İçin Minimalist Kablosuz Aydınlatmalı İngilizce Q Klavye, Beyaz 920-010526 4.8 (52) 4.799 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/daxi\/mk550-pro-keys-comfort-combo-kablosuz-bluetooth-klavye-mouse-seti-scissor-switch-klavye-turkce-q-p-1093504820",
+        "Net %10 İndirim DaxiMK550 Pro Keys Comfort Combo Kablosuz Bluetooth Klavye Mouse Seti, Scissor-Switch Klavye, Türkçe Q 4.4 (8) Net %10 İndirim Sepette 2.871 TL "
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/k580-ultra-ince-bluetooth-kablosuz-coklu-cihaz-ozellikli-turkce-q-klavye-siyah-920-010624-p-212085025",
+        "Tükeniyor logitechK580 Ultra İnce Bluetooth Kablosuz Çoklu Cihaz Özellikli Türkçe Q Klavye, Siyah 920-010624 4.8 (75) Son 10 Günün En Düşük Fiyatı! 2.389 TL 2.1"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/g-g502-lightspeed-25-600-dpi-yuksek-performansli-kablosuz-oyuncu-mouse-siyah-910-005568-p-31929161",
+        "Tükeniyor logitechG G502 LIGHTSPEED 25.600 DPI Yüksek Performanslı Kablosuz Oyuncu Mouse - Siyah 910-005568 4.8 (93) 6.999 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/g-g305-lightspeed-12-000-dpi-kablosuz-oyuncu-mouse-siyah-910-005283-p-4740416",
+        "Son 1 Ürün logitechG G305 LIGHTSPEED 12.000 DPI Kablosuz Oyuncu Mouse, Siyah 910-005283 4.6 (1322) 1.539 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/ergonomik-mouse-koleksiyonu-k-10a19c94-f55f-487a-b863-87aa24d9c854?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/kullanicilarin-sectikleri-k-3490778b-eea8-475b-bf60-9e2c8e9fe395?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/birlikte-alinan-indirimli-urunler-k-9f07c6b9-d965-4899-a46b-c8c5f1fac377?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/ayni-renkli-benzer-urunler-k-a165459b-c2d6-42b4-a0fc-4f9b4bcc23a3?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/sevebilecegin-renkteki-benzer-urunler-k-03f4ca39-759e-4229-81df-7cf8e6cf73ce?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/fiyati-dusen-benzer-urunleri-kesfet-k-0547f65b-b0e8-43df-a4d4-6681d970c5d4?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/sevebilecegin-indirimli-benzer-urunler-k-abb0de76-3300-4fdb-a3b2-0f2cbeacb12c?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/benzer-renkli-diger-urunleri-kesfet-k-1b7fdee7-c355-46b7-a2e5-ced0f6ae8aaa?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2300-watt-kule-tipi-dik-isitici-mh-2300-p-33685013",
+        "En çok satılan 1. KUMTEL2300 Watt Kule Tipi Dik Isıtıcı MH-2300 4.5 (9906) 750 TL'ye 50 TL İndirim Sepette 2.399 TL 2.449 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2000-w-3-kademeli-sicak-soguk-uflemeli-elektrikli-fanli-isitici-bej-lx-6331-p-3001714",
+        "En çok satılan 1. KUMTEL2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331 4.0 (16702) 750 TL'ye 50 TL İndirim Sepette 899 TL 949 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/fantom\/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+        "En çok satılan 1. FantomPratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit 4.6 (41808) 2.639 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-18-pro-256gb-burgundy-p-1198082308",
+        "En çok satılan 1. AppleiPhone 18 Pro 256GB Burgundy 4.6 (80) 130.899 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sony\/playstation-5-slim-digital-825-gb-ithalatci-garantili-p-1030895689",
+        "En çok satılan 2. SonyPlaystation 5 Slim Digital 825 GB İthalatçı Garantili 4.7 (696) 52.989 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-15-128-gb-siyah-p-762254878",
+        "En çok satılan 2. AppleiPhone 15 128 GB Siyah 4.7 (2009) 56.404,40 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2200-watt-siyah-cift-tarafli-elektrikli-somine-isitici-ks-2760-p-82710131",
+        "En çok satılan 2. KUMTEL2200 Watt Siyah Çift Taraflı Elektrikli Şömine Isıtıcı KS-2760 4.1 (2370) 750 TL'ye 50 TL İndirim Sepette 1.798 TL 1.848 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kiwi\/kht-8407-quartz-isitici-5-yonlu-isitma-enerji-tasarruflu-kuvars-tup-tasinabilir-tasarim-p-1033325138",
+        "En çok ziyaret edilen 2. KiwiKHT-8407 Quartz Isıtıcı | 5 Yönlü Isıtma & Enerji Tasarruflu Kuvars Tüp & Taşınabilir Tasarım 4.3 (1814) 1.499,91 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/havit\/ms48gt-kablosuz-sessiz-mouse-1600-dpi-hafif-tasarim-p-958136288",
+        "En çok ziyaret edilen 5. HavitMS48GT Kablosuz Sessiz Mouse - 1600 DPI, Hafif Tasarım 4.5 (705) 269 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/havit\/ms48gt-kablosuz-sessiz-mouse-1600-dpi-hafif-tasarim-p-958136314",
+        "En çok satılan 3. HavitMS48GT Kablosuz Sessiz Mouse - 1600 DPI, Hafif Tasarım 4.4 (1115) 269 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/daxi\/mk390-ultimate-slim-combo-kablosuz-bluetooth-klavye-mouse-seti-scissor-switch-klavye-turkce-q-p-1105963695",
+        "Sepette 200 TL İndirim DaxiMK390 Ultimate Slim Combo Kablosuz Bluetooth Klavye Mouse Seti, Scissor-Switch Klavye, Türkçe Q 4.4 (9) Sepette 200 TL İndirim Sepett"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/havit\/gamenote-ms1043wb-kablosuz-gaming-mouse-24k-dpi-2-4ghz-bt5-3-type-c-hafif-tasarim-rgb-p-1082296502",
+        "En çok ziyaret edilen 1. HavitGamenote MS1043WB Kablosuz Gaming Mouse – 24K DPI, 2.4GHz + BT5.3 + Type-C, Hafif Tasarım, RGB 4.5 (446) 1.399 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/havit\/gamenote-houyi-m4-pro-x-standli-kablosuz-gaming-mouse-22-000-dpi-68g-kablolu-2-4ghz-bt-5-4-p-1212878786",
+        "En çok satılan 2. HavitGamenote Houyi-M4 Pro X Standlı Kablosuz Gaming Mouse - 22.000 DPI, 68g, Kablolu, 2.4Ghz, BT 5.4 4.8 (144) 1.199 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/helixsun\/70x30-cm-gaming-oyuncu-mouse-pad-kaymaz-taban-buyuk-klavye-fare-altligi-mousepad-silmarillion-p-851405964",
+        "En çok ziyaret edilen 1. HELİXSUN70x30 Cm Gaming Oyuncu Mouse Pad Kaymaz Taban Büyük Klavye Fare Altlığı Mousepad Silmarillion 4.5 (1923) 351,99 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/vooka\/trol-red-switch-mini-rgb-oyun-klavyesi-gaming-mekanik-62-tuslu-18-led-usb-type-c-kablosu-beyaz-lcd-p-472232649",
+        "En çok favorilenen 1. VOOKATrol Red Switch Mini Rgb Oyun Klavyesi Gaming Mekanik 62 Tuşlu 18 Led Usb Type-c Kablosu Beyaz LCD 4.4 (5219) Trendyol Plus'a Özel Se"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/rampage\/rm-k87-zeron-siyah-kablosuz-rgb-oyuncu-klavyesi-2-4g-bluetooth-75-q-turkce-gaming-klavye-p-1265003058",
+        "Hızlı Teslimat RampageRM-K87 Zeron Siyah Kablosuz RGB Oyuncu Klavyesi 2.4G + Bluetooth 75% Q Türkçe Gaming Klavye Trendyol Plus'a Özel Sepette 1.304,10 TL 1.449"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Çerez Tercihleri"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=1270503",
+        "3Devat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=1270503&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=968",
+        "Trendyol"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=689770&merchantId=968&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=749197",
+        "NFS Bilişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=749197&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=1301975",
+        "makerpazar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=1301975&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=836017",
+        "Kozmos Teknoloji"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=836017&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=749763",
+        "TNG"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=749763&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=449692",
+        "PAR Home&Tech"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=449692&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=107656",
+        "Nepal Bilişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=107656&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=220053",
+        "JetKlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=220053&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=118442",
+        "GpnTeknoloji"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=118442&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=107870",
+        "Teknosa"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=107870&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=624588",
+        "VATAN BİLGİSAYAR"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=624588&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=166082",
+        "JADDA"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=166082&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=109465",
+        "Arttablo"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=109465&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=105290",
+        "kuralay"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=105290&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=627352",
+        "TREND BİLİMUM"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=627352&sav=true",
+        "Ürüne Git"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=1270503&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=1270503&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=689770&merchantId=968&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=689770&merchantId=968&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=749197&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=749197&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=1301975&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=1301975&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=836017&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=836017&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=749763&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=749763&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=449692&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=449692&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=107656&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=107656&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=220053&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=220053&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=118442&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=118442&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=107870&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=107870&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=624588&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=624588&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=166082&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=166082&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=109465&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=109465&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=105290&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=105290&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       },
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=627352&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/logitech\/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?boutiqueId=61&merchantId=627352&sav=true",
+        "kap": "3Devat9.24 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo BedavaÇok Al Az Öde6.467,99 TLÜrüne GitTrendyol9.34 saat 14 dakika içinde sipariş verirsen en geç yarın kargoda!6.504 TLÜrüne GitNFS Bilişim9.74 saat 14 dakika içi",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1270503\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">3Devat<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(4, 155, 36);\">9.2<\/div><\/div><\/div><div class=\"other-merchant-deliv"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "yon|5a43aa9eba": {
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
-   "ts": "2026-12-15T19:38:46+03:00",
+   "ts": "2026-12-15T19:46:14+03:00",
    "passes": [
     {
      "raw": {
@@ -18,7 +617,7 @@
   },
   "yon|6cae65f826": {
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
-   "ts": "2026-12-15T19:39:27+03:00",
+   "ts": "2026-12-15T19:46:56+03:00",
    "passes": [
     {
      "raw": {
@@ -29,7 +628,7 @@
   },
   "yon|7b8bce7e5b": {
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A%3Fmagaza%3DBiTechnology",
-   "ts": "2026-12-15T19:40:08+03:00",
+   "ts": "2026-12-15T19:47:37+03:00",
    "passes": [
     {
      "raw": {
@@ -40,7 +639,7 @@
   },
   "yon|80a103439a": {
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
-   "ts": "2026-12-15T19:40:49+03:00",
+   "ts": "2026-12-15T19:48:19+03:00",
    "passes": [
     {
      "raw": {
@@ -51,7 +650,7 @@
   },
   "yon|8a7ad98928": {
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-   "ts": "2026-12-15T19:41:31+03:00",
+   "ts": "2026-12-15T19:49:00+03:00",
    "passes": [
     {
      "raw": {
@@ -62,7 +661,7 @@
   },
   "yon|8dc942a17b": {
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Devimmm",
-   "ts": "2026-12-15T19:42:12+03:00",
+   "ts": "2026-12-15T19:49:42+03:00",
    "passes": [
     {
      "raw": {
@@ -73,7 +672,7 @@
   },
   "yon|957581d5da": {
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
-   "ts": "2026-12-15T19:42:53+03:00",
+   "ts": "2026-12-15T19:50:23+03:00",
    "passes": [
     {
      "raw": {
@@ -84,7 +683,7 @@
   },
   "yon|9fd23f2c31": {
    "url": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fmsm6m974-bosch-uzun-mikser-p-1090218716%3FmerchantId%3D312016%26v%3Dtek-ebat",
-   "ts": "2026-12-15T19:43:35+03:00",
+   "ts": "2026-12-15T19:51:04+03:00",
    "passes": [
     {
      "raw": {
@@ -95,18 +694,7 @@
   },
   "yon|a1f2439dff": {
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fuzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910",
-   "ts": "2026-12-15T19:44:16+03:00",
-   "passes": [
-    {
-     "raw": {
-      "hata": "zaman aşımı"
-     }
-    }
-   ]
-  },
-  "yon|b88c82944b": {
-   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36%3Fmagaza%3DYANARDA%C4%9E+AVM",
-   "ts": "2026-12-15T19:44:58+03:00",
+   "ts": "2026-12-15T19:51:45+03:00",
    "passes": [
     {
      "raw": {
