@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T10:17+03:00",
+ "guncelleme": "2026-12-15T10:19+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -37,7 +37,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-15T10:17+03:00",
+     "son": "2026-12-15T10:19+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -49,7 +49,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-15T10:17+03:00",
+     "son": "2026-12-15T10:19+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -76,7 +76,7 @@
      "satici": "AYMETDTM",
      "fiyat": 9503.04,
      "stokta": true,
-     "son": "2026-12-15T09:19+03:00",
+     "son": "2026-12-15T10:18+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -267,17 +267,17 @@
    "kod": "55OLED810",
    "ad": "philips 4k 55 ince tv",
    "hedef": 75000.0,
-   "en_dusuk": 96234.0,
+   "en_dusuk": 94790.49,
    "en_dusuk_magaza": "n11.com",
    "gecmis": {
     "ilk": 96234.0,
     "ilk_ts": "2026-12-13T19:30",
-    "simdi": 96234.0,
-    "en_dusuk": 95271.66,
-    "en_dusuk_ts": "2026-12-14T09:56",
+    "simdi": 94790.49,
+    "en_dusuk": 94790.49,
+    "en_dusuk_ts": "2026-12-15T10:18",
     "en_yuksek": 96234.0,
     "dun": 95271.66,
-    "degisim_sayisi": 2,
+    "degisim_sayisi": 3,
     "seri": [
      [
       "2026-12-13T19:30",
@@ -290,6 +290,10 @@
      [
       "2026-12-15T00:37",
       96234.0
+     ],
+     [
+      "2026-12-15T10:18",
+      94790.49
      ]
     ]
    },
@@ -297,15 +301,15 @@
     {
      "magaza": "n11.com",
      "satici": "",
-     "fiyat": 96234.0,
+     "fiyat": 94790.49,
      "stokta": true,
-     "son": "2026-12-15T09:19+03:00",
+     "son": "2026-12-15T10:18+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": {
-      "fiyat": 95271.66,
-      "ts": "2026-12-14T09:56"
+      "fiyat": 96234.0,
+      "ts": "2026-12-15T00:37"
      },
      "fark": 0.0
     },
@@ -319,7 +323,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 1.7
+     "fark": 3.2
     },
     {
      "magaza": "pttavm.com",
@@ -331,7 +335,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 24.7
+     "fark": 26.6
     },
     {
      "magaza": "teknosa.com",
@@ -346,7 +350,7 @@
       "fiyat": 157934.73,
       "ts": "2026-12-14T17:24"
      },
-     "fark": 64.9
+     "fark": 67.4
     },
     {
      "magaza": "trendyol.com",
@@ -370,7 +374,7 @@
      "durum": "eşleşmiyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -9.3
+     "fark": -7.9
     }
    ]
   },
@@ -502,7 +506,7 @@
      "satici": "",
      "fiyat": 6268.0,
      "stokta": true,
-     "son": "2026-12-15T10:17+03:00",
+     "son": "2026-12-15T10:19+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -529,7 +533,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 8483.79,
      "stokta": true,
-     "son": "2026-12-15T09:19+03:00",
+     "son": "2026-12-15T10:18+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -605,7 +609,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-15T09:19+03:00",
+     "son": "2026-12-15T10:18+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -617,7 +621,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-15T09:19+03:00",
+     "son": "2026-12-15T10:18+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
      "durum": "izleniyor",
      "en_ucuz": true,
