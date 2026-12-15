@@ -489,3 +489,25 @@ def test_failed_or_stale_listing_not_cheapest():
     st["listings"]["b"]["last_seen"] = "2026-12-01T10:00+03:00"   # çok eski
     best = [r for r in pm.comparison(st, p) if r.is_best][0]
     assert best.store == "hepsiburada.com"
+
+
+def test_out_of_stock_pages_give_no_price():
+    """Amazon: 'Şu anda mevcut değil' + öneri listesinde başka saatin fiyatı -> fiyat YOK.
+    PttAVM: başlığın hemen yanında 'Stok Tükendi' -> fiyat YOK.
+    Trendyol ayakkabı: 'tükendi' yalnızca uzakta (beden listesinde) -> ürün satışta sayılır."""
+    import tracker.main as m
+    p = {"A700W-1ADF": {"model_kodu": "A700W-1ADF", "ad": "Casio"}}
+    l = {"url": "https://www.amazon.com.tr/dp/B07T2VXZPJ", "product": "A700W-1ADF", "store": "amazon.com.tr"}
+    amz = {"title": "Casio A700W-1ADF Kol Saati : Amazon.com.tr: Moda", "ld": [],
+           "text": "Casio A700W-1ADF Kol Saati 4,6 (222) Şu anda mevcut değil. Bu ürünün tekrar stoklara girip "
+                   "girmeyeceğini bilmiyoruz. Müşteriler bu ürünleri de görüntüledi Casio B650 Kol Saati 2.206,00TL"}
+    ps = m.raw_to_pass(amz, l, p)
+    assert ps.get("satista_degil") and not ps["offers"]
+    ptt = {"title": "Casio A700W-1ADF Erkek Kol Saati - PttAVM", "ld": [],
+           "text": "Casio A700W-1ADF Erkek Kol Saati Stok Tükendi Casio Ürünleri gör 3.527,10 TL"}
+    ps = m.raw_to_pass(ptt, {**l, "url": "https://www.pttavm.com/x-p-1", "store": "pttavm.com"}, p)
+    assert ps.get("satista_degil")
+    ok = {"title": "Casio A700W-1ADF Kol Saati", "ld": [],
+          "text": "Casio A700W-1ADF Kol Saati 2.856,00 TL Sepete Ekle " + "x" * 1500 + " Beden 44 tükendi"}
+    ps = m.raw_to_pass(ok, {**l, "url": "https://www.idefix.com/x-p-1", "store": "idefix.com"}, p)
+    assert not ps.get("satista_degil") and [o["fiyat"] for o in ps["offers"]] == [2856.0]

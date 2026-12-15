@@ -225,12 +225,9 @@ def read_amazon(html: str, r: PageReading) -> None:
         p = parse_tr_price(m.group(2))
         if p:
             r.offers.append(Offer(p, f"en düşük ({m.group(1)} satıcı)"))
-            return
-    for m in re.finditer(r"([\d.]+,\d{2})\s*TL", txt[:6000]):
-        p = parse_tr_price(m.group(1))
-        if p and p > 50:
-            r.offers.append(Offer(p))
-            return
+    # Başka yerden fiyat ALINMAZ: Amazon sayfasında öneri ürünlerinin fiyatları da yazar
+    # (Casio A700W stokta yokken "Casio B650 2.206 TL" bu yüzden yanlışlıkla okunmuştu).
+    # Satış fiyatı varsa genel "Sepete Ekle yanındaki fiyat" kuralı onu bulur.
 
 
 SITE_READERS = {

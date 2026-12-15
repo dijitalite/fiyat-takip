@@ -2324,9 +2324,9 @@
   },
   "2e573221d8": {
    "added": "2026-12-13T18:25+03:00",
-   "cand_count": 1,
-   "cand_price": 2206.0,
-   "confirmed_price": 3109.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
@@ -2339,19 +2339,13 @@
    },
    "home_ts": "2026-12-15T23:13:00+03:00",
    "id": "2e573221d8",
-   "in_stock": true,
+   "in_stock": false,
    "last_alert_price": 3109.0,
    "last_error": "",
    "last_seen": "2026-12-15T23:14+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 2206.0,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "A700W-1ADF",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
@@ -3725,7 +3719,7 @@
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 2989.9,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
@@ -3738,19 +3732,13 @@
    },
    "home_ts": "2026-12-15T23:12:52+03:00",
    "id": "67078c1018",
-   "in_stock": true,
+   "in_stock": false,
    "last_alert_price": 2989.9,
    "last_error": "",
    "last_seen": "2026-12-15T23:14+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 2989.9,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "A700W-1ADF",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -4285,7 +4273,7 @@
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 3527.1,
+   "confirmed_price": null,
    "confirmed_seller": "Megasaat",
    "ev": true,
    "fail_count": 4,
@@ -4303,13 +4291,7 @@
    "last_seen": "2026-12-15T18:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 3527.1,
-     "satici": "Megasaat",
-     "stokta": false
-    }
-   ],
+   "offers": [],
    "product": "A700W-1ADF",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -4960,7 +4942,7 @@
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 3723.05,
+   "confirmed_price": null,
    "confirmed_seller": "Günkut Saat",
    "ev": true,
    "fail_count": 4,
@@ -4978,13 +4960,7 @@
    "last_seen": "2026-12-15T18:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 3723.05,
-     "satici": "Günkut Saat",
-     "stokta": false
-    }
-   ],
+   "offers": [],
    "product": "A700W-1ADF",
    "source": "pazaryeri arama",
    "status": "approved",

@@ -33,9 +33,33 @@ def sibling_in_title(title: str, code: str) -> str | None:
     return m.group(0) if m else None
 
 
+# Sayfanın HER yerinde aranır (bunlar yalnızca ürünün kendisi için yazılır):
 NOT_FOR_SALE = ("ürün satışta değil", "bu ürün satışta değil", "satışta değildir", "satılmamaktadır",
                 "ürün bulunamadı", "aradığınız ürün bulunamadı", "sayfa bulunamadı", "ürün yayından kaldırılmış",
-                "bu ürün artık satılmıyor", "ürün artık mevcut değil")
+                "bu ürün artık satılmıyor", "ürün artık mevcut değil", "şu anda mevcut değil",
+                "tekrar stoklara girip girmeyeceğini bilmiyoruz", "öne çıkan teklif yok",
+                "currently unavailable", "geçici olarak temin edilemiyor")
+# Yalnızca ürün başlığının yakınında aranır (sayfanın başka yerinde, ör. beden seçeneklerinde,
+# öneri listelerinde ya da filtrelerde de geçebilir):
+OUT_OF_STOCK_NEAR_TITLE = ("stokta yok", "tükendi", "stokta bulunmamaktadır", "stoklarımızda bulunmamaktadır",
+                           "gelince haber ver", "stoğa girince haber ver", "stoklara girince haber ver",
+                           "stok gelince haber ver", "temin edilemiyor", "satışa kapalı")
+
+
+def out_of_stock(text: str, title: str, code: str) -> str | None:
+    """Sayfa ürünün satılmadığını/stokta olmadığını söylüyor mu? Döner: bulunan ifade ya da None."""
+    low = text.lower()
+    hit = next((ph for ph in NOT_FOR_SALE if ph in low), None)
+    if hit:
+        return hit
+    # Başlığın (ya da model kodunun) sayfa metnindeki ilk geçtiği yerden sonraki 1.200 karakter
+    anchors = [low.find(a) for a in (title[:30].lower().strip(), code.lower()) if a]
+    anchors = [a for a in anchors if a >= 0]
+    if not anchors:
+        return None
+    start = min(anchors)
+    window = low[start:start + 1200]
+    return next((ph for ph in OUT_OF_STOCK_NEAR_TITLE if ph in window), None)
 
 
 def _tokens(t: str) -> set[str]:
@@ -72,9 +96,12 @@ def main_product_offers(html: str, r, code: str) -> tuple[list, str]:
 def make_pass(html: str, url: str, product: dict) -> dict:
     from .prices import visible_text
     r = read_page(html, url)
+    gone = out_of_stock(visible_text(html)[:40000], _page_title(html) or r.title or "", product["model_kodu"])
+    if gone:
+        return {"ok": True, "error": "", "title": _page_title(html)[:150] or r.title[:150],
+                "offers": [], "match_ok": True, "match_why": f"ürün satışta değil ('{gone}')",
+                "currency_ok": True, "satista_degil": True}
     if r.ok:
-        low = visible_text(html)[:6000].lower()
-        gone = next((ph for ph in NOT_FOR_SALE if ph in low), None)
         if gone:
             return {"ok": True, "error": "", "title": _page_title(html)[:150] or r.title[:150],
                     "offers": [], "match_ok": True, "match_why": f"ürün satışta değil ('{gone}')",
