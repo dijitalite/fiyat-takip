@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "4ce61ced57",
-   "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638?magaza=shakkk",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -419,18 +413,6 @@
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
    "urun": "A700W-1ADF",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "d09ad6e071",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=312016",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "f3e8538e30",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716?merchantId=893842",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
   }
  ]
 }
