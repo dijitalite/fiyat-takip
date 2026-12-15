@@ -367,6 +367,12 @@
    "magaza": "teknosa.com"
   },
   {
+   "id": "03dd0aebd9",
+   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805",
+   "urun": "MSM6M974",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "6479291392",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503",
    "urun": "910-007562",
@@ -381,6 +387,12 @@
   {
    "id": "7600c54cca",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "7b823d2f2e",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
    "urun": "910-007562",
    "magaza": "n11.com"
   },
