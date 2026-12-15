@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T11:23:27+03:00",
+ "ev_ajan_son": "2026-12-15T11:26:26+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T11:26+03:00",
+ "last_check": "2026-12-15T11:28+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1345,7 +1345,7 @@
    "in_stock": true,
    "last_alert_price": 6147.66,
    "last_error": "",
-   "last_seen": "2026-12-15T11:26+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1401,7 +1401,7 @@
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805"
   },
   "04d28a6363": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "04d28a6363",
    "product": "910-007562",
@@ -2014,7 +2014,7 @@
    "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6"
   },
   "215425161e": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "215425161e",
    "product": "910-007562",
@@ -2391,7 +2391,7 @@
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388"
   },
   "2e31e7d426": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "2e31e7d426",
    "product": "910-007562",
@@ -2506,7 +2506,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-15T11:25+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2890,8 +2890,10 @@
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=kocamanlar-ayakkabi"
   },
   "3b2292c5b7": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:22+03:00",
+   "ev": true,
    "id": "3b2292c5b7",
+   "last_error": "veri merkezi engeli, ev cihazına devredildi",
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
@@ -3033,13 +3035,38 @@
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=6061"
   },
   "40ce036388": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:22+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 6524.99,
+   "confirmed_seller": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+   "fail_count": 0,
+   "hist_last": {
+    "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası": {
+     "fiyat": 6524.99,
+     "stokta": true,
+     "zaman": "2026-12-15T11:27+03:00"
+    }
+   },
    "id": "40ce036388",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:28+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6524.99,
+     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "gamemar.com",
+   "title": "Logitech Mx Master 4 Siyah Bluetooth 910-007562 Lazer Kablosuz Mouse",
    "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245"
   },
   "40fb2758bc": {
@@ -3113,7 +3140,7 @@
    "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
   },
   "418d0b5f76": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "418d0b5f76",
    "product": "910-007562",
@@ -3174,11 +3201,11 @@
      "zaman": "2026-12-15T03:11+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:19+03:00",
+   "home_ts": "2026-12-15T11:23:39+03:00",
    "id": "43b77eb848",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:21+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3222,7 +3249,7 @@
    "cand_count": 1,
    "cand_price": 299.5,
    "ev": true,
-   "fail_count": 12,
+   "fail_count": 13,
    "hist_last": {
     "sayfa metni": {
      "fiyat": 299.5,
@@ -3230,7 +3257,7 @@
      "zaman": "2026-12-14T22:28+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:31+03:00",
+   "home_ts": "2026-12-15T11:23:55+03:00",
    "id": "462e420cb8",
    "in_stock": true,
    "last_error": "stokta yok (fiyat gösterilmiyor)",
@@ -3340,7 +3367,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:25+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3478,11 +3505,11 @@
      "zaman": "2026-12-14T18:21+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:38+03:00",
+   "home_ts": "2026-12-15T11:24:01+03:00",
    "id": "53b1cdfa43",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:21+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3605,12 +3632,12 @@
      "zaman": "2026-12-14T19:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:45+03:00",
+   "home_ts": "2026-12-15T11:24:09+03:00",
    "id": "5aafe210d7",
    "in_stock": true,
    "last_alert_price": 3295.0,
    "last_error": "",
-   "last_seen": "2026-12-15T10:21+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3803,14 +3830,14 @@
     "-": {
      "fiyat": 5739.0,
      "stokta": true,
-     "zaman": "2026-12-15T11:24+03:00"
+     "zaman": "2026-12-15T11:27+03:00"
     }
    },
    "home_ts": "2026-12-15T11:22:50+03:00",
    "id": "6479291392",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3884,11 +3911,11 @@
      "zaman": "2026-12-14T20:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:04+03:00",
+   "home_ts": "2026-12-15T11:24:23+03:00",
    "id": "683487841a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3916,7 +3943,7 @@
    "url": "https://www.amazon.com.tr/dp/B0DQF3RL4X?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
   },
   "6afd870330": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "6afd870330",
    "product": "910-007562",
@@ -4065,7 +4092,7 @@
    "id": "6debbfd46e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4234,14 +4261,14 @@
     "-": {
      "fiyat": 6509.07,
      "stokta": true,
-     "zaman": "2026-12-15T11:24+03:00"
+     "zaman": "2026-12-15T11:27+03:00"
     }
    },
    "home_ts": "2026-12-15T11:23:06+03:00",
    "id": "7600c54cca",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4333,7 +4360,7 @@
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat"
   },
   "7a479b4ac2": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "7a479b4ac2",
    "product": "910-007562",
@@ -4344,13 +4371,37 @@
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1301975"
   },
   "7b823d2f2e": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:22+03:00",
+   "cand_count": 1,
+   "cand_price": 6695.07,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6695.07,
+     "stokta": true,
+     "zaman": "2026-12-15T11:27+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:25:13+03:00",
    "id": "7b823d2f2e",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:27+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6695.07,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "nepalbilisim",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim"
   },
   "7b85f2afca": {
@@ -4441,11 +4492,11 @@
      "zaman": "2026-12-15T10:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:30+03:00",
+   "home_ts": "2026-12-15T11:24:52+03:00",
    "id": "7bd7dd07a4",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4477,11 +4528,11 @@
      "zaman": "2026-12-14T19:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:50+03:00",
+   "home_ts": "2026-12-15T11:25:34+03:00",
    "id": "7c215481ce",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4578,14 +4629,14 @@
     "-": {
      "fiyat": 6509.07,
      "stokta": true,
-     "zaman": "2026-12-15T11:24+03:00"
+     "zaman": "2026-12-15T11:27+03:00"
     }
    },
    "home_ts": "2026-12-15T11:22:58+03:00",
    "id": "7d60773d3b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5067,7 +5118,7 @@
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=587606"
   },
   "90bd1a1f34": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "90bd1a1f34",
    "product": "910-007562",
@@ -5123,13 +5174,38 @@
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-134956421"
   },
   "92787bc1ac": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:22+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 6768.22,
+   "confirmed_seller": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
+   "fail_count": 0,
+   "hist_last": {
+    "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.": {
+     "fiyat": 6768.22,
+     "stokta": true,
+     "zaman": "2026-12-15T11:27+03:00"
+    }
+   },
    "id": "92787bc1ac",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:28+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6768.22,
+     "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "xaser.com.tr",
+   "title": "Logitech MX Master 4 Grafit Kablosu Mouse",
    "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse"
   },
   "94a65f05e7": {
@@ -5277,7 +5353,7 @@
    "url": "https://www.pttavm.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-sigir-derisi-p-1384308247"
   },
   "974efed11a": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "974efed11a",
    "product": "910-007562",
@@ -5302,11 +5378,11 @@
      "zaman": "2026-12-14T19:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:36+03:00",
+   "home_ts": "2026-12-15T11:25:20+03:00",
    "id": "97d4b4a094",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5351,11 +5427,11 @@
      "zaman": "2026-12-14T19:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:57+03:00",
+   "home_ts": "2026-12-15T11:24:16+03:00",
    "id": "9af3de1141",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5386,11 +5462,11 @@
      "zaman": "2026-12-14T16:25+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:17+03:00",
+   "home_ts": "2026-12-15T11:24:38+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -5569,12 +5645,12 @@
      "zaman": "2026-12-14T19:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:43+03:00",
+   "home_ts": "2026-12-15T11:25:26+03:00",
    "id": "a5a6b119dd",
    "in_stock": true,
    "last_alert_price": 2856.0,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5593,8 +5669,10 @@
   },
   "a646d4dd10": {
    "added": "2026-12-15T11:21+03:00",
+   "home_ts": "2026-12-15T11:22:43+03:00",
    "id": "a646d4dd10",
-   "match": "yeniden değerlendirilecek",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "910-007562",
    "satici_adi": "Nefes Bilgisayar",
    "source": "kaynak sitesi",
@@ -5603,7 +5681,7 @@
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
   },
   "a8f1e987a2": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "a8f1e987a2",
    "product": "910-007562",
@@ -5620,7 +5698,7 @@
    "confirmed_price": 13500.0,
    "confirmed_seller": "Blacktech",
    "ev": true,
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "Blacktech": {
      "fiyat": 13500.0,
@@ -5628,10 +5706,10 @@
      "zaman": "2026-12-15T01:43+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:22:02+03:00",
+   "home_ts": "2026-12-15T11:25:49+03:00",
    "id": "a9823cc324",
    "in_stock": true,
-   "last_error": "",
+   "last_error": "HTTP 403",
    "last_seen": "2026-12-15T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -5792,7 +5870,7 @@
    "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812"
   },
   "ac2ffcbb47": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "ac2ffcbb47",
    "product": "910-007562",
@@ -5827,11 +5905,11 @@
      "zaman": "2026-12-15T08:24+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:22:26+03:00",
+   "home_ts": "2026-12-15T11:26:09+03:00",
    "id": "ad7b37f37a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:23+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6366,7 +6444,7 @@
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=boyner"
   },
   "b162eaa282": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "b162eaa282",
    "product": "910-007562",
@@ -6391,11 +6469,11 @@
      "zaman": "2026-12-15T03:13+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:22:35+03:00",
+   "home_ts": "2026-12-15T11:26:18+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:23+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6413,7 +6491,7 @@
    "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9"
   },
   "b19a24d63b": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "b19a24d63b",
    "product": "910-007562",
@@ -6432,14 +6510,14 @@
     "-": {
      "fiyat": 5739.0,
      "stokta": true,
-     "zaman": "2026-12-15T11:24+03:00"
+     "zaman": "2026-12-15T11:27+03:00"
     }
    },
    "home_ts": "2026-12-15T11:22:21+03:00",
    "id": "b1f9c9a92e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6671,7 +6749,7 @@
    "id": "b9a8746f4e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6689,7 +6767,7 @@
    "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704"
   },
   "ba90f19172": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "ba90f19172",
    "product": "910-007562",
@@ -7009,11 +7087,11 @@
      "zaman": "2026-12-14T18:21+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:22:16+03:00",
+   "home_ts": "2026-12-15T11:26:00+03:00",
    "id": "c999a3543d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:23+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7135,7 +7213,7 @@
    "id": "ce5c70f499",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7404,7 +7482,7 @@
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX"
   },
   "d6474091d8": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "d6474091d8",
    "product": "910-007562",
@@ -7450,8 +7528,10 @@
   },
   "d85c73b48f": {
    "added": "2026-12-15T11:21+03:00",
+   "home_ts": "2026-12-15T11:22:28+03:00",
    "id": "d85c73b48f",
-   "match": "yeniden değerlendirilecek",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "910-007562",
    "satici_adi": "Nepal Bilişim",
    "source": "kaynak sitesi",
@@ -7626,11 +7706,11 @@
      "zaman": "2026-12-15T03:13+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:22:42+03:00",
+   "home_ts": "2026-12-15T11:26:26+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:23+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7662,14 +7742,37 @@
   },
   "e343b736d4": {
    "added": "2026-12-15T11:21+03:00",
+   "cand_count": 1,
+   "cand_price": 5950.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "Ucuzbudur.com": {
+     "fiyat": 5950.0,
+     "stokta": true,
+     "zaman": "2026-12-15T11:27+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:25:04+03:00",
    "id": "e343b736d4",
-   "last_error": "veri merkezi engeli, ev cihazına devredildi",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:27+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 5950.0,
+     "satici": "Ucuzbudur.com",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "ucuzbudur.com",
+   "title": "Logitech Mx Master 4 910-007562 Siyah Şarjlı Kablosuz Mouse",
    "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse"
   },
   "e3de7d02a5": {
@@ -7745,7 +7848,7 @@
    "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638"
   },
   "e6e3f21d94": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "e6e3f21d94",
    "product": "910-007562",
@@ -7843,11 +7946,11 @@
      "zaman": "2026-12-14T16:25+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:24+03:00",
+   "home_ts": "2026-12-15T11:24:45+03:00",
    "id": "eab0c61d15",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -7865,7 +7968,7 @@
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"
   },
   "ebbd21c2d5": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "ebbd21c2d5",
    "product": "910-007562",
@@ -7884,14 +7987,14 @@
     "-": {
      "fiyat": 6417.0,
      "stokta": true,
-     "zaman": "2026-12-15T11:24+03:00"
+     "zaman": "2026-12-15T11:27+03:00"
     }
    },
    "home_ts": "2026-12-15T11:22:35+03:00",
    "id": "ecaf4958b8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7924,11 +8027,11 @@
      "zaman": "2026-12-15T09:24+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:21:10+03:00",
+   "home_ts": "2026-12-15T11:24:30+03:00",
    "id": "ed5c3a7f34",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:22+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7997,7 +8100,7 @@
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW"
   },
   "efea605b8e": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "efea605b8e",
    "product": "910-007562",
@@ -8091,7 +8194,7 @@
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS"
   },
   "f4e04c9061": {
-   "added": "2026-12-15T11:24+03:00",
+   "added": "2026-12-15T11:27+03:00",
    "ev": true,
    "id": "f4e04c9061",
    "product": "910-007562",
@@ -8458,7 +8561,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:25+03:00",
+   "last_seen": "2026-12-15T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
