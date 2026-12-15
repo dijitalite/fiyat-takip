@@ -1,6 +1,18 @@
 {
  "gorevler": [
   {
+   "id": "1352bfb022",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "544007b3a1",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html",
+   "urun": "55OLED810",
+   "magaza": "mediamarkt.com.tr"
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -125,18 +137,6 @@
    "url": "https://www.pttavm.com/salomon-supercross-4-gore-tex-siyah-erkek-kosu-antrenman-ayakkabisi-l41731600-p-2001095691",
    "urun": "L41731600",
    "magaza": "pttavm.com"
-  },
-  {
-   "id": "5aafe210d7",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "9af3de1141",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
   },
   {
    "id": "75725e4618",
@@ -323,6 +323,18 @@
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
    "urun": "A700W-1ADF",
    "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "5aafe210d7",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "9af3de1141",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "683487841a",

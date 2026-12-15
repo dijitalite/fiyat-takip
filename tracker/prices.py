@@ -28,6 +28,7 @@ class Offer:
     price: float
     seller: str = ""
     in_stock: bool = True
+    urun: str = ""      # yapısal verideki ürün adı (sayfada birden çok ürün varsa ayırt etmek için)
 
 
 @dataclass
@@ -179,7 +180,7 @@ def read_jsonld(html: str, r: PageReading) -> None:
                     seller = ""
                     if isinstance(off.get("seller"), dict):
                         seller = str(off["seller"].get("name", ""))
-                    r.offers.append(Offer(p, seller, _availability(off.get("availability"))))
+                    r.offers.append(Offer(p, seller, _availability(off.get("availability")), str(node.get("name") or "")))
 
 
 def read_meta(html: str, r: PageReading) -> None:

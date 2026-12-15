@@ -438,3 +438,21 @@ def test_accessory_words_are_whole_words():
     assert accessory_hit("Casio A700W uyumlu KAYIŞI") in ("uyumlu", "kayışı")
     assert accessory_hit("TV kumandası", own_name="Philips kumanda") == "kumandası"
     assert accessory_hit("Philips kumanda", own_name="Philips kumanda") is None
+
+
+def test_multi_product_page_and_not_for_sale():
+    from tracker.okuma import make_pass
+    p = {"model_kodu": "A700W-1ADF", "ad": "casio"}
+    ld = lambda n, pr: '<script type="application/ld+json">{"@type":"Product","name":"%s","offers":{"@type":"Offer","price":"%s","priceCurrency":"TRY","availability":"InStock"}}</script>' % (n, pr)
+    # Kaldırılmış ürün sayfası: başka ürünlerin önerileri var, asıl ürün yok
+    html = "<html><head><title>Casio A700W-1ADF Erkek Kol Saati</title>" + ld("Casio MTP-1302", "1175") + ld("Casio F-91W", "599.90") + "</head><body>Benzer ürünler</body></html>"
+    ps = make_pass(html, "https://www.hepsiburada.com/x", p)
+    assert not ps["offers"] and not ps["ok"]
+    # Asıl ürün önerilerle birlikteyse yalnızca o alınır
+    html2 = "<html><head><title>Casio A700W-1ADF</title>" + ld("Casio A700W-1ADF Erkek Kol Saati", "2856") + ld("Casio F-91W", "599.90") + "</head><body>Casio A700W-1ADF</body></html>"
+    ps2 = make_pass(html2, "https://x.com/y", p)
+    assert [o["fiyat"] for o in ps2["offers"]] == [2856.0] and ps2["match_ok"]
+    # Satışta değil yazısı
+    html3 = "<html><head><title>Casio A700W-1ADF</title>" + ld("Casio A700W-1ADF", "1175") + "</head><body>Casio A700W-1ADF Bu ürün satışta değil</body></html>"
+    ps3 = make_pass(html3, "https://x.com/y", p)
+    assert ps3.get("satista_degil") and not ps3["offers"]

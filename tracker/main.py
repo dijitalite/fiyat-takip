@@ -258,6 +258,12 @@ def apply_pass(st, products, cfg, l, ps, history, events, notify_fail=True):
     l["last_seen"] = stamp
     l["title"] = ps["title"]
     l["offers"] = ps["offers"]
+    if ps.get("satista_degil") or not ps["offers"]:
+        # Ürün kaldırılmış / satışta değil: fiyatı geçersiz say, uyarı üretme
+        l["in_stock"] = False
+        l["confirmed_price"] = None
+        l["cand_price"], l["cand_count"] = None, 0
+        return
     log_history(l, p, ps["offers"], history, stamp)
 
     best = best_offer(ps["offers"])

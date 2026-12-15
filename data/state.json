@@ -1764,9 +1764,9 @@
   },
   "1352bfb022": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 175.0,
-   "confirmed_price": 3527.1,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "confirmed_seller": "öne çıkan satıcı",
    "fail_count": 0,
    "hist_last": {
@@ -1776,200 +1776,13 @@
      "zaman": "2026-12-15T11:36+03:00"
     }
    },
-   "home_ts": "2026-12-15T11:31:42+03:00",
    "id": "1352bfb022",
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-15T11:36+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 175.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1714.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1023.85,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1570.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1815.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2564.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2867.69,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 3699.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1995.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2701.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1880.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1820.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2280.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 4999.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2849.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1575.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1805.19,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1175.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2100.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2973.95,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 4211.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1999.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1399.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1890.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1999.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1229.9,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1350.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1399.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1805.19,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2123.94,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 7425.89,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1849.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2548.94,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1070.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 1691.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 2032.0,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    },
-    {
-     "fiyat": 599.9,
-     "satici": "öne çıkan satıcı",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "A700W-1ADF",
    "satici_adi": "Mega Saat Aksesuar",
    "source": "kaynak sitesi",
@@ -3856,8 +3669,9 @@
   },
   "544007b3a1": {
    "added": "2026-12-13T18:57+03:00",
-   "cand_count": 1,
-   "cand_price": 87297.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -3867,30 +3681,13 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-14T20:22:44+03:00",
    "id": "544007b3a1",
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-13T19:30+03:00",
    "match": "başlıkta başka model var (77OLED810)",
    "mismatch": true,
-   "offers": [
-    {
-     "fiyat": 189999.0,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 114999.0,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 87297.0,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "55OLED810",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -5225,8 +5022,9 @@
   },
   "8608329e87": {
    "added": "2026-12-13T23:04+03:00",
-   "cand_count": 1,
-   "cand_price": 6623.28,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -5236,70 +5034,13 @@
      "zaman": "2026-12-13T23:08+03:00"
     }
    },
-   "home_ts": "2026-12-13T23:05:27+03:00",
    "id": "8608329e87",
    "in_stock": true,
    "last_error": "",
    "last_seen": "2026-12-13T23:08+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 9999.0,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 9199.2,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 12749.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 9179.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 8499.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 11499.0,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 11046.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 8924.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 12749.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 11729.15,
-     "satici": "",
-     "stokta": true
-    },
-    {
-     "fiyat": 6623.28,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "NF0A8D8XKX71",
    "source": "pazaryeri arama",
    "status": "pasif",

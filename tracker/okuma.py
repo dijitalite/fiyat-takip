@@ -33,8 +33,57 @@ def sibling_in_title(title: str, code: str) -> str | None:
     return m.group(0) if m else None
 
 
+NOT_FOR_SALE = ("ürün satışta değil", "bu ürün satışta değil", "satışta değildir", "satılmamaktadır",
+                "ürün bulunamadı", "aradığınız ürün bulunamadı", "sayfa bulunamadı", "ürün yayından kaldırılmış",
+                "bu ürün artık satılmıyor", "ürün artık mevcut değil")
+
+
+def _tokens(t: str) -> set[str]:
+    import re
+    return {w for w in re.findall(r"[0-9a-zçğıöşü]+", (t or "").lower()) if len(w) > 1}
+
+
+def _page_title(html: str) -> str:
+    import html as h, re
+    m = re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I)
+    return h.unescape(m.group(1).strip()) if m else ""
+
+
+def main_product_offers(html: str, r, code: str) -> tuple[list, str]:
+    """Sayfanın yapısal verisinde birden çok ürün varsa (öneri listesi, 'benzer ürünler', kaldırılmış ürün
+    sayfası) yalnızca asıl ürünün tekliflerini bırakır: adında model kodu geçen ya da sayfa başlığıyla
+    örtüşen ürün. Bulunamazsa hiçbirini almaz. Döner: (teklifler, açıklama)."""
+    from .prices import code_regex
+    names = {o.urun for o in r.offers if o.urun}
+    if len(names) <= 1:
+        return r.offers, ""
+    rx = code_regex(code)
+    keep = [o for o in r.offers if rx.search(o.urun.upper().replace("İ", "I"))]
+    if keep:
+        return keep, ""
+    tt = _tokens(_page_title(html))
+    if tt:
+        keep = [o for o in r.offers if o.urun and len(_tokens(o.urun) & tt) >= 0.7 * max(1, len(_tokens(o.urun)))]
+        if keep and len({o.urun for o in keep}) == 1:
+            return keep, ""
+    return [], f"sayfada {len(names)} farklı ürün var, asıl ürünün fiyatı ayırt edilemedi"
+
+
 def make_pass(html: str, url: str, product: dict) -> dict:
+    from .prices import visible_text
     r = read_page(html, url)
+    if r.ok:
+        low = visible_text(html)[:6000].lower()
+        gone = next((ph for ph in NOT_FOR_SALE if ph in low), None)
+        if gone:
+            return {"ok": True, "error": "", "title": _page_title(html)[:150] or r.title[:150],
+                    "offers": [], "match_ok": True, "match_why": f"ürün satışta değil ('{gone}')",
+                    "currency_ok": True, "satista_degil": True}
+        offers, why_multi = main_product_offers(html, r, product["model_kodu"])
+        if why_multi:
+            return {"ok": False, "error": why_multi, "title": _page_title(html)[:150], "offers": [],
+                    "match_ok": False, "match_why": "", "currency_ok": r.currency_ok}
+        r.offers = offers
     if not r.ok:
         return {"ok": False, "error": r.error, "title": r.title[:150], "offers": [],
                 "match_ok": False, "match_why": "", "currency_ok": r.currency_ok}
@@ -43,7 +92,7 @@ def make_pass(html: str, url: str, product: dict) -> dict:
         # Başlığında aksesuar sözcüğü geçen ilan (ör. "55OLED810 TV kumandası") ürünün kendisi değildir.
         # Ürünün kendi adında geçen sözcük sayılmaz (kumanda takip ediliyorsa "kumanda" serbest).
         from .akakce import accessory_hit
-        hit = accessory_hit(r.title or "", str(product.get("ad") or ""))
+        hit = accessory_hit((r.title or "") + " " + _page_title(html), str(product.get("ad") or ""))
         if hit:
             ok, why = False, f"aksesuar ilanı (başlıkta '{hit}')"
     if ok:

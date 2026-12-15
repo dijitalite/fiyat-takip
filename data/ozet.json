@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T12:42+03:00",
+ "guncelleme": "2026-12-15T12:53+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -135,44 +135,25 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": 2300.0,
-   "en_dusuk": 1175.0,
-   "en_dusuk_magaza": "hepsiburada.com",
+   "en_dusuk": 2856.0,
+   "en_dusuk_magaza": "idefix.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 1175.0,
-    "en_dusuk": 2032.0,
-    "en_dusuk_ts": "2026-12-15T11:36",
+    "simdi": 2856.0,
+    "en_dusuk": 2856.0,
+    "en_dusuk_ts": "2026-12-13T18:18",
     "en_yuksek": 2856.0,
     "dun": 2856.0,
-    "degisim_sayisi": 1,
+    "degisim_sayisi": 0,
     "seri": [
      [
       "2026-12-13T18:18",
       2856.0
-     ],
-     [
-      "2026-12-15T11:36",
-      2032.0
      ]
     ]
    },
    "magazalar": [
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 1175.0,
-     "stokta": true,
-     "son": "2026-12-15T11:36+03:00",
-     "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 1691.0,
-      "ts": "2026-12-15T11:36"
-     },
-     "fark": 0.0
-    },
     {
      "magaza": "idefix.com",
      "satici": "",
@@ -181,9 +162,9 @@
      "son": "2026-12-15T12:36+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
      "durum": "izleniyor",
-     "en_ucuz": false,
+     "en_ucuz": true,
      "onceki": null,
-     "fark": 143.1
+     "fark": 0.0
     },
     {
      "magaza": "n11.com",
@@ -198,7 +179,7 @@
       "fiyat": 3033.31,
       "ts": "2026-12-13T18:25"
      },
-     "fark": 144.0
+     "fark": 0.4
     },
     {
      "magaza": "trendyol.com",
@@ -213,7 +194,19 @@
       "fiyat": 3104.0,
       "ts": "2026-12-14T14:23"
      },
-     "fark": 163.8
+     "fark": 8.5
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 3295.0,
+     "stokta": true,
+     "son": "2026-12-15T12:29+03:00",
+     "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 15.4
     },
     {
      "magaza": "boyner.com.tr",
@@ -225,7 +218,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 216.9
+     "fark": 30.4
     },
     {
      "magaza": "pttavm.com",
@@ -237,7 +230,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 216.9
+     "fark": 30.4
     },
     {
      "magaza": "amazon.com.tr",
@@ -249,7 +242,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 233.5
+     "fark": 37.2
     },
     {
      "magaza": "sonmezsaat.com",
@@ -261,7 +254,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 233.5
+     "fark": 37.2
     },
     {
      "magaza": "teknosa.com",
@@ -273,7 +266,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 183.5
+     "fark": 16.6
     }
    ]
   },
@@ -381,14 +374,14 @@
     {
      "magaza": "mediamarkt.com.tr",
      "satici": "",
-     "fiyat": 87297.0,
-     "stokta": true,
+     "fiyat": null,
+     "stokta": null,
      "son": "2026-12-13T19:30+03:00",
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html",
      "durum": "eşleşmiyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -7.9
+     "fark": null
     }
    ]
   },

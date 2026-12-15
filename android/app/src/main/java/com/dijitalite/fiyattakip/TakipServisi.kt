@@ -156,32 +156,53 @@ class TakipServisi : Service() {
             .build()
     }
 
-    /** data/ozet.json'a bakar; hedef fiyata inen ürün için kendi sesiyle bildirim verir.
-     *  Aynı fiyat için bir kez çalar; fiyat daha da düşerse yeniden çalar, hedefin üstüne çıkınca sıfırlanır. */
-    private fun hedefKontrol() {
+    /** data/ozet.json'a bakar ve Telegram ile aynı kuralla uyarır (ses + tam ekran):
+     *  - Hedef fiyatı olan ürün: en düşük fiyat hedefe ya da altına indiğinde; hedefin altında
+     *    %1'den fazla daha düşerse yine. Hedefin üstüne çıkınca sıfırlanır.
+     *  - Hedefi olmayan ürün: en düşük fiyat bir öncekinden %0,5'ten fazla düştüğünde. */
+    private fun fiyatKontrol() {
         try {
             val metin = gh.oku("data/ozet.json") ?: return
             val urunler = JSONObject(metin).optJSONArray("urunler") ?: return
             val sp = getSharedPreferences("hedef_bildirim", Context.MODE_PRIVATE)
+            val son = getSharedPreferences("son_en_dusuk", Context.MODE_PRIVATE)
             for (i in 0 until urunler.length()) {
                 val u = urunler.getJSONObject(i)
                 val kod = u.optString("kod")
-                if (u.isNull("hedef") || u.isNull("en_dusuk")) continue
-                val hedef = u.optDouble("hedef"); val fiyat = u.optDouble("en_dusuk")
-                val onceki = sp.getFloat(kod, -1f).toDouble()
-                if (fiyat > hedef) {
-                    if (onceki > 0) sp.edit().remove(kod).apply()
-                    continue
+                if (u.isNull("en_dusuk")) continue
+                val fiyat = u.optDouble("en_dusuk")
+                val eski = son.getFloat(kod, -1f).toDouble()
+                son.edit().putFloat(kod, fiyat.toFloat()).apply()
+                val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
+                var neden: String? = null
+                if (hedef != null) {
+                    val onceki = sp.getFloat(kod, -1f).toDouble()
+                    if (fiyat > hedef) { if (onceki > 0) sp.edit().remove(kod).apply(); continue }
+                    if (onceki > 0 && fiyat >= onceki * 0.99) continue
+                    sp.edit().putFloat(kod, fiyat.toFloat()).apply()
+                    neden = "HEDEF FİYATA İNDİ"
+                } else {
+                    if (eski <= 0 || fiyat >= eski * 0.995) continue
+                    neden = "FİYAT DÜŞTÜ"
                 }
-                if (onceki > 0 && fiyat >= onceki * 0.99) continue
-                sp.edit().putFloat(kod, fiyat.toFloat()).apply()
-                val tl = String.format(Locale("tr"), "%,.2f TL", fiyat)
-                hedefBildir(this, kod.hashCode(), "🎯 Hedef fiyat: ${u.optString("ad")}",
-                    "$tl · ${u.optString("en_dusuk_magaza")} (hedef ${String.format(Locale("tr"), "%,.0f TL", hedef)})")
-                kayit("Hedef fiyata ulaşıldı: ${u.optString("ad")} $tl")
+                val mg = u.optJSONArray("magazalar")
+                var url = ""
+                if (mg != null) for (j in 0 until mg.length()) mg.getJSONObject(j).let { if (it.optBoolean("en_ucuz")) url = it.optString("url") }
+                val onceFiyat = if (eski > 0) eski else (u.optJSONObject("gecmis")?.optDouble("ilk") ?: Double.NaN)
+                FiyatAlarmi.cal(this, kod, neden!!, u.optString("ad"), fiyat, onceFiyat, hedef,
+                    u.optString("en_dusuk_magaza"), url)
+                kayit("$neden: ${u.optString("ad")} " + String.format(Locale("tr"), "%,.2f TL", fiyat))
             }
         } catch (e: Exception) {
-            kayit("Hedef kontrolü yapılamadı: ${e.message}")
+            kayit("Fiyat kontrolü yapılamadı: ${e.message}")
+        }
+    }
+
+    /** Sunucu yeni okumaları işleyip özeti yazdıktan sonra (≈2,5 dk) fiyatları kontrol et. */
+    private fun gecikmeliKontrol() {
+        thread {
+            try { Thread.sleep(150_000L) } catch (e: InterruptedException) {}
+            fiyatKontrol()
         }
     }
 
@@ -297,7 +318,7 @@ class TakipServisi : Service() {
             try {
                 gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma (tur sürüyor)")
                 gh.kontrolBaslat()
-                hedefKontrol()
+                gecikmeliKontrol()
                 kayit("${yapilan.size}/$toplam sayfa okundu, sonuçlar gönderildi.")
                 val yeni = gorevleriAl().filter { it.getString("id") !in yapilan }
                 ana.post {
@@ -322,7 +343,6 @@ class TakipServisi : Service() {
             try {
                 if (metin != null) gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma")
                 gh.kontrolBaslat()
-                hedefKontrol()
                 kayit("Tur bitti: " + sayac.entries.joinToString(", ") { "${it.value} ${it.key}" } + " sayfası okundu.")
                 sonTur = SimpleDateFormat("HH:mm", Locale("tr")).format(Date())
                 ana.post { bildirimGuncelle("Son tur $sonTur · ${sonuc.length()} sayfa okundu") }
@@ -330,6 +350,8 @@ class TakipServisi : Service() {
                 kayit("Sonuç gönderilemedi: ${e.message}")
                 ana.post { bildirimGuncelle("Son turda hata: ${e.message?.take(60)}") }
             }
+            try { Thread.sleep(150_000L) } catch (e: InterruptedException) {}
+            fiyatKontrol()
             ana.post { sonrakiTur() }
         }
     }

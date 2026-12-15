@@ -184,10 +184,11 @@ class MainActivity : Activity() {
         }
         k2.ekle(pil, 10)
         val sesDugme = Button(this).apply {
-            text = "Hedef fiyat uyarı sesi: dinle"; setTextColor(TEXT); isAllCaps = false
+            text = "Fiyat düştü uyarısını dene"; setTextColor(TEXT); isAllCaps = false
             background = yuvarlak(CARD2, LINE, 10)
             setOnClickListener {
-                hedefBildir(this@MainActivity, 1, "🎯 Deneme: hedef fiyat uyarısı", "Bir ürün hedef fiyatına indiğinde bu ses çalar.")
+                FiyatAlarmi.cal(this@MainActivity, "deneme", "DENEME UYARISI", "Fiyat düştüğünde bu ekran açılır",
+                    1234.5, 1500.0, null, "örnek mağaza", "")
             }
         }
         k2.ekle(sesDugme, 10)
@@ -203,6 +204,20 @@ class MainActivity : Activity() {
                 }
             }
             k2.ekle(sesSec, 10)
+        }
+        if (Build.VERSION.SDK_INT >= 34) {
+            val tam = Button(this).apply {
+                text = "Kilit ekranında tam ekran uyarıya izin ver"; setTextColor(TEXT); isAllCaps = false
+                background = yuvarlak(CARD2, LINE, 10)
+                setOnClickListener {
+                    if (FiyatAlarmi.tamEkranIzniVar(this@MainActivity)) {
+                        Toast.makeText(this@MainActivity, "İzin zaten verilmiş.", Toast.LENGTH_SHORT).show()
+                    } else try {
+                        startActivity(Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT, Uri.parse("package:$packageName")))
+                    } catch (e: Exception) {}
+                }
+            }
+            k2.ekle(tam, 10)
         }
         if (Build.VERSION.SDK_INT >= 31) {
             val alarm = Button(this).apply {
