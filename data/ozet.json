@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-15T11:37+03:00",
+ "guncelleme": "2026-12-15T12:27+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "hedef": 6500.0,
-   "en_dusuk": 8499.0,
-   "en_dusuk_magaza": "gumuscudtm.com",
+   "en_dusuk": 8660.0,
+   "en_dusuk_magaza": "memicioglu.com",
    "gecmis": {
     "ilk": 8544.9,
     "ilk_ts": "2026-12-12T22:35",
-    "simdi": 8499.0,
+    "simdi": 8660.0,
     "en_dusuk": 8499.0,
     "en_dusuk_ts": "2026-12-13T16:27",
     "en_yuksek": 8999.0,
     "dun": 8499.0,
-    "degisim_sayisi": 2,
+    "degisim_sayisi": 3,
     "seri": [
      [
       "2026-12-12T22:35",
@@ -28,33 +28,40 @@
      [
       "2026-12-13T16:27",
       8499.0
+     ],
+     [
+      "2026-12-15T12:27",
+      8660.0
      ]
     ]
    },
    "magazalar": [
     {
-     "magaza": "gumuscudtm.com",
-     "satici": "",
-     "fiyat": 8499.0,
+     "magaza": "memicioglu.com",
+     "satici": "sayfa metni",
+     "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
-     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "son": "2026-12-15T12:27+03:00",
+     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
      "fark": 0.0
     },
     {
-     "magaza": "memicioglu.com",
-     "satici": "sayfa metni",
-     "fiyat": 8660.0,
+     "magaza": "gumuscudtm.com",
+     "satici": "",
+     "fiyat": 9099.0,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
-     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "son": "2026-12-15T12:27+03:00",
+     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": null,
-     "fark": 1.9
+     "onceki": {
+      "fiyat": 8499.0,
+      "ts": "2026-12-14T16:28"
+     },
+     "fark": 5.1
     },
     {
      "magaza": "trendyol.com",
@@ -69,7 +76,7 @@
       "fiyat": 8999.0,
       "ts": "2026-12-14T02:42"
      },
-     "fark": 8.8
+     "fark": 6.8
     },
     {
      "magaza": "pttavm.com",
@@ -81,7 +88,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 11.8
+     "fark": 9.7
     },
     {
      "magaza": "hepsiburada.com",
@@ -96,7 +103,7 @@
       "fiyat": 8544.9,
       "ts": "2026-12-12T22:35"
      },
-     "fark": 19.4
+     "fark": 17.2
     },
     {
      "magaza": "teknosa.com",
@@ -108,7 +115,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 58.8
+     "fark": 55.9
     },
     {
      "magaza": "idefix.com",
@@ -484,7 +491,7 @@
     "ilk_ts": "2026-12-13T22:02",
     "simdi": 5548.88,
     "en_dusuk": 5548.88,
-    "en_dusuk_ts": "2026-12-15T11:34",
+    "en_dusuk_ts": "2026-12-15T11:32",
     "en_yuksek": 6268.0,
     "dun": 6265.0,
     "degisim_sayisi": 6,
@@ -506,11 +513,15 @@
       6268.0
      ],
      [
-      "2026-12-15T11:24",
+      "2026-12-15T11:23",
+      6147.66
+     ],
+     [
+      "2026-12-15T11:27",
       5739.0
      ],
      [
-      "2026-12-15T11:34",
+      "2026-12-15T11:32",
       5548.88
      ]
     ]
@@ -521,7 +532,7 @@
      "satici": "",
      "fiyat": 5548.88,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
+     "son": "2026-12-15T12:27+03:00",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -539,7 +550,7 @@
      "en_ucuz": false,
      "onceki": {
       "fiyat": 5779.0,
-      "ts": "2026-12-15T11:34"
+      "ts": "2026-12-15T11:31"
      },
      "fark": 3.4
     },
@@ -560,7 +571,7 @@
      "satici": "",
      "fiyat": 6147.66,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
+     "son": "2026-12-15T12:27+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -572,7 +583,7 @@
      "satici": "",
      "fiyat": 6268.0,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
+     "son": "2026-12-15T12:27+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -599,7 +610,7 @@
      "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
      "fiyat": 6524.99,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
+     "son": "2026-12-15T12:27+03:00",
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -623,7 +634,7 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-15T11:37+03:00",
+     "son": "2026-12-15T12:27+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
