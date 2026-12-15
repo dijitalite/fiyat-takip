@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "3453b68a72",
-   "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
-   "urun": "910-007562",
-   "magaza": "beymen.com"
-  },
-  {
    "id": "42ae402542",
    "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=parnet",
    "urun": "910-007562",
@@ -209,6 +203,12 @@
    "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
    "urun": "MSM6M974",
    "magaza": "gumuscudtm.com"
+  },
+  {
+   "id": "3453b68a72",
+   "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
+   "urun": "910-007562",
+   "magaza": "beymen.com"
   },
   {
    "id": "9d2e747509",

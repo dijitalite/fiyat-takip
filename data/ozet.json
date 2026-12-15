@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T23:02+03:00",
+ "guncelleme": "2026-12-15T23:09+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -548,18 +548,6 @@
      "fark": 35.4
     },
     {
-     "magaza": "beymen.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "ucuzbudur.com",
      "satici": "Ucuzbudur.com",
      "fiyat": 5950.0,
@@ -590,6 +578,18 @@
      "stokta": null,
      "son": "2026-12-15T19:46+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "beymen.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
