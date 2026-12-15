@@ -1,6 +1,30 @@
 {
  "gorevler": [
   {
+   "id": "6479291392",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "7600c54cca",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "7d60773d3b",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "a646d4dd10",
+   "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "b1f9c9a92e",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
    "urun": "910-007562",
@@ -13,52 +37,22 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "e343b736d4",
+   "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
+   "urun": "910-007562",
+   "magaza": "ucuzbudur.com"
+  },
+  {
    "id": "ecaf4958b8",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji",
    "urun": "910-007562",
    "magaza": "n11.com"
   },
   {
-   "id": "a646d4dd10",
-   "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
-   "urun": "910-007562",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "6479291392",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "7d60773d3b",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng",
+   "id": "7b823d2f2e",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
    "urun": "910-007562",
    "magaza": "n11.com"
-  },
-  {
-   "id": "7600c54cca",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "yon|04ec6f91ba",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=795&pg=1696999413",
-   "urun": "910-007562",
-   "magaza": "Sinerji Bilgisayar"
-  },
-  {
-   "id": "yon|0da3afc11f",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=6098&pg=1880116369",
-   "urun": "910-007562",
-   "magaza": "Xaser Bilgisayar"
-  },
-  {
-   "id": "yon|2a653ee11c",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159",
-   "urun": "910-007562",
-   "magaza": "n11"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -85,12 +79,6 @@
    "magaza": "epey"
   },
   {
-   "id": "yon|811818780a",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
-   "urun": "910-007562",
-   "magaza": "Amazon Türkiye"
-  },
-  {
    "id": "yon|8a7ad98928",
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
@@ -103,22 +91,10 @@
    "magaza": "epey"
   },
   {
-   "id": "yon|8f4a1c0db4",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746",
-   "urun": "910-007562",
-   "magaza": "Ucuzbudur.com"
-  },
-  {
    "id": "yon|957581d5da",
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
    "urun": "55OLED810",
    "magaza": "epey"
-  },
-  {
-   "id": "yon|966690be94",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=3215&pg=1857108554",
-   "urun": "910-007562",
-   "magaza": "Gamemar.com"
   },
   {
    "id": "yon|9fd23f2c31",
@@ -131,12 +107,6 @@
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fuzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910",
    "urun": "MSM6M974",
    "magaza": "epey"
-  },
-  {
-   "id": "yon|a9a20ce728",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190",
-   "urun": "910-007562",
-   "magaza": "Hepsiburada"
   },
   {
    "id": "yon|b88c82944b",
