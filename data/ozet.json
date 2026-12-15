@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T22:13+03:00",
+ "guncelleme": "2026-12-15T23:02+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -501,15 +501,39 @@
     },
     {
      "magaza": "pttavm.com",
-     "satici": "Ucuz Sepet",
-     "fiyat": 7421.57,
+     "satici": "exbilisim",
+     "fiyat": 7039.0,
      "stokta": true,
-     "son": "2026-12-15T22:08+03:00",
-     "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+     "son": "2026-12-15T23:02+03:00",
+     "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 18.4
+     "fark": 12.3
+    },
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 7199.0,
+     "stokta": true,
+     "son": "2026-12-15T23:02+03:00",
+     "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 14.9
+    },
+    {
+     "magaza": "vatanbilgisayar.com",
+     "satici": "sayfa metni",
+     "fiyat": 7919.0,
+     "stokta": true,
+     "son": "2026-12-15T23:02+03:00",
+     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 26.3
     },
     {
      "magaza": "hepsiburada.com",
@@ -522,30 +546,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 35.4
-    },
-    {
-     "magaza": "vatanbilgisayar.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
     },
     {
      "magaza": "beymen.com",

@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T22:13:20+03:00",
+ "ev_ajan_son": "2026-12-15T23:02:17+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T22:13+03:00",
+ "last_check": "2026-12-15T23:02+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1360,12 +1360,36 @@
   },
   "00aee56bbd": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 7039.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "exbilisim": {
+     "fiyat": 7039.0,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:33+03:00",
    "id": "00aee56bbd",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7039.0,
+     "satici": "exbilisim",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)",
    "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858"
   },
   "0709a07c61": {
@@ -2266,12 +2290,36 @@
   },
   "2dd64b97e7": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 8587.75,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8587.75,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:02:09+03:00",
    "id": "2dd64b97e7",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8587.75,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Logitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562",
    "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190"
   },
   "2e573221d8": {
@@ -2854,12 +2902,36 @@
   },
   "3fefe99039": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 7919.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "sayfa metni": {
+     "fiyat": 7919.0,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:48+03:00",
    "id": "3fefe99039",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7919.0,
+     "satici": "sayfa metni",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "vatanbilgisayar.com",
+   "title": "LOGITECH MX MASTER 4 8.000 DPI SILENT OPTİK KABLOSUZ MOUSE-SİYAH - Vatan Bilgisayar",
    "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html"
   },
   "405e39f2e5": {
@@ -2899,12 +2971,36 @@
   },
   "4076ecca70": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 9104.84,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 9104.84,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:02:17+03:00",
    "id": "4076ecca70",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 9104.84,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH (910-007562)",
    "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774"
   },
   "40ce036388": {
@@ -3048,6 +3144,17 @@
    "store": "pttavm.com",
    "title": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
    "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683"
+  },
+  "42ae402542": {
+   "added": "2026-12-15T23:02+03:00",
+   "ev": true,
+   "id": "42ae402542",
+   "product": "910-007562",
+   "satici_adi": "Parnet",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=parnet"
   },
   "43b77eb848": {
    "added": "2026-12-14T02:42+03:00",
@@ -3448,12 +3555,36 @@
   },
   "5ef5f82a85": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 8873.98,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 8873.98,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:04+03:00",
    "id": "5ef5f82a85",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8873.98,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Everest Logitech 910-007562 Mx Master 4 Siyah Şarjlı Sessiz Kablosuz",
    "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000OK27N7"
   },
   "627765cd54": {
@@ -3766,12 +3897,36 @@
   },
   "72f2d83e28": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 11234.11,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 11234.11,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:18+03:00",
    "id": "72f2d83e28",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 11234.11,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech 910-007562 Mx Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse Diğer Çokrenkli Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-diger-145788828"
   },
   "73e6ea99dc": {
@@ -4635,12 +4790,36 @@
   },
   "93cff73fb2": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 7199.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 7199.0,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:02:02+03:00",
    "id": "93cff73fb2",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7199.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Logitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562",
    "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436"
   },
   "94a65f05e7": {
@@ -7164,12 +7343,36 @@
   },
   "ed07976661": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 10560.06,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 10560.06,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:55+03:00",
    "id": "ed07976661",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 10560.06,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse",
    "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217"
   },
   "ed5c3a7f34": {
@@ -7261,12 +7464,36 @@
   },
   "eed9b4fb9f": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 7499.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "nepalbilişim": {
+     "fiyat": 7499.0,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:40+03:00",
    "id": "eed9b4fb9f",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7499.0,
+     "satici": "nepalbilişim",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "Logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse Koyu Gri 910-007562",
    "url": "https://www.pttavm.com/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954"
   },
   "efea605b8e": {
@@ -7546,12 +7773,36 @@
   },
   "f73d9f9c96": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 8369.07,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 8369.07,
+     "stokta": true,
+     "zaman": "2026-12-15T23:02+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T23:01:26+03:00",
    "id": "f73d9f9c96",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T23:02+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 8369.07,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech 910-007562 Mz Master 4 8 Tuşlu 8000dpi Bluetooth Kablosuz Performans Mouse 00301 Siyah Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945"
   },
   "f963953124": {
