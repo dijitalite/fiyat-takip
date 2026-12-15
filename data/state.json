@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-15T11:22:09+03:00",
+ "ev_ajan_son": "2026-12-15T11:23:27+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-13T18:57+03:00",
   "910-007562": "2026-12-13T21:54+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T11:24+03:00",
+ "last_check": "2026-12-15T11:26+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1338,14 +1338,14 @@
     "-": {
      "fiyat": 6147.66,
      "stokta": true,
-     "zaman": "2026-12-15T11:23+03:00"
+     "zaman": "2026-12-15T11:25+03:00"
     }
    },
    "id": "00939c3c7a",
    "in_stock": true,
    "last_alert_price": 6147.66,
    "last_error": "",
-   "last_seen": "2026-12-15T11:24+03:00",
+   "last_seen": "2026-12-15T11:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1399,6 +1399,17 @@
    "store": "trendyol.com",
    "title": "Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı",
    "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?merchantId=1235805"
+  },
+  "04d28a6363": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "04d28a6363",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=107870"
   },
   "0709a07c61": {
    "added": "2026-12-13T00:56+03:00",
@@ -2004,6 +2015,17 @@
    "title": "TeknoKapsül Logıtech 910-007562, Mx Master 4, Siyah, Bluetooth, 8000DPI, Lazer, 8 Tuşlu, Usb-C Den",
    "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6"
   },
+  "215425161e": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "215425161e",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=749197"
+  },
   "21a0ae4ba9": {
    "added": "2026-12-13T20:52+03:00",
    "cand_count": 0,
@@ -2370,6 +2392,17 @@
    "title": "Salomon SUPERCROSS 4 GTX Erkek Koşu Ayakkabısı L41731600",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388"
   },
+  "2e31e7d426": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "2e31e7d426",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=118442"
+  },
   "2e573221d8": {
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
@@ -2475,7 +2508,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-15T11:23+03:00",
+   "last_seen": "2026-12-15T11:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2586,7 +2619,7 @@
    "id": "35b39ec4eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:22+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2623,7 +2656,7 @@
    "id": "35d14d2d91",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:22+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2859,7 +2892,7 @@
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=kocamanlar-ayakkabi"
   },
   "3b2292c5b7": {
-   "added": "2026-12-15T11:22+03:00",
+   "added": "2026-12-15T11:24+03:00",
    "id": "3b2292c5b7",
    "product": "910-007562",
    "satici_adi": "",
@@ -3002,7 +3035,7 @@
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610265?vendorId=6061"
   },
   "40ce036388": {
-   "added": "2026-12-15T11:22+03:00",
+   "added": "2026-12-15T11:24+03:00",
    "id": "40ce036388",
    "product": "910-007562",
    "satici_adi": "",
@@ -3063,7 +3096,7 @@
    "id": "4160679e1e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:22+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3080,6 +3113,17 @@
    "store": "hepsiburada.com",
    "title": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED",
    "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
+  },
+  "418d0b5f76": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "418d0b5f76",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=968"
   },
   "4220d1078e": {
    "added": "2026-12-13T21:54+03:00",
@@ -3298,7 +3342,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:23+03:00",
+   "last_seen": "2026-12-15T11:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3754,12 +3798,41 @@
   },
   "6479291392": {
    "added": "2026-12-15T11:21+03:00",
+   "cand_count": 1,
+   "cand_price": 5739.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 5739.0,
+     "stokta": true,
+     "zaman": "2026-12-15T11:24+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:22:50+03:00",
    "id": "6479291392",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:24+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 5779.0,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 5739.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "3Devat",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "logitech MX Master 4 Kablosuz Mouse Açık Gri - 910-007563",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503"
   },
   "67078c1018": {
@@ -3843,6 +3916,17 @@
    "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/dp/B0DQF3RL4X?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
+  "6afd870330": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "6afd870330",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=105290"
   },
   "6b3669b5a3": {
    "added": "2026-12-13T18:25+03:00",
@@ -3979,11 +4063,11 @@
      "zaman": "2026-12-14T20:22+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:19:59+03:00",
+   "home_ts": "2026-12-15T11:23:14+03:00",
    "id": "6debbfd46e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:21+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4145,12 +4229,36 @@
   },
   "7600c54cca": {
    "added": "2026-12-15T11:21+03:00",
+   "cand_count": 1,
+   "cand_price": 6509.07,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6509.07,
+     "stokta": true,
+     "zaman": "2026-12-15T11:24+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:23:06+03:00",
    "id": "7600c54cca",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:24+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6509.07,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "techofuniverse",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse"
   },
   "76bd679287": {
@@ -4226,8 +4334,19 @@
    "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356?magaza=teksaat"
   },
+  "7a479b4ac2": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "7a479b4ac2",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1301975"
+  },
   "7b823d2f2e": {
-   "added": "2026-12-15T11:22+03:00",
+   "added": "2026-12-15T11:24+03:00",
    "id": "7b823d2f2e",
    "product": "910-007562",
    "satici_adi": "nepalbilisim",
@@ -4454,12 +4573,36 @@
   },
   "7d60773d3b": {
    "added": "2026-12-15T11:21+03:00",
+   "cand_count": 1,
+   "cand_price": 6509.07,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6509.07,
+     "stokta": true,
+     "zaman": "2026-12-15T11:24+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:22:58+03:00",
    "id": "7d60773d3b",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:24+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6509.07,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "tng",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng"
   },
   "8049d3e12f": {
@@ -4925,6 +5068,17 @@
    "store": "trendyol.com",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-1192053318?merchantId=587606"
   },
+  "90bd1a1f34": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "90bd1a1f34",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=449692"
+  },
   "917dbd1361": {
    "added": "2026-12-13T23:08+03:00",
    "ev": true,
@@ -4971,7 +5125,7 @@
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-unisex-ayakkabi-nf0a8d8xkx71-siyah-134956421"
   },
   "92787bc1ac": {
-   "added": "2026-12-15T11:22+03:00",
+   "added": "2026-12-15T11:24+03:00",
    "id": "92787bc1ac",
    "product": "910-007562",
    "satici_adi": "",
@@ -5123,6 +5277,17 @@
    "store": "pttavm.com",
    "title": "The North Face Clyffe İzolasyonlu Mid Unisex Su Geçirmez Bot NF0A8D8XKX71 Sığır Derisi",
    "url": "https://www.pttavm.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-sigir-derisi-p-1384308247"
+  },
+  "974efed11a": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "974efed11a",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=107656"
   },
   "97d4b4a094": {
    "added": "2026-12-13T18:03+03:00",
@@ -5430,13 +5595,27 @@
   },
   "a646d4dd10": {
    "added": "2026-12-15T11:21+03:00",
+   "home_ts": "2026-12-15T11:22:43+03:00",
    "id": "a646d4dd10",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "910-007562",
    "satici_adi": "Nefes Bilgisayar",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
+  },
+  "a8f1e987a2": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "a8f1e987a2",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=624588"
   },
   "a9823cc324": {
    "added": "2026-12-12T23:27+03:00",
@@ -5526,7 +5705,7 @@
    "id": "aae7332c41",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:22+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5615,6 +5794,17 @@
    "store": "pttavm.com",
    "title": "Casio A700W-1ADF Erkek Kol Saati",
    "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812"
+  },
+  "ac2ffcbb47": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "ac2ffcbb47",
+   "product": "910-007562",
+   "satici_adi": "Logitech MX Master 4 Kablosuz Lazer Mouse (16)",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=bilsoyteknoloji"
   },
   "ac4efcf107": {
    "added": "2026-12-13T23:05+03:00",
@@ -6180,6 +6370,17 @@
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=boyner"
   },
+  "b162eaa282": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "b162eaa282",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=749763"
+  },
   "b17f8080eb": {
    "added": "2026-12-14T02:36+03:00",
    "cand_count": 0,
@@ -6216,14 +6417,54 @@
    "title": "MLE.41910.LBV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9"
   },
+  "b19a24d63b": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "b19a24d63b",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=220053"
+  },
   "b1f9c9a92e": {
    "added": "2026-12-15T11:21+03:00",
+   "cand_count": 1,
+   "cand_price": 5739.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 5739.0,
+     "stokta": true,
+     "zaman": "2026-12-15T11:24+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:22:21+03:00",
    "id": "b1f9c9a92e",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:24+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 5779.0,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 5739.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "Tech Of Universe",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "logitech MX Master 4 Kablosuz Mouse Açık Gri - 910-007563",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939"
   },
   "b248b8b10b": {
@@ -6431,11 +6672,11 @@
      "zaman": "2026-12-14T22:28+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:06+03:00",
+   "home_ts": "2026-12-15T11:23:20+03:00",
    "id": "b9a8746f4e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:21+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6451,6 +6692,17 @@
    "store": "pttavm.com",
    "title": "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562",
    "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704"
+  },
+  "ba90f19172": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "ba90f19172",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836017"
   },
   "bb5e61ce11": {
    "added": "2026-12-13T19:30+03:00",
@@ -6884,11 +7136,11 @@
      "zaman": "2026-12-14T18:21+03:00"
     }
    },
-   "home_ts": "2026-12-15T10:20:12+03:00",
+   "home_ts": "2026-12-15T11:23:27+03:00",
    "id": "ce5c70f499",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T10:21+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7156,6 +7408,17 @@
    "title": "MSM6M974-BOSCH Uzun",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX"
   },
+  "d6474091d8": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "d6474091d8",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=166082"
+  },
   "d824de1092": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 1,
@@ -7192,7 +7455,10 @@
   },
   "d85c73b48f": {
    "added": "2026-12-15T11:21+03:00",
+   "home_ts": "2026-12-15T11:22:28+03:00",
    "id": "d85c73b48f",
+   "match": "model kodu sayfada yok",
+   "mismatch": true,
    "product": "910-007562",
    "satici_adi": "Nepal Bilişim",
    "source": "kaynak sitesi",
@@ -7468,7 +7734,7 @@
    "id": "e4671a0ee0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:22+03:00",
+   "last_seen": "2026-12-15T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7484,6 +7750,17 @@
    "store": "n11.com",
    "title": "Shakkkmarket Logitech 910-007562 Mx Master 4 Siyah Şarjlı Sessiz Siyah Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638"
+  },
+  "e6e3f21d94": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "e6e3f21d94",
+   "product": "910-007562",
+   "satici_adi": "",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=109465"
   },
   "e71107c220": {
    "added": "2026-12-13T20:52+03:00",
@@ -7594,14 +7871,49 @@
    "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35"
   },
+  "ebbd21c2d5": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "ebbd21c2d5",
+   "product": "910-007562",
+   "satici_adi": "TechOfUniverse",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=techofuniverse"
+  },
   "ecaf4958b8": {
    "added": "2026-12-15T11:21+03:00",
+   "cand_count": 1,
+   "cand_price": 6417.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6417.0,
+     "stokta": true,
+     "zaman": "2026-12-15T11:24+03:00"
+    }
+   },
+   "home_ts": "2026-12-15T11:22:35+03:00",
    "id": "ecaf4958b8",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-15T11:24+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6417.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "bilsoyteknoloji",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji"
   },
   "ed5c3a7f34": {
@@ -7691,6 +8003,17 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW"
   },
+  "efea605b8e": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "efea605b8e",
+   "product": "910-007562",
+   "satici_adi": "TNG",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=tng"
+  },
   "f2f2a2f037": {
    "added": "2026-12-13T23:05+03:00",
    "id": "f2f2a2f037",
@@ -7773,6 +8096,17 @@
    "store": "hepsiburada.com",
    "title": "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS"
+  },
+  "f4e04c9061": {
+   "added": "2026-12-15T11:24+03:00",
+   "ev": true,
+   "id": "f4e04c9061",
+   "product": "910-007562",
+   "satici_adi": "nepalbilisim",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim"
   },
   "f4e833e2bd": {
    "added": "2026-12-13T23:04+03:00",
@@ -8133,7 +8467,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T11:23+03:00",
+   "last_seen": "2026-12-15T11:25+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
