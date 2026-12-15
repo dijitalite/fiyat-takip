@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T19:49+03:00",
+ "guncelleme": "2026-12-15T19:52+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -449,6 +449,18 @@
      "fark": 12.2
     },
     {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 6699.0,
+     "stokta": true,
+     "son": "2026-12-15T19:52+03:00",
+     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 12.6
+    },
+    {
      "magaza": "pttavm.com",
      "satici": "Ucuz Sepet",
      "fiyat": 7421.57,
@@ -491,18 +503,6 @@
      "stokta": null,
      "son": "2026-12-15T19:46+03:00",
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-     "durum": "bekliyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "2026-12-15T11:27+03:00",
-     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "bekliyor",
      "en_ucuz": false,
      "onceki": null,

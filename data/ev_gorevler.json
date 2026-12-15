@@ -25,12 +25,6 @@
    "magaza": "memicioglu.com"
   },
   {
-   "id": "6479291392",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "92787bc1ac",
    "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
    "urun": "910-007562",
@@ -287,6 +281,12 @@
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
    "urun": "A700W-1ADF",
    "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "6479291392",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
   },
   {
    "id": "683487841a",
