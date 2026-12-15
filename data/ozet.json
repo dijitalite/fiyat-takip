@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T21:01+03:00",
+ "guncelleme": "2026-12-15T21:02+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -53,7 +53,7 @@
      "satici": "sayfa metni",
      "fiyat": 9099.0,
      "stokta": true,
-     "son": "2026-12-15T20:03+03:00",
+     "son": "2026-12-15T21:02+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -74,18 +74,6 @@
       "ts": "2026-12-14T00:45"
      },
      "fark": 6.8
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "AYMETDTM",
-     "fiyat": 9503.04,
-     "stokta": true,
-     "son": "2026-12-15T20:03+03:00",
-     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 9.7
     },
     {
      "magaza": "hepsiburada.com",
@@ -113,6 +101,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 55.9
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "ithalpazar",
+     "fiyat": 18446.0,
+     "stokta": true,
+     "son": "2026-12-15T21:02+03:00",
+     "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 113.0
     },
     {
      "magaza": "idefix.com",
@@ -168,7 +168,7 @@
      "satici": "",
      "fiyat": 2866.71,
      "stokta": true,
-     "son": "2026-12-15T20:03+03:00",
+     "son": "2026-12-15T21:02+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -183,7 +183,7 @@
      "satici": "",
      "fiyat": 2989.9,
      "stokta": true,
-     "son": "2026-12-15T20:03+03:00",
+     "son": "2026-12-15T21:02+03:00",
      "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -314,7 +314,7 @@
      "satici": "",
      "fiyat": 94465.6,
      "stokta": true,
-     "son": "2026-12-15T20:03+03:00",
+     "son": "2026-12-15T21:02+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -516,7 +516,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 8483.79,
      "stokta": true,
-     "son": "2026-12-15T20:03+03:00",
+     "son": "2026-12-15T21:02+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
      "durum": "izleniyor",
      "en_ucuz": false,
