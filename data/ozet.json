@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T13:38+03:00",
+ "guncelleme": "2026-12-15T13:40+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -41,7 +41,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -53,7 +53,7 @@
      "satici": "",
      "fiyat": 9099.0,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -83,7 +83,7 @@
      "satici": "AYMETDTM",
      "fiyat": 9503.04,
      "stokta": true,
-     "son": "2026-12-15T12:31+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -237,7 +237,7 @@
      "satici": "",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-15T12:31+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -274,17 +274,17 @@
    "kod": "55OLED810",
    "ad": "philips 4k 55 ince tv",
    "hedef": 75000.0,
-   "en_dusuk": 94790.49,
+   "en_dusuk": 94465.6,
    "en_dusuk_magaza": "n11.com",
    "gecmis": {
     "ilk": 96234.0,
     "ilk_ts": "2026-12-13T19:30",
-    "simdi": 94790.49,
-    "en_dusuk": 94790.49,
-    "en_dusuk_ts": "2026-12-15T10:18",
+    "simdi": 94465.6,
+    "en_dusuk": 94465.6,
+    "en_dusuk_ts": "2026-12-15T13:40",
     "en_yuksek": 96234.0,
     "dun": 95271.66,
-    "degisim_sayisi": 3,
+    "degisim_sayisi": 4,
     "seri": [
      [
       "2026-12-13T19:30",
@@ -301,6 +301,10 @@
      [
       "2026-12-15T10:18",
       94790.49
+     ],
+     [
+      "2026-12-15T13:40",
+      94465.6
      ]
     ]
    },
@@ -308,15 +312,15 @@
     {
      "magaza": "n11.com",
      "satici": "",
-     "fiyat": 94790.49,
+     "fiyat": 94465.6,
      "stokta": true,
-     "son": "2026-12-15T12:29+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": {
-      "fiyat": 96234.0,
-      "ts": "2026-12-15T00:37"
+      "fiyat": 94790.49,
+      "ts": "2026-12-15T10:18"
      },
      "fark": 0.0
     },
@@ -330,7 +334,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 3.2
+     "fark": 3.6
     },
     {
      "magaza": "pttavm.com",
@@ -342,7 +346,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 26.6
+     "fark": 27.0
     },
     {
      "magaza": "teknosa.com",
@@ -357,7 +361,7 @@
       "fiyat": 157934.73,
       "ts": "2026-12-14T17:24"
      },
-     "fark": 67.4
+     "fark": 68.0
     },
     {
      "magaza": "trendyol.com",
@@ -452,7 +456,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10499.99,
      "stokta": true,
-     "son": "2026-12-15T12:31+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -525,7 +529,7 @@
      "satici": "",
      "fiyat": 5548.88,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -564,7 +568,7 @@
      "satici": "",
      "fiyat": 6147.66,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -576,7 +580,7 @@
      "satici": "",
      "fiyat": 6268.0,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -603,7 +607,7 @@
      "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
      "fiyat": 6524.99,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -627,7 +631,7 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-15T13:38+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -724,7 +728,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-15T12:31+03:00",
+     "son": "2026-12-15T13:40+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?merchantId=693301",
      "durum": "izleniyor",
      "en_ucuz": true,
