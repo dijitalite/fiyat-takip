@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T20:03+03:00",
+ "guncelleme": "2026-12-15T20:05+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -440,21 +440,6 @@
      "fark": 0.0
     },
     {
-     "magaza": "bizdehesapli.com",
-     "satici": "",
-     "fiyat": 6268.0,
-     "stokta": true,
-     "son": "2026-12-15T20:02+03:00",
-     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6265.0,
-      "ts": "2026-12-14T11:04"
-     },
-     "fark": 5.3
-    },
-    {
      "magaza": "n11.com",
      "satici": "",
      "fiyat": 6417.0,
@@ -513,18 +498,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 8.0
-    },
-    {
-     "magaza": "xaser.com.tr",
-     "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
-     "fiyat": 6768.22,
-     "stokta": true,
-     "son": "2026-12-15T20:02+03:00",
-     "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 13.8
     },
     {
      "magaza": "pttavm.com",
