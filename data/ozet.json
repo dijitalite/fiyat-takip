@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T08:24+03:00",
+ "guncelleme": "2026-12-15T09:16+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -13,7 +13,7 @@
      "satici": "",
      "fiyat": 8499.0,
      "stokta": true,
-     "son": "2026-12-15T08:24+03:00",
+     "son": "2026-12-15T09:16+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -24,7 +24,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-15T08:24+03:00",
+     "son": "2026-12-15T09:16+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -338,15 +338,15 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": 6265.0,
+   "en_dusuk": 6268.0,
    "en_dusuk_magaza": "bizdehesapli.com",
    "magazalar": [
     {
      "magaza": "bizdehesapli.com",
      "satici": "",
-     "fiyat": 6265.0,
+     "fiyat": 6268.0,
      "stokta": true,
-     "son": "2026-12-15T08:24+03:00",
+     "son": "2026-12-15T09:16+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -361,7 +361,7 @@
      "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": 18.5
+     "fark": 18.4
     },
     {
      "magaza": "hepsiburada.com",
@@ -383,7 +383,7 @@
      "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-001-156340128",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "fark": 37.5
+     "fark": 37.4
     },
     {
      "magaza": "724alsak.com",
