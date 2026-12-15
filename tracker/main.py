@@ -401,10 +401,9 @@ def search_tokens(code: str) -> list[str]:
     return sorted(toks)
 
 
-def is_accessory(text: str) -> bool:
-    from .akakce import ACCESSORY_WORDS
-    low = text.lower().replace("-", " ")
-    return any(w in low for w in ACCESSORY_WORDS)
+def is_accessory(text: str, own_name: str = "") -> bool:
+    from .akakce import accessory_hit
+    return accessory_hit(text, own_name) is not None
 
 
 def links_from_search(raw: dict, store: str, code: str) -> list[str]:

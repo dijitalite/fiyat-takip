@@ -59,7 +59,8 @@ def akakce_offers(code: str, product: dict, sess: requests.Session, pages: list[
             continue
         parsed = akakce.parse_product(page)
         offers = akakce.usable_offers(parsed["offers"], code, product.get("haric_kodlar"),
-                                      require_code=not akakce.page_is_exact(url, code))
+                                      require_code=not akakce.page_is_exact(url, code),
+                                      own_name=str(product.get("ad") or ""))
         print(f"kaynak akakçe {code}: {len(parsed['offers'])} ilan, {len(offers)} uygun ({url})")
         for o in parsed["offers"]:
             print(f"   ham: {o.get('magaza','')[:18]:<18} {o.get('satici','')[:16]:<16} {o.get('fiyat')} "

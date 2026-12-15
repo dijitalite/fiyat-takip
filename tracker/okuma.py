@@ -42,10 +42,8 @@ def make_pass(html: str, url: str, product: dict) -> dict:
     if ok:
         # Başlığında aksesuar sözcüğü geçen ilan (ör. "55OLED810 TV kumandası") ürünün kendisi değildir.
         # Ürünün kendi adında geçen sözcük sayılmaz (kumanda takip ediliyorsa "kumanda" serbest).
-        from .akakce import ACCESSORY_WORDS
-        low = (r.title or "").lower()
-        own = str(product.get("ad") or "").lower()
-        hit = next((w for w in ACCESSORY_WORDS if w in low and w not in own), None)
+        from .akakce import accessory_hit
+        hit = accessory_hit(r.title or "", str(product.get("ad") or ""))
         if hit:
             ok, why = False, f"aksesuar ilanı (başlıkta '{hit}')"
     if ok:

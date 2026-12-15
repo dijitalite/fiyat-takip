@@ -27,9 +27,31 @@ from .prices import code_regex
 BASE = "https://www.akakce.com"
 TR = timezone(timedelta(hours=3))
 HEADERS = {"Accept-Language": "tr-TR,tr;q=0.9"}
-ACCESSORY_WORDS = ("aparat", "yedek", "uyumlu", "kordon kayış", "kayışı", "kılıf", "koruyucu", "şarj kablosu",
-                   "parça", "kapak", "hazne", "kumanda", "askı aparatı", "duvar askı", "ekran koruyucu",
-                   "adaptör", "kablosu", "batarya")
+# Aksesuar ilanı belirten sözcükler. TAM KELİME olarak aranır: "kablosu" sözcüğü "kablosuz"
+# içinde, "kapak" sözcüğü "kapaklı" içinde eşleşmez (bu hata gerçek ilanları elemişti).
+ACCESSORY_WORDS = ("aparat", "aparatı", "yedek", "uyumlu", "kordon kayış", "kayışı", "kılıf", "kılıfı",
+                   "koruyucu", "koruyucusu", "şarj kablosu", "yedek parça", "parçası", "kapak", "kapağı",
+                   "hazne", "haznesi", "kumanda", "kumandası", "askı aparatı", "duvar askısı",
+                   "ekran koruyucu", "adaptör", "adaptörü", "batarya", "bataryası")
+
+
+def _fold(t: str) -> str:
+    """Büyük/küçük harf ve ı/i farkını yok sayan karşılaştırma biçimi."""
+    return (t.replace("İ", "i").replace("I", "i").lower().replace("ı", "i").replace("i\u0307", "i")
+            .replace("-", " "))
+
+
+_ACC_RX = [(w, re.compile(r"(?<![0-9a-zçğöşüâî])" + re.escape(_fold(w)) + r"(?![0-9a-zçğöşüâî])"))
+           for w in ACCESSORY_WORDS]
+
+
+def accessory_hit(title: str, own_name: str = "") -> str | None:
+    """Başlıkta aksesuar sözcüğü (tam kelime) varsa onu döndürür. Ürünün kendi adında geçen sözcük sayılmaz."""
+    t, own = _fold(title or ""), _fold(own_name or "")
+    for w, rx in _ACC_RX:
+        if rx.search(t) and not rx.search(own):
+            return w
+    return None
 STALE_HOURS = 24
 
 
@@ -84,7 +106,7 @@ def page_is_exact(url: str, model_code: str) -> bool:
 
 
 def usable_offers(offers: list[dict], model_code: str, exclude_codes: list[str] | None = None,
-                  now: datetime | None = None, require_code: bool = True) -> list[dict]:
+                  now: datetime | None = None, require_code: bool = True, own_name: str = "") -> list[dict]:
     """Bu ürüne (bu varyanta) ait, güncel ve gerçek satıcı ilanlarını döndürür.
 
     require_code=False: sayfa zaten tam kodun sayfası; başlığında kod yazmayan ilanlar da kabul edilir
@@ -99,8 +121,7 @@ def usable_offers(offers: list[dict], model_code: str, exclude_codes: list[str] 
             continue
         if any(e.search(title) for e in ex):
             continue
-        low = o["baslik"].lower()
-        if any(w in low for w in ACCESSORY_WORDS):
+        if accessory_hit(o["baslik"], own_name):
             continue
         try:
             age_h = (now - datetime.fromisoformat(o["guncelleme"])).total_seconds() / 3600

@@ -427,3 +427,14 @@ def test_alert_only_target_or_product_low():
     p = {"ad": "x", "hedef_fiyat": 800}
     assert m.alert_blocked(st, a, p, Event("dusus", 1000, 850, "", False))
     assert m.alert_blocked(st, a, p, Event("hedef", 1000, 790, "", False)) is None
+
+
+def test_accessory_words_are_whole_words():
+    from tracker.akakce import accessory_hit
+    assert accessory_hit("Logitech MX Master 4 Şarjlı Kablosuz Mouse") is None      # 'kablosu' ⊄ 'kablosuz'
+    assert accessory_hit("Bosch blender, kapaklı hazneli set") is None              # 'kapak' ⊄ 'kapaklı'
+    assert accessory_hit("PHILIPS 55OLED810 TV KUMANDASI") == "kumandası"
+    assert accessory_hit("Logitech MX Master 4 Şarj Kablosu") == "şarj kablosu"
+    assert accessory_hit("Casio A700W uyumlu KAYIŞI") in ("uyumlu", "kayışı")
+    assert accessory_hit("TV kumandası", own_name="Philips kumanda") == "kumandası"
+    assert accessory_hit("Philips kumanda", own_name="Philips kumanda") is None
