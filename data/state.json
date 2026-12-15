@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-14T18:22:55+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-15T17:03+03:00",
+ "last_check": "2026-12-15T17:16+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1345,7 +1345,7 @@
    "in_stock": true,
    "last_alert_price": 6147.66,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1547,7 +1547,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "pttavm.com",
    "title": "Salomon Supercross 4 Gtx Erkek Outdoor Ayakkabı L41731600",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118"
@@ -1867,7 +1867,7 @@
    "product": "L41731600",
    "satici_adi": "AtlasKamp",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 42.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=atlaskamp"
@@ -1946,7 +1946,7 @@
    "product": "L41731600",
    "satici_adi": "YILDIZAYAKKABI62",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=yildizayakkabi62"
@@ -1996,7 +1996,7 @@
    "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q"
   },
@@ -2120,7 +2120,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615"
@@ -2169,7 +2169,7 @@
    "product": "L41731600",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLBG2T4Q?condition=NEW"
   },
@@ -2219,7 +2219,7 @@
    "product": "L41731600",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DLB9LCY6?condition=NEW"
   },
@@ -2305,7 +2305,7 @@
    "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0B51Y16T3"
   },
@@ -2377,7 +2377,7 @@
    "product": "L41731600",
    "satici_adi": "Sporvol",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sporvol"
@@ -2413,7 +2413,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "title": "Salomon Supercross 4 Gtx Erkek Ayakkabı -",
    "url": "https://www.hepsiburada.com/supercross-4-gtx-erkek-ayakkabi-l41731600-pm-HBC0000I95CDR"
@@ -2449,7 +2449,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "pttavm.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Koşu Ayakkabısı L41731600",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388"
@@ -2562,7 +2562,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix.com",
    "title": "Salomon Supercross 4 Gtx Erkek Siyah Koşu & Antrenman Ayakkabı L41731600",
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001469"
@@ -2599,7 +2599,7 @@
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2795,7 +2795,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "title": "Salomon Supercross 4 Gtx Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5"
@@ -2867,7 +2867,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "pttavm.com",
    "title": "Salomon Süpercross 4 Gtx Gore-Tex® L41731600 Outdoor Erkek Spor Ayakkabı",
    "url": "https://www.pttavm.com/salomon-supercross-4-gtx-gore-tex-l41731600-outdoor-erkek-spor-ayakkabi-p-966981109"
@@ -2940,7 +2940,7 @@
    "product": "L41731600",
    "satici_adi": "SlalomSport",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon Supercross 4 Gtx Erkek Outdoor Ayakkabısı - Siyah L41731600 42 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=slalomsport"
@@ -2977,7 +2977,7 @@
    "product": "L41731600",
    "satici_adi": "KOCAMANLAR-AYAKKABI",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 40 1/2 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=kocamanlar-ayakkabi"
@@ -3052,7 +3052,7 @@
    "product": "L41731600",
    "satici_adi": "SPX",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=spx"
@@ -3088,7 +3088,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "title": "Salomon Supercross 4 GTX Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA"
@@ -3113,7 +3113,7 @@
    "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0BS9QP1TK"
   },
@@ -3169,7 +3169,7 @@
    "id": "40ce036388",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3552,7 +3552,7 @@
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3986,7 +3986,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix.com",
    "title": "Salomon Supercross 4 Gtx Erkek Siyah Koşu & Antrenman Ayakkabı L41731600",
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001470"
@@ -4446,7 +4446,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885"
@@ -4664,7 +4664,7 @@
    "product": "L41731600",
    "satici_adi": "Vakanakamp",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 42.5 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=vakanakamp"
@@ -4929,7 +4929,7 @@
    "product": "L41731600",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0B51Y16T3?condition=NEW"
   },
@@ -4965,7 +4965,7 @@
    "product": "L41731600",
    "satici_adi": "MantaOutdoor",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 47 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=mantaoutdoor"
@@ -5039,7 +5039,7 @@
    "product": "L41731600",
    "satici_adi": "dalkılıçspor",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=dalkilicspor"
@@ -5126,7 +5126,7 @@
    "product": "L41731600",
    "satici_adi": "Sportive",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sportive"
@@ -5391,7 +5391,7 @@
    "id": "92787bc1ac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5514,7 +5514,7 @@
    "product": "L41731600",
    "satici_adi": "Maxioutlet",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=maxioutlet"
@@ -5638,7 +5638,7 @@
    "mismatch": true,
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLB9LCY6"
   },
@@ -6227,7 +6227,7 @@
    "in_stock": true,
    "last_alert_price": 5548.88,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -6986,7 +6986,7 @@
    "product": "L41731600",
    "satici_adi": "pointspor",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=pointspor"
@@ -7320,7 +7320,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 Siyah 45 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-siyah-95595917"
@@ -7356,7 +7356,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "hepsiburada.com",
    "title": "Salomon Supercross 4 Gtx Siyah Erkek Gore-Tex Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/supercross-4-gtx-siyah-erkek-gore-tex-kosu-ayakkabisi-l41731600-pm-HBC0000GY5WL8"
@@ -7392,7 +7392,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix.com",
    "title": "Salomon Supercross 4 Gtx Erkek Siyah Koşu & Antrenman Ayakkabı L41731600",
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001473"
@@ -8039,7 +8039,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770"
@@ -8344,7 +8344,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "pttavm.com",
    "title": "Salomon Supercross 4 Gore-Tex Siyah Erkek Koşu & Antrenman Ayakkabısı L41731600",
    "url": "https://www.pttavm.com/salomon-supercross-4-gore-tex-siyah-erkek-kosu-antrenman-ayakkabisi-l41731600-p-2001095691"
@@ -8808,7 +8808,7 @@
    "product": "L41731600",
    "satici_adi": "Monosport",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=monosport"
@@ -9090,7 +9090,7 @@
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-15T17:03+03:00",
+   "last_seen": "2026-12-15T17:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9140,7 +9140,7 @@
    "product": "L41731600",
    "satici_adi": "ÜCRETSİZ KARGO Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah (3) 8.460,89 TL SEPETTE 7.614,80 TL",
    "source": "diğer satıcı",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "title": "Salomon Supercross 4 Gtx Erkek Patika Koşu Ayakkabısı L41731600 Siyah 44 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-patika-kosu-ayakkabisi-l41731600-siyah-45382885?magaza=sporset"
@@ -9176,7 +9176,7 @@
    ],
    "product": "L41731600",
    "source": "pazaryeri arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix.com",
    "title": "Salomon Supercross 4 Gtx Erkek Siyah Koşu & Antrenman Ayakkabı L41731600",
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001467"
