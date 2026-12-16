@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T23:11:15+03:00",
+ "ev_ajan_son": "2026-12-16T23:11:49+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -3285,11 +3285,11 @@
      "zaman": "2026-12-16T03:45+03:00"
     }
    },
-   "home_ts": "2026-12-16T16:37:31+03:00",
+   "home_ts": "2026-12-16T23:11:48+03:00",
    "id": "4ce61ced57",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T16:38+03:00",
+   "last_seen": "2026-12-16T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7574,11 +7574,11 @@
      "zaman": "2026-12-16T05:51+03:00"
     }
    },
-   "home_ts": "2026-12-16T22:05:06+03:00",
+   "home_ts": "2026-12-16T23:11:30+03:00",
    "id": "edf6f49b14",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T22:11+03:00",
+   "last_seen": "2026-12-16T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8166,12 +8166,12 @@
      "zaman": "2026-12-16T09:05+03:00"
     }
    },
-   "home_ts": "2026-12-16T22:05:13+03:00",
+   "home_ts": "2026-12-16T23:11:37+03:00",
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_alert_price": 6268.0,
    "last_error": "",
-   "last_seen": "2026-12-16T22:11+03:00",
+   "last_seen": "2026-12-16T23:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
