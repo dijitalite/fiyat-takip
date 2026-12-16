@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T15:24+03:00",
+ "guncelleme": "2026-12-16T15:26+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -64,21 +64,6 @@
      "fark": 3.9
     },
     {
-     "magaza": "pttavm.com",
-     "satici": "AYMETDTM",
-     "fiyat": 9107.08,
-     "stokta": true,
-     "son": "2026-12-16T14:21+03:00",
-     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 9503.04,
-      "ts": "2026-12-16T02:33"
-     },
-     "fark": 5.2
-    },
-    {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 9249.0,
@@ -92,6 +77,21 @@
       "ts": "2026-12-14T00:45"
      },
      "fark": 6.8
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "AYMETDTM",
+     "fiyat": 9475.08,
+     "stokta": true,
+     "son": "2026-12-16T15:26+03:00",
+     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": {
+      "fiyat": 9107.08,
+      "ts": "2026-12-16T11:06"
+     },
+     "fark": 9.4
     },
     {
      "magaza": "hepsiburada.com",
@@ -256,7 +256,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-16T14:21+03:00",
+     "son": "2026-12-16T15:26+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -321,7 +321,7 @@
      "satici": "",
      "fiyat": 94465.6,
      "stokta": true,
-     "son": "2026-12-16T14:21+03:00",
+     "son": "2026-12-16T15:26+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -674,7 +674,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-16T14:21+03:00",
+     "son": "2026-12-16T15:26+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
