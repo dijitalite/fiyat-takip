@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T13:19:14+03:00",
+ "ev_ajan_son": "2026-12-16T13:22:14+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -1262,7 +1262,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-16T13:21+03:00",
+ "last_check": "2026-12-16T13:22+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1766,7 +1766,7 @@
    "added": "2026-12-13T18:25+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 3723.05,
+   "confirmed_price": null,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
@@ -1782,26 +1782,20 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-15T12:35:27+03:00",
+   "home_ts": "2026-12-16T13:21:12+03:00",
    "id": "181fe1cc75",
-   "in_stock": true,
+   "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-14T11:05+03:00",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
-   "offers": [
-    {
-     "fiyat": 3723.05,
-     "satici": "",
-     "stokta": true
-    }
-   ],
+   "last_seen": "2026-12-16T13:22+03:00",
+   "match": "ürün satışta değil ('öne çıkan teklif yok')",
+   "mismatch": false,
+   "offers": [],
    "product": "A700W-1ADF",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "amazon.com.tr",
-   "title": "Casio A700W-1ADF Kol Saati, Retro, Digital, Gri, Unisex : Amazon.com.tr: Moda",
+   "title": "Casio A700WMG-9ADF Kol Saati, Retro, Digital, Altın Sarısı, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW"
   },
   "18a4196101": {
@@ -1902,29 +1896,29 @@
   },
   "20dc7ab2db": {
    "added": "2026-12-13T21:54+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 10814.06,
    "confirmed_price": 9803.1,
    "confirmed_seller": "öne çıkan satıcı",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
     "öne çıkan satıcı": {
-     "fiyat": 9817.46,
+     "fiyat": 10814.06,
      "stokta": true,
-     "zaman": "2026-12-15T11:36+03:00"
+     "zaman": "2026-12-16T13:22+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:55:46+03:00",
+   "home_ts": "2026-12-16T13:21:43+03:00",
    "id": "20dc7ab2db",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 9817.46,
+     "fiyat": 10814.06,
      "satici": "öne çıkan satıcı",
      "stokta": true
     }
@@ -2440,11 +2434,11 @@
      "zaman": "2026-12-16T00:25+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:56:16+03:00",
+   "home_ts": "2026-12-16T13:22:14+03:00",
    "id": "35b150a474",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3105,11 +3099,11 @@
      "zaman": "2026-12-16T06:57+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:55:30+03:00",
+   "home_ts": "2026-12-16T13:21:26+03:00",
    "id": "4220d1078e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4683,28 +4677,28 @@
   },
   "8f69d591cc": {
    "added": "2026-12-13T18:57+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 95031.08,
    "confirmed_price": 96234.0,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 96234.0,
+     "fiyat": 95031.08,
      "stokta": true,
-     "zaman": "2026-12-16T00:17+03:00"
+     "zaman": "2026-12-16T13:22+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:55:54+03:00",
+   "home_ts": "2026-12-16T13:21:51+03:00",
    "id": "8f69d591cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 96234.0,
+     "fiyat": 95031.08,
      "satici": "",
      "stokta": true
     }
@@ -4765,11 +4759,11 @@
      "zaman": "2026-12-16T12:16+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:13:41+03:00",
+   "home_ts": "2026-12-16T13:19:27+03:00",
    "id": "92787bc1ac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4837,11 +4831,11 @@
      "zaman": "2026-12-16T06:57+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:55:37+03:00",
+   "home_ts": "2026-12-16T13:21:34+03:00",
    "id": "94a65f05e7",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5269,7 +5263,7 @@
    "confirmed_price": 13500.0,
    "confirmed_seller": "Blacktech",
    "ev": true,
-   "fail_count": 1,
+   "fail_count": 2,
    "hist_last": {
     "Blacktech": {
      "fiyat": 13500.0,
@@ -5277,7 +5271,7 @@
      "zaman": "2026-12-16T02:39+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:13:55+03:00",
+   "home_ts": "2026-12-16T13:19:42+03:00",
    "id": "a9823cc324",
    "in_stock": true,
    "last_error": "HTTP 403",
@@ -5501,11 +5495,11 @@
      "zaman": "2026-12-15T18:40+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:14:21+03:00",
+   "home_ts": "2026-12-16T13:20:04+03:00",
    "id": "ad7b37f37a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5536,12 +5530,12 @@
      "zaman": "2026-12-15T20:03+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:14:32+03:00",
+   "home_ts": "2026-12-16T13:20:11+03:00",
    "id": "afbdc0c333",
    "in_stock": true,
    "last_alert_price": 5548.88,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -6080,11 +6074,11 @@
      "zaman": "2026-12-16T03:45+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:14:41+03:00",
+   "home_ts": "2026-12-16T13:20:20+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6615,11 +6609,11 @@
      "zaman": "2026-12-15T18:40+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:14:12+03:00",
+   "home_ts": "2026-12-16T13:19:54+03:00",
    "id": "c999a3543d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6878,11 +6872,11 @@
      "zaman": "2026-12-16T00:25+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:56:02+03:00",
+   "home_ts": "2026-12-16T13:21:58+03:00",
    "id": "d20bae478a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6915,11 +6909,11 @@
      "zaman": "2026-12-16T00:25+03:00"
     }
    },
-   "home_ts": "2026-12-16T06:56:09+03:00",
+   "home_ts": "2026-12-16T13:22:06+03:00",
    "id": "d336f45857",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T06:57+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7140,11 +7134,11 @@
      "zaman": "2026-12-16T03:45+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:14:48+03:00",
+   "home_ts": "2026-12-16T13:20:27+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7181,7 +7175,7 @@
    "confirmed_price": 5950.0,
    "confirmed_seller": "Ucuzbudur.com",
    "ev": true,
-   "fail_count": 16,
+   "fail_count": 17,
    "hist_last": {
     "Ucuzbudur.com": {
      "fiyat": 5950.0,
@@ -7189,7 +7183,7 @@
      "zaman": "2026-12-15T11:29+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:14:56+03:00",
+   "home_ts": "2026-12-16T13:20:36+03:00",
    "id": "e343b736d4",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -7218,7 +7212,7 @@
    "confirmed_price": 3331.15,
    "confirmed_seller": "Megasaat",
    "ev": true,
-   "fail_count": 49,
+   "fail_count": 50,
    "hist_last": {
     "Megasaat": {
      "fiyat": 3331.15,
@@ -7226,7 +7220,7 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:15:06+03:00",
+   "home_ts": "2026-12-16T13:20:45+03:00",
    "id": "e3de7d02a5",
    "in_stock": true,
    "last_error": "stokta yok (fiyat gösterilmiyor)",
@@ -7514,11 +7508,11 @@
      "zaman": "2026-12-16T05:51+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:15:17+03:00",
+   "home_ts": "2026-12-16T13:20:53+03:00",
    "id": "edf6f49b14",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7537,16 +7531,25 @@
   },
   "eeb62100c6": {
    "added": "2026-12-14T12:18+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
-   "home_ts": "2026-12-15T12:35:38+03:00",
+   "fail_count": 0,
+   "home_ts": "2026-12-16T13:21:20+03:00",
    "id": "eeb62100c6",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-16T13:22+03:00",
+   "match": "ürün satışta değil ('öne çıkan teklif yok')",
+   "mismatch": false,
+   "offers": [],
    "product": "A700W-1ADF",
    "satici_adi": "tüm satıcılar",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "Casio A700WMG-9ADF Kol Saati, Retro, Digital, Altın Sarısı, Unisex : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW"
   },
   "eed9b4fb9f": {
@@ -8056,12 +8059,12 @@
      "zaman": "2026-12-16T09:05+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:15:25+03:00",
+   "home_ts": "2026-12-16T13:21:05+03:00",
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_alert_price": 6268.0,
    "last_error": "",
-   "last_seen": "2026-12-16T12:16+03:00",
+   "last_seen": "2026-12-16T13:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
