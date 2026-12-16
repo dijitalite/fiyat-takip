@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T11:05+03:00",
+ "guncelleme": "2026-12-16T11:06+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -61,6 +61,21 @@
      "fark": 5.1
     },
     {
+     "magaza": "pttavm.com",
+     "satici": "AYMETDTM",
+     "fiyat": 9107.08,
+     "stokta": true,
+     "son": "2026-12-16T11:06+03:00",
+     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": {
+      "fiyat": 9503.04,
+      "ts": "2026-12-16T02:33"
+     },
+     "fark": 5.2
+    },
+    {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 9249.0,
@@ -74,18 +89,6 @@
       "ts": "2026-12-14T00:45"
      },
      "fark": 6.8
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "AYMETDTM",
-     "fiyat": 9503.04,
-     "stokta": true,
-     "son": "2026-12-16T10:03+03:00",
-     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 9.7
     },
     {
      "magaza": "hepsiburada.com",
@@ -311,7 +314,7 @@
      "satici": "",
      "fiyat": 94465.6,
      "stokta": true,
-     "son": "2026-12-16T10:03+03:00",
+     "son": "2026-12-16T11:06+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -519,7 +522,7 @@
      "satici": "",
      "fiyat": 7199.0,
      "stokta": true,
-     "son": "2026-12-16T10:03+03:00",
+     "son": "2026-12-16T11:06+03:00",
      "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -555,7 +558,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 8483.79,
      "stokta": true,
-     "son": "2026-12-16T10:03+03:00",
+     "son": "2026-12-16T11:06+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -660,24 +663,24 @@
      "fark": 0.0
     },
     {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-16T10:03+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
      "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
      "son": "2026-12-16T10:06+03:00",
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-16T11:06+03:00",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
