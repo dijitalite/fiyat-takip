@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T20:58:10+03:00",
+ "ev_ajan_son": "2026-12-16T20:59:39+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -1278,7 +1278,7 @@
   "MSM6M974|epey": "2026-12-16T18:46:39+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-16T20:58+03:00",
+ "last_check": "2026-12-16T21:00+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4313,14 +4313,14 @@
     "-": {
      "fiyat": 4955.37,
      "stokta": true,
-     "zaman": "2026-12-15T20:03+03:00"
+     "zaman": "2026-12-16T21:00+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:02+03:00",
+   "home_ts": "2026-12-16T20:58:20+03:00",
    "id": "7c215481ce",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4777,11 +4777,11 @@
      "zaman": "2026-12-16T12:16+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:09+03:00",
+   "home_ts": "2026-12-16T20:58:28+03:00",
    "id": "92787bc1ac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5289,11 +5289,11 @@
      "zaman": "2026-12-16T02:39+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:20+03:00",
+   "home_ts": "2026-12-16T20:58:40+03:00",
    "id": "a9823cc324",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5515,11 +5515,11 @@
      "zaman": "2026-12-16T18:46+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:40+03:00",
+   "home_ts": "2026-12-16T20:58:58+03:00",
    "id": "ad7b37f37a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5550,12 +5550,12 @@
      "zaman": "2026-12-16T16:37+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:47+03:00",
+   "home_ts": "2026-12-16T20:59:06+03:00",
    "id": "afbdc0c333",
    "in_stock": true,
    "last_alert_price": 5548.88,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -6129,11 +6129,11 @@
      "zaman": "2026-12-16T03:45+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:56+03:00",
+   "home_ts": "2026-12-16T20:59:15+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6671,11 +6671,11 @@
      "zaman": "2026-12-16T18:46+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:52:30+03:00",
+   "home_ts": "2026-12-16T20:58:49+03:00",
    "id": "c999a3543d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7196,11 +7196,11 @@
      "zaman": "2026-12-16T03:45+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:53:03+03:00",
+   "home_ts": "2026-12-16T20:59:21+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T19:54+03:00",
+   "last_seen": "2026-12-16T21:00+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7237,7 +7237,7 @@
    "confirmed_price": 5950.0,
    "confirmed_seller": "Ucuzbudur.com",
    "ev": true,
-   "fail_count": 23,
+   "fail_count": 24,
    "hist_last": {
     "Ucuzbudur.com": {
      "fiyat": 5950.0,
@@ -7245,7 +7245,7 @@
      "zaman": "2026-12-15T11:29+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:53:11+03:00",
+   "home_ts": "2026-12-16T20:59:29+03:00",
    "id": "e343b736d4",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -7274,7 +7274,7 @@
    "confirmed_price": 3331.15,
    "confirmed_seller": "Megasaat",
    "ev": true,
-   "fail_count": 56,
+   "fail_count": 57,
    "hist_last": {
     "Megasaat": {
      "fiyat": 3331.15,
@@ -7282,7 +7282,7 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-16T19:53:21+03:00",
+   "home_ts": "2026-12-16T20:59:39+03:00",
    "id": "e3de7d02a5",
    "in_stock": true,
    "last_error": "stokta yok (fiyat gösterilmiyor)",
