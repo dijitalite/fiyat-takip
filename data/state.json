@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T18:47:35+03:00",
+ "ev_ajan_son": "2026-12-16T18:48:23+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -3152,11 +3152,11 @@
      "zaman": "2026-12-15T23:12+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:16:53+03:00",
+   "home_ts": "2026-12-16T18:48:05+03:00",
    "id": "42ae402542",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:17+03:00",
+   "last_seen": "2026-12-16T18:48+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3925,11 +3925,11 @@
      "zaman": "2026-12-16T05:52+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:17:01+03:00",
+   "home_ts": "2026-12-16T18:48:14+03:00",
    "id": "72f2d83e28",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:17+03:00",
+   "last_seen": "2026-12-16T18:48+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4957,11 +4957,11 @@
      "zaman": "2026-12-15T18:40+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:17:08+03:00",
+   "home_ts": "2026-12-16T18:48:21+03:00",
    "id": "97d4b4a094",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-16T12:17+03:00",
+   "last_seen": "2026-12-16T18:48+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -6634,11 +6634,11 @@
      "zaman": "2026-12-15T23:14+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:16:38+03:00",
+   "home_ts": "2026-12-16T18:47:49+03:00",
    "id": "c90874a6b6",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:17+03:00",
+   "last_seen": "2026-12-16T18:48+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7979,11 +7979,11 @@
      "zaman": "2026-12-15T23:02+03:00"
     }
    },
-   "home_ts": "2026-12-16T12:16:46+03:00",
+   "home_ts": "2026-12-16T18:47:58+03:00",
    "id": "f73d9f9c96",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T12:17+03:00",
+   "last_seen": "2026-12-16T18:48+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
