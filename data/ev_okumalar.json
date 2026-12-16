@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-17T01:21:05+03:00",
+  "ts": "2026-12-17T01:22:30+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 70
+  "okunan": 80
  },
  "okumalar": {
   "yon|5a43aa9eba": {
@@ -47330,6 +47330,1698 @@
         "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
         "kap": "Satın Alma Rehberi",
         "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "edf6f49b14": {
+   "url": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+   "ts": "2026-12-17T01:21:15+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - Fiyatı",
+      "ld": [
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"Product\",\n \"@id\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\",\n \"manufacturer\": \"MONDAINE\",\n \"image\": {\n  \"type\": \"ImageObject\",\n  \"contentUrl\": [\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/337e8d64-ad3a-330d-aa21-74cda12f4016\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/e3c3d077-0f8c-3ccb-98fa-0b932c321501\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/b986f802-4534-3ef0-9f38-029da4b08c54\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/d7a55c06-9cbf-3bd5-add9-c8ae97730394\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/bad90823-992d-31d6-9ad1-1fbb0159dab9\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/0d072d3c-e925-333e-ab6a-e7cee2879ad3\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/4a610deb-d6aa-3a41-9d5f-055d3e4da096\/1_org_zoom.jpg\"\n  ],\n  \"embeddedTextCaption\": [\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 1\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 2\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 3\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 4\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 5\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 6\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 7\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 8\"\n  ]\n },\n \"description\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"sku\": \"946566201\",\n \"color\": \"Silver\",\n \"pattern\": \"Saat\",\n \"audience\": {\n  \"@type\": \"PeopleAudience\",\n  \"suggestedGender\": \"male\"\n },\n \"brand\": {\n  \"@type\": \"Brand\",\n  \"name\": \"MONDAINE\"\n },\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"url\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n  \"priceCurrency\": \"TRY\",\n  \"price\": \"23550.00\",\n  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n  \"availability\": \"https:\/\/schema.org\/InStock\",\n  \"hasMerchantReturnPolicy\": {\n   \"@type\": \"MerchantReturnPolicy\",\n   \"applicableCountry\": \"TR\",\n   \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n   \"merchantReturnDays\": 15,\n   \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n   \"returnMethod\": [\n    \"https:\/\/schema.org\/ReturnAtKiosk\",\n    \"https:\/\/schema.org\/ReturnByMail\"\n   ],\n   \"inStoreReturnsOffered\": \"False\",\n   \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n  },\n  \"shippingDetails\": {\n   \"@context\": \"https:\/\/schema.org\/\",\n   \"@type\": \"OfferShippingDetails\",\n   \"shippingRate\": {\n    \"@type\": \"MonetaryAmount\",\n    \"value\": \"49.99\",\n    \"currency\": \"TRY\"\n   },\n   \"shippingDestination\": {\n    \"@type\": \"DefinedRegion\",\n    \"addressCountry\": \"TR\"\n   },\n   \"deliveryTime\": {\n    \"@type\": \"ShippingDeliveryTime\",\n    \"businessDays\": {\n     \"@type\": \"OpeningHoursSpecification\",\n     \"dayOfWeek\": [\n      \"https:\/\/schema.org\/Monday\",\n      \"https:\/\/schema.org\/Tuesday\",\n      \"https:\/\/schema.org\/Wednesday\",\n      \"https:\/\/schema.org\/Thursday\",\n      \"https:\/\/schema.org\/Friday\",\n      \"https:\/\/schema.org\/Saturday\",\n      \"https:\/\/schema.org\/Sunday\"\n     ]\n    },\n    \"handlingTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"0\",\n     \"maxValue\": \"2\"\n    },\n    \"cutoffTime\": \"16:30-08:30\",\n    \"transitTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"1\",\n     \"maxValue\": \"6\"\n    }\n   }\n  }\n },\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-mle-41210-lbv-erkek-kol-saati-p-946566397\",\n  \"https:\/\/www.trendyol.com\/skagen\/skw6374-erkek-kol-saati-p-2581147\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-ldv-erkek-kol-saati-p-946565957\",\n  \"https:\/\/www.trendyol.com\/mondaine\/evo2-mse-35110-lcv-kol-saati-p-929578488\",\n  \"https:\/\/www.trendyol.com\/daniel-klein\/orijinal-dke-6-11025-1-arcadia-erkek-kol-saati-3-atm-su-gecirmez-2-yil-garantili-p-1094184924\",\n  \"https:\/\/www.trendyol.com\/mondaine\/a667-30360-11sbbv-erkek-kol-saati-p-1160707740\",\n  \"https:\/\/www.trendyol.com\/daniel-wellington\/classic-black-canvas-silver-dw00600944-erkek-kol-saati-p-1220232423\",\n  \"https:\/\/www.trendyol.com\/homies\/oriijinal-hediyelik-takvimli-erkek-kol-saati-gumus-renk-celik-kordon-japon-mekanizma-hme2081c1-p-1141387412\"\n ],\n \"additionalProperty\": [\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Çapı\",\n   \"unitText\": \"41 mm\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Renk\",\n   \"unitText\": \"Gümüş\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Materyali\",\n   \"unitText\": \"Çelik\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kordon Renk\",\n   \"unitText\": \"Siyah\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kordon Materyali\",\n   \"unitText\": \"Deri\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Su Geçirmezlik\",\n   \"unitText\": \"5 ATM\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Cam Tipi\",\n   \"unitText\": \"Safir\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Mekanizma\",\n   \"unitText\": \"Solar\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Cam Şekli\",\n   \"unitText\": \"Düz\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Garanti Süresi\",\n   \"unitText\": \"2 Yıl\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Materyal Bileşeni\",\n   \"unitText\": \"Çelik\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Renk\",\n   \"unitText\": \"Gümüş\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Menşei\",\n   \"unitText\": \"CH\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Bakım Talimatları (Genel)\",\n   \"unitText\": \"Nemli bir bezle silin.\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Batarya Türü\",\n   \"unitText\": \"Alkalin\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Batarya Boyutu\",\n   \"unitText\": \"Uygulanabilir Değil\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kadran Renk\",\n   \"unitText\": \"Beyaz\"\n  }\n ]\n}",
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"WebPage\",\n \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\",\n \"description\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"url\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n \"inLanguage\": \"tr-TR\",\n \"primaryImageOfPage\": \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3\/1_org_zoom.jpg\",\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/erkek-x-g2\",\n  \"https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27\",\n  \"https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34\",\n  \"https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\"\n ],\n \"breadcrumb\": {\n  \"@type\": \"BreadcrumbList\",\n  \"numberOfItems\": 6,\n  \"itemListElement\": [\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 1,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\",\n     \"name\": \"Trendyol\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-x-g2\",\n     \"name\": \"Erkek\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27\",\n     \"name\": \"Erkek Aksesuar\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34\",\n     \"name\": \"Erkek Saat\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34\",\n     \"name\": \"MONDAINE Erkek Saat\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n     \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\"\n    }\n   }\n  ]\n }\n}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nYARIN\nKAPINDA\nBAŞARILI\nSATICI\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\nPeşin Fiyatına 9 Taksit\n9x 2.616,67 TL\nSon 3 Ürün!\nKasa Çapı\n41 mm\nKasa Materyali\nÇelik\nKordon Materyali\nDeri\nSu Geçirmezlik\n5 ATM\nMekanizma\nSolar\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nKasa Çapı: 41 mm, Kasa Materyali: Çelik, Kordon Materyali: Deri, Su Geçirmezlik: 5 ATM, Mekanizma: Solar, Kasa Renk: Gümüş, Kordon Renk: Siyah, Cam Tipi: Safir, Cam Şekli: Düz, Garanti Süresi: 2 Yıl, Renk: Gümüş, Menşei: CH, Bakım Talimatları (Genel): Nemli bir bezle silin., Batarya Türü: Alkalin, Batarya Boyutu: Uygulanabilir Değil, Kadran Renk: Beyaz, Materyal Bileşeni: Çelik\n+17\nGüvenlik Bilgileri\nDetayları Gör\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\n23.550 TL\nKargo Bedava\n\nSepete Ekle\n\nSon 3 Ürün\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fmondaine%2Fdoppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-x-b187909",
+        "MONDAINE"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27454790",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Çerez Tercihleri"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=693301",
+        "KRONOS SAAT"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true",
+        "Ürüne Git"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true",
+        "kap": "KRONOS SAAT8.322 saat 38 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo Bedava23.550 TLÜrüne Git",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=693301\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">KRONOS SAAT<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(60, 205, 125);\">8.3<\/div><\/div><\/div><div class=\"other-merchant"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "fd53dfc64f": {
+   "url": "https:\/\/www.bizdehesapli.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+   "ts": "2026-12-17T01:21:23+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse - BizdeHesapli.Com",
+      "ld": [
+       "{\"@context\":\"http:\/\/www.schema.org\/\",\"@type\":\"Product\",\"brand\":\"Logitech\",\"name\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"sku\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"image\":[\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_1.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_2.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_3.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_4.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_5.png\"],\"url\":\"logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562\",\"description\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"gtin\":\"05099206133082\",\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":\"5\",\"reviewCount\":\"1\",\"bestRating\":\"5\",\"worstRating\":\"1\"},\"offers\":{\n  \"@type\":\"AggregateOffer\",\n  \"lowPrice\":\"6269.00\",\n  \"highPrice\":\"6269.00\",\n  \"priceCurrency\": \"TRY\",\n  \"offerCount\": 1,\n  \"offers\":[{\n    \"@type\":\"Offer\",\n    \"url\":\"logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562\",\n    \"availability\":\"https:\/\/schema.org\/InStock\",\n    \"price\":\"6269.00\",\n    \"priceCurrency\": \"TRY\"\n  }]\n}}",
+       "\n{\n  \"@context\":\"http:\/\/schema.org\",\n  \"@type\":\"WebSite\",\n  \"url\":\"http:\/\/www.bizdehesapli.com\/\",\n  \"potentialAction\":{\n  \"@type\":\"SearchAction\",\n  \"target\":\"http:\/\/www.bizdehesapli.com\/ara\/{search_term_string}\",\n  \"query-input\":\"required name=search_term_string\"}\n}\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Bizdehesapli.com\nArtık Google Play'de\nGoogle Play'den\nİNDİR !\n %100 Güvenli Alışveriş\n Üye girişi\n Kategoriler\nA4-Tech 10Everest 2Logitech 33Philips 13T-Dagger 9\nBilgisayarÇevre BirimleriMouselerLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edi\nLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\nÜrünün Fiyatı\t:\t6.269,00\nFiyatlarımıza KDV Dahildir.\nTek Çekim Fiyatı\t:\t6.397,00\n Sepete Ekle\nYorum yapılmamış.\nTürkiye'nin Her Yerine Kargo Sadece 185.22 TL\n Aynı gün kargoya verilir\n 17:30`a kadar verilen siparişler aynı gün kargoya verilir.\nÜrün Detayları\n \nÜrün Resimleri\n \nTaksit Seçenekleri\n \nBize Sorun\n \nYorumlar (0)\nLOGITECH MX MASTER 4\nBelirli eylemlerde özelleştirilebilir dokunsal geri bildirim ile hissedebileceğiniz sürükleyici kontrol ve hassasiyet sunan MX Master 4 ile tanışın. Actions Ring kısayolları ve MX Master 4 ile araçlara ve filtrelere imlecinizin ucunda erişim sağlayarak %33'e kadar zamandan tasarruf edin. Ek özellikler: İki kat daha iyi bağlantı, MagSpeed kaydırma tekerleği ile ultra hızlı kaydırma, cam dahil her yüzeyde 8k DPI izleme ve özelleştirme için Logi Options+.\nGüçlendirilmiş en gelişmiş kablosuz mouse’umuz\nMX Master 4, dokunsal geri bildirim özelliğine sahip, hissedebileceğiniz sürükleyici ve hassas bir iş akışı için tasarlanmış yüksek performanslı bir mouse'dur. Araçlara ve eylemlere doğrudan imlecinizin ucunda erişim sağlayarak Actions Ring kısayollarıyla %33’e kadar zamandan tasarruf edin*.\n*Logitech Ergo Lab çalışmasında (2025) 37 MX Master mouse kullanıcısı, 8 masaüstü eylemi boyunca test edilmiştir. Atanan kısayollara bağlı olarak sonuçlar değişiklik gösterebilir.\n\nDokunsal Sense Panel ile kendinizi akışa bırakın\nbelirli eylemler, kısayollar ve verimliliği artıran bildirimler hakkında özelleştirilebilir* dokunsal geri bildirim ile. Tablolara, bildirimlere, masaüstü geçişi, kaydırıcı ayarlamalarına ve daha fazlasına tam olarak uyan görüntülerin keyfini çıkarın. Daha kişiselleştirilmiş iş akışı için Logi Options+ ile geri bildirimi ve yoğunluğu özelleştirin ve Logi Options+ ile üçüncü taraf uygulamalar için eklentiler ekleyin. Daha fazla bilgi için logi.com\/haptics adresini ziyaret edin\n*Windows ve macOS’ta app.logi.com adresinden indirebilen Logi Options+ uygulaması gerekir\nActions Ring kısayolları ile %33’e kadar zamandan tasarruf edin.\nEn sevdiğiniz araçlar, kısayollar ve eylemleri doğrudan imlecinizin ucuna getiren Actions Ring ile iş akışınız kesintiye uğramadan devam edin. Tüm menü aramalarını atlayın ve mouse hareketlerinizi %63’e kadar* azaltın. Logi Options+ ile Actions Ring’in işinize yaraması için kısayolları kişiselleştirin ve üçüncü taraf uygulamalar için eklentiler indirin. Daha fazla bilgi için logi.com\/actionsring adresini ziyaret edin\n*Logitech Ergo Lab çalışmasında (2025) 37 MX Master mouse kullanıcısı, 8 masaüstü eylemi boyunca test edilmiştir. Atanan kısayollara bağlı olarak sonuçlar değişiklik gösterebilir.\nSaniyede 1.000 satır kaydırma\nLogitech’in en hızlı ve en hassas kaydırma deneyimi olan MagSpeed kaydırma tekerleği ile görevlerinize devam edin*. %87 daha hassas** dişli mod ve saniyede 1.000 satır kaydırarak %90 daha hızlı* olan yüksek hızlı mod arasında zahmetsizce geçiş yapın. İşlenmiş çelik tekerlek sorunsuz, sessiz ve mükemmel kayma kontrolüne uygun şekilde ağırlıklıdır.\n*Elektromanyetik kaydırma tekerleği olmayan normal bir Logitech mouse ile karşılaştırıldığında.,\n**Logitech Options yüklü ve Yumuşak kaydırma özelliği etkinleştirilmiş olan Logitech Master 2S mouse ile karşılaştırıldığında\n8K DPI sensör ile cam* dahil tüm yüzeylerde izleme özelliği\nCam yüzeyler de dahil* neredeyse her yüzeyde çalışan 8.000 DPI sensör kullanarak hassasiyetle takip edin. Logitech’in şu ana kadarki en hassas sensörü, sıradan bir mouse’dan 5 kat daha hassastır** ve büyük ekranlar ve odaklanmış iş akışları için duyarlı ve piksel düzeyinde mükemmel kontrol sunar.\n*minimum 4 mm cam kalınlığı.,\n**Varsayılan DPI ayarı bulunan normal bir Logitech mouse ile karşılaştırıldığında.\nİki kat daha güçlü bağlantı deneyimi yaşayın*\nGelişmiş radyo çipi, iyileştirilmiş anten yerleşimi ve yeni nesil USB-C donanım kilidiyle çalışan MX Master 4, daha hızlı, daha güçlü ve daha güvenilir bir şekilde bağlanmanızı sağlar. Kesintilere elveda, sorunsuz iş akışlarına merhaba deyin.\n*MX Master 3S’e kıyasla\nDaha fazla konfor. Daha yoğun odaklanma.\nMX Master 4, saatler boyunca rahat ve akışınıza odaklanmış bir şekilde çalışabilmeniz için tasarlanmıştır. Optimize edilmiş eğim açısı kollarınızı daha doğal bir pozisyonda tutmanızı sağlar; ideal şekilde konumlandırılmış tuşları ise hızlı ve kolay gezinmeye olanak sağlar. Kaydırma tekerleği bile, akıcı ve kolay yatay gezinme için başparmağın doğal hareketini izler.\n%90 daha az tıklama sesi ile daha derin akış*\nMX Master 4 üzerindeki Sessiz Tıklamalar, daha az gürültü ve daha az dikkat dağıtıcı unsur ile akışta kalmanızı sağlar. Oluşturan, kodlayan veya ortak çalışan kişiler için tasarlanan Sessiz Tıklamalı tuşlar, %90 daha az tıklama sesiyle tatmin edici bir his verir*. Aynı performans, hassasiyet ve güvenilirliği daha az tıklama sesiyle sunar.\n*MX Master 3 ile karşılaştırıldığında MX Master 4, sol ve sağ tıklamada %90 daha az Ses Gücü Seviyesi’ne sahiptir.\nLogi Options+ ile daha fazlasını yapın\nLogi Options+* ile MX Master 4'ünüzün kontrolünü elinize alın. Cihazlar ve işletim sistemleri arasında sorunsuzca dosya paylaşmak, kopyalayıp yapıştırmak için Flow özelliğini kullanın. Düzenleme, tasarlama veya kodlama için tuş kısayollarını, izleme hızını ve uygulamaya özel ön ayarları özelleştirin. Smart Actions ile görevleri otomatikleştirip eklentilerle işlevselliği artırın; böylece araçlarınızın sizin çalıştığınız şekilde çalışmasını sağlayın.\n*Windows ve macOS’ta app.logi.com adresinden indirebilen Logi Options+ uygulaması gerekir\nFarklı cihazlar ve işletim sistemlerinde sorunsuz şekilde çalışın\nMouse üzerindeki Actions Ring veya Easy-Switch tuşlarını kullanarak en fazla üç cihaza bağlanın ve bu cihazlar arasında geçiş yapın. Logi Options+* ile dosyalarınızı cihazlar arasında sorunsuz bir şekilde aktarın. Çok yönlülük için tasarlanan MX Master 4, kutudan çıkar çıkmaz Windows, macOS, Linux**, ChromeOS**, iPadOS** ve Android** gibi büyük işletim sistemlerinde sorunsuz bir şekilde çalışır. Uğraştırıcı kurulum yok, sadece anında uyumluluk.\n*Windows ve macOS için app.logi.com adresinden indirilebilen Logi Options+ uygulaması gerekir.,\n**Cihazın temel işlevleri, Windows ve macOS dışındaki sistemler için yazılım olmadan desteklenecektir\nUSB-C hızlı şarj, uzun ömür\nUSB-C hızlı şarj (şarj kablosu dahil değildir) sayesinde MX Master 4, tam şarjla 70 güne kadar ve bir dakikalık hızlı şarjla üç saatlik kullanım sunar*. Yeniden şarj etmeniz mi gerekiyor? Yalnızca takın ve çalışmaya devam edin; tuhaf duraklamalar olmadan kesintisiz üretkenlik sunar**.\n*Pil ömrü, kullanıcıya ve kullanım koşullarına bağlı olarak değişiklik gösterebilir.,\n**Şarj kablosu dahil değildir.\nBağlantı\tBLUETOOTH\nMouse Tipi\tLazer\nMouse Bağlantısı\tKablosuz\nGaming Özelliği\tYok\nSon incelediğiniz ürünler\nBu kategoride en çok satılan ürünler\nA4-Tech OP-620D 2X Click Usb Optik Mouse Siyah\n243,00\nKDV Dahil\nLOGITECH 910-001793, M90 Siyah, USB Kablolu, 1000dpi, Optik, 3 Tuşlu, Mouse\n237,00\nKDV Dahil\nLOGITECH 910-004642, M170 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse\n456,00\nKDV Dahil\nLOGITECH 910-002235, M185 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse\n554,00\nKDV Dahil\n\n\n\nBu kategorideki benzer ürünler\nEVEREST SM-601, Siyah, Optical, 800dpi, Usb, 1.2mt. Kablolu, MOUSE\n115,00\nKDV Dahil\nEVEREST SM-701, Siyah, Optical, 1000dpi, Usb, 1.8mt. Kablolu, MOUSE\n140,00\nKDV Dahil\nPHILIPS SPK7238B, Siyah, Usb Kablolu, 1200dpi, 3 Tuşlu Optic Mouse\n194,00\nKDV Dahil\nA4 TECH OP-760, Siyah, V-Track, 1000dpi, 3 Buton, Usb Kablolu, Optik Mouse\n237,00\nKDV Dahil\nA4 TECH OP-330S, Siyah, Silent, V-Track, 1200dpi, 3 Buton, Usb Kablolu, Optik Mouse\n237,00\nKDV Dahil",
+      "url": "https:\/\/www.bizdehesapli.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+      "links": [
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.bizdehesapli.pc.bizdehesaplicom",
+        "Google Play'den İNDİR !"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/giris",
+        "Üye girişi"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/magaza-yorumlari",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/uyeol",
+        "Kayıt Ol"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/markalar",
+        "Markalar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yenigelenler",
+        "Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pctopla",
+        "PC Topla"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming",
+        "GAMING"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar",
+        "Bilgisayar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oem-paket",
+        "OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri",
+        "Barkod OT\/VT Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/beyaz-esya-mutfak-aletleri",
+        "Beyaz Eşya\/Mutfak Aletleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon",
+        "Telefon"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oto-aksesuar",
+        "Oto Aksesuar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/saglik-bakim-kozmetik",
+        "Sağlık\/Bakım\/Kozmetik"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kirtasiye-ofis",
+        "Kırtasiye\/Ofis"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri",
+        "Güvenlik Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-ev-urunleri",
+        "Akıllı Ev Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pet-shop",
+        "Pet Shop"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-gaming-bilgisayar-bilesenleri",
+        "GAMING Bilgisayar Bileşenleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-power-supply",
+        "GAMING Power Supply"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-ssd",
+        "GAMING SSD"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-islemci",
+        "GAMING İşlemci"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-anakart",
+        "GAMING Anakart"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-ekran-karti",
+        "GAMING Ekran Kartı"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-kasa",
+        "GAMING Kasa"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-sogutucu",
+        "GAMING Soğutucu"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-ram",
+        "GAMING Ram"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-gaming-cevre-birimleri",
+        "GAMING Çevre Birimleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-kumandalari",
+        "GAMING Kumandaları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-klavye",
+        "GAMING Klavye"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-klavye-mouse",
+        "GAMING Klavye Mouse"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-mouse",
+        "GAMING Mouse"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-mouse-pad",
+        "GAMING Mouse Pad"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-monitor",
+        "GAMING Monitör"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-kulaklik",
+        "GAMING Kulaklık"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-gaming-bilgisayar",
+        "GAMING Bilgisayar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-gaming-notebook",
+        "GAMING Notebook"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-gaming-masaustu",
+        "GAMING Masaüstü"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilgisayarlar",
+        "Bilgisayarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-dizustu-bilgisayarlar",
+        "Dizüstü Bilgisayarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-masaustu-bilgisayarlar",
+        "Masaüstü Bilgisayarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-tablet-pcler",
+        "Tablet Pcler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-sunucular",
+        "Sunucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-is-istasyonlari",
+        "İş İstasyonları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-sunucu-aksesuarlari",
+        "Sunucu Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-dizustu-bilgisayar-aksesuarlari",
+        "Dizüstü Bilgisayar Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-kabinet",
+        "Kabinet"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-all-in-one-pc",
+        "All In One Pc"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilgisayar-bilesenleri",
+        "Bilgisayar Bileşenleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-anakartlar",
+        "Anakartlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-islemciler",
+        "İşlemciler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-hard-diskler",
+        "Hard Diskler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ssd-solid-state-drive",
+        "SSD (Solid State Drive)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ekran-kartlari",
+        "Ekran Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-bilgisayar-kasalari",
+        "Bilgisayar Kasaları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ram-bellekler",
+        "Ram Bellekler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ram-notebook",
+        "Ram Notebook"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-power-supply",
+        "Power Supply"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-optik-suruculer",
+        "Optik Sürücüler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-sogutucular",
+        "Soğutucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-cevre-birimleri",
+        "Çevre Birimleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-monitorler",
+        "Monitörler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-klavyeler",
+        "Klavyeler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-klavye-mouse-takimlari",
+        "Klavye Mouse Takımları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-mouseler",
+        "Mouseler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-speakerlar",
+        "Speakerlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-kulakliklar",
+        "Kulaklıklar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-mikrofonlar",
+        "Mikrofonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-webcam",
+        "Webcam"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-veri-depolama",
+        "Veri Depolama"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-usb-bellekler",
+        "Usb Bellekler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-hafiza-kartlari",
+        "Hafıza Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-tasinabilir-hard-diskler",
+        "Taşınabilir Hard Diskler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-depolama-uniteleri-nas",
+        "Depolama Üniteleri (NAS)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-yazici-tarayici-fax",
+        "Yazıcı\/Tarayıcı\/Fax"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-tek-fonksiyonlu-laser-yazicilar",
+        "Tek Fonksiyonlu Laser Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-cok-fonksiyonlu-laser-yazicilar",
+        "Çok Fonksiyonlu Laser Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-murekkep-puskurtmeli-yazicilar",
+        "Mürekkep Püskürtmeli Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-tarayicilar",
+        "Tarayıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-ag-network-urunleri",
+        "Ağ (Network) Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-switch-aksesuarlari",
+        "Switch Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-kablolu-ag-iletisim-kartlari",
+        "Kablolu Ağ İletişim Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-kablosuz-ag-iletisim-kartlari",
+        "Kablosuz Ağ İletişim Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-hub-switch",
+        "Hub (Switch)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-modem",
+        "Modem"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-access-point-router",
+        "Access Point - Router"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-baglanti-ekipmanlari",
+        "Bağlantı Ekipmanları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-guc-elektronigi",
+        "Güç Elektroniği"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-kesintisiz-guc-kaynaklari-ups",
+        "Kesintisiz Güç Kaynakları (Ups)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-akuler",
+        "Aküler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-akim-koruyucular-priz",
+        "Akım Koruyucular ( Priz )"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-jenerator",
+        "Jeneratör"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-yazilim-urunleri",
+        "Yazılım Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazilim-urunleri-isletim-sistemleri",
+        "İşletim Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazilim-urunleri-office-yazilimlari",
+        "Office Yazılımları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-aksesuarlar",
+        "Aksesuarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-mouse-pad",
+        "Mouse Pad"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-temizleme-yaglama",
+        "Temizleme-Yağlama"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-switch-box-ve-coklayicilar",
+        "Switch Box ve Çoklayıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-tasinabilir-ssd-kutulari",
+        "Taşınabilir SSD Kutuları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-pci-urunler",
+        "PCI Ürünler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-usb-urunler",
+        "Usb Ürünler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-ceviriciler",
+        "Çeviriciler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-kablolar",
+        "Kablolar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-display-port-kablolari",
+        "Display Port Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-guvenlik-kablolari",
+        "Güvenlik Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-data-kablolari",
+        "Data Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-hdmi-kablolari",
+        "HDMI Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-ag-patch-kablolari",
+        "Ağ Patch Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-ag-kablolari",
+        "Ağ Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-monitor-kablolari",
+        "Monitör Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-power-kablolari",
+        "Power Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-usb-kablolari",
+        "USB Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-yazici-kablolari",
+        "Yazıcı Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oem-paket-gaming-oem-paket",
+        "Gaming OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-tavsiye-sistem-powered-by-amd",
+        "Powered By AMD"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-tavsiye-sistem-powered-by-intel",
+        "Powered By INTEL"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oem-paket-kurumsal-oem-paket",
+        "Kurumsal OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kurumsal-oem-paket-kurumsal-oem-paket",
+        "Kurumsal OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-el-terminalleri",
+        "El Terminalleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/el-terminalleri-el-terminalleri",
+        "El Terminalleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-barkod-okuyucular",
+        "Barkod Okuyucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-okuyucular-tum-barkod-okuyucular",
+        "Tüm Barkod Okuyucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-pos-pc",
+        "POS PC"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pos-pc-tiwox",
+        "Tiwox"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-barkod-sarf-urunleri",
+        "Barkod Sarf Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-sarf-urunleri-etiket",
+        "Etiket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-sarf-urunleri-ribon",
+        "Ribon"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-sarf-urunleri-termal-rulo-kagit",
+        "Termal Rulo Kağıt"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-yazicilar",
+        "Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-etiket-yazici",
+        "Etiket Yazıcı"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-barkod-yazicilar",
+        "Barkod Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-fis-yazicilar",
+        "Fiş Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-para-cekmecesi",
+        "Para Çekmecesi"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/para-cekmecesi-kodpos",
+        "KodPos"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-kiosk",
+        "Kiosk"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kiosk-tiwox",
+        "Tiwox"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik-isitma-ve-sogutma-sistemleri",
+        "Isıtma ve Soğutma Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/isitma-ve-sogutma-sistemleri-klimalar",
+        "Klimalar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/isitma-ve-sogutma-sistemleri-vantilatorler",
+        "Vantilatörler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/isitma-ve-sogutma-sistemleri-isitma-sogutma",
+        "Isıtma Soğutma"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik-oyun-oyun-konsolu",
+        "Oyun - Oyun Konsolu"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oyun-oyun-konsolu-oyun-kumandalari",
+        "Oyun Kumandaları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik-ses-ve-goruntu-sistemleri",
+        "Ses ve Görüntü Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ses-ve-goruntu-sistemleri-projeksiyon-cihazlari",
+        "Projeksiyon Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ses-ve-goruntu-sistemleri-tv-aski-aparatlari",
+        "Tv Askı Aparatları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ses-ve-goruntu-sistemleri-projeksiyon-aksesuarlari",
+        "Projeksiyon Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/beyaz-esya-mutfak-aletleri-ev-aletleri",
+        "Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ev-aletleri-supurgeler",
+        "Süpürgeler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/beyaz-esya-mutfak-aletleri-mutfak-urunleri",
+        "Mutfak Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mutfak-urunleri-damacana-pompasi",
+        "Damacana Pompası"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon-telsiz-telefonlar",
+        "Telsiz Telefonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telsiz-telefonlar-dect-telefonlar",
+        "Dect Telefonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon-ip-telefonlar",
+        "IP Telefonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ip-telefonlar-yealink",
+        "Yealink"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon-cep-telefonu-aksesuarlari",
+        "Cep Telefonu Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cep-telefonu-aksesuarlari-sarj-cihazlari",
+        "Şarj Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cep-telefonu-aksesuarlari-tasinabilir-sarj-powerbank",
+        "Taşınabilir Şarj (PowerBank)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cep-telefonu-aksesuarlari-akilli-takip-cihazlari",
+        "Akıllı Takip Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oto-aksesuar-oto-bakim-ve-temizlik",
+        "Oto Bakım ve Temizlik"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oto-bakim-ve-temizlik-oto-supurgeler",
+        "Oto Süpürgeler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/saglik-bakim-kozmetik-saglik",
+        "Sağlık"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/saglik-sinek-oldurucu",
+        "Sinek Öldürücü"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kirtasiye-ofis-pil-ve-sarj-cihazlari",
+        "Pil ve Şarj Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pil-ve-sarj-cihazlari-asonic",
+        "Asonic"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-goruntuleme-urunleri",
+        "Görüntüleme Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/goruntuleme-urunleri-ip-guvenlik-kameralari",
+        "IP Güvenlik Kameraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/goruntuleme-urunleri-ahd-guvenlik-kameralari",
+        "AHD Güvenlik Kameraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/goruntuleme-urunleri-arac-kameralari",
+        "Araç Kameraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-kayit-ve-izleme-urunleri",
+        "Kayıt ve İzleme Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kayit-ve-izleme-urunleri-dvr-kayit-cihazlari",
+        "DVR Kayıt Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kayit-ve-izleme-urunleri-nvr-kayit-cihazlari",
+        "NVR Kayıt Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-alarm-sistemleri",
+        "Alarm Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/alarm-sistemleri-hirsiz-alarm-sistemleri",
+        "Hırsız Alarm Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-guvenlik-ekipmanlari",
+        "Güvenlik Ekipmanları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-ekipmanlari-guvenlik-aparatlari",
+        "Güvenlik Aparatları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-video-interkom-urunleri",
+        "Video İnterkom Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-ev-urunleri-akilli-kamera",
+        "Akıllı Kamera"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-kamera-tp-link",
+        "Tp-Link"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-kamera-s-link",
+        "S-Link"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pet-shop-otomatik-yem-kabi",
+        "Otomatik Yem Kabı"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/otomatik-yem-kabi-s-link",
+        "S-Link"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-a4-tech",
+        "A4-Tech 10"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-everest",
+        "Everest 2"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-logitech",
+        "Logitech 33"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-philips",
+        "Philips 13"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-t-dagger",
+        "T-Dagger 9"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+        "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edi"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_1.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_2.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_3.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_4.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_5.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/sepet?ekle=910-007562",
+        "Sepete Ekle"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#urundetay",
+        "Ürün Detayları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#urunresim",
+        "Ürün Resimleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#taksit",
+        "Taksit Seçenekleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#bizesorun",
+        "Bize Sorun"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#yorum",
+        "Yorumlar (0)"
+       ],
+       [
+        "javascript:void(0)",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-620d-2x-click-usb-optik-mouse-siyah-urun-A-OP-620D-U-S",
+        "A4-Tech OP-620D 2X Click Usb Optik Mouse Siyah 243,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-001793-m90-siyah-usb-kablolu-1000dpi-optik-3-tuslu-mouse-urun-910-001793",
+        "LOGITECH 910-001793, M90 Siyah, USB Kablolu, 1000dpi, Optik, 3 Tuşlu, Mouse 237,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-004642-m170-siyah-usb-nano-2-4g-kablosuz-1000dpi-optik-3-tuslu-12ay-pil-omru-mouse-urun-910-004642",
+        "LOGITECH 910-004642, M170 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse 456,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-001949-m705-siyah-usb-nano-2-4g-kablosuz-1000dpi-lazer-6-tuslu-36ay-pil-omru-marathon-mouse-urun-910-001949",
+        "LOGITECH 910-001949, M705 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Lazer, 6 Tuşlu, 36ay Pil Ömrü, Marathon Mouse1.821,00KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-004424-m171-siyah-usb-nano-2-4g-kablosuz-1000dpi-optik-3-tuslu-12ay-pil-omru-mouse-urun-910-004424",
+        "LOGITECH 910-004424, M171 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse499,00KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-002235-m185-siyah-usb-nano-2-4g-kablosuz-1000dpi-optik-3-tuslu-12ay-pil-omru-mouse-urun-910-002235",
+        "LOGITECH 910-002235, M185 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse 554,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/everest-sm-601-siyah-optical-800dpi-usb-1-2mt-kablolu-mouse-urun-SM-601",
+        "EVEREST SM-601, Siyah, Optical, 800dpi, Usb, 1.2mt. Kablolu, MOUSE 115,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/everest-sm-701-siyah-optical-1000dpi-usb-1-8mt-kablolu-mouse-urun-SM-701",
+        "EVEREST SM-701, Siyah, Optical, 1000dpi, Usb, 1.8mt. Kablolu, MOUSE 140,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/philips-spk7238b-siyah-usb-kablolu-1200dpi-3-tuslu-optic-mouse-urun-SPK7238B",
+        "PHILIPS SPK7238B, Siyah, Usb Kablolu, 1200dpi, 3 Tuşlu Optic Mouse 194,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-750s-siyah-silent-v-track-1200dpi-3-buton-usb-kablolu-optik-mouse-urun-OP-750S",
+        "A4 TECH OP-750S, Siyah, SILENT, V-Track, 1200dpi, 3 Buton, Usb Kablolu, Optik Mouse225,00KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-760-siyah-v-track-1000dpi-3-buton-usb-kablolu-optik-mouse-urun-OP-760",
+        "A4 TECH OP-760, Siyah, V-Track, 1000dpi, 3 Buton, Usb Kablolu, Optik Mouse 237,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-330s-siyah-silent-v-track-1200dpi-3-buton-usb-kablolu-optik-mouse-urun-OP-330S",
+        "A4 TECH OP-330S, Siyah, Silent, V-Track, 1200dpi, 3 Buton, Usb Kablolu, Optik Mouse 237,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/hakkimizda",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/banka-hesap-numaralari",
+        "Banka Hesap Numaraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/firsat-urunleri",
+        "Fırsat Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/coksatanlar",
+        "Çok Satanlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/indirimdekiler",
+        "İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/feed",
+        "RSS"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yardim",
+        "Yardım"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Bizdehesapli",
+        ""
+       ],
+       [
+        "https:\/\/twitter.com\/Bizdehesapli",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/bizdehesaplicom",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|hepsiburada": {
+   "url": "https:\/\/www.hepsiburada.com\/ara?q=MSM6M974",
+   "ts": "2026-12-17T01:21:32+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MSM6M974 - Fiyatları ve Modelleri - Hepsiburada",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Uygulamayı indir, kupon fırsatını yakala\n\nUygulamaya git\npremium'u keşfet\nMSM6M974ile ilgili4ürün bulduk.\nFiltrele\nSırala\nMarka\nFiyat Aralığı\nÜrün Çeşidi\nHızlı Teslimat\nKuponlu\nTeslimat bilgisi:\nYarın kargoda\nBosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974\nÜrün puanı 4.1, 45 değerlendirme\n4,1\n(45)\nKampanya: Peşin fiyatına 9 x 1.127 TL\nPeşin fiyatına\n9 x\n1.127 TL\n10.150 TL\nTeslimat bilgisi:\nYarın kargoda\nBosch MSM6M974 El Blenderı Seti Ergomaster 1600 W\nÜrün puanı 5, 1 değerlendirme\n5\n(1)\nKampanya: Peşin fiyatına 9 x 1.277 TL\nPeşin fiyatına\n9 x\n1.277 TL\n11.500 TL\nTeslimat bilgisi:\nBugün kargoda\nEk 100 TL Kupon\nEk 100 TL Kupon\nBosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974\nKampanya: Peşin fiyatına 9 x 1.915 TL\nPeşin fiyatına\n9 x\n1.915 TL\nSepete özel\n18.144,55 TL\n%5\n17.237,32 TL\nTeslimat bilgisi:\nYarın kargoda\nBosch MSM6M974-BOSCH Uzun Mikser\nKampanya: Peşin fiyatına 9 x 1.654 TL\nPeşin fiyatına\n9 x\n1.654 TL\n14.892 TL\nAradığınız ürünü bulabildiniz mi?\nEvetHayır\nKeşfet\nListelerim\nSepetim\nHesabım\nKategoriler",
+      "url": "https:\/\/www.hepsiburada.com\/ara?q=MSM6M974",
+      "links": [
+       [
+        "https:\/\/www.hepsiburada.com\/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35",
+        "Teslimat bilgisi: Yarın kargoda"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
+        "Teslimat bilgisi: Yarın kargoda"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186",
+        "Teslimat bilgisi: Bugün kargoda"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX",
+        "Teslimat bilgisi: Yarın kargoda"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ara?q=MSM6M974",
+        "<img width=\"100\" height=\"100\" src=\"https:\/\/images.hepsiburada.net\/banners\/s\/0\/100-100\/kitapofiskirtasiye_20210124135440_20210124135440.png\"\/>Kitap, Kırtasiye, O"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|trendyol": {
+   "url": "https:\/\/www.trendyol.com\/sr?q=MSM6M974",
+   "ts": "2026-12-17T01:21:40+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Arama Sonuçları - Trendyol",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Sepetim\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\nMSM6M974 (334 Ürün)\nSırala\nFiltrele\nKategori\nMarka\nKuponlu Ürünler\nHızlı Teslimat\nAvantajlı Ürünler\nFiyat\nBugün Kargoda\nBosch MSM6M974-Bosch Uzun Mikser\n🧡\n3B kişi favoriledi!\n4.3\n(64)\nKargo Bedava\n9.249 TL\nSepete Ekle\n13 : 38 : 20\nBosch MSM6M974 Serie 6 ErgoMaster El Blenderı\n800 - 1200 Watt\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n13.100 TL\n13.390 TL\nSepete Ekle\n10 : 38 : 20\nBosch -Bosch Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974 Mutfak Tartısı Hediye (Onerous)\n1200 Watt +\nSepette %2 İndirim\nKargo Bedava\n150 TL Kupon\nSepette %2 İndirim\n19.492,20 TL\n19.890 TL\nSepete Ekle\nEn Çok Satan 2. Ürün\nMSI MAG 244F 23.8″ 1920x1080 (FHD) RAPID IPS FLAT 200Hz 0.5Ms FreeSync Premium Gaming Monitör\n4.5\n(786)\nKargo Bedava\n5.299 TL\nSepete Ekle\n15 : 38 : 20\nMSI 27 PRO MP273W E14A 1920x1080 16:9 FLAT IPS 144HZ 1MS (MPRT) FREESYNC BEYAZ MONITOR\n🧡\n1,7B kişi favoriledi!\n4.6\n(25)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n5.599 TL\n5.799 TL\nSepete Ekle\nEn Çok Ziyaret Edilen 6. Ürün\nMSI PRO MP251W E2 24.5'' FHD FLAT IPS 120HZ 1MS ADAPTIVE-SYNC BEYAZ MONITOR\n🚀\n3 günde 482 kişi ekledi!\n4.8\n(61)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n-27%\n\n4.799 TL\n6.589 TL\nSepete Ekle\n15 : 38 : 20\nBosch SMS26DI00T D Enerji Sınıfı 6 Program 13 Kişilik Bulaşık Makinesi\n4.5\n(335)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n28.999 TL\n29.999 TL\nSepete Ekle\nEn Çok Favorilenen 1. Ürün\nBosch SMS26DW00T 6 Programlı Beyaz Bulaşık Makinesi\n4.6\n(1810)\nSepette 35 TL İndirim\nKargo Bedava\nSepette 35 TL İndirim\n24.814 TL\n24.849 TL\nSepete Ekle\nEn Çok Ziyaret Edilen 6. Ürün\nBosch Sms4ıkw62t 6 Programlı Beyaz Bulaşık Makinesi\n4.6\n(871)\nSepette 35 TL İndirim\nKargo Bedava\nSepette 35 TL İndirim\n25.564 TL\n25.599 TL\nSepete Ekle\n07 : 38 : 20\nMSI MAG 242F 23.8″ 200Hz 0.5ms Freesync Full HD Flat Rapid IPS Gaming (Oyuncu) Monitör\n4.5\n(189)\nKargo Bedava\n5.249 TL\nSepete Ekle\n13 : 38 : 20\nMSI 31.5\" MAG 325CQPF E18 2560x1440 (WQHD) CURVE RAPID VA 180HZ 0.5MS ADAPTIVE-SYNC GAMİNG MONİTÖR\n4.3\n(11)\nKargo Bedava\n11.699 TL\nSepete Ekle\n14 : 38 : 20\nMSI MAG 256F E20 24.5 1920x1080 FHD 200Hz 0.5ms HDMI DP HDR Ready AMD FreeSync Premium Rapid IPS Gaming Monitör\n1920 x 1080\n5.0\n(3)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n5.299 TL\n5.399 TL\nSepete Ekle\nBosch SMS4EKW63T Bulaşık Makinesi Solo Beyaz\n🧡\n4,3B kişi favoriledi!\n4.7\n(166)\nKargo Bedava\n30.500 TL\nSepete Ekle\nYarın Kargoda\nBosch SMS4EMW63T Serie 4 Solo Bulaşık Makinesi 60 cm Beyaz\n14 Kişilik\n5.0\n(1)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n33.899 TL\n34.599 TL\nSepete Ekle\nCumartesi Kapında\nBosch SMP6EKW60T 6 Programlı Beyaz Bulaşık Makinesi\n4.3\n(28)\nKargo Bedava\n39.300 TL\nSepete Ekle\nBugün Kargoda\nBosch SMS6ECI83T 8 Programlı Serie 6 Inox Bulaşık Makinesi\n4.2\n(9)\nKargo Bedava\n59.480 TL\nSepete Ekle\nBugün Kargoda\nBosch SMS4IKI62T Serie 4 Solo Bulaşık Makinesi 60 cm Kolay temizlenebilir Inox\n🧡\n1,1B kişi favoriledi!\n4.8\n(6)\nSepette 10 TL İndirim\nKargo Bedava\nSepette 10 TL İndirim\n31.984 TL\n31.994 TL\nSepete Ekle\nYarın Kargoda\nBosch SMS4HMY62T Serie 6 Solo Bulaşık Makinesi 60 cm\n🧡\n1,2B kişi favoriledi!\n4.5\n(19)\nKargo Bedava\n40.000 TL\nSepete Ekle\n14 : 38 : 20\nMSI MAG 322URDF E16 31.5inç 160Hz UHD 0.5ms 320Hz FHD Dual Mode Adaptive Sync Rapid IPS Gaming Monitör\n3840 x 2160\n4.8\n(9)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n22.599 TL\n22.899 TL\nSepete Ekle\n14 : 38 : 20\nMSI PRO MP242 E14C 23.8 1920x1080 FHD 144Hz 1ms HDMI Type-C IPS Monitör\n1920 x 1080\n4.6\n(5)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n-26%\n\n4.799 TL\n6.499 TL\nSepete Ekle\nBugün Kargoda\nBosch SMS6ENB60T Serie 6 Solo Bulaşık Makinesi Siyah 60cm\n4.0\n(7)\nSepette 10 TL İndirim\nKargo Bedava\nSepette 10 TL İndirim\n45.389 TL\n45.399 TL\nSepete Ekle\nBosch SMP6EKI60T 6 Programlı Inox Bulaşık Makinesi\n4.6\n(33)\nKargo Bedava\n42.599 TL\nSepete Ekle\n15 : 38 : 20\nMSI MAG 325QF E18V 31.5 2560x1440 WQHD 180Hz 0.5ms HDMI DP Adaptive Sync Gaming Monitör\n🧡\n801 kişi favoriledi!\n4.6\n(19)\nKargo Bedava\n11.999 TL\nSepete Ekle\nYarın Kargoda\nBosch SMS4EMI64T Serie 4 Solo Bulaşık Makinesi Inox\n14 Kişilik\nKargo Bedava\n35.799 TL\nSepete Ekle\n12 : 38 : 20\nBosch SMS6EKI63T Bulaşık Makinesi 6 Programlı\n🧡\n527 kişi favoriledi!\n4.8\n(25)\nKargo Bedava\n40.000 TL\nSepete Ekle\nBugün Kargoda\nBosch Sms4hmb62t 6 Programlı Siyah Cam Görünümlü Bulaşık Makinesi\n4.5\n(42)\nKargo Bedava\n47.800 TL\nSepete Ekle\n14 Günün En Düşük Fiyatı\nBosch Sms8ydı82t Serie 8 Inox Bulaşık Makinesi\n5.0\n(5)\nSepette 10 TL İndirim\nKargo Bedava\nSepette 10 TL İndirim\n66.990 TL\n67.000 TL\nSepete Ekle\n15 : 38 : 20\nMSI MAG 274QPF X30MV 27″ 300Hz 0.5ms 2K WQHD Adaptive Sync Rapid VA Pivot Gaming Monitör\n2160 x 1440\n5.0\n(1)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n17.999 TL\n18.299 TL\nSepete Ekle\n12 : 38 : 20\nMSI Forge GM300 RGB Optik Kablolu Oyuncu Mouse\n5.0\n(2)\nSepette %10 İndirim\nKargo Bedava\nSepette %10 İndirim\n870,30 TL\n967 TL\nSepete Ekle\nBugün Kargoda\nBosch SMS4IKI63T Serie 4 Solo Bulaşık Makinesi Inox\n13 Kişilik\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n35.690 TL\n36.100 TL\nSepete Ekle\n12 : 38 : 20\nBosch SMS6EMI63T D Enerji Sınıfı 13 Kişilik 6 Programlı Bulaşık Makinesi\n13 Kişilik\n4.8\n(4)\nKargo Bedava\n42.000 TL\nSepete Ekle\nBugün Kargoda\nBosch SMS4EKW64T Serie 4 Solo Bulaşık Makinesi Beyaz\n13 Kişilik\nSepette 35 TL İndirim\nKargo Bedava\nSepette 35 TL İndirim\n33.714 TL\n33.749 TL\nSepete Ekle\nBosch SMS4IMI62T Serie 4 6 Programlı Bulaşık Makinesi\nKargo Bedava\n35.999 TL\nSepete Ekle\n07 : 38 : 20\nMSI MAG 274QF E20 27 inc 200Hz 0.5ms HDMI DP AdaptiveSync HDR400 WQHD Rapid IPS Gaming Monitör\n3.8\n(6)\nKargo Bedava\n9.179 TL\nSepete Ekle\nBugün Kargoda\nBosch SMS4IMI62T Serie 4 Solo Bulaşık Makinesi 6 Prog. 60 cm Gümüş Inox\n4.4\n(88)\nKargo Bedava\n39.000 TL\nSepete Ekle\n15 : 38 : 20\nMSI PRO MP252 E2 24.5″ 120Hz 1Ms Full HD IPS Monitör\n🧡\n392 kişi favoriledi!\n4.9\n(19)\n\nSon 14 Günün En Düşük Fiyatı\n\nKargo Bedava\n\nSon 14 Günün En Düşük Fiyatı\n\n-15%\n\n5.199 TL\n6.179 TL\nSepete Ekle\nSponsorlu ürünler reklam niteliğinde olup satıcıları tarafından öne çıkartılmaktadır.\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/sr?q=MSM6M974",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fsr%3Fq%3DMSM6M974",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bosch\/msm6m974-bosch-uzun-mikser-p-1090218716?boutiqueId=61&merchantId=1022611",
+        "Bugün Kargoda Bosch MSM6M974-Bosch Uzun Mikser 🧡 3B kişi favoriledi! 4.3 (64) Kargo Bedava 9.249 TL Sepete Ekle"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bosch\/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922?boutiqueId=61&merchantId=1334565",
+        "13 : 38 : 20 Bosch MSM6M974 Serie 6 ErgoMaster El Blenderı 800 - 1200 Watt Son 14 Günün En Düşük Fiyatı Kargo Bedava Son 14 Günün En Düşük Fiyatı 13.100 TL 13.3"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bosch\/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-1210144039?boutiqueId=61&merchantId=881452",
+        "10 : 38 : 20 Bosch -Bosch Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974 Mutfak Tartısı Hediye (Onerous) 1200 Watt + Sepette %2 İndirim Kargo Bedava 150 TL Ku"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|amazon": {
+   "url": "https:\/\/www.amazon.com.tr\/s?k=MSM6M974",
+   "ts": "2026-12-17T01:21:47+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Amazon.com.tr : MSM6M974",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Çerez ve tanıtım seçenekleri\n\nKabul ederseniz, size gösterdiğimiz tanıtımları kişiselleştirmek için Amazon hizmetlerinden edindiğimiz kişisel bilgilerinizi kullanabiliriz. Ayrıntılı bilgi için lütfen İlgi Alanına Dayalı Tanıtımlar Bildirimini inceleyiniz.\n\nEk olarak kabul ederseniz, Çerez bildirimi metninde açıklandığı üzere, Amazon mağazalarındaki alışveriş deneyiminizi tamamlamak için de çerezleri kullanacağız. Seçiminiz, bu hizmette birinci taraf ve üçüncü taraf reklam çerezlerinin kullanımı için geçerlidir. Çerezler, benzersiz bir tanımlayıcı gibi standart cihaz bilgilerini depolar veya bunlara erişir. Bu hizmette çerez kullanan 129 üçüncü taraf, kişiselleştirilmiş reklamları görüntüleme ve ölçme, kitle bilgileri oluşturma ayrıca ürün geliştirme ve iyileştirme amaçları için bunu yapar.\n\nÇerez bildirimi ile ayrıntılı şekilde açıklandığı üzere alışveriş yapmanızı sağlamak, alışveriş deneyiminizi iyileştirmek ve hizmetlerimizi sunmak için gerekli olan çerezleri ve benzer araçları kullanırız. Ayrıca bu çerezleri müşterilerin hizmetlerimizi nasıl kullandıklarını anlamak (örneğin, site ziyaretlerini ölçerek) ve böylece iyileştirmeler yapabilmek için kullanıyoruz. Reddetmek için \"Reddet\" veya daha ayrıntılı reklam seçimleri yapmak veya daha fazla bilgi edinmek için \"Kişiselleştirin \" öğesini tıklayın. Çerez Bildiriminde açıklandığı üzere Çerez Tercihleri sayfasını ziyaret ederek seçimlerinizi dilediğiniz zaman değiştirebilirsiniz. Amazon'un kişisel bilgileri (Amazon Store sipariş geçmişi gibi) nasıl ve ne amaçla kullandığı hakkında daha fazla bilgi almak için lütfen Aydınlatma Bildirimi içeriğimizi ziyaret edin.\n\nGiriş yapmadığınız için seçiminiz yalnızca bu cihaz veya tarayıcı için geçerli olacaktır. Giriş yaptığınızda tercihlerinizi cihazlarınız ve tarayıcılarınız genelinde hatırlarız. Giriş yapmadan gezinirken yaptığınız seçimlerle hesap tercihleriniz arasında bir çakışma tespit edilirse hesap tercihleriniz geçerli olur. Çerezler ve Reklam Seçenekleri sayfasını ziyaret ederek istediğiniz zaman tercihlerinizi güncelleyebilirsiniz.\n\n\n\n\nKabul Et\nReddet\nKişiselleştirin\nHızlı. Kolay.\nÜcretsiz Uygulamamızda bugün alışveriş yapın\nAçık\n.com.tr\nGiriş Yap ›\nhesabım\n0\nTeslimat konumu: 07200 - Konumu güncelle ⌵\nPrime’a katıl\nPrime’a katıl\nArama sorgunuz için sonuç bulunamadı.\nYazım hatalarını kontrol edin veya daha genel terimler kullanın\nSAYFA BAŞI\nAmazon Uygulamasını İndirin\nHesabım\nListelerim\nİadeleriniz\n1-Tık Ayarları\nMüşteri Hizmetleri\nAmazon.com.tr\nSiparişlerim\nSon Görüntülediğiniz Ürünler\nSatış Yap\nİade Çağrıları ve Ürün Güvenliği Uyarıları\nGeri dönüşüm\nErişilebilirlik\nZaten müşterimiz misiniz?Giriş Yap\nKünye Kullanım Koşulları Aydınlatma Bildirimi Çerezler Hakkında İşlem Rehberi\n© 1998-2026, Amazon.com, Inc. veya bağlı kuruluşları",
+      "url": "https:\/\/www.amazon.com.tr\/s?k=MSM6M974",
+      "links": [
+       [
+        "https:\/\/www.amazon.com.tr\/ap\/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com.tr%2Fs%2F%3F_encoding%3DUTF8%26k%3DMSM6M974%26ref_%3Dnavm_hdr_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=anywhere_v2_tr&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+        "Giriş Yap ›"
+       ],
+       [
+        "https:\/\/www.amazon.com.tr\/ap\/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com.tr%2Fs%2F%3F_encoding%3DUTF8%26k%3DMSM6M974%26ref_%3Dnav_m_foot_si&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=anywhere_v2_tr&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.amazon.com.tr\/s?k=MSM6M974",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|n11": {
+   "url": "https:\/\/www.n11.com\/arama?q=MSM6M974",
+   "ts": "2026-12-17T01:21:56+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Msm6m974 - n11",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"Organization\",\"name\":\"n11.com\",\"url\":\"https:\/\/www.n11.com\/\",\"logo\":\"https:\/\/n11scdn.akamaized.net\/custom\/upload\/71\/66\/4965340334011337307.svg\",\"sameAs\":[\"https:\/\/www.facebook.com\/n11official\",\"https:\/\/x.com\/n11official\",\"https:\/\/instagram.com\/n11resmi\",\"https:\/\/www.youtube.com\/user\/n11comkanal\",\"https:\/\/www.linkedin.com\/company\/n11-com?trk=hb_tab_compy_id_2954403\",\"https:\/\/www.tiktok.com\/@n11official\",\"https:\/\/whatsapp.com\/channel\/0029VaD3SRmD8SDx3KIMNx1q\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"telephone\":\"+90-850-333-0011\",\"contactType\":\"customer service\",\"areaServed\":\"TR\",\"availableLanguage\":\"Turkish\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent 3 Binası Blok No: 4 İç Kapı No: 902\",\"addressLocality\":\"Sarıyer\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34467\",\"addressCountry\":\"TR\"},\"foundingDate\":\"2013\",\"description\":\"Türkiye'nin en büyük online alışveriş platformlarından biri olan n11, geniş ürün yelpazesi ve güvenilir alışveriş deneyimi sunar.\",\"keywords\":\"online alışveriş, e-ticaret, güvenilir alışveriş\"}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"WebPage\",\"@id\":\"https:\/\/www.n11.com\/arama#webpage\",\"name\":\"Msm6m974 - n11\",\"description\":\"Msm6m974 n11'de. Msm6m974 modelleri, markaları, seçenekleri, özellikleri ve uygun fiyatları n11'de seni bekliyor!\",\"url\":\"https:\/\/www.n11.com\/arama\",\"inLanguage\":\"tr-TR\",\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https:\/\/n11scdn2-im.akamaized.net\/a1\/640\/20\/09\/21\/84\/44\/56\/86\/11\/27\/49\/86\/67\/01624004745729654692.jpg\"},\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\/\/www.n11.com\/arama#breadcrumb\",\"numberOfItems\":1,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https:\/\/www.n11.com\/\",\"name\":\"Anasayfa\"}}]}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana Sayfa\nKategoriler\n Hesabım\nTüm işlemlerinizi görmek ve alışveriş yapmak için lütfen üye girişi yapın\nGiriş Yap\nMağaza Mesajlarım\nPOPÜLER SAYFALAR\npet11\nKaçmaz Teklifler\nHediye Rehberi\nDİĞER\nn11 Asistan\nHakkımızda\nGizlilik Politikası\n\nAkıllı Sıralama\n\nFiltrele\n\nAradığını bulamadık.\n\nAşağıdaki önerileri deneyebilirsin.\n\nBunları mı demek istedin?\nmsi ge70\nmsı 360\nmsi pro mp241\nmsm\nssd 120\nglunem-cc\nssd30ult240\nrt3290\na45653\nssb361\nSenin için Seçtiklerimiz\nTümünü Gör\nÜCRETSİZ KARGO\nMsı Ge70 2qe Apache Pro Batarya Pil A+++\n1.199 TL\nSEPETTE\n1.079,10 TL\nÜCRETSİZ KARGO\nMsı Ge70 2pc-460xtr Apache Batarya Pil A+++\n1.199 TL\nSEPETTE\n1.079,10 TL\nÜCRETSİZ KARGO\nMsı İle Uyumlu Ge70 2qe Apache Pro , Gp70 2pe Leopard Cpu Fan, İşlemci Fanı\n473,38 TL\nSEPETTE\n426,04 TL\nÜCRETSİZ KARGO\nMsi Uyumlu Ge70 2Pc-292Xtr Adaptör Şarj Cihazı 19.5V 6.15A 120W N11.35324\n1.299 TL\nSEPETTE\n1.169,10 TL\nÜCRETSİZ KARGO\nMSI Uyumlu Ge60 Gp70 Cr650 Ge60 2Pc Notebook Bataryası - Pili\n1.085,37 TL\nSEPETTE\n976,83 TL\nİlgini Çekebilir\n\nÜCRETSİZ KARGO\n\nVgate İcar Pro 2S v2.3 Bluetooth 5.2 Elektrikli Araçlar İçin Özel ABRP Uyumlu Arıza Tespit Cihazı\n2.660 TL\nSEPETTE\n2.553,60 TL\n\nÜCRETSİZ KARGO\n\nHoover HLE H10N1DBEX-17 10 KG Çelik Kazanlı Isı Pompalı Kurutma Makinesi\n19.019 TL\nSEPETTE\n17.687,67 TL\n\nÜCRETSİZ KARGO\n\nHipp 2 Organik Combıotic Bebek Sütü 800 G x 2 + Islak Mendil\n2.389,99 TL\nSEPETTE\n2.342,19 TL\n\nÜCRETSİZ KARGO\n\n5 KG Dambıl 2x5=10 Kg\n499 TL\nSEPETTE\n444,11 TL\n\nÜCRETSİZ KARGO\n\nAdidas Tango Rosario Futbol Topu 656927 - Beyaz - Siyah\n1.258,19 TL\nSEPETTE\n1.132,37 TL\n\nÜCRETSİZ KARGO\n\nUM CA_Solüsyon_Damla 50 ml\n1.000 TL\nSEPETTE\n850 TL\n\nÜCRETSİZ KARGO\n\nLEGO® Classic 10698 Büyük Boy Yaratıcı Yapım Kutusu 790 Parça\n2.099 TL\nSEPETTE\n1.999 TL\n\nÜCRETSİZ KARGO\n\nOrient Contemporary Ra-ac0r01s30b Otomatik Çelik Altın\/gri 39 Mm Erkek Kol Saati Gri\n31.200 TL\n\nÜCRETSİZ KARGO\n\nBaby Turco Doğadan Mega Avantaj Paketi Pofuduk Külot Bez 5 Numara Junior 234 Adet\n1.170 TL\nSEPETTE\n1.053 TL\n4,50 TL \/ Adet\n\nÜCRETSİZ KARGO\n\nPetlas Snowmaster2 175\/70 R13 82T Kış Lastiği 2026\n3.207 TL\n\nÜCRETSİZ KARGO\n\nLe Petit Marseillais Men Mineraller ve Sedir Ağacı Duş Jeli 400 ml x2\n810,84 TL\n\nÜCRETSİZ KARGO\n\nSu Arıtma Filtresi Kapalı Kasa 5'li Su Arıtma Filtre Seti İhlas Aura Cebilon Plus Silver Uyumlu Kolay Değişim\n849 TL\nEn iyi deneyimi yaşa,\nmobile özel fırsatları yakala\nUygulamada Aç\n\nHer Alışverişte Kupon Fırsatları\n\nHer gün Yeni Ürünler ve Fırsatlar\n\nHerkese Uygun Ödeme Yöntemleri\n\nKolay İade ve İptal\n\nMağazalar\nMağaza Girişi\nÜcretsiz Mağaza Aç\nYeni Mağaza Rehberi\nMağaza Puanı Hesaplaması\nMağaza Yardım Merkezi\nKargo Rehberi\nPopüler Sayfalar\nAltın\nAkıllı Saat\nAirpods Kulaklık\nPlaystation 5\nÖğrenci İndirimleri\nBluetooth Kulaklık\nErkek Bot\nErkek Mont\nCep Telefonu\niPhone 18 Pro\nn11.com\nMarka Koruma Merkezi\nMarkalar\nİletişim\nÖne Çıkan Sayfalar\niPhone 15\nKadın Bot\niPhone 17\nKadın Mont\niPhone 16\nLaptop\nElektrikli Isıtıcı\nDyson Hava Temizleyici\nKahve Makinesi\nKombi\niPhone 18 Pro Max\nMüşteriler\nÜye Ol\nYardım\nBanka Kampanyaları\nÖdeme Seçenekleri\nİptal & İade\nİşlem Rehberi\nKullanıcı Güvenliği\nÜrün Güvenliği\nSite Haritası\nKupon Kullanım Rehberi\nÜrün Rozetleri Rehberi\nn11 Influencer Programı\n\nn11 uygulamasını ücretsiz indir mobile özel avantajlardan yararlan!\n\nBizi Takip Edin\n    \nBloga Göz At\n\n© Telif Hakkı 2012-2026 n11.com\n\nKişisel Verilerin Korunması\nKullanım Koşullarımız Çerez Ayarları",
+      "url": "https:\/\/www.n11.com\/arama?q=MSM6M974",
+      "links": [],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|pttavm": {
+   "url": "https:\/\/www.pttavm.com\/arama?q=MSM6M974",
+   "ts": "2026-12-17T01:22:03+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MSM6M974 - PttAVM.com",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/144\/027\/b07da134-369f-4b16-afda-5bd89bab9a67.webp\",\"url\":\"https:\/\/www.pttavm.com\/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377\",\"offers\":{\"@type\":\"Offer\",\"price\":\"9475.08\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/549\/149182fa-5c7d-40e6-ae33-94fc72ef59b2.webp\",\"url\":\"https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075\",\"offers\":{\"@type\":\"Offer\",\"price\":\"18446\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"-Bosch Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974 Mutfak Tartısı Hediye (Onerous)\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/468\/dad308e9-a6ee-467f-a7a6-f20d48eec551.webp\",\"url\":\"https:\/\/www.pttavm.com\/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-2014687344\",\"offers\":{\"@type\":\"Offer\",\"price\":\"19890\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/469\/587c1782-ea79-41ef-acf9-6b8a9e0486fb.webp\",\"url\":\"https:\/\/www.pttavm.com\/uzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910\",\"offers\":{\"@type\":\"Offer\",\"price\":\"16970\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "MSM6M974(4 ürün)\nFiltrele\nSırala\nBosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti\nSepete\nÖzel\n10.299 TL\n9.475,08 TL\nBOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\n18.446\nTL\n-Bosch Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974 Mutfak Tartısı Hediye (Onerous)\n19.890\nTL\nUzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974\n16.970\nTL\n1\npttavm.com\nBlog Sayfamız\nHakkımızda\nSite Haritası\nGüvenli E-Ticaret\nKVKK Politikamız\nÜyelik Sözleşmesi\nSatıcı Ol\nTelevizyon Kurulum Rehberi\nAraç KM Sorgulama\nMağazalar\nMTV Ödeme\nHasar Sorgula\nKargomat'a Teslimat\nYatırımcı İlişkileri\nPopüler Sayfalar\nKozmetik & Sağlık\nSüpermarket\nKampanyalar\nCep Telefonu\nBebek Bezi\nKuruyemiş\nTelevizyon\nModa\nKadın Giyim ve Aksesuar\nErkek Giyim ve Aksesuar\nBavul ve Valiz\nTakı ve Mücevher\nZiynet ve Külçe Altın\nGözlük\nKol Saatleri\nOtomobil & Motosiklet\nOto Lastik ve Jant\nOto Bakım Ürünleri\nOto Ses ve Görüntü Sistemleri\nModifiye ve Tuning\nOto Aksesuar\n4x4 Off Road\nMotosiklet, Utv ve Atv\nYenilenmiş Ürünler\nYenilenmiş İkinci El Bilgisayar\nYenilenmiş İkinci El Tablet\nTeknoloji\nCep Telefonu\nMasaüstü Bilgisayar\nLaptop\nAkıllı Saat\nTablet\nBeyaz Eşya\nAnkastre Set\nOcak\nBuzdolabı\nFırın\nDavlumbaz\nÇamaşır Makinesi\nBulaşık Makinesi\nKurutma Makineleri\nDerin Dondurucu\nMikrodalga Fırın\nDestek Hattı\nİletişim\nSıkça Sorulan Sorular\nÜrün İade\nÇerez Politikası\nİşlem Rehberi\nHediye Çeki Kullanım Kılavuzu\npttavm Mobil Uygulamalar\nHGS Mobil Uygulamalar\nBizi Takip Edin\n© 2026 Ptt A.Ş. Genel Müdürlüğü - Tüm hakları saklıdır. PtteM Teknoloji ve Elektronik Hizmetleri A.Ş. tarafından geliştirilmiştir.\nAna sayfam\nFavorilerim\nSepetim\nKampanyalar\nGiriş yap\nPttAVM.com'da bulunan çerezler (cookies); alışveriş deneyiminizi iyileştirmek için yasal mevzuata uygun olarak düzenlenmiştir. Detaylı bilgiye ulaşmak için Çerez Politikası sayfasını ziyaret edebilirsiniz.\nANLADIM",
+      "url": "https:\/\/www.pttavm.com\/arama?q=MSM6M974",
+      "links": [
+       [
+        "https:\/\/www.pttavm.com\/arama?q=MSM6M974&category=elektronik-c-1",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+        "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti Sepete Özel 10.299 TL 9.475,08 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+        "BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah 18.446 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-uzun-cirpici-aparati-blender-seti-siyah-msm6m974-mutfak-tartisi-hediye-onerous-p-2014687344",
+        "-Bosch Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974 Mutfak Tartısı Hediye (Onerous) 19.890 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/uzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910",
+        "Uzun Çırpıcı Aparatı Blender Seti Siyah MSM6M974 16.970 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=MSM6M974",
+        "1"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974",
+   "ts": "2026-12-17T01:22:13+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MSM6M974 Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=MSM6M974\",\n        \"name\": \"MSM6M974\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Grundig HBS 4421 G Cam Hazneli Blender Seti\" ,\n    \"brand\": \"Grundig\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/100000054159\/100000054159_0_MC\/110426360.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \n    \"price\": 2129.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/grundig-hbs-4421-g-cam-hazneli-blender-seti-p-100000054159\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Grundig SM 4406 G Kişisel Blender\" ,\n    \"brand\": \"Grundig\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120021020\/120021020_0_MC\/94498374.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \n    \"price\": 1999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/grundig-sm-4406-g-kisisel-blender-p-120021020\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch Serie 6 Ergomaster MSM6M874 1200 W El Blender Seti\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786692631\/786692631_0_MC\/4938b7812c0948ee88941fe95167a648.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 15714.25,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-serie-6-ergomaster-msm6m874-1200-w-el-blender-seti-p-786692631\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM4B610 Serie 4 Ergomaster 1000 W El Blenderi\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786692355\/786692355_0_MC\/866646d9aab549eeb1c3e0a3d9c36761.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 3500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm4b610-serie-4-ergomaster-1000-w-el-blenderi-p-786692355\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Grundig Tb 7285 Cdx Delisia Novus Sürahi 800 W Blender\" ,\n    \"brand\": \"Grundig\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120021114\/120021114_0_MC\/76865612.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \n    \"price\": 3199.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/grundig-tb-7285-cdx-delisia-novus-surahi-800-w-blender-p-120021114\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM4B674 Serie 4 Ergomaster 1000 W El Blender Seti\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786692443\/786692443_0_MC\/0a2def429920459a8e60e91968126780.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13953.09,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm4b674-serie-4-ergomaster-1000-w-el-blender-seti-p-786692443\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM6M974-Bosch 1600 W Uzun Mikser\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786709555\/786709555_0_MC\/1663f924bae94fa8a9af55db74a64a22.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM67170 ErgoMixx El Blenderı\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120018083\/120018083_0_MC\/91328703.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13415.63,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 3.8,\n        \"reviewCount\": 12\n        },\n    \n    \"url\": \"\/bosch-msm67170-ergomixx-el-blenderi-p-120018083\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM4B624 Serie 4 Ergomaster 1000 W El Blenderı\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786692436\/786692436_0_MC\/473a6cee6f6a49b683c231dcafc73afc.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 4699.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm4b624-serie-4-ergomaster-1000-w-el-blenderi-p-786692436\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM6M910-Bosch 1600 W Uzun Mikser\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786707694\/786707694_0_MC\/629fd278f48942758ddf50619a96c25e.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 5500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm6m910-bosch-1600-w-uzun-mikser-p-786707694\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM4B620 Serie 4 El Blenderi \" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120020109\/120020109_0_MC\/85789431.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 11625.65,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm4b620-serie-4-el-blenderi-p-120020109\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MS6CB6157 ErgoMixx 1000 W El Blender Seti\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786690526\/786690526_0_MC\/a9fba1e8fbf44006b999bf1a3cb3e1b5.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 16433.33,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 2\n        },\n    \n    \"url\": \"\/bosch-ms6cb6157-ergomixx-1000-w-el-blender-seti-p-786690526\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MMB6177S VitaPower 1200 W Blender Seti\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786691670\/786691670_0_MC\/7cad2af8d4e44530a23d8c478d046c73.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9025.12,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-mmb6177s-vitapower-1200-w-blender-seti-p-786691670\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MS6CB6197 ErgoMixx 1000 W El Blender Seti\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786690525\/786690525_0_MC\/2aebe480cd59457fab4456ff528693f5.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 26609.76,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-ms6cb6197-ergomixx-1000-w-el-blender-seti-p-786690525\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch Mmb6172s Vitapower Serie 4 1200 W Blender Gümüş\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120011213\/120011213_0_MC\/45522869.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 6950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 4.9,\n        \"reviewCount\": 7\n        },\n    \n    \"url\": \"\/bosch-mmb6172s-vitapower-serie-4-1200-w-blender-gumus-p-120011213\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch Ms6cb61v5 Ergomixx 1000 W El Blenderı Siyah\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120022205\/120022205_0_MC\/51551919.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 7140.64,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-ms6cb61v5-ergomixx-1000-w-el-blenderi-siyah-p-120022205\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MS6CM6157 1000 W Blender Seti\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786690530\/786690530_0_MC\/015fa7da26ed4c6782f9132739dab734.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 22896.42,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/bosch-ms6cm6157-1000-w-blender-seti-p-786690530\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch VitaPower Serie 6 MMB6654B 1800 W Blender Siyah\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786696080\/786696080_0_MC\/3bee0752104d46fab007bc363f297094.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 15999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-vitapower-serie-6-mmb6654b-1800-w-blender-siyah-p-786696080\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MS6CB61V7 Ergomixx 1000 W Siyah El Blenderi\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786690534\/786690534_0_MC\/3312a6dd700349a3bcf53c4bbb8a45df.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 7623.95,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/bosch-ms6cb61v7-ergomixx-1000-w-siyah-el-blenderi-p-786690534\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch Ms62b6190 Ergomixx 1000 W El Blenderı Siyah\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120022203\/120022203_0_MC\/35106114.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 32876.87,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-ms62b6190-ergomixx-1000-w-el-blenderi-siyah-p-120022203\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 22,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MMB2111M VitaPower Serie 2 450 W Blender\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786691671\/786691671_0_MC\/e324f5433e8f4448998395140753d739.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 3803.57,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-mmb2111m-vitapower-serie-2-450-w-blender-p-786691671\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 23,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Braun MultiQuick 9 MQ9138XI 1200 W El Blender Seti\" ,\n    \"brand\": \"Braun\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786690403\/786690403_0_MC\/e85a09b6c67b409e992a6d17b368f62a.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 7599.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/braun-multiquick-9-mq9138xi-1200-w-el-blender-seti-p-786690403\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 24,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch Ms64m6170 Ergomixx Style 1000 W Paslanmaz Çelik El Blenderı \" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120022204\/120022204_0_MC\/32942353.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 10398.96,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-ms64m6170-ergomixx-style-1000-w-paslanmaz-celik-el-blenderi-p-120022204\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nAna Sayfa\nMSM6M974\n\"MSM6M974\"  için arama sonuçları\n556 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nTeknosa(22)\nBlacktech(104)\nBitmeyenKartuş(48)\ninfostar(44)\nTonerKapında(38)\nRast Enterprise(24)\nTAŞARAVM(23)\nicatech(22)\nHausport(20)\nDiyez Müzik Park(18)\nPopüler Ev Aletleri(18)\nPremium Sepet(16)\nMavilim Elektronik(14)\nsenalpazar(12)\nBUEVİN(11)\nBilerekAL(11)\nDesibela(10)\nAtanett Day. Tük.(9)\nBurak Züccaciye(9)\nGİZERLER(9)\nElektrotoptan(8)\nSeycom(8)\nSchitec Türkiye(7)\nComputeryum(7)\neMutfak(6)\nHepsiMutfak(6)\nMir Bilişim(6)\nDerka Shop(5)\nANADOLU MAĞAZALARI(5)\nTeknoEvde(5)\nAslanbey DTM(4)\ntripodfoto(4)\nJAZZ MÜZİK(4)\nNisan Ticaret(4)\nİSTANBUL E-HIRDAVAT(4)\nonlinealisverisyap(4)\nBraun Shop(3)\nmcstorey(3)\nrobotyedek(3)\nelitstore(3)\nLowell Teknoloji(3)\nYAPİBAHCE(3)\nCG İTHALAT(3)\nERGENÇLER ZÜCCACİYE(3)\nfotozeynep(3)\nkuralay(3)\nPer4mance(3)\nUsta Yapı Market(3)\nTeknoraks(2)\nBULPA A.Ş.(2)\nAntenci(2)\nmetroshop(2)\nonlitek(2)\nCepekspress(2)\nNetsipariş(2)\nMakroreyon(2)\nARYA DTM(2)\nEmc Bilişim Ve Tekn.(2)\nSaga Müzik Çekmeköy(2)\nKraft Online(2)\nKarakaya Bilişim(2)\nESMEL ALIŞVERİŞ(2)\nTedarik Türkiye(2)\nINTERIADESIGNSTORE(2)\nGürçay Hırdavat(2)\nValkyrie(2)\ndeppo market(2)\nÖzkan AVM(2)\nTeknook(2)\nDKN KURUMSAL(2)\nKolaysecal(2)\nMarmara Store TR(2)\nAbdik Dayanıklı Tüketim Malları(2)\navessastore(1)\nDossimo(1)\nDEY ELEKTRONİK(1)\nGÜLEÇ ANKASTRE KLİMA(1)\nBiggshop(1)\nOutdoor Dünyası(1)\nTeknopusula(1)\nAiryshop(1)\nSND Bilisim(1)\nHAKKI AKYÜZ MUTFAK EŞYALARI 1948(1)\nCumbaZ(1)\nMusicLightMarket(1)\nDeneysel Ev Aletleri - Beşiktaş(1)\nCDA BİLİŞİM(1)\nWoomino(1)\nNetworkTeknoloji(1)\nANKASTREZONE(1)\nDFS Bilgisayar(1)\nTıkla Sipariş Et(1)\nEnSonu(1)\nES VİSİON(1)\nHerşeyVar(1)\nAYPA(1)\nRotamNet(1)\nLg brandshop(1)\nCeta Elektronik(1)\nEsfa Global(1)\nKanal Makina(1)\nTEKNOLOJİ BURDA(1)\nMOS STORE(1)\nAltınmakas(1)\nkaraköyPazarı(1)\nbiemtech(1)\nabdullahogluticaret(1)\nZERDAHOME(1)\nKaramelpet(1)\nAlt Kategoriler\nElektrikli Ev Aletleri  (246)\nBilgisayar & Tablet  (175)\nEv ve Yaşam  (67)\nHobi ve Eğlence  (26)\nBeyaz Eşya ve Ankastre  (20)\nTelefon  (7)\nFotoğraf Makinesi ve Kamera  (6)\nOfis Malzeme ve Mobilyaları  (3)\nTelevizyon, Ses ve Görüntü Sistemleri  (2)\nSpor Outdoor  (1)\nMarka\nBosch(69)\nİnfostar(44)\nPowprint(38)\nArzum(30)\nBraun(25)\nBK(19)\nPopüler(18)\nArnica(18)\nTefal(16)\nSmeg(14)\nGrundig(11)\nM-Vave(11)\nPluscopy(11)\nKenwood(10)\nArçelik(10)\nBrother(9)\nBeko(8)\nFactor-M(8)\nHP(8)\nKlpro(8)\nProter(7)\nOfisPC(7)\nKitchenAid(6)\nZuidid(6)\nKyocera(6)\nKaraca(5)\nPhilips(5)\n3M(4)\nElectrolux Professional(4)\nKleco(4)\nWMF(3)\nMLD(3)\nSquier(3)\nHomend(3)\nMcStorey(3)\nCox(3)\nRobotyedek(3)\nElittoner(3)\nS+M Rehberg(3)\nTayfun(3)\nSammic(3)\nStilevs(2)\nNovacom(2)\nAyex(2)\nDell(2)\nKarin(2)\nInca(2)\nKing(2)\nKorkmaz(2)\nMytol(2)\nM3 Mobile(2)\nRothenberger(2)\nSinbo(2)\nEvimdeyokyok(2)\nHaier(2)\nValkyrie(2)\nAriete(2)\nOnvo(2)\nSchafer(1)\nMeinl(1)\nAvessa(1)\nNurgaz(1)\nAny Morning(1)\nJJC(1)\nFarg(1)\nCat(1)\nFritel(1)\nDigitus(1)\nElectrolux(1)\nDevelop(1)\nFakir(1)\nEda(1)\nFerre(1)\nRoland(1)\nAltus(1)\nDremel(1)\nWorx(1)\nEsp Ltd(1)\nQport(1)\nXaser(1)\nMavigard(1)\nSeverin(1)\nLenovo(1)\nİzeltaş(1)\nMorpa(1)\nMSI(1)\nBlendtec(1)\nElba(1)\nLorus(1)\nWeller(1)\nSGS(1)\nSkil(1)\nRCF(1)\nRegal(1)\nSamsung(1)\nWorkpro(1)\nNikula(1)\nExen(1)\nTeknoparkta(1)\nCanon(1)\nFenix(1)\nMono(1)\nGameBooster(1)\nM-Pets(1)\nPhotoink(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(37)\n500 - 1000 TL arası(93)\n1.000 - 2.000 TL arası(54)\n2.000 - 5.000 TL arası(121)\n5.000 - 10.000 TL arası(101)\n10.000 – 25.000 TL arası(105)\n25.000 – 50.000 TL arası(26)\n50.000 – 75.000 TL arası(8)\n100.000 TL üzeri(8)\nMüşteri Değerlendirmesi\n4 ve 4+ puanlı ürünler(40)\n3- 3,9 puanlı ürünler(12)\n1- 1,9 puanlı ürünler(2)\nRenk\nSiyah (7)\nBeyaz (3)\nSarı (1)\nGaranti Süresi\n2 Yıl(5)\n1 Yıl(1)\nYok Yıl(1)\nGüç\n1000 W (29)\n1000 (17)\n1200 W (15)\n1500 W (14)\n1500 (13)\n1200 (10)\n700 W (8)\n600 W (5)\n800 W (5)\n180 W (4)\n2000 W (3)\n300 W (3)\n500 (3)\n700 (3)\n1.000 W (2)\n1600 W (2)\n1700 W (2)\n400 (2)\n425 (2)\n800 (2)\n900 (2)\n900 W (2)\n1.500 W (1)\n100 (1)\n1100 W (1)\n1200-1500W (1)\n1560 W (1)\n160 W (1)\n1600 (1)\n300 (1)\n400 W (1)\n400W (1)\n450 (1)\n450 W (1)\n550 W (1)\n650 (1)\n750 (1)\n750 W (1)\n85 W (1)\n850 (1)\n850 W (1)\nGenişlik\n600 (2)\n50 CM (1)\n598 (1)\nEnerji Sınıfı\nA (4)\nD (2)\nEkran Kartı Modeli\nAMD Radeon RX 550 (3)\nAMD Radeon RX 580 (1)\nKademe\n2 (23)\n1 (10)\n7 (9)\n5 (6)\n12 (4)\n20 ve üzeri (4)\n6 (2)\n10 (1)\n3 (1)\n4 (1)\n8 (1)\n9 (1)\nYıkama Kapasitesi\n10 KG (1)\n9 KG (1)\nGaranti Süresi\n2 Yıl(1)\n3 Yıl(1)\nGaranti Tipi\nResmi Distribütör Garantili (16)\nÜretici Garantili (4)\nİthalatçı Garantili (1)\nUyumlu Model\nSamsung Galaxy A20 (1)\nSamsung Galaxy M30s (1)\nWi-Fi\nEvet (3)\nHayır (3)\nYıkama Programı Sayısı\n23 Programlı (2)\n6 Programlı (1)\nModel Kodu\nFM03 (2)\nFM-FM02SY (1)\nFM-FM03KS (1)\nFM-SAMA20CK (1)\nGaranti Tipi\nResmi Distribütör Garantili (4)\nİthalatçı Garantili (2)\nDerinlik\n600 (2)\n40 CM (1)\n590 (1)\nDahili Sabit Disk Sürücüsü\nYok (4)\n2 TB (1)\nGaranti Tipi\nİthalatçı Garantili (102)\nResmi Distribütör Garantili (69)\nYok (1)\nSSD Kapasitesi\n1 TB (5)\n500 GB (1)\n512 GB (1)\nRenk\nSiyah (31)\nBeyaz (18)\nKırmızı (11)\nGümüş (7)\nMavi (7)\nGri (4)\nInox (4)\nKrem (2)\nPembe Altın (2)\nAntrasit (1)\nBakır (1)\nKahverengi (1)\nPembe (1)\nVanilya (1)\nRam\n64 GB (3)\n16 GB (1)\nGaranti Tipi\nResmi Distribütör Garantili (159)\nİthalatçı Garantili (6)\nGaranti Tipi\nResmi Distribütör Garantili (21)\nİthalatçı Garantili (5)\nYükseklik\n845 (3)\n40 CM (1)\nGaranti Süresi (Yıl)\n2 (30)\n1 (5)\nRenk\nSiyah  (2)\nKırmızı  (1)\nMavi (1)\nGaranti Tipi\nResmi Distribütör Garantili (1)\nİthalatçı Garantili (1)\nAğırlık\n209 G (1)\n290 G (1)\nMalzeme\nDöküm (1)\nGranit (1)\nGrafik İşlemci\nAMD Radeon RX 550 (3)\nAMD Radeon RX 580 (1)\nGaranti Süresi\n1 Yıl(16)\n2 Yıl(10)\nGaranti Tipi\nResmi Distribütör Garantili (1)\nİthalatçı Garantili (1)\nİşlemci\nIntel Core i5 (2)\nIntel Core i7 (2)\nÇok Satanlar\nReklam\nGrundig HBS 4421 G Cam Hazneli Blender Seti\nPeşin fiyatına 9 x\n236,56 TL\n2.129 TL\nSepete Ekle\nReklam\n5.0\n(1 Değerlendirme)\nGrundig SM 4406 G Kişisel Blender\nPeşin fiyatına 9 x\n222,11 TL\n1.999 TL\nSepete Ekle\nBosch Serie 6 Ergomaster MSM6M874 1200 W El Blender Seti\nPeşin fiyatına 3 x\n5.238,08 TL\n15.714,25 TL\nSepete Ekle\nBosch MSM4B610 Serie 4 Ergomaster 1000 W El Blenderi\nPeşin fiyatına 2 x\n1.750,00 TL\n3.500 TL\nSepete Ekle\nReklam\n5.0\n(1 Değerlendirme)\nGrundig Tb 7285 Cdx Delisia Novus Sürahi 800 W Blender\nPeşin fiyatına 9 x\n355,44 TL\n3.199 TL\nSepete Ekle\nÇok Satanlar\nBosch MSM4B674 Serie 4 Ergomaster 1000 W El Blender Seti\nPeşin fiyatına 3 x\n4.651,03 TL\n13.953,09 TL\nSepete Ekle\nBosch MSM6M974-Bosch 1600 W Uzun Mikser\nPeşin fiyatına 3 x\n4.500,00 TL\n13.500 TL\nSepete Ekle\n3.8\n(12 Değerlendirme)\nBosch MSM67170 ErgoMixx El Blenderı\nPeşin fiyatına 3 x\n4.471,88 TL\n13.415,63 TL\nSepete Ekle\nBosch MSM4B624 Serie 4 Ergomaster 1000 W El Blenderı\nPeşin fiyatına 2 x\n2.349,50 TL\n4.699 TL\nSepete Ekle\nBosch MSM6M910-Bosch 1600 W Uzun Mikser\nPeşin fiyatına 3 x\n1.833,33 TL\n5.500 TL\nSepete Ekle\nBosch MSM4B620 Serie 4 El Blenderi\nPeşin fiyatına 3 x\n3.875,22 TL\n11.625,65 TL\nSepete Ekle\n5.0\n(2 Değerlendirme)\nBosch MS6CB6157 ErgoMixx 1000 W El Blender Seti\nPeşin fiyatına 3 x\n5.477,78 TL\n16.433,33 TL\nSepete Ekle\nBosch MMB6177S VitaPower 1200 W Blender Seti\nPeşin fiyatına 3 x\n3.008,37 TL\n9.025,12 TL\nSepete Ekle\nBosch MS6CB6197 ErgoMixx 1000 W El Blender Seti\nPeşin fiyatına 4 x\n6.652,44 TL\n26.609,76 TL\nSepete Ekle\n4.9\n(7 Değerlendirme)\nBosch Mmb6172s Vitapower Serie 4 1200 W Blender Gümüş\nPeşin fiyatına 3 x\n2.316,67 TL\n6.950 TL\nSepete Ekle\nBosch Ms6cb61v5 Ergomixx 1000 W El Blenderı Siyah\nPeşin fiyatına 3 x\n2.380,21 TL\n7.140,64 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nBosch MS6CM6157 1000 W Blender Seti\nPeşin fiyatına 4 x\n5.724,10 TL\n22.896,42 TL\nSepete Ekle\nBosch VitaPower Serie 6 MMB6654B 1800 W Blender Siyah\nPeşin fiyatına 3 x\n5.333,00 TL\n15.999 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nBosch MS6CB61V7 Ergomixx 1000 W Siyah El Blenderi\nPeşin fiyatına 3 x\n2.541,32 TL\n7.623,95 TL\nSepete Ekle\nBosch Ms62b6190 Ergomixx 1000 W El Blenderı Siyah\nPeşin fiyatına 4 x\n8.219,22 TL\n32.876,87 TL\nSepete Ekle\nBosch MMB2111M VitaPower Serie 2 450 W Blender\nPeşin fiyatına 2 x\n1.911,54 TL\n3.803,57 TL\nSepete Ekle\nBraun MultiQuick 9 MQ9138XI 1200 W El Blender Seti\nPeşin fiyatına 3 x\n2.533,00 TL\n%5\n7.999 TL\n7.599 TL\nSepete Ekle\nBosch Ms64m6170 Ergomixx Style 1000 W Paslanmaz Çelik El Blenderı\nPeşin fiyatına 3 x\n3.466,32 TL\n10.398,96 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 28)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974",
+        "MSM6M974×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (246)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (175)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (67)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (26)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A103",
+        "Beyaz Eşya ve Ankastre (20)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A100",
+        "Telefon (7)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A107",
+        "Fotoğraf Makinesi ve Kamera (6)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A121",
+        "Ofis Malzeme ve Mobilyaları (3)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance%3Acategory%3A122",
+        "Spor Outdoor (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_100000054159",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_100000054159",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120021020",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120021020",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786692631",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786692631",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786692355",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786692355",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120021114",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120021114",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786692443",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786692443",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+        "Bosch MSM6M974-Bosch 1600 W Uzun Mikser"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786709555",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786709555",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120018083",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120018083",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786692436",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786692436",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786707694",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786707694",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120020109",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120020109",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786690526",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786690526",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786691670",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786691670",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786690525",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786690525",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120011213",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120011213",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120022205",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120022205",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786690530",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786690530",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786696080",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786696080",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786690534",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786690534",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120022203",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120022203",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786691671",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786691671",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_786690403",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_786690403",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_1_120022204",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=MSM6M974#cmr_tab_2_120022204",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=MSM6M974%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 28)"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974",
+   "ts": "2026-12-17T01:22:22+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"MSM6M974\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"BOSCH MSM8M974 Series 8, El Blenderı, ErgoMaster, 1600 W, Gümüş\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_190210538\",\"offers\":{\"@type\":\"Offer\",\"price\":9549,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bosch-msm8m974-series-8-el-blenderi-ergomaster-1600-w-gumus-1258378.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"BOSCH MSM4B820 Serie 4 ErgoMaster 1200 W El Blenderı Siyah Antrasit\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_187342203\",\"offers\":{\"@type\":\"Offer\",\"price\":4949,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bosch-msm4b820-serie-4-ergomaster-1200-w-el-blenderi-siyah-antrasit-1257970.html\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"BOSCH MSM2620B CleverMixx 600 W El Blenderı Siyah, Antrasit\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_171861248\",\"offers\":{\"@type\":\"Offer\",\"price\":1999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bosch-clevermixx-600-w-el-blenderi-siyah-antrasit-1252684.html\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"MUSULLU MH-2008 850 W El Mikseri Gri\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_187666675\",\"offers\":{\"@type\":\"Offer\",\"price\":2581.9,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_musullu-mh-2008-850-w-el-mikseri-gri-186457427.html\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"BOSCH MS6CM4150 800 W El Blenderi Siyah,Paslanmasz Çelik\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_170861970\",\"offers\":{\"@type\":\"Offer\",\"price\":12549.52,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bosch-ms6cm4150-800-w-el-blenderi-siyahpaslanmasz-celik-98985444.html\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"SGS 5099 Profesyonel Karıştırıcı 1600 W Boya Ve Harç Karıştırıcı Mikser\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_173787626\",\"offers\":{\"@type\":\"Offer\",\"price\":4365.39,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_sgs-5099-profesyonel-karistirici-mixer-1600-w-boya-ve-harc-karistirici-173780578.html\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"SGS 5100 1800W Soft-Start M14 Bağlantı 2 Kademe Devir Boya Ve Harç Karıştırıcı Mikser\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_173914393\",\"offers\":{\"@type\":\"Offer\",\"price\":6347.79,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_sgs-5100-1800w-soft-start-m14-baglanti-2-kademe-devir-boya-ve-harc-karistirici-mikser-173914100.html\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"BOSCH MFQ37400 El Mikseri\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_188736614\",\"offers\":{\"@type\":\"Offer\",\"price\":4299,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bosch-mfq37400-el-mikseri-1239094.html\"}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"SINBO SMX-2758 5 Kademeli Hız Ayarı Paslanmaz Çelik Aparat 200 W El Mikseri Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_174965870\",\"offers\":{\"@type\":\"Offer\",\"price\":882.9,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_sinbo-smx-2758-5-kademeli-hiz-ayari-paslanmaz-celik-aparat-200-w-el-mikseri-beyaz-174946095.html\"}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"SINBO SMX-2774 5 Kademe Hız 250 W El Mikseri Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_180238385\",\"offers\":{\"@type\":\"Offer\",\"price\":999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_sinbo-smx-2774-5-kademe-hiz-250-w-el-mikseri-siyah-180238151.html\"}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"SMEG  HMF01PGEU 250 W El Mikseri Yeşil\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_170866313\",\"offers\":{\"@type\":\"Offer\",\"price\":15950,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_smeg-hmf01pgeu-250-w-el-mikseri-yesil-94957015.html\"}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"XIAOMI BHR9226EU 45 W Mikser Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_170272174\",\"offers\":{\"@type\":\"Offer\",\"price\":3999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_xiaomi-bhr9226eu-45-w-mikser-beyaz-170272173.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nApp Özel Puanların 2 Kat Değerli\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\nMSM6M974 için 12 arama sonucu\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nBOSCH MSM8M974 Series 8, El Blenderı, ErgoMaster, 1600 W, Gümüş\nAdrese teslimata uygun.\nTahmini teslimat 19.12.2026 - 26.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺9.549,–\n₺9549,00\n\nKDV dahil ücretsiz kargo\n\n9 taksitle ödeme ₺1.061,–\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBOSCH MSM4B820 Serie 4 ErgoMaster 1200 W El Blenderı Siyah Antrasit\nAdrese teslimata uygun.\nTahmini teslimat 19.12.2026 - 26.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺4.949,–\n₺4949,00\n\nKDV dahil ücretsiz kargo\n\n2 taksitle ödeme ₺2.474,50\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBOSCH MSM2620B CleverMixx 600 W El Blenderı Siyah, Antrasit\nAdrese teslimata uygun.\nTahmini teslimat 18.12.2026 - 19.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n-%33,34\nEn düşük fiyat (10 gün): ₺2.999,–\n₺2999,00\n₺1.999,–\n₺1999,00\n\nKDV dahil ücretsiz kargo\n\n2 taksitle ödeme ₺999,50\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nMUSULLU MH-2008 850 W El Mikseri Gri\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 24.12.2026\n₺2.581,90\n₺2581,90\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺860,63\n\nSatış ve sevkiyat Kuzey Pazarlama\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBOSCH MS6CM4150 800 W El Blenderi Siyah,Paslanmasz Çelik\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺12.549,52\n₺12549,52\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺4.183,17\n\nSatış ve sevkiyat BiTechnology\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSGS 5099 Profesyonel Karıştırıcı 1600 W Boya Ve Harç Karıştırıcı Mikser\nAdrese teslimata uygun.\nTahmini teslimat 21.12.2026 - 23.12.2026\n₺4.365,39\n₺4365,39\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.455,13\n\nSatış ve sevkiyat Altınmakas\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSGS 5100 1800W Soft-Start M14 Bağlantı 2 Kademe Devir Boya Ve Harç Karıştırıcı Mikser\nAdrese teslimata uygun.\nTahmini teslimat 21.12.2026 - 23.12.2026\n₺6.347,79\n₺6347,79\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.115,93\n\nSatış ve sevkiyat Altınmakas\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBOSCH MFQ37400 El Mikseri\nAdrese teslimata uygun.\nTahmini teslimat 18.12.2026 - 19.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺4.299,–\n₺4299,00\n\nKDV dahil ücretsiz kargo\n\n2 taksitle ödeme ₺2.149,50\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSINBO SMX-2758 5 Kademeli Hız Ayarı Paslanmaz Çelik Aparat 200 W El Mikseri Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 24.12.2026\n₺882,90\n₺882,90\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Kuzey Pazarlama\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSINBO SMX-2774 5 Kademe Hız 250 W El Mikseri Siyah\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺999,–\n₺999,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Hepsiphone\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSMEG HMF01PGEU 250 W El Mikseri Yeşil\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺15.950,–\n₺15950,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺5.316,67\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nXIAOMI BHR9226EU 45 W Mikser Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺3.999,–\n₺3999,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.333,–\n\nSatış ve sevkiyat BiTechnology\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=MSM6M974#mms-search-sort",
+        "Sıralamaya atla"
+       ]
+      ],
+      "git": [
+       {
+        "m": "KDV dahil ücretsiz kargo",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "BOSCH MSM8M974 Series 8, El Blenderı, ErgoMaster, 1600 W, Gümüş Adrese teslimata uygun. Tahmini teslimat 19.12.2026 - 26.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺9.549,– ₺9549,00 KDV dahil ücretsiz kargo 9 taksitle ö",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil ücretsiz kargo",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "BOSCH MSM4B820 Serie 4 ErgoMaster 1200 W El Blenderı Siyah Antrasit Adrese teslimata uygun. Tahmini teslimat 19.12.2026 - 26.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺4.949,– ₺4949,00 KDV dahil ücretsiz kargo 2 taksit",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil ücretsiz kargo",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "BOSCH MSM2620B CleverMixx 600 W El Blenderı Siyah, Antrasit Adrese teslimata uygun. Tahmini teslimat 18.12.2026 - 19.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin -%33,34 En düşük fiyat (10 gün): ₺2.999,– ₺2999,00 ₺1.999,–",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil ücretsiz kargo",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "BOSCH MFQ37400 El Mikseri Adrese teslimata uygun. Tahmini teslimat 18.12.2026 - 19.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺4.299,– ₺4299,00 KDV dahil ücretsiz kargo 2 taksitle ödeme ₺2.149,50 0 0 değerlendirmeye day",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|MSM6M974|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/MSM6M974\/",
+   "ts": "2026-12-17T01:22:30+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MSM6M974 Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\nMSM6M974 aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/MSM6M974\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FMSM6M974%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FMSM6M974%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/MSM6M974\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/MSM6M974\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/MSM6M974\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/MSM6M974\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
        }
       ]
      }
