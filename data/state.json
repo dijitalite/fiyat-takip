@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T12:15:06+03:00",
+ "ev_ajan_son": "2026-12-16T12:16:26+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -2963,11 +2963,11 @@
      "zaman": "2026-12-15T23:02+03:00"
     }
    },
-   "home_ts": "2026-12-16T05:44:56+03:00",
+   "home_ts": "2026-12-16T12:16:11+03:00",
    "id": "4076ecca70",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T05:45+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3718,12 +3718,12 @@
      "zaman": "2026-12-15T18:37+03:00"
     }
    },
-   "home_ts": "2026-12-16T05:51:19+03:00",
+   "home_ts": "2026-12-16T12:16:26+03:00",
    "id": "67078c1018",
    "in_stock": false,
    "last_alert_price": 2989.9,
    "last_error": "",
-   "last_seen": "2026-12-16T05:52+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "ürün satışta değil ('şu anda mevcut değil')",
    "mismatch": false,
    "offers": [],
@@ -5230,15 +5230,36 @@
   },
   "a646d4dd10": {
    "added": "2026-12-15T11:21+03:00",
-   "home_ts": "2026-12-15T11:22:43+03:00",
+   "cand_count": 1,
+   "cand_price": 6345.0,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 6345.0,
+     "stokta": true,
+     "zaman": "2026-12-16T12:16+03:00"
+    }
+   },
+   "home_ts": "2026-12-16T12:15:34+03:00",
    "id": "a646d4dd10",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-16T12:16+03:00",
+   "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6345.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "Nefes Bilgisayar",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz",
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
   },
   "a9823cc324": {
@@ -6487,21 +6508,21 @@
    "fail_count": 0,
    "hist_last": {
     "öne çıkan satıcı": {
-     "fiyat": 8911.0,
+     "fiyat": 8915.0,
      "stokta": true,
-     "zaman": "2026-12-15T12:29+03:00"
+     "zaman": "2026-12-16T12:16+03:00"
     }
    },
-   "home_ts": "2026-12-16T05:44:13+03:00",
+   "home_ts": "2026-12-16T12:16:03+03:00",
    "id": "c487084b40",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T05:45+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 8911.0,
+     "fiyat": 8915.0,
      "satici": "öne çıkan satıcı",
      "stokta": true
     }
@@ -6721,11 +6742,11 @@
      "zaman": "2026-12-15T17:30+03:00"
     }
    },
-   "home_ts": "2026-12-16T05:43:07+03:00",
+   "home_ts": "2026-12-16T12:15:55+03:00",
    "id": "ce5c70f499",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T05:44+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6992,8 +7013,10 @@
   },
   "d85c73b48f": {
    "added": "2026-12-15T11:21+03:00",
-   "home_ts": "2026-12-15T11:22:28+03:00",
+   "fail_count": 1,
+   "home_ts": "2026-12-16T12:15:41+03:00",
    "id": "d85c73b48f",
+   "last_error": "fiyat bulunamadı",
    "match": "model kodu sayfada yok",
    "mismatch": true,
    "product": "910-007562",
@@ -7418,21 +7441,21 @@
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 10563.17,
+     "fiyat": 10560.06,
      "stokta": true,
-     "zaman": "2026-12-16T05:52+03:00"
+     "zaman": "2026-12-16T12:16+03:00"
     }
    },
-   "home_ts": "2026-12-16T05:51:10+03:00",
+   "home_ts": "2026-12-16T12:16:18+03:00",
    "id": "ed07976661",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T05:52+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 10563.17,
+     "fiyat": 10560.06,
      "satici": "",
      "stokta": true
     }
@@ -7496,11 +7519,11 @@
      "zaman": "2026-12-16T05:51+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:11:34+03:00",
+   "home_ts": "2026-12-16T12:15:17+03:00",
    "id": "edf6f49b14",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T11:12+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7546,11 +7569,11 @@
      "zaman": "2026-12-15T23:02+03:00"
     }
    },
-   "home_ts": "2026-12-16T05:50:48+03:00",
+   "home_ts": "2026-12-16T12:15:47+03:00",
    "id": "eed9b4fb9f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T05:52+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8038,12 +8061,12 @@
      "zaman": "2026-12-16T09:05+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:11:42+03:00",
+   "home_ts": "2026-12-16T12:15:25+03:00",
    "id": "fd53dfc64f",
    "in_stock": true,
    "last_alert_price": 6268.0,
    "last_error": "",
-   "last_seen": "2026-12-16T11:12+03:00",
+   "last_seen": "2026-12-16T12:16+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
