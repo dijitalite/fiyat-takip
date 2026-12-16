@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T06:56:38+03:00",
+ "ev_ajan_son": "2026-12-16T06:57:23+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -1278,7 +1278,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-16T06:57+03:00",
+ "last_check": "2026-12-16T06:58+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2524,21 +2524,21 @@
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 8612.59,
+     "fiyat": 8617.63,
      "stokta": true,
-     "zaman": "2026-12-15T05:11+03:00"
+     "zaman": "2026-12-16T06:58+03:00"
     }
    },
-   "home_ts": "2026-12-16T00:25:18+03:00",
+   "home_ts": "2026-12-16T06:57:13+03:00",
    "id": "35d14d2d91",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T00:26+03:00",
+   "last_seen": "2026-12-16T06:58+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 8612.59,
+     "fiyat": 8617.63,
      "satici": "",
      "stokta": true
     }
@@ -4179,11 +4179,11 @@
      "zaman": "2026-12-15T11:29+03:00"
     }
    },
-   "home_ts": "2026-12-16T00:25:08+03:00",
+   "home_ts": "2026-12-16T06:57:06+03:00",
    "id": "7b823d2f2e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T00:26+03:00",
+   "last_seen": "2026-12-16T06:58+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -4425,11 +4425,11 @@
      "zaman": "2026-12-15T11:27+03:00"
     }
    },
-   "home_ts": "2026-12-16T00:24:59+03:00",
+   "home_ts": "2026-12-16T06:56:58+03:00",
    "id": "7d60773d3b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T00:26+03:00",
+   "last_seen": "2026-12-16T06:58+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -6318,11 +6318,11 @@
      "zaman": "2026-12-15T17:39+03:00"
     }
    },
-   "home_ts": "2026-12-16T00:24:50+03:00",
+   "home_ts": "2026-12-16T06:56:49+03:00",
    "id": "bed5458e3f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T00:26+03:00",
+   "last_seen": "2026-12-16T06:58+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7220,21 +7220,21 @@
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 9794.52,
+     "fiyat": 9799.17,
      "stokta": true,
-     "zaman": "2026-12-15T03:11+03:00"
+     "zaman": "2026-12-16T06:58+03:00"
     }
    },
-   "home_ts": "2026-12-16T00:25:29+03:00",
+   "home_ts": "2026-12-16T06:57:21+03:00",
    "id": "e4671a0ee0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T00:26+03:00",
+   "last_seen": "2026-12-16T06:58+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 9794.52,
+     "fiyat": 9799.17,
      "satici": "",
      "stokta": true
     }
