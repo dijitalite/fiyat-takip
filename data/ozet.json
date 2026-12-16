@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T18:46+03:00",
+ "guncelleme": "2026-12-16T18:48+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -448,7 +448,7 @@
      "satici": "",
      "fiyat": 6269.0,
      "stokta": true,
-     "son": "2026-12-16T17:42+03:00",
+     "son": "2026-12-16T18:48+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -476,14 +476,17 @@
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
-     "fiyat": 6345.0,
+     "fiyat": 6406.1,
      "stokta": true,
-     "son": "2026-12-16T12:16+03:00",
+     "son": "2026-12-16T18:48+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": null,
-     "fark": 1.2
+     "onceki": {
+      "fiyat": 6345.0,
+      "ts": "2026-12-16T12:16"
+     },
+     "fark": 2.2
     },
     {
      "magaza": "trendyol.com",
