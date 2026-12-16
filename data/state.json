@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T12:08:08+03:00",
+ "ev_ajan_son": "2026-12-16T12:09:26+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -261,7 +261,7 @@
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1869541985": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
-    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1897703464": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1897703464": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
     "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
     "https://www.akakce.com/r/?pr=1302319509&vd=3215&pg=1857108554": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
     "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
@@ -1220,6 +1220,7 @@
   "yon|bc8e5c5cab": "2026-12-13T21:57:51+03:00",
   "yon|cb6de19c37": "2026-12-15T11:20:27+03:00",
   "yon|cb98a1dd45": "2026-12-14T18:20:37+03:00",
+  "yon|cdd84b3b97": "2026-12-16T12:08:26+03:00",
   "yon|d150f47426": "2026-12-14T23:40:48+03:00",
   "yon|d23d2f50da": "2026-12-14T18:20:46+03:00",
   "yon|d3abd95a06": "2026-12-13T18:02:35+03:00",
@@ -1261,7 +1262,7 @@
   "MSM6M974|epey": "2026-12-15T18:41:50+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-16T12:09+03:00",
+ "last_check": "2026-12-16T12:10+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1847,7 +1848,7 @@
    "confirmed_price": 23550.0,
    "confirmed_seller": "",
    "ev": true,
-   "fail_count": 1,
+   "fail_count": 0,
    "hist_last": {
     "-": {
      "fiyat": 23550.0,
@@ -1855,11 +1856,11 @@
      "zaman": "2026-12-16T03:38+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:04:59+03:00",
+   "home_ts": "2026-12-16T12:08:34+03:00",
    "id": "1a8cba0279",
    "in_stock": true,
-   "last_error": "SSL hatası",
-   "last_seen": "2026-12-16T10:03+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2035,11 +2036,11 @@
      "zaman": "2026-12-15T13:40+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:36+03:00",
+   "home_ts": "2026-12-16T12:09:13+03:00",
    "id": "26876c932d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2072,9 +2073,9 @@
   },
   "2799314dc3": {
    "added": "2026-12-12T23:27+03:00",
-   "cand_count": 1,
-   "cand_price": 9107.08,
-   "confirmed_price": 9503.04,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 9107.08,
    "confirmed_seller": "AYMETDTM",
    "ev": true,
    "fail_count": 0,
@@ -2085,11 +2086,12 @@
      "zaman": "2026-12-16T11:06+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:43+03:00",
+   "home_ts": "2026-12-16T12:09:20+03:00",
    "id": "2799314dc3",
    "in_stock": true,
+   "last_alert_price": 9107.08,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2134,11 +2136,11 @@
      "zaman": "2026-12-15T23:13+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:14+03:00",
+   "home_ts": "2026-12-16T12:08:48+03:00",
    "id": "2a09763820",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3573,11 +3575,11 @@
      "zaman": "2026-12-15T23:02+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:21+03:00",
+   "home_ts": "2026-12-16T12:08:57+03:00",
    "id": "5ef5f82a85",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3874,11 +3876,11 @@
      "zaman": "2026-12-16T03:38+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:06+03:00",
+   "home_ts": "2026-12-16T12:08:41+03:00",
    "id": "719f93c5e5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5359,12 +5361,12 @@
      "zaman": "2026-12-15T17:39+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:29+03:00",
+   "home_ts": "2026-12-16T12:09:06+03:00",
    "id": "ab5976adde",
    "in_stock": true,
    "last_alert_price": 94465.6,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6080,12 +6082,36 @@
   },
   "b1f9c9a92e": {
    "added": "2026-12-16T12:06+03:00",
+   "cand_count": 1,
+   "cand_price": 6699.0,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6699.0,
+     "stokta": true,
+     "zaman": "2026-12-16T12:10+03:00"
+    }
+   },
+   "home_ts": "2026-12-16T12:08:18+03:00",
    "id": "b1f9c9a92e",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-16T12:10+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6699.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "Tech Of Universe",
    "source": "akakçe kaynağı",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "logitech MX Master 4 Kablosuz Mouse Açık Gri - 910-007563",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939"
   },
   "b248b8b10b": {
@@ -7754,11 +7780,11 @@
      "zaman": "2026-12-16T02:33+03:00"
     }
    },
-   "home_ts": "2026-12-16T11:05:49+03:00",
+   "home_ts": "2026-12-16T12:09:26+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-16T11:06+03:00",
+   "last_seen": "2026-12-16T12:10+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8180,12 +8206,6 @@
    "magaza": "epey",
    "satici": "96.234,00 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|cdd84b3b97": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1897703464",
-   "magaza": "Hepsiburada",
-   "satici": "Tech Of Universe",
-   "urun": "910-007562"
   }
  }
 }

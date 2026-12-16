@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "b1f9c9a92e",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -71,12 +65,6 @@
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "urun": "55OLED810",
    "magaza": "epey"
-  },
-  {
-   "id": "yon|cdd84b3b97",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1897703464",
-   "urun": "910-007562",
-   "magaza": "Hepsiburada"
   },
   {
    "id": "0011d570f4",
@@ -303,6 +291,12 @@
   {
    "id": "6479291392",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "b1f9c9a92e",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
    "urun": "910-007562",
    "magaza": "trendyol.com"
   },
