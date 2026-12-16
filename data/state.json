@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-16T05:51:51+03:00",
+ "ev_ajan_son": "2026-12-16T05:52:04+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -4952,7 +4952,7 @@
    "confirmed_price": null,
    "confirmed_seller": "Günkut Saat",
    "ev": true,
-   "fail_count": 4,
+   "fail_count": 0,
    "hist_last": {
     "Günkut Saat": {
      "fiyat": 3723.05,
@@ -4960,19 +4960,19 @@
      "zaman": "2026-12-15T18:40+03:00"
     }
    },
-   "home_ts": "2026-12-15T23:16:00+03:00",
+   "home_ts": "2026-12-16T05:52:02+03:00",
    "id": "97d4b4a094",
    "in_stock": false,
-   "last_error": "yapısal verideki fiyat sayfada görünmüyor",
-   "last_seen": "2026-12-15T18:40+03:00",
-   "match": "model kodu eşleşti",
+   "last_error": "",
+   "last_seen": "2026-12-16T05:52+03:00",
+   "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
    "product": "A700W-1ADF",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
-   "title": "A700W-1ADF Casio Retro Unisex Kol Saati",
+   "title": "PTTAVM: A700W-1ADF Casio Retro Unisex Kol Saati",
    "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597"
   },
   "9ac608dc14": {
