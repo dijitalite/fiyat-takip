@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-18T01:50+03:00",
+ "guncelleme": "2026-12-18T01:52+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "hedef": null,
-   "en_dusuk": 8999.0,
-   "en_dusuk_magaza": "gumuscudtm.com",
+   "en_dusuk": 8660.0,
+   "en_dusuk_magaza": "memicioglu.com",
    "gecmis": {
     "ilk": 8544.9,
     "ilk_ts": "2026-12-12T22:35",
-    "simdi": 8999.0,
+    "simdi": 8660.0,
     "en_dusuk": 8499.0,
     "en_dusuk_ts": "2026-12-13T16:27",
-    "en_yuksek": 9099.0,
-    "dun": 8999.0,
-    "degisim_sayisi": 4,
+    "en_yuksek": 8999.0,
+    "dun": 8660.0,
+    "degisim_sayisi": 3,
     "seri": [
      [
       "2026-12-12T22:35",
@@ -31,15 +31,23 @@
      ],
      [
       "2026-12-15T12:27",
-      9099.0
-     ],
-     [
-      "2026-12-16T13:17",
-      8999.0
+      8660.0
      ]
     ]
    },
    "magazalar": [
+    {
+     "magaza": "memicioglu.com",
+     "satici": "sayfa metni",
+     "fiyat": 8660.0,
+     "stokta": true,
+     "son": "2026-12-18T01:52+03:00",
+     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
     {
      "magaza": "gumuscudtm.com",
      "satici": "sayfa metni",
@@ -48,19 +56,19 @@
      "son": "2026-12-18T01:50+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": {
       "fiyat": 9099.0,
       "ts": "2026-12-15T20:03"
      },
-     "fark": 0.0
+     "fark": 3.9
     },
     {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 9249.0,
      "stokta": true,
-     "son": "2026-12-18T00:45+03:00",
+     "son": "2026-12-18T01:52+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -68,7 +76,7 @@
       "fiyat": 8999.0,
       "ts": "2026-12-14T00:45"
      },
-     "fark": 2.8
+     "fark": 6.8
     },
     {
      "magaza": "pttavm.com",
@@ -83,14 +91,14 @@
       "fiyat": 9107.08,
       "ts": "2026-12-16T11:06"
      },
-     "fark": 5.3
+     "fark": 9.4
     },
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-18T00:45+03:00",
+     "son": "2026-12-18T01:52+03:00",
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -98,7 +106,7 @@
       "fiyat": 8544.9,
       "ts": "2026-12-12T22:35"
      },
-     "fark": 12.8
+     "fark": 17.2
     },
     {
      "magaza": "teknosa.com",
@@ -110,7 +118,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 50.0
+     "fark": 55.9
     },
     {
      "magaza": "idefix.com",
@@ -122,19 +130,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -94.4
-    },
-    {
-     "magaza": "memicioglu.com",
-     "satici": "sayfa metni",
-     "fiyat": 8660.0,
-     "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
-     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": -3.8
+     "fark": -94.2
     }
    ]
   },
@@ -186,7 +182,7 @@
      "satici": "",
      "fiyat": 2798.0,
      "stokta": true,
-     "son": "2026-12-18T00:45+03:00",
+     "son": "2026-12-18T01:52+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -279,7 +275,7 @@
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-18T00:45+03:00",
+     "son": "2026-12-18T01:52+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -371,7 +367,7 @@
      "satici": "La casede tasarım",
      "fiyat": 115800.0,
      "stokta": true,
-     "son": "2026-12-18T00:45+03:00",
+     "son": "2026-12-18T01:52+03:00",
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
