@@ -1,16 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "78fe8fbef3",
-   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
-   "urun": "A700W-1ADF",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "d42e0160d5",
-   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845",
-   "urun": "A700W-1ADF",
-   "magaza": "idefix.com"
+   "id": "0191036907",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
   },
   {
    "id": "6b54cdfab5",
@@ -19,8 +13,8 @@
    "magaza": "idefix.com"
   },
   {
-   "id": "c340afd2d0",
-   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856",
+   "id": "78fe8fbef3",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
    "urun": "A700W-1ADF",
    "magaza": "idefix.com"
   },
@@ -31,10 +25,16 @@
    "magaza": "tisaati.com"
   },
   {
-   "id": "0191036907",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
+   "id": "c340afd2d0",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "d42e0160d5",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -467,6 +467,12 @@
    "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
    "urun": "910-007562",
    "magaza": "bizdehesapli.com"
+  },
+  {
+   "id": "d85c73b48f",
+   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "910-007562",
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "4ce61ced57",
