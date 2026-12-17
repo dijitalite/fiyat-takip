@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T21:14+03:00",
+ "guncelleme": "2026-12-17T21:15+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -374,6 +374,18 @@
      "fark": 22.6
     },
     {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 131461.0,
+     "stokta": true,
+     "son": "2026-12-17T21:15+03:00",
+     "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 39.2
+    },
+    {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 138475.0,
@@ -402,18 +414,6 @@
       "ts": "2026-12-17T06:51"
      },
      "fark": 56.7
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
     },
     {
      "magaza": "mediamarkt.com.tr",

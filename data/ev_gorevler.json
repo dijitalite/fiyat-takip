@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "a44e452463",
-   "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -391,6 +385,12 @@
    "magaza": "xaser.com.tr"
   },
   {
+   "id": "a44e452463",
+   "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
+   "urun": "55OLED810",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "a9823cc324",
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
@@ -455,60 +455,6 @@
    "url": "https://www.epey.com/saat/casio-a700w-1adf.html",
    "urun": "A700W-1ADF",
    "magaza": "epey"
-  },
-  {
-   "id": "5ef5f82a85",
-   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000OK27N7",
-   "urun": "910-007562",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "c487084b40",
-   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000S0KTZ4",
-   "urun": "910-007562",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "4076ecca70",
-   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774",
-   "urun": "910-007562",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "ed07976661",
-   "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
-   "urun": "910-007562",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "c90874a6b6",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=azomik",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "f73d9f9c96",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "42ae402542",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=parnet",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "72f2d83e28",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-diger-145788828",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "97d4b4a094",
-   "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
-   "urun": "A700W-1ADF",
-   "magaza": "pttavm.com"
   }
  ]
 }
