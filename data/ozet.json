@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T12:12+03:00",
+ "guncelleme": "2026-12-17T12:13+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -270,6 +270,18 @@
      "son": "2026-12-17T11:09+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
      "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "tisaati.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati",
+     "durum": "bekliyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
