@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-17T16:43+03:00",
+ "guncelleme": "2026-12-17T16:44+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "hedef": 6500.0,
-   "en_dusuk": 8999.0,
-   "en_dusuk_magaza": "gumuscudtm.com",
+   "en_dusuk": 8660.0,
+   "en_dusuk_magaza": "memicioglu.com",
    "gecmis": {
     "ilk": 8544.9,
     "ilk_ts": "2026-12-12T22:35",
-    "simdi": 8999.0,
+    "simdi": 8660.0,
     "en_dusuk": 8499.0,
     "en_dusuk_ts": "2026-12-13T16:27",
-    "en_yuksek": 9099.0,
-    "dun": 8999.0,
-    "degisim_sayisi": 4,
+    "en_yuksek": 8999.0,
+    "dun": 8660.0,
+    "degisim_sayisi": 3,
     "seri": [
      [
       "2026-12-12T22:35",
@@ -31,15 +31,23 @@
      ],
      [
       "2026-12-15T12:27",
-      9099.0
-     ],
-     [
-      "2026-12-16T13:17",
-      8999.0
+      8660.0
      ]
     ]
    },
    "magazalar": [
+    {
+     "magaza": "memicioglu.com",
+     "satici": "sayfa metni",
+     "fiyat": 8660.0,
+     "stokta": true,
+     "son": "2026-12-17T16:44+03:00",
+     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
     {
      "magaza": "gumuscudtm.com",
      "satici": "sayfa metni",
@@ -48,12 +56,12 @@
      "son": "2026-12-17T16:43+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": {
       "fiyat": 9099.0,
       "ts": "2026-12-15T20:03"
      },
-     "fark": 0.0
+     "fark": 3.9
     },
     {
      "magaza": "trendyol.com",
@@ -68,7 +76,7 @@
       "fiyat": 8999.0,
       "ts": "2026-12-14T00:45"
      },
-     "fark": 2.8
+     "fark": 6.8
     },
     {
      "magaza": "pttavm.com",
@@ -83,7 +91,7 @@
       "fiyat": 9107.08,
       "ts": "2026-12-16T11:06"
      },
-     "fark": 5.3
+     "fark": 9.4
     },
     {
      "magaza": "hepsiburada.com",
@@ -98,7 +106,7 @@
       "fiyat": 8544.9,
       "ts": "2026-12-12T22:35"
      },
-     "fark": 12.8
+     "fark": 17.2
     },
     {
      "magaza": "teknosa.com",
@@ -110,7 +118,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 50.0
+     "fark": 55.9
     },
     {
      "magaza": "idefix.com",
@@ -122,19 +130,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -94.4
-    },
-    {
-     "magaza": "memicioglu.com",
-     "satici": "sayfa metni",
-     "fiyat": 8660.0,
-     "stokta": true,
-     "son": "2026-12-17T13:25+03:00",
-     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": -3.8
+     "fark": -94.2
     }
    ]
   },
@@ -350,14 +346,17 @@
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
-     "fiyat": 97850.0,
+     "fiyat": 98365.0,
      "stokta": true,
-     "son": "2026-12-17T15:37+03:00",
+     "son": "2026-12-17T16:44+03:00",
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": null,
-     "fark": 3.6
+     "onceki": {
+      "fiyat": 97850.0,
+      "ts": "2026-12-16T22:02"
+     },
+     "fark": 4.1
     },
     {
      "magaza": "pttavm.com",
@@ -483,7 +482,7 @@
      "satici": "",
      "fiyat": 6323.07,
      "stokta": true,
-     "son": "2026-12-17T15:37+03:00",
+     "son": "2026-12-17T16:44+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -507,6 +506,18 @@
       "ts": "2026-12-16T12:16"
      },
      "fark": 2.1
+    },
+    {
+     "magaza": "gamemar.com",
+     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+     "fiyat": 6524.99,
+     "stokta": true,
+     "son": "2026-12-17T16:44+03:00",
+     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 4.0
     },
     {
      "magaza": "724alsak.com",
@@ -575,13 +586,25 @@
      "fark": 14.7
     },
     {
+     "magaza": "vatanbilgisayar.com",
+     "satici": "sayfa metni",
+     "fiyat": 7919.0,
+     "stokta": true,
+     "son": "2026-12-17T16:44+03:00",
+     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 26.2
+    },
+    {
      "magaza": "sinerji.gen.tr",
      "satici": "sayfa metni",
      "fiyat": 769.75,
      "stokta": true,
-     "son": "2026-12-17T13:25+03:00",
+     "son": "2026-12-17T16:44+03:00",
      "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
-     "durum": "okunamıyor",
+     "durum": "çok ucuz (aksesuar olabilir)",
      "en_ucuz": false,
      "onceki": null,
      "fark": -87.7
@@ -597,30 +620,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": -5.2
-    },
-    {
-     "magaza": "gamemar.com",
-     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-     "fiyat": 6524.99,
-     "stokta": true,
-     "son": "2026-12-17T13:25+03:00",
-     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 4.0
-    },
-    {
-     "magaza": "vatanbilgisayar.com",
-     "satici": "sayfa metni",
-     "fiyat": 7919.0,
-     "stokta": true,
-     "son": "2026-12-17T13:25+03:00",
-     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 26.2
     },
     {
      "magaza": "exbilisim.com",
@@ -708,6 +707,18 @@
      "fark": 0.0
     },
     {
+     "magaza": "boyner.com.tr",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-17T16:44+03:00",
+     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
      "magaza": "amazon.com.tr",
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
@@ -728,18 +739,6 @@
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "boyner.com.tr",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-17T13:25+03:00",
-     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
      "onceki": null,
      "fark": 0.0
     }
