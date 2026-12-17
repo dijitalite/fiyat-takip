@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T21:11+03:00",
+ "guncelleme": "2026-12-17T21:13+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -405,15 +405,15 @@
     },
     {
      "magaza": "trendyol.com",
-     "satici": "sayfa metni",
-     "fiyat": 433.33,
-     "stokta": true,
-     "son": "2026-12-13T19:30+03:00",
-     "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
-     "durum": "eşleşmiyor",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
+     "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -99.5
+     "fark": null
     },
     {
      "magaza": "mediamarkt.com.tr",
@@ -485,7 +485,7 @@
      "satici": "",
      "fiyat": 6274.0,
      "stokta": true,
-     "son": "2026-12-17T20:06+03:00",
+     "son": "2026-12-17T21:13+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -753,7 +753,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-17T20:06+03:00",
+     "son": "2026-12-17T21:13+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
