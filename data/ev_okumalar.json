@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-17T22:20:34+03:00",
+  "ts": "2026-12-17T22:21:56+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 80
+  "okunan": 90
  },
  "okumalar": {
   "yon|5a43aa9eba": {
@@ -49419,6 +49419,3037 @@
        ]
       ],
       "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=910-007562",
+   "ts": "2026-12-17T22:20:46+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=910-007562\",\n        \"name\": \"910 007562\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"D'Addario J910-MM Prelude Viyola Teli\" ,\n    \"brand\": \"D'Addario\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789510347\/789510347_0_MC\/b89330cccd5446a4896b12d3b762d6f4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2709.11,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/daddario-j910-mm-prelude-viyola-teli-p-789510347\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Samsung Power GSP-910ECO Otomatik Yağlamalı Akülü Testere\" ,\n    \"brand\": \"Samsung Power\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784174114\/784174114_0_MC\/5093bf95fe714ef6866b78608bad5613.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9650.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/samsung-power-gsp-910eco-otomatik-yaglamali-akulu-testere-p-784174114\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"MXL 910 Condenser Mikrofon\" ,\n    \"brand\": \"MXL\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789721484\/789721484_0_MC\/6f0ea8d96612494fbdc9601fcdd82d54.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 6987.44,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mxl-910-condenser-mikrofon-p-789721484\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Adore Gaming KTP-910-AK-1 10 Raflı Dekoratif Kitaplık Antrasit Kırmızı\" ,\n    \"brand\": \"Adore Mobilya\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/110019520\/110019520_0_MC\/44072314.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 8249.25,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/adore-gaming-ktp-910-ak-1-10-rafli-dekoratif-kitaplik-antrasit-kirmizi-p-110019520\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Adore Gaming  KTP-910-BK-1 10 Raflı Dekoratif Kitaplık Kırmızı Beyaz\" ,\n    \"brand\": \"Adore Mobilya\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/110019521\/110019521_0_MC\/44072269.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 8249.25,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/adore-gaming-ktp-910-bk-1-10-rafli-dekoratif-kitaplik-kirmizi-beyaz-p-110019521\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch MSM6M910-Bosch 1600 W Uzun Mikser\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786707694\/786707694_0_MC\/629fd278f48942758ddf50619a96c25e.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 5500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-msm6m910-bosch-1600-w-uzun-mikser-p-786707694\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Braun FaceSpa Pro 910 Yüz Epilatörü\" ,\n    \"brand\": \"Braun\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/787810013\/787810013_0_MC\/cb8c5223c85548e5bf75f1803160c2a5.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9990.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/braun-facespa-pro-910-yuz-epilatoru-p-787810013\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Jinbao JB910HT Tamburin\" ,\n    \"brand\": \"Jinbao\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789517430\/789517430_0_MC\/4ead4be56c5c448da65cdd5bb20dd7e4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1546.79,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/jinbao-jb910ht-tamburin-p-789517430\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android YazarkasaPOS - S210 Pinpad ve B910sf İletişim ve Şarj Ünitesi\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788926200\/788926200_0_MC\/b9635d243f4b409c8038f82bed350973.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 22500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasapos-s210-pinpad-b910sf-iletisim-sarj-unitesi-p-788926200\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Logitech 910-005931 Yeni USB Unifying Siyah Alıcı\" ,\n    \"brand\": \"Logitech\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/785230757\/785230757_0_MC\/58cc8eff18ee4a299039a79d84e36625.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 799.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/logitech-910-005931-yeni-usb-unifying-siyah-alici-p-785230757\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Grundig GSB 910 S Black Bluetooth Soundbar\" ,\n    \"brand\": \"Grundig\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/110106089\/110106089_0_MC\/ca97ca00.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \n    \"price\": 5999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 4.1,\n        \"reviewCount\": 9\n        },\n    \n    \"url\": \"\/grundig-gsb-910-s-black-bluetooth-soundbar-p-110106089\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"D'Addario EZ910 Gitar Teli\" ,\n    \"brand\": \"D'Addario\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789522714\/789522714_0_MC\/2a9fda824a6e4a48b94f05c931fbeac8.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 603.76,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/daddario-ez910-gitar-teli-p-789522714\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"GP GP910A Süper Alkalin 1.5 V LR1\/N\/910A Boy 2'li Yarım Kalem Pil\" ,\n    \"brand\": \"GP\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788921447\/788921447_0_MC\/46d4def1d25f44b281dc1df712362b13.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 300.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/gp-gp910a-super-alkalin-15-v-lr1n910a-boy-2li-yarim-kalem-pil-p-788921447\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Krups EA910A Otomatik Espresso Makinesi\" ,\n    \"brand\": \"Krups\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786920979\/786920979_0_MC\/884945b3bbea413abc5be6552afd0d81.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 25841.56,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/krups-ea910a-otomatik-espresso-makinesi-p-786920979\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazarkasa POS\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788923744\/788923744_0_MC\/73f59688017243a8a5078bbeee8834e5.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasa-pos-p-788923744\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazar Kasa POS\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788923658\/788923658_0_MC\/27826253ae974cc7bf9c7e3bada327f4.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 3\n        },\n    \n    \"url\": \"\/pax-a910sf-android-yazar-kasa-pos-p-788923658\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Pax A910SF Android Yazarkasa POS - 20 Adet Rulo\" ,\n    \"brand\": \"Pax\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/788926205\/788926205_0_MC\/dcbe80eea0294c7b825fa6b202ab1458.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 11500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/pax-a910sf-android-yazarkasa-pos-20-adet-rulo-p-788926205\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Bosch GHP 5-75 X Basınçlı Yıkama 0.600.910.800\" ,\n    \"brand\": \"Bosch\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784554663\/784554663_0_MC\/b66674aac0a646c1a7e99b42600fce85.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 38199.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/bosch-ghp-5-75-x-basincli-yikama-0600910800-p-784554663\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Empero EMP.T.2.6191 Tel Raf Inox 610x910\" ,\n    \"brand\": \"Empero\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786706573\/786706573_0_MC\/ee0229e452624bc89c097e8f84493b59.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 4014.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/empero-empt26191-tel-raf-inox-610x910-p-786706573\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Empero EMP.T.2.3691 Tel Raf Inox 360x910\" ,\n    \"brand\": \"Empero\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786706614\/786706614_0_MC\/ee0229e452624bc89c097e8f84493b59.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2935.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/empero-empt23691-tel-raf-inox-360x910-p-786706614\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nReklam\nAna Sayfa\n910-007562\n\"910-007562\"  için arama sonuçları\n179 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nTeknosa(45)\nonlinealisverisyap(43)\nkuralay(38)\nMavilim Elektronik(31)\nNetsipariş(29)\nKraft Online(29)\nTeknook(27)\nRotamNet(19)\nGpnTeknoloji(17)\nexbilisim(15)\ninfostar(14)\nGTI BİLİŞİM(13)\nBetaplus(10)\nMiniöde(10)\neMutfak(9)\nHepsiMutfak(9)\nİSTShop(9)\nNethouse(7)\nTNG(6)\nDiyez Müzik Park(5)\nProte(5)\nBitmeyenKartuş(4)\nDecide(4)\nbaykodpos(4)\nNexpay360.com(4)\nGhostbastır Design(4)\nDEY ELEKTRONİK(3)\nAntenci(3)\nelitstore(3)\nPer4mance(3)\nERATEKNOLOJİ(3)\nAdore Mobilya(2)\nmetroshop(2)\nBlacktech(2)\nThink24(2)\nValkyrie(2)\nYEDİGÜN STORE(2)\nEbrar Bilgisayar(1)\nTeknoavantaj(1)\nUzman Teknoloji(1)\nElatae(1)\nİntros(1)\nGP BATTERIES(1)\nSND Bilisim(1)\nPopüler Ev Aletleri(1)\nTAŞARAVM(1)\nHausport(1)\nParosteknoloji(1)\nKarakaya Bilişim(1)\nTonerKapında(1)\nVEGAS TEKNOLOJİ(1)\nsenalpazar(1)\nAEB Bilişim(1)\nMertel(1)\nRast Enterprise(1)\nCG İTHALAT(1)\nTotality(1)\nComputeryum(1)\nZendar(1)\nmyIPG(1)\nMir Bilişim(1)\nDikey Teknoloji(1)\nJOY TEKNOLOJİ(1)\nBAHÇESTORE(1)\nAlt Kategoriler\nBilgisayar & Tablet  (114)\nTelevizyon, Ses ve Görüntü Sistemleri  (14)\nKonsol, Oyun ve Oyuncu Ekipmanları  (14)\nOfis Malzeme ve Mobilyaları  (12)\nElektrikli Ev Aletleri  (11)\nHobi ve Eğlence  (5)\nSpor Outdoor  (3)\nFotoğraf Makinesi ve Kamera  (2)\nEv ve Yaşam  (2)\nBeyaz Eşya ve Ankastre  (1)\nKişisel Bakım  (1)\nMarka\nLogitech(78)\nİnfostar(14)\nUgreen(9)\nEmpero(9)\nPax(7)\nTrust(6)\nRapoo(4)\nGhostbastır Design(4)\nD'Addario(3)\nElectroon(3)\nRedragon(2)\nA4-Tech(2)\nAyex(2)\nDell(2)\nPhilips(2)\nValkyrie(2)\nAdore Mobilya(2)\nBosch(2)\nJinbao(1)\nElatae(1)\nMXL(1)\nGP(1)\nGrundig(1)\nXaser(1)\nPopüler(1)\nJBL(1)\nKrups(1)\nLenovo(1)\nAsus(1)\nPreo-Teknosa Markasıdır. (1)\nRicoh(1)\nPowprint(1)\nZuidid(1)\nSamsung Power(1)\nKlevv(1)\nMchose(1)\nIPG(1)\nProtoArc(1)\nBraun(1)\nBrother(1)\nHator(1)\nCanon(1)\nJoyy(1)\nPhotoink(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(18)\n500 - 1000 TL arası(45)\n1.000 - 2.000 TL arası(35)\n2.000 - 5.000 TL arası(39)\n5.000 - 10.000 TL arası(29)\n10.000 – 25.000 TL arası(5)\n25.000 – 50.000 TL arası(3)\n100.000 TL üzeri(5)\nMüşteri Değerlendirmesi\n4 ve 4+ puanlı ürünler(39)\n3- 3,9 puanlı ürünler(6)\n1- 1,9 puanlı ürünler(3)\nRenk\nSiyah (16)\nBeyaz (10)\nGri (7)\nMavi (6)\nGrafit (5)\nKırmızı (4)\nÇok Renkli (4)\nPembe (3)\nAçık Gri (1)\nKoyu Gri (1)\nBağlantı Teknolojisi\nKablosuz (5)\nKablolu (2)\nKablolu - Kablosuz (2)\nGaranti Tipi\nİthalatçı Garantili (2)\nResmi Distribütör Garantili (1)\nÜrün Rengi\nBeyaz (1)\nHardal (1)\nSiyah, Metalik, Doğal ahşap, İslenmiş ahşap, Boz kahverengi, Transparan, Beyaz (1)\nŞampanya (1)\nEkran Kartı Modeli\nIntel UHD Graphics (3)\nNVIDIA GeForce RTX 4060 Ti (1)\nDerinlik\n12,1 (2)\n123,6 (1)\n13,5 (1)\n27,4 (1)\nGaranti Tipi\nÜretici Garantili (1)\nİthalatçı Garantili (1)\nGaranti Tipi\nResmi Distribütör Garantili (65)\nİthalatçı Garantili (14)\nYok (4)\nRam\n48 GB (3)\n32 GB (1)\nAğırlık\n49,2 (2)\n48,4 (1)\n55 (1)\n57 (1)\nGrafik İşlemci\nIntel UHD Graphics (3)\nNVIDIA GeForce RTX 4060 Ti (1)\nGaranti Süresi\n1 Yıl(3)\n2 Yıl(2)\nİşlemci\nIntel Core i7 (3)\nIntel Core i5 (1)\nD'Addario J910-MM Prelude Viyola Teli\nPeşin fiyatına 2 x\n1.354,56 TL\n2.709,11 TL\nSepete Ekle\nSamsung Power GSP-910ECO Otomatik Yağlamalı Akülü Testere\nPeşin fiyatına 3 x\n3.216,67 TL\n9.650 TL\nSepete Ekle\nMXL 910 Condenser Mikrofon\nPeşin fiyatına 3 x\n2.329,15 TL\n6.987,44 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nAdore Gaming KTP-910-AK-1 10 Raflı Dekoratif Kitaplık Antrasit Kırmızı\nPeşin fiyatına 3 x\n2.749,75 TL\n8.249,25 TL\nSepete Ekle\nAdore Gaming KTP-910-BK-1 10 Raflı Dekoratif Kitaplık Kırmızı Beyaz\nPeşin fiyatına 3 x\n2.749,75 TL\n8.249,25 TL\nSepete Ekle\nBosch MSM6M910-Bosch 1600 W Uzun Mikser\nPeşin fiyatına 3 x\n1.833,33 TL\n5.500 TL\nSepete Ekle\nBraun FaceSpa Pro 910 Yüz Epilatörü\nPeşin fiyatına 3 x\n3.330,00 TL\n9.990 TL\nSepete Ekle\nJinbao JB910HT Tamburin\nPeşin fiyatına 2 x\n773,39 TL\n1.546,79 TL\nSepete Ekle\nPax A910SF Android YazarkasaPOS - S210 Pinpad ve B910sf İletişim ve Şarj Ünitesi\n22.500 TL\nSepete Ekle\nÇok Satanlar\nLogitech 910-005931 Yeni USB Unifying Siyah Alıcı\n799 TL\nSepete Ekle\n4.1\n(9 Değerlendirme)\nGrundig GSB 910 S Black Bluetooth Soundbar\nPeşin fiyatına 3 x\n1.999,67 TL\n5.999 TL\nSepete Ekle\nD'Addario EZ910 Gitar Teli\n603,76 TL\nSepete Ekle\nGP GP910A Süper Alkalin 1.5 V LR1\/N\/910A Boy 2'li Yarım Kalem Pil\n300 TL\nSepete Ekle\nKrups EA910A Otomatik Espresso Makinesi\nPeşin fiyatına 4 x\n6.460,39 TL\n%4\n26.857,42 TL\n25.841,56 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nPax A910SF Android Yazarkasa POS\n9.950 TL\nSepete Ekle\n5.0\n(3 Değerlendirme)\nPax A910SF Android Yazar Kasa POS\n9.950 TL\nSepete Ekle\nPax A910SF Android Yazarkasa POS - 20 Adet Rulo\n11.500 TL\nSepete Ekle\nBosch GHP 5-75 X Basınçlı Yıkama 0.600.910.800\nPeşin fiyatına 4 x\n9.589,75 TL\n38.199 TL\nSepete Ekle\nEmpero EMP.T.2.6191 Tel Raf Inox 610x910\nPeşin fiyatına 2 x\n2.007,00 TL\n4.014 TL\nSepete Ekle\nEmpero EMP.T.2.3691 Tel Raf Inox 360x910\nPeşin fiyatına 2 x\n1.467,50 TL\n2.935 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 9)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nWhatsApp Destek\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=910-007562",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910007562",
+        "910007562×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (114)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (14)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A119",
+        "Konsol, Oyun ve Oyuncu Ekipmanları (14)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A121",
+        "Ofis Malzeme ve Mobilyaları (12)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (11)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (5)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A122",
+        "Spor Outdoor (3)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A107",
+        "Fotoğraf Makinesi ve Kamera (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A103",
+        "Beyaz Eşya ve Ankastre (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance%3Acategory%3A118",
+        "Kişisel Bakım (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789510347",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789510347",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_784174114",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_784174114",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789721484",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789721484",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_110019520",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_110019520",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_110019521",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_110019521",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786707694",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786707694",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_787810013",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_787810013",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789517430",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789517430",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788926200",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788926200",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_785230757",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_785230757",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_110106089",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_110106089",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_789522714",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_789522714",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788921447",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788921447",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786920979",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786920979",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788923744",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788923744",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788923658",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788923658",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_788926205",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_788926205",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_784554663",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_784554663",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786706573",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786706573",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_1_786706614",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=910-007562#cmr_tab_2_786706614",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910-007562%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 9)"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|910-007562|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562",
+   "ts": "2026-12-17T22:20:59+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"910-007562\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX Master 4 Şarj Edilebilir Kablosuz Mouse Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_189821629\",\"offers\":{\"@type\":\"Offer\",\"price\":8980.91,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_logitech-mx-master-4-sarj-edilebilir-kablosuz-mouse-siyah-189821076.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH MX Master 4 Performans Kablosuz Mouse Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_171586903\",\"offers\":{\"@type\":\"Offer\",\"price\":6999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nApp Özel Puanların 2 Kat Değerli\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\n910-007562 için 2 arama sonucu\n​\nMediaMarkt'ın Kendi Markalarını Keşfet!\nPEAQ, KOENIC, ISY ile erişilebilir kalite, güvenilir teknoloji bir arada.\nHemen Keşfedin!\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nLOGITECH MX Master 4 Şarj Edilebilir Kablosuz Mouse Siyah\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 24.12.2026\n₺8.980,91\n₺8980,91\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.993,64\n\nSatış ve sevkiyat Yedigün Bilişim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nLOGITECH MX Master 4 Performans Kablosuz Mouse Siyah\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 24.12.2026\n₺6.999,–\n₺6999,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.333,–\n\nSatış ve sevkiyat TNG Bilişim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.\n\nSitemizin içeriğinin sağlanması ve belli fonksiyonların çalışması için zorunlu çerezler kullanmaktayız. Açık rızanızla deneyiminizin iyileştirilmesi, size özel pazarlama faaliyetlerinin gerçekleştirilmesi, sitenin işlevsel kılınması ve performansın analizi amacıyla isteğe bağlı çerezler kullanılabilir. Zorunlu olmayan çerezler onay vermediğinizde kullanılmayacaktır.\nTercihlerinizi yönetmek için ayarlar seçeneğine tıklayabilir, detaylı bilgi içi çerez aydınlatma metni' ni inceleyebilirsiniz.\n\nReddet\nAyarlar\nKabul et",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=910-007562#mms-search-sort",
+        "Sıralamaya atla"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/",
+   "ts": "2026-12-17T22:21:07+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\n910-007562 aramasıyla ilgili 1 adet ürün bulundu.\nFiltrele\nSırala\n2,9\n910-007562\nLOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE-GRAFİT\n7.919\nTL\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2F910-007562%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2F910-007562%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#filterContent",
+        "Stok Durumu"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#4-Content",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/bilgisayar-mouse\/",
+        "Mouse (1)"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#1-Content",
+        "Markalar"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/logitech\/",
+        "LOGITECH (1)"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#priceContent",
+        "Fiyat Aralığı"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/5000-10000-tl-arasi\/",
+        "5000 - 9999 TL (1)"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+        "2,9 910-007562 LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE-GRAFİT 7.919 TL"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/910-007562\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|910-007562|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=910-007562",
+   "ts": "2026-12-17T22:21:14+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=910-007562\",\"query-input\":\"required name=910-007562\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\n910-007562 arama sonuçları\n5 sonuç listeleniyor\nFlaş Ürünler\nSepette İndirim\nMagicool Logitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\nSepette\n10.247,\n90 TL\n10.902,02 TL\nLogitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562\n7.199,\n00 TL\nLogitech MX Master 4 Kablosuz Performans Mouse Siyah 910-007562\nSepette\n8.587,\n75 TL\n9.135,90 TL\nLogitech LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH (910-007562)\nSepette\n9.114,\n24 TL\n9.696,00 TL\nLogitech 910-007562 MX Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse (KDO)\nSepette\n6.719,\n04 TL\n6.999,00 TL\n5 üründen 5 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=910-007562",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217#sortId=33797217",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436#sortId=33190436",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190#sortId=34953190",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774#sortId=36904774",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-kdo-p-30899487#sortId=30899487",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-kdo-p-30899487",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|910-007562|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=910-007562",
+   "ts": "2026-12-17T22:21:20+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "910-007562 | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"910-007562\" için 1 ürün bulundu\nTümünü Gör\nMouse\nSırala\nFiltrele (1)\nLogitech\nMX Master 4 Siyah Kablosuz Performans Mouse 910-007562\n7.499 TL\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=910-007562",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3D910-007562&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "kaysf|A700W-1ADF|epey": {
+   "url": "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html",
+   "ts": "2026-12-17T22:21:29+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Casio A700W-1ADF Kol Saati Özellikleri - Epey",
+      "ld": [
+       "\n\t\t{\n\t\t  \"@context\": \"http:\/\/schema.org\/\",\t\t  \n\t\t  \"@type\": \"Product\",\n\t\t  \t\t  \"name\": \"Casio A700W-1ADF Kol Saati\",\n\t\t  \"description\": \"Casio A700W-1ADF Kol Saati  detaylı özelliklerini inceleyin, benzer ürünlerle karşılaştırın, ürün yorumlarını okuyun ve en uygun fiyatı bulun.\",\n\t\t  \"brand\": \"Casio\",\t\t  \t\t  \"image\": \"https:\/\/resim.epey.com\/792240\/z_casio-a700w-1adf-4.jpg\",\n\t\t  \"url\": \"https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html\",\n\t\t  \t\t  \"offers\": {\n\t\t\t  \"@type\": \"AggregateOffer\",\n\t\t\t  \"offerCount\": \"0\",\n\t\t\t  \"lowPrice\": \"0\",\n\t\t\t  \"highPrice\": \"0\",\n\t\t\t  \"priceCurrency\": \"TRY\"\n\t\t\t}\n\t\t  \t\t  \t\t}\n\t\t",
+       "\n\t\t{\n\t\t\"@context\": \"http:\/\/schema.org\",\n\t\t\"@type\": \"BreadcrumbList\",\n\t\t  \"itemListElement\": [{\n\t\t\t\"@type\": \"ListItem\",\n\t\t\t\"position\": 1,\n\t\t\t\"item\": {\n\t\t\t  \"@id\": \"https:\/\/www.epey.com\/saat\/\",\n\t\t\t  \"name\": \"Saat\"\n\t\t\t}\n\t\t  },{\n\t\t\t\"@type\": \"ListItem\",\n\t\t\t\"position\": 2,\n\t\t\t\"item\": {\n\t\t\t  \"@id\": \"https:\/\/www.epey.com\/saat\/casio\/\",\n\t\t\t  \"name\": \"Casio\"\n\t\t  }}\t\t  ]\n\t\t}\n\t\t"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Giriş Yap \/ Üye Ol\nMOBİL UYGULAMA\nEpey App (Android)\nLİSTELER\nFırsat ÜrünlerAmazon PrimeHepsiburada Premium\nTELEFON\nAkıllı TelefonHuawei TelefonXiaomi TelefonSamsung TelefoniPhone TelefonVivo Telefon\nTuşlu Telefon\nAkıllı Saat\nKulaklık\nAkıllı Yüzük\nPowerBank\nŞarj Aleti\nŞarj Kablosu\nSanal Gerçeklik Gözlüğü\nLisanssız Telsiz\nTelsiz Telefon\nSantral\nEV-YAŞAM-BAHÇE\nBeyaz Eşya ❯Isıtma ve Soğutma ❯Mutfak Aletleri ❯Ev Gereçleri ❯Kişisel Bakım ve Sağlık ❯Yapı Market ❯\nTV-GÖRÜNTÜ-SES\nTelevizyon\nMonitör\nMedya Oynatıcı\nFotoğraf Makinesi ve Video KameraDSLR Fotoğraf MakinesiKompakt Fotoğraf MakinesiAynasız Fotoğraf MakinesiŞipşak Fotoğraf MakinesiAksiyon KameraVideo Kamera\nKulaklık\nSes Sistemi\nMikrofon\nGörüntü ve Ses Aktarıcı\nIP Kamera\nProjeksiyon Makinesi\nUydu Alıcısı\nAraç İçi Kamera\nDrone\nAskı Aparatı\nGimbal\nTripod\nLens\nSanal Gerçeklik Gözlüğü\nBİLGİSAYAR-TABLET\nBilgisayar\nDizüstü BilgisayarMasaüstü BilgisayarTabletGrafik TabletE-Kitap Okuyucu\nÇevre Birimleri\nMonitörKulaklıkKlavye ve MouseHoparlörWebcam\nYazıcı\/Tarayıcı\nYazıcıFotoğraf YazıcıTarayıcı3D YazıcıKartuş ve Toner\nDonanım\nAnakartİşlemciEkran KartıBellek (RAM)Bilgisayar KasasıSes KartıSoğuk CüzdanDepolamaSSD DiskSabit DiskTaşınabilir DiskHafıza KartıUSB BellekNAS\nGüç\/Bağlantı\nPower Supply (PSU)UPSUSB HubDönüştürücüModem ve AğModemRouterMenzil GenişleticiKablosuz AdaptörBluetooth AdaptörSwitch\nKonfor Alanı\nOyuncu KoltuğuBilgisayar MasasıMouse PadNotebook Çantası\nSoğutma\nKasa Fanıİşlemci SoğutucuLaptop SoğutucuTermal Macun\nANNE-BEBEK\nSeyahat-Taşıma\nBebek ArabasıOto Koltuğu ve Ana KucağıAna KucağıKanguruOto KoltuğuPortbebe\nBakım-Beslenme\nBebek BeziIslak MendilBebek MamasıBiberonMama SandalyesiYoğurt MakinesiGöğüs Pompası\nSağlık-Hijyen\nAteş ÖlçerHava TemizleyiciNem Alma CihazıOzon JeneratörüHava NemlendiriciBiberon Isıtıcı ve SterilizatörBebek Tuvaleti\nYürüteç\nBebek Telsizi\nPark Yatak ve Beşik\nŞampuan\nTAŞITLAR\nTaşıtlar\nArabaMotosikletBisikletElektrikli ScooterSea Scooter\nSes ve Görüntü Sistemleri\nOto TeypAraç İçi KameraNavigasyon-GPSGPS Takip Cihazıİnterkom\nAksesuar\nJantOto BuzdolabıBisiklet TaşıyıcıMotosiklet KaskıMotosiklet MontuMotosiklet EldiveniMotosiklet Pantolonu\nDonanım ve Bakım\nLastikKar ZinciriMotor YağıŞanzıman YağıAküAkü Şarj CihazıAraç Şarj İstasyonuHava Pompası\nAYAKKABI\nMarkalar\nAdidasHummelKinetixNikeSkechers\nKullanım Alanı\nOutdoorGünlükKoşuYürüyüşAntrenman\nTür \/ Özellik\nBot ve ÇizmeSpor AyakkabıSu Geçirmez AyakkabılarTamamı Siyah Ayakkabılar\nErkek Ayakkabıları\nKadın Ayakkabıları\nÇocuk Ayakkabıları\nUnisex Ayakkabılar\nDİĞER\nOyun\/Hobi\nOyunOyuncu KoltuğuOyun KoluOyun KonsoluElektrikli KaykayPatenElektrikli ScooterScooterAkülü ArabaKutu OyunuLego ve Yapı OyuncaklarıDroneGitarPiyanoTeleskopDürbünTopKaleci EldiveniSanal Gerçeklik GözlüğüŞişme HavuzDeniz YatağıOlta Makinesi ve Kamış\nEvcil Hayvan\nAkıllı Kedi TuvaletiKöpek MamasıKedi MamasıKedi KumuMama Kabı\nMarket\nSıvı YağBalTahin ve PekmezKolonyaBakliyatKahveÇayPilFotokopi KağıdıDiş MacunuŞampuanDuş JeliSabunDeterjanKağıt HavluTuvalet KağıdıDamacana PompasıHaşere İlacı\nDiğer Kategoriler\nKategori Dışı ÜrünGüneş GözlüğüOutdoor MontSaatSoğuk CüzdanÇantaŞemsiyeAltınYüzükBarkod OkuyucuPara Sayma MakinesiYazar Kasa PosHesap MakinesiLise TercihÜniversite TercihNavigasyon-GPSGPS Takip CihazıAntivirüs ve GüvenlikSantralHediye Kartı\nKamp Malzemeleri\nÇadırMatŞişme YatakUyku TulumuTermosKamp MasasıKamp SandalyesiKamp OcağıMangalMangal Kömürü\n\t\n\t\nYorum Yaz\nAna Sayfa ❯ Saat ❯ Casio\n\n\nCasio A700W-1ADF Kol Saati\n Karşılaştır\n\n\nCinsiyet:\nErkek\nTarz:\nRetro\nMekanizma:\nQuartz (Pilli)\nKasa Genişliği:\n37.4 mm\nCam Tipi:\nMineral\nKordon Tipi:\nÇelik\nCasio A700W-1ADF Kol Saati Fiyatları\nFiyat bilgisi bulunamadı\nCasio A700W-1ADF Kol Saati Temel Özellikleri\nCinsiyet:\nErkek\nTarz:\nRetro\nMekanizma:\nQuartz (Pilli)\nKasa Genişliği:\n37.4 mm\nCam Tipi:\nMineral\nKordon Tipi:\nÇelik\nKadran Rengi:\nGri\nSuya Dayanıklılık Seviyesi:\nSadece Sıçramalara Karşı\nTakvim:\nVar\nAydınlatma:\nVar\nAlarm:\nVar\nCasio A700W-1ADF Kol Saati Özellikleri\nGENEL BİLGİLER\nCinsiyet\t\nErkek\n\nTarz\t\nRetro\n\nMekanizma\t\nQuartz (Pilli)\n\nMenşei\t\nJaponya\nTASARIM\nKasa Şekli\t\nKöşeli\n\nKasa Malzemesi\t\nSilikon\n\nKasa Rengi\t\nGri\nSiyah\n\nKasa Genişliği\t\n37.4 mm\n\nKasa Yüksekliği\t\n35.5 mm\n\nKasa Kalınlığı\t\n6.0 mm\n\nAğırlık\t\n50 gr\n\nKordon Tipi\t\nÇelik\n\nKordon Rengi\t\nGri\nKADRAN ÖZELLİKLERİ\nKadran Stili\t\nLCD\n\nKadran Rengi\t\nGri\n\nCam Tipi\t\nMineral\n\nAkrep Kolu\t\nYok\n\nYelkovan Kolu\t\nYok\n\nSaniye Kolu\t\nYok\n\nAydınlatma\t\nVar\n\nAydınlatma Özellikleri\t\nLED Işık\nEK ÖZELLİKLER\nTakvim\t\nVar\n\nKronograf\t\nVar\n\nAlarm\t\nVar\n\nAlarm Özellikleri\t\nGünlük Alarm\nSaatlik Sinyal\n\nSuya Dayanıklılık Seviyesi\t\nSadece Sıçramalara Karşı\n\nDiğer Özellikler\t\nKendinden Ayarlı Kordon\nCasio A700W-1ADF Kol Saati Yorumları\nFaydalı\nYeni\nEski\n0 yorum\nGiriş Yap\nKurumsal\nKullanım Şartları\nGizlilik Politikası\nHakkımızda\nİletişim\n\nPopüler Markalar\nXiaomi\nSamsung\nApple\nLG\nHuawei\nPhilips\nLenovo\nAsus\nBosch\nDyson\nEinhell\nPopüler Ürünler\nApple iPhone 18\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Pro\nApple iPhone 16 Pro Max\nApple iPhone 15\nApple iPhone 15 Pro\nApple iPhone 15 Pro Max\nApple iPhone 14\nApple iPhone 14 Pro\nApple iPhone 13\nXiaomi 17 Pro Max\nSamsung Galaxy S26 Ultra\nSamsung Galaxy S25 Ultra\nListeler\nEn Ucuz 4K (Ultra HD) LED Televizyonlar\nİstasyonlu Robot Süpürgeler\nKameralı Robot Süpürgeler\nEn Sessiz Robot Süpürgeler\nEn Ucuz 4K (UHD) (3840x2160) Monitörler\nBuhar İstasyonlu En Ucuz Ütüler\nXiaomi Ekosistemine Ait En Ucuz Robot Süpürgeler\nDyson Süpürge\nEn Ucuz Duvar Tipi Inverter Klimalar\nOutlet, Teşhir ve 2. El Telefon Fiyatları\nOutlet, Teşhir ve 2. El Televizyon Fiyatları\nEn Çok Aranan Telefonlar\nEn Düşük SAR Değerine Sahip Telefonlar\nEn Hafif Laptoplar\nWi-fi Özellikli En Ucuz Robot Süpürgeler\nFiyat\/Performans Telefonları\nAktif Gürültü Engelleyici Tam Kablosuz Kulaklıklar\nSite Sayfaları\nHuawei Shop\nAmazon.com.tr\nHepsiburada\nSamsung\nMedia Markt\nHepsiburada Premium\nTrendyol Plus\nA101 Ekstra\nTrendyol\nn11.com\nÇiçeksepeti\nPazarama\nTeknosa\nİnce Hesap\nVatan Bilgisayar\nTurkcell Pasaj\nPTT AVM\n* Sitemizde yer alan bilgiler üzerine büyük bir hassasiyet göstersek de tüm bilgilerin %100 doğru olduğu garanti edilememektedir.\n* Ürün fiyatları ve satılan ürüne ait özellikler satıcıdan doğrulanmalıdır. Fiyat listelerinde tüm satıcılar yer almayabilir.\n* Epey.com; içeriğinde bulunan eksik veya hatalardan, buna bağlı yapılan tüm işlemler ve zararları ile 3. kişilere ait zararlardan hiçbir şekilde sorumlu tutulamaz.\n* Epey.com isim ve logosu kullanarak kampanyalı ürün satışı yaptığını iddia eden web siteleri ve reklam yayınlarının Epey.com ile herhangi bir ilişkisi bulunmamaktadır.\n\nCopyright © 2014-2026 Tüm Hakları Saklıdır.\n\nSitemizi kullanarak, çerez kullanımına izin vermektesiniz. Daha fazla bilgi için Çerez Politikası.\n✖ Kapat\n×\nEpey uygulaması\nFiyatları ve özellikleri uygulamada karşılaştırın.\nUygulamaya Git",
+      "url": "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html",
+      "links": [
+       [
+        "https:\/\/www.epey.com\/uye\/",
+        "Giriş Yap \/ Üye Ol"
+       ],
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.epey.epey&hl=tr",
+        "Epey App (Android)"
+       ],
+       [
+        "https:\/\/www.epey.com\/firsat-urunler\/",
+        "Fırsat Ürünler"
+       ],
+       [
+        "https:\/\/www.epey.com\/amazon-prime\/",
+        "Amazon Prime"
+       ],
+       [
+        "https:\/\/www.epey.com\/site\/premium\/",
+        "Hepsiburada Premium"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/",
+        "Akıllı Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/huawei\/",
+        "Huawei Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/xiaomi\/",
+        "Xiaomi Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/samsung\/",
+        "Samsung Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple\/",
+        "iPhone Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/vivo\/",
+        "Vivo Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/tuslu-telefon\/",
+        "Tuşlu Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-saat\/",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.epey.com\/kulaklik\/",
+        "Kulaklık"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-yuzuk\/",
+        "Akıllı Yüzük"
+       ],
+       [
+        "https:\/\/www.epey.com\/powerbank\/",
+        "PowerBank"
+       ],
+       [
+        "https:\/\/www.epey.com\/sarj-aleti\/",
+        "Şarj Aleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/sarj-kablosu\/",
+        "Şarj Kablosu"
+       ],
+       [
+        "https:\/\/www.epey.com\/sanal-gerceklik\/",
+        "Sanal Gerçeklik Gözlüğü"
+       ],
+       [
+        "https:\/\/www.epey.com\/lisanssiz-telsiz\/",
+        "Lisanssız Telsiz"
+       ],
+       [
+        "https:\/\/www.epey.com\/telsiz-telefon\/",
+        "Telsiz Telefon"
+       ],
+       [
+        "https:\/\/www.epey.com\/santral\/",
+        "Santral"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html#",
+        "Beyaz Eşya ❯"
+       ],
+       [
+        "https:\/\/www.epey.com\/bulasik-makinesi\/",
+        "Bulaşık Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/kurutma-makinesi\/",
+        "Kurutma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/camasir-makinesi\/",
+        "Çamaşır Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/buzdolabi\/",
+        "Buzdolabı"
+       ],
+       [
+        "https:\/\/www.epey.com\/derin-dondurucu\/",
+        "Derin Dondurucu"
+       ],
+       [
+        "https:\/\/www.epey.com\/su-sebili\/",
+        "Su Sebili"
+       ],
+       [
+        "https:\/\/www.epey.com\/ankastre-set\/",
+        "Ankastre Set"
+       ],
+       [
+        "https:\/\/www.epey.com\/ocak\/",
+        "Ocak"
+       ],
+       [
+        "https:\/\/www.epey.com\/firin\/",
+        "Fırın"
+       ],
+       [
+        "https:\/\/www.epey.com\/mini-firin\/",
+        "Mini Fırın"
+       ],
+       [
+        "https:\/\/www.epey.com\/mikrodalga-firin\/",
+        "Mikrodalga Fırın"
+       ],
+       [
+        "https:\/\/www.epey.com\/davlumbaz-aspirator\/",
+        "Davlumbaz ve Aspiratör"
+       ],
+       [
+        "https:\/\/www.epey.com\/klima\/",
+        "Klima"
+       ],
+       [
+        "https:\/\/www.epey.com\/klima\/klima-tipi\/duvar-tipi\/",
+        "Duvar Tipi Klima"
+       ],
+       [
+        "https:\/\/www.epey.com\/klima\/klima-tipi\/salon-tipi\/",
+        "Salon Tipi Klima"
+       ],
+       [
+        "https:\/\/www.epey.com\/vantilator\/",
+        "Vantilatör"
+       ],
+       [
+        "https:\/\/www.epey.com\/kombi\/",
+        "Kombi"
+       ],
+       [
+        "https:\/\/www.epey.com\/isitici\/",
+        "Isıtıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/sofben\/",
+        "Şofben"
+       ],
+       [
+        "https:\/\/www.epey.com\/oda-termostati\/",
+        "Oda Termostatı"
+       ],
+       [
+        "https:\/\/www.epey.com\/soba\/",
+        "Soba"
+       ],
+       [
+        "https:\/\/www.epey.com\/gida-hazirlama\/",
+        "Gıda Hazırlama"
+       ],
+       [
+        "https:\/\/www.epey.com\/blender\/",
+        "Blender"
+       ],
+       [
+        "https:\/\/www.epey.com\/kati-meyve-sikacagi\/",
+        "Katı Meyve Sıkacağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/kiyma-makinesi\/",
+        "Kıyma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/mikser\/",
+        "Mikser"
+       ],
+       [
+        "https:\/\/www.epey.com\/mutfak-robotu\/",
+        "Mutfak Robotu"
+       ],
+       [
+        "https:\/\/www.epey.com\/narenciye-sikacagi\/",
+        "Narenciye Sıkacağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/rondo\/",
+        "Rondo"
+       ],
+       [
+        "https:\/\/www.epey.com\/kahve-makinesi\/",
+        "Kahve Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/sut-kopurtucu\/",
+        "Süt Köpürtücü"
+       ],
+       [
+        "https:\/\/www.epey.com\/cay-makinesi-ve-su-isitici\/",
+        "Çay Makinesi ve Su Isıtıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/su-isiticisi\/",
+        "Su Isıtıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/cay-makinesi\/",
+        "Çay Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/caydanlik\/",
+        "Çaydanlık"
+       ],
+       [
+        "https:\/\/www.epey.com\/dondurma-makinesi\/",
+        "Dondurma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/yogurt-makinesi\/",
+        "Yoğurt Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/pisiriciler\/",
+        "Pişiriciler"
+       ],
+       [
+        "https:\/\/www.epey.com\/cok-amacli-pirisici\/",
+        "Çok Amaçlı Pişirici"
+       ],
+       [
+        "https:\/\/www.epey.com\/buharli-pisirici\/",
+        "Buharlı Pişirici"
+       ],
+       [
+        "https:\/\/www.epey.com\/fritoz\/",
+        "Fritöz"
+       ],
+       [
+        "https:\/\/www.epey.com\/elektrikli-tava\/",
+        "Elektrikli Tava"
+       ],
+       [
+        "https:\/\/www.epey.com\/yumurta-pisirme-makinesi\/",
+        "Yumurta Pişirme Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/misir-patlatma-makinesi\/",
+        "Mısır Patlatma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/izgara-ve-tost-makinesi\/",
+        "Izgara ve Tost Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/elektrikli-izgara\/",
+        "Elektrikli Izgara"
+       ],
+       [
+        "https:\/\/www.epey.com\/krep-makinesi\/",
+        "Krep Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/tost-makinesi\/",
+        "Tost Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/waffle-makinesi\/",
+        "Waffle Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/tencere-tava\/",
+        "Tencere ve Tava"
+       ],
+       [
+        "https:\/\/www.epey.com\/duduklu-tencere\/",
+        "Düdüklü Tencere"
+       ],
+       [
+        "https:\/\/www.epey.com\/davul-firin\/",
+        "Davul Fırın"
+       ],
+       [
+        "https:\/\/www.epey.com\/ekmek-kizartma-makinesi\/",
+        "Ekmek Kızartma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/ekmek-yapma-makinesi\/",
+        "Ekmek Yapma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/su-aritma-cihazi\/",
+        "Su Arıtma Cihazı"
+       ],
+       [
+        "https:\/\/www.epey.com\/yemek-takimi\/",
+        "Yemek Takımı"
+       ],
+       [
+        "https:\/\/www.epey.com\/kahvalti-takimi\/",
+        "Kahvaltı Takımı"
+       ],
+       [
+        "https:\/\/www.epey.com\/catal-kasik-bicak-takimi\/",
+        "Çatal Kaşık Bıçak Takımı"
+       ],
+       [
+        "https:\/\/www.epey.com\/bicak\/",
+        "Bıçak"
+       ],
+       [
+        "https:\/\/www.epey.com\/vakum-makinesi\/",
+        "Vakum Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/kahve-ve-baharat-ogutucu\/",
+        "Kahve ve Baharat Öğütücü"
+       ],
+       [
+        "https:\/\/www.epey.com\/mutfak-terazisi\/",
+        "Mutfak Terazisi"
+       ],
+       [
+        "https:\/\/www.epey.com\/termos\/",
+        "Termos"
+       ],
+       [
+        "https:\/\/www.epey.com\/robot-supurge\/",
+        "Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.epey.com\/baza\/",
+        "Baza"
+       ],
+       [
+        "https:\/\/www.epey.com\/calisma-masasi\/",
+        "Bilgisayar Masası"
+       ],
+       [
+        "https:\/\/www.epey.com\/sisme-yatak\/",
+        "Şişme Yatak"
+       ],
+       [
+        "https:\/\/www.epey.com\/supurge\/",
+        "Süpürge"
+       ],
+       [
+        "https:\/\/www.epey.com\/calisma-koltugu\/",
+        "Çalışma Koltuğu"
+       ],
+       [
+        "https:\/\/www.epey.com\/hava-temizleyici\/",
+        "Hava Temizleyici"
+       ],
+       [
+        "https:\/\/www.epey.com\/hava-temizleyici\/urun-tipi\/nem-alma\/",
+        "Nem Alma Cihazı"
+       ],
+       [
+        "https:\/\/www.epey.com\/hava-temizleyici\/urun-tipi\/ozon-jeneratoru\/",
+        "Ozon Jeneratörü"
+       ],
+       [
+        "https:\/\/www.epey.com\/yatak\/",
+        "Yatak"
+       ],
+       [
+        "https:\/\/www.epey.com\/utu\/",
+        "Ütü"
+       ],
+       [
+        "https:\/\/www.epey.com\/hava-nemlendirici\/",
+        "Hava Nemlendirici"
+       ],
+       [
+        "https:\/\/www.epey.com\/utu-masasi\/",
+        "Ütü Masası"
+       ],
+       [
+        "https:\/\/www.epey.com\/nevresim-takimi\/",
+        "Nevresim Takımı"
+       ],
+       [
+        "https:\/\/www.epey.com\/dikis-makinesi\/",
+        "Dikiş Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/valiz\/",
+        "Valiz"
+       ],
+       [
+        "https:\/\/www.epey.com\/parfum\/",
+        "Parfüm"
+       ],
+       [
+        "https:\/\/www.epey.com\/gunes-urunleri\/",
+        "Güneş Ürünleri"
+       ],
+       [
+        "https:\/\/www.epey.com\/islak-mendil\/",
+        "Islak Mendil"
+       ],
+       [
+        "https:\/\/www.epey.com\/tiras-makinesi\/",
+        "Tıraş Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/epilator\/",
+        "Epilasyon Aleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/sac-kurutma-makinesi\/",
+        "Saç Kurutma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/sac-sekillendirici\/",
+        "Saç Şekillendirici"
+       ],
+       [
+        "https:\/\/www.epey.com\/banyo-tartisi\/",
+        "Tartı"
+       ],
+       [
+        "https:\/\/www.epey.com\/elektrikli-dis-fircasi\/",
+        "Elektrikli Diş Fırçası"
+       ],
+       [
+        "https:\/\/www.epey.com\/dis-macunu\/",
+        "Diş Macunu"
+       ],
+       [
+        "https:\/\/www.epey.com\/hasta-bezi\/",
+        "Hasta Bezi"
+       ],
+       [
+        "https:\/\/www.epey.com\/sampuan\/",
+        "Şampuan"
+       ],
+       [
+        "https:\/\/www.epey.com\/dus-jeli\/",
+        "Duş Jeli"
+       ],
+       [
+        "https:\/\/www.epey.com\/masaj-aleti\/",
+        "Masaj Aleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/tansiyon-aleti\/",
+        "Tansiyon Aleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/ates-olcer\/",
+        "Ateş Ölçer"
+       ],
+       [
+        "https:\/\/www.epey.com\/nebulizator\/",
+        "Nebulizatör"
+       ],
+       [
+        "https:\/\/www.epey.com\/oksimetre\/",
+        "Oksimetre"
+       ],
+       [
+        "https:\/\/www.epey.com\/tens-cihazi\/",
+        "Tens Cihazı"
+       ],
+       [
+        "https:\/\/www.epey.com\/spor-aletleri\/",
+        "Spor Aletleri"
+       ],
+       [
+        "https:\/\/www.epey.com\/kondisyon-bisikleti\/",
+        "Kondisyon Bisikleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/kosu-bandi\/",
+        "Koşu Bandı"
+       ],
+       [
+        "https:\/\/www.epey.com\/seker-olcum-cihazi\/",
+        "Şeker Ölçüm Cihazı"
+       ],
+       [
+        "https:\/\/www.epey.com\/matkap-ve-vidalama\/",
+        "Matkap ve Vidalama"
+       ],
+       [
+        "https:\/\/www.epey.com\/matkap\/",
+        "Matkap"
+       ],
+       [
+        "https:\/\/www.epey.com\/vidalama\/",
+        "Vidalama"
+       ],
+       [
+        "https:\/\/www.epey.com\/testere\/",
+        "Testere"
+       ],
+       [
+        "https:\/\/www.epey.com\/daire-testere\/",
+        "Daire Testere"
+       ],
+       [
+        "https:\/\/www.epey.com\/dekupaj-testere\/",
+        "Dekupaj Testere"
+       ],
+       [
+        "https:\/\/www.epey.com\/motorlu-testere\/",
+        "Motorlu Testere"
+       ],
+       [
+        "https:\/\/www.epey.com\/tilki-kuyrugu\/",
+        "Tilki Kuyruğu"
+       ],
+       [
+        "https:\/\/www.epey.com\/taslama-ve-polisaj-makinesi\/",
+        "Taşlama ve Polisaj"
+       ],
+       [
+        "https:\/\/www.epey.com\/polisaj-makinesi\/",
+        "Polisaj Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/taslama-makinesi\/",
+        "Taşlama Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/batarya\/",
+        "Batarya"
+       ],
+       [
+        "https:\/\/www.epey.com\/jenerator\/",
+        "Jeneratör"
+       ],
+       [
+        "https:\/\/www.epey.com\/cim-bicme-makinesi\/",
+        "Çim Biçme Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/akim-korumali-priz\/",
+        "Akım Korumalı Priz"
+       ],
+       [
+        "https:\/\/www.epey.com\/tasinabilir-guc-istasyonu\/",
+        "Taşınabilir Güç İstasyonu"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-kilit\/",
+        "Akıllı Kilit"
+       ],
+       [
+        "https:\/\/www.epey.com\/elektrikli-zimpara\/",
+        "Elektrikli Zımpara"
+       ],
+       [
+        "https:\/\/www.epey.com\/civi-ve-zimba-tabancasi\/",
+        "Çivi ve Zımba Tabancası"
+       ],
+       [
+        "https:\/\/www.epey.com\/lazer-metre\/",
+        "Lazer Metre"
+       ],
+       [
+        "https:\/\/www.epey.com\/basincli-yikama-makinesi\/",
+        "Basınçlı Yıkama Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/sicak-hava-tabancasi\/",
+        "Sıcak Hava Tabancası"
+       ],
+       [
+        "https:\/\/www.epey.com\/multimetre\/",
+        "Multimetre"
+       ],
+       [
+        "https:\/\/www.epey.com\/takim-cantasi\/",
+        "Takım Çantası"
+       ],
+       [
+        "https:\/\/www.epey.com\/kaynak-makinesi\/",
+        "Kaynak Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/celik-kasa\/",
+        "Çelik Kasa"
+       ],
+       [
+        "https:\/\/www.epey.com\/isildak\/",
+        "Işıldak"
+       ],
+       [
+        "https:\/\/www.epey.com\/mangal\/",
+        "Mangal"
+       ],
+       [
+        "https:\/\/www.epey.com\/lokma-takimi\/",
+        "Lokma Takımı"
+       ],
+       [
+        "https:\/\/www.epey.com\/metal-dedektoru\/",
+        "Metal Dedektörü"
+       ],
+       [
+        "https:\/\/www.epey.com\/televizyon\/",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.epey.com\/monitor\/",
+        "Monitör"
+       ],
+       [
+        "https:\/\/www.epey.com\/medya-oynatici\/",
+        "Medya Oynatıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/fotograf-kamera\/",
+        "Fotoğraf Makinesi ve Video Kamera"
+       ],
+       [
+        "https:\/\/www.epey.com\/dslr-fotograf-makinesi\/",
+        "DSLR Fotoğraf Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/kompakt-fotograf-makinesi\/",
+        "Kompakt Fotoğraf Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/aynasiz-fotograf-makinesi\/",
+        "Aynasız Fotoğraf Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/sipsak-fotograf-makinesi\/",
+        "Şipşak Fotoğraf Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/aksiyon-kamera\/",
+        "Aksiyon Kamera"
+       ],
+       [
+        "https:\/\/www.epey.com\/video-kamera\/",
+        "Video Kamera"
+       ],
+       [
+        "https:\/\/www.epey.com\/ses-sistemi\/",
+        "Ses Sistemi"
+       ],
+       [
+        "https:\/\/www.epey.com\/mikrofon\/",
+        "Mikrofon"
+       ],
+       [
+        "https:\/\/www.epey.com\/goruntu-ve-ses-aktarici\/",
+        "Görüntü ve Ses Aktarıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/ip-kamera\/",
+        "IP Kamera"
+       ],
+       [
+        "https:\/\/www.epey.com\/projeksiyon-makinesi\/",
+        "Projeksiyon Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/uydu-alicisi\/",
+        "Uydu Alıcısı"
+       ],
+       [
+        "https:\/\/www.epey.com\/arac-ici-kamera\/",
+        "Araç İçi Kamera"
+       ],
+       [
+        "https:\/\/www.epey.com\/drone\/",
+        "Drone"
+       ],
+       [
+        "https:\/\/www.epey.com\/aski-aparati\/",
+        "Askı Aparatı"
+       ],
+       [
+        "https:\/\/www.epey.com\/gimbal\/",
+        "Gimbal"
+       ],
+       [
+        "https:\/\/www.epey.com\/tripod\/",
+        "Tripod"
+       ],
+       [
+        "https:\/\/www.epey.com\/lens\/",
+        "Lens"
+       ],
+       [
+        "https:\/\/www.epey.com\/laptop\/",
+        "Dizüstü Bilgisayar"
+       ],
+       [
+        "https:\/\/www.epey.com\/masaustu-bilgisayar\/",
+        "Masaüstü Bilgisayar"
+       ],
+       [
+        "https:\/\/www.epey.com\/tablet\/",
+        "Tablet"
+       ],
+       [
+        "https:\/\/www.epey.com\/grafik-tablet\/",
+        "Grafik Tablet"
+       ],
+       [
+        "https:\/\/www.epey.com\/e-kitap-okuyucu\/",
+        "E-Kitap Okuyucu"
+       ],
+       [
+        "https:\/\/www.epey.com\/klavye-mouse\/",
+        "Klavye ve Mouse"
+       ],
+       [
+        "https:\/\/www.epey.com\/ses-sistemi\/urun-tipi\/hoparlor\/",
+        "Hoparlör"
+       ],
+       [
+        "https:\/\/www.epey.com\/webcam\/",
+        "Webcam"
+       ],
+       [
+        "https:\/\/www.epey.com\/yazici\/",
+        "Yazıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/yazici\/fotograf-baskisi\/var\/",
+        "Fotoğraf Yazıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/tarayici\/",
+        "Tarayıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/3d-yazici\/",
+        "3D Yazıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/kartus-ve-toner\/",
+        "Kartuş ve Toner"
+       ],
+       [
+        "https:\/\/www.epey.com\/anakart\/",
+        "Anakart"
+       ],
+       [
+        "https:\/\/www.epey.com\/islemci\/",
+        "İşlemci"
+       ],
+       [
+        "https:\/\/www.epey.com\/ekran-karti\/",
+        "Ekran Kartı"
+       ],
+       [
+        "https:\/\/www.epey.com\/bellek-ram\/",
+        "Bellek (RAM)"
+       ],
+       [
+        "https:\/\/www.epey.com\/bilgisayar-kasasi\/",
+        "Bilgisayar Kasası"
+       ],
+       [
+        "https:\/\/www.epey.com\/ses-karti\/",
+        "Ses Kartı"
+       ],
+       [
+        "https:\/\/www.epey.com\/soguk-cuzdan\/",
+        "Soğuk Cüzdan"
+       ],
+       [
+        "https:\/\/www.epey.com\/depolama\/",
+        "Depolama"
+       ],
+       [
+        "https:\/\/www.epey.com\/depolama\/cihaz-sinifi\/ssd\/",
+        "SSD Disk"
+       ],
+       [
+        "https:\/\/www.epey.com\/sabit-disk\/",
+        "Sabit Disk"
+       ],
+       [
+        "https:\/\/www.epey.com\/tasinabilir-disk\/",
+        "Taşınabilir Disk"
+       ],
+       [
+        "https:\/\/www.epey.com\/hafiza-karti\/",
+        "Hafıza Kartı"
+       ],
+       [
+        "https:\/\/www.epey.com\/usb-bellek\/",
+        "USB Bellek"
+       ],
+       [
+        "https:\/\/www.epey.com\/nas\/",
+        "NAS"
+       ],
+       [
+        "https:\/\/www.epey.com\/power-supply-psu\/",
+        "Power Supply (PSU)"
+       ],
+       [
+        "https:\/\/www.epey.com\/ups\/",
+        "UPS"
+       ],
+       [
+        "https:\/\/www.epey.com\/usb-hub\/",
+        "USB Hub"
+       ],
+       [
+        "https:\/\/www.epey.com\/donusturucu\/",
+        "Dönüştürücü"
+       ],
+       [
+        "https:\/\/www.epey.com\/modem-ve-ag\/",
+        "Modem ve Ağ"
+       ],
+       [
+        "https:\/\/www.epey.com\/modem\/",
+        "Modem"
+       ],
+       [
+        "https:\/\/www.epey.com\/router\/",
+        "Router"
+       ],
+       [
+        "https:\/\/www.epey.com\/menzil-genisletici\/",
+        "Menzil Genişletici"
+       ],
+       [
+        "https:\/\/www.epey.com\/kablosuz-adaptor\/",
+        "Kablosuz Adaptör"
+       ],
+       [
+        "https:\/\/www.epey.com\/bluetooth-adaptor\/",
+        "Bluetooth Adaptör"
+       ],
+       [
+        "https:\/\/www.epey.com\/switch\/",
+        "Switch"
+       ],
+       [
+        "https:\/\/www.epey.com\/calisma-koltugu\/kullanim-tipi\/oyuncu-koltugu\/",
+        "Oyuncu Koltuğu"
+       ],
+       [
+        "https:\/\/www.epey.com\/mouse-pad\/",
+        "Mouse Pad"
+       ],
+       [
+        "https:\/\/www.epey.com\/canta\/canta-tipi\/laptop-cantasi\/",
+        "Notebook Çantası"
+       ],
+       [
+        "https:\/\/www.epey.com\/kasa-fani\/",
+        "Kasa Fanı"
+       ],
+       [
+        "https:\/\/www.epey.com\/islemci-sogutucu\/",
+        "İşlemci Soğutucu"
+       ],
+       [
+        "https:\/\/www.epey.com\/laptop-sogutucu\/",
+        "Laptop Soğutucu"
+       ],
+       [
+        "https:\/\/www.epey.com\/termal-macun\/",
+        "Termal Macun"
+       ],
+       [
+        "https:\/\/www.epey.com\/bebek-arabasi\/",
+        "Bebek Arabası"
+       ],
+       [
+        "https:\/\/www.epey.com\/oto-koltugu-ve-ana-kucagi\/",
+        "Oto Koltuğu ve Ana Kucağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/ana-kucagi\/",
+        "Ana Kucağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/kanguru\/",
+        "Kanguru"
+       ],
+       [
+        "https:\/\/www.epey.com\/oto-koltugu\/",
+        "Oto Koltuğu"
+       ],
+       [
+        "https:\/\/www.epey.com\/portbebe\/",
+        "Portbebe"
+       ],
+       [
+        "https:\/\/www.epey.com\/bebek-bezi\/",
+        "Bebek Bezi"
+       ],
+       [
+        "https:\/\/www.epey.com\/bebek-mamasi\/",
+        "Bebek Maması"
+       ],
+       [
+        "https:\/\/www.epey.com\/biberon\/",
+        "Biberon"
+       ],
+       [
+        "https:\/\/www.epey.com\/mama-sandalyesi\/",
+        "Mama Sandalyesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/gogus-pompasi\/",
+        "Göğüs Pompası"
+       ],
+       [
+        "https:\/\/www.epey.com\/biberon-isitici-ve-sterilizator\/",
+        "Biberon Isıtıcı ve Sterilizatör"
+       ],
+       [
+        "https:\/\/www.epey.com\/bebek-tuvaleti\/",
+        "Bebek Tuvaleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/yurutec\/",
+        "Yürüteç"
+       ],
+       [
+        "https:\/\/www.epey.com\/bebek-telsizi\/",
+        "Bebek Telsizi"
+       ],
+       [
+        "https:\/\/www.epey.com\/park-yatak\/",
+        "Park Yatak ve Beşik"
+       ],
+       [
+        "https:\/\/www.epey.com\/araba\/",
+        "Araba"
+       ],
+       [
+        "https:\/\/www.epey.com\/motosiklet\/",
+        "Motosiklet"
+       ],
+       [
+        "https:\/\/www.epey.com\/bisiklet\/",
+        "Bisiklet"
+       ],
+       [
+        "https:\/\/www.epey.com\/elektrikli-scooter\/",
+        "Elektrikli Scooter"
+       ],
+       [
+        "https:\/\/www.epey.com\/sea-scooter\/",
+        "Sea Scooter"
+       ],
+       [
+        "https:\/\/www.epey.com\/oto-teyp\/",
+        "Oto Teyp"
+       ],
+       [
+        "https:\/\/www.epey.com\/navigasyon-gps\/",
+        "Navigasyon-GPS"
+       ],
+       [
+        "https:\/\/www.epey.com\/gps-takip-cihazi\/",
+        "GPS Takip Cihazı"
+       ],
+       [
+        "https:\/\/www.epey.com\/interkom\/",
+        "İnterkom"
+       ],
+       [
+        "https:\/\/www.epey.com\/jant\/",
+        "Jant"
+       ],
+       [
+        "https:\/\/www.epey.com\/oto-buzdolabi\/",
+        "Oto Buzdolabı"
+       ],
+       [
+        "https:\/\/www.epey.com\/bisiklet-tasiyici\/",
+        "Bisiklet Taşıyıcı"
+       ],
+       [
+        "https:\/\/www.epey.com\/motosiklet-kaski\/",
+        "Motosiklet Kaskı"
+       ],
+       [
+        "https:\/\/www.epey.com\/motosiklet-montu\/",
+        "Motosiklet Montu"
+       ],
+       [
+        "https:\/\/www.epey.com\/motosiklet-eldiveni\/",
+        "Motosiklet Eldiveni"
+       ],
+       [
+        "https:\/\/www.epey.com\/motosiklet-pantolonu\/",
+        "Motosiklet Pantolonu"
+       ],
+       [
+        "https:\/\/www.epey.com\/lastik\/",
+        "Lastik"
+       ],
+       [
+        "https:\/\/www.epey.com\/kar-zinciri\/",
+        "Kar Zinciri"
+       ],
+       [
+        "https:\/\/www.epey.com\/motor-yagi\/",
+        "Motor Yağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/sanziman-yagi\/",
+        "Şanzıman Yağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/aku\/",
+        "Akü"
+       ],
+       [
+        "https:\/\/www.epey.com\/aku-sarj-cihazi\/",
+        "Akü Şarj Cihazı"
+       ],
+       [
+        "https:\/\/www.epey.com\/arac-sarj-istasyonu\/",
+        "Araç Şarj İstasyonu"
+       ],
+       [
+        "https:\/\/www.epey.com\/hava-pompasi\/",
+        "Hava Pompası"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/adidas\/",
+        "Adidas"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/hummel\/",
+        "Hummel"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/kinetix\/",
+        "Kinetix"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/nike\/",
+        "Nike"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/skechers\/",
+        "Skechers"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODM7YToxOntpOjA7czo2OiIyOTQxMjAiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Outdoor"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODM7YToxOntpOjA7czo2OiIxODQzOTQiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Günlük"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODM7YToxOntpOjA7czo2OiIxODcyMTAiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Koşu"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODM7YToxOntpOjA7czo2OiIxOTA3MDMiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Yürüyüş"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODM7YToxOntpOjA7czo2OiI0MzA3MjQiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Antrenman"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODI7YToxOntpOjA7czo2OiIxODQ0OTMiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Bot ve Çizme"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODI7YToxOntpOjA7czo2OiIxODQzOTMiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Spor Ayakkabı"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjU1Nzk7YToxOntpOjA7czo2OiI0NTE3NTQiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Su Geçirmez Ayakkabılar"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjU5MzM7YToxOntpOjA7czo2OiI1MDkwODAiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Tamamı Siyah Ayakkabılar"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODQ7YToxOntpOjA7czo2OiIxODI4ODAiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Erkek Ayakkabıları"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODQ7YToxOntpOjA7czo2OiIxODUzNjEiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Kadın Ayakkabıları"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODQ7YToxOntpOjA7czo2OiIxODY5NDMiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Çocuk Ayakkabıları"
+       ],
+       [
+        "https:\/\/www.epey.com\/ayakkabi\/e\/YToyOntpOjE2ODQ7YToxOntpOjA7czo2OiI0Mjg2MzAiO31zOjQ6Im96ZWwiO2E6MTp7aTowO3M6Nzoic2F0aXN0YSI7fX1fYjowOw==\/",
+        "Unisex Ayakkabılar"
+       ],
+       [
+        "https:\/\/www.epey.com\/oyun\/",
+        "Oyun"
+       ],
+       [
+        "https:\/\/www.epey.com\/calisma-koltugu\/oyuncu-koltuklari\/",
+        "Oyuncu Koltuğu"
+       ],
+       [
+        "https:\/\/www.epey.com\/oyun-kolu\/",
+        "Oyun Kolu"
+       ],
+       [
+        "https:\/\/www.epey.com\/oyun-konsolu\/",
+        "Oyun Konsolu"
+       ],
+       [
+        "https:\/\/www.epey.com\/hoverboard\/",
+        "Elektrikli Kaykay"
+       ],
+       [
+        "https:\/\/www.epey.com\/paten\/",
+        "Paten"
+       ],
+       [
+        "https:\/\/www.epey.com\/scooter\/",
+        "Scooter"
+       ],
+       [
+        "https:\/\/www.epey.com\/akulu-araba\/",
+        "Akülü Araba"
+       ],
+       [
+        "https:\/\/www.epey.com\/kutu-oyunu\/",
+        "Kutu Oyunu"
+       ],
+       [
+        "https:\/\/www.epey.com\/lego-ve-yapi-oyuncaklari\/",
+        "Lego ve Yapı Oyuncakları"
+       ],
+       [
+        "https:\/\/www.epey.com\/gitar\/",
+        "Gitar"
+       ],
+       [
+        "https:\/\/www.epey.com\/piyano\/",
+        "Piyano"
+       ],
+       [
+        "https:\/\/www.epey.com\/teleskop\/",
+        "Teleskop"
+       ],
+       [
+        "https:\/\/www.epey.com\/durbun\/",
+        "Dürbün"
+       ],
+       [
+        "https:\/\/www.epey.com\/top\/",
+        "Top"
+       ],
+       [
+        "https:\/\/www.epey.com\/kaleci-eldiveni\/",
+        "Kaleci Eldiveni"
+       ],
+       [
+        "https:\/\/www.epey.com\/sisme-havuz\/",
+        "Şişme Havuz"
+       ],
+       [
+        "https:\/\/www.epey.com\/deniz-yatagi\/",
+        "Deniz Yatağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/olta-makinesi-ve-kamis\/",
+        "Olta Makinesi ve Kamış"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-kedi-tuvaleti\/",
+        "Akıllı Kedi Tuvaleti"
+       ],
+       [
+        "https:\/\/www.epey.com\/kopek-mamasi\/",
+        "Köpek Maması"
+       ],
+       [
+        "https:\/\/www.epey.com\/kedi-mamasi\/",
+        "Kedi Maması"
+       ],
+       [
+        "https:\/\/www.epey.com\/kedi-kumu\/",
+        "Kedi Kumu"
+       ],
+       [
+        "https:\/\/www.epey.com\/mama-kabi\/",
+        "Mama Kabı"
+       ],
+       [
+        "https:\/\/www.epey.com\/sivi-yag\/",
+        "Sıvı Yağ"
+       ],
+       [
+        "https:\/\/www.epey.com\/bal\/",
+        "Bal"
+       ],
+       [
+        "https:\/\/www.epey.com\/tahin-ve-pekmez\/",
+        "Tahin ve Pekmez"
+       ],
+       [
+        "https:\/\/www.epey.com\/kolonya\/",
+        "Kolonya"
+       ],
+       [
+        "https:\/\/www.epey.com\/bakliyat\/",
+        "Bakliyat"
+       ],
+       [
+        "https:\/\/www.epey.com\/kahve\/",
+        "Kahve"
+       ],
+       [
+        "https:\/\/www.epey.com\/cay\/",
+        "Çay"
+       ],
+       [
+        "https:\/\/www.epey.com\/pil\/",
+        "Pil"
+       ],
+       [
+        "https:\/\/www.epey.com\/fotokopi-kagidi\/",
+        "Fotokopi Kağıdı"
+       ],
+       [
+        "https:\/\/www.epey.com\/sabun\/",
+        "Sabun"
+       ],
+       [
+        "https:\/\/www.epey.com\/deterjan\/",
+        "Deterjan"
+       ],
+       [
+        "https:\/\/www.epey.com\/kagit-havlu\/",
+        "Kağıt Havlu"
+       ],
+       [
+        "https:\/\/www.epey.com\/tuvalet-kagidi\/",
+        "Tuvalet Kağıdı"
+       ],
+       [
+        "https:\/\/www.epey.com\/damacana-pompasi\/",
+        "Damacana Pompası"
+       ],
+       [
+        "https:\/\/www.epey.com\/hasere-ilaci\/",
+        "Haşere İlacı"
+       ],
+       [
+        "https:\/\/www.epey.com\/urun\/",
+        "Kategori Dışı Ürün"
+       ],
+       [
+        "https:\/\/www.epey.com\/gunes-gozlugu\/",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.epey.com\/outdoor-mont\/",
+        "Outdoor Mont"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/",
+        "Saat"
+       ],
+       [
+        "https:\/\/www.epey.com\/canta\/",
+        "Çanta"
+       ],
+       [
+        "https:\/\/www.epey.com\/semsiye\/",
+        "Şemsiye"
+       ],
+       [
+        "https:\/\/www.epey.com\/altin\/",
+        "Altın"
+       ],
+       [
+        "https:\/\/www.epey.com\/yuzuk\/",
+        "Yüzük"
+       ],
+       [
+        "https:\/\/www.epey.com\/barkod-okuyucu\/",
+        "Barkod Okuyucu"
+       ],
+       [
+        "https:\/\/www.epey.com\/para-sayma-makinesi\/",
+        "Para Sayma Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/yazar-kasa-pos\/",
+        "Yazar Kasa Pos"
+       ],
+       [
+        "https:\/\/www.epey.com\/hesap-makinesi\/",
+        "Hesap Makinesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/lise-tercih\/",
+        "Lise Tercih"
+       ],
+       [
+        "https:\/\/www.epey.com\/universite-tercih\/",
+        "Üniversite Tercih"
+       ],
+       [
+        "https:\/\/www.epey.com\/antivirus-ve-guvenlik\/",
+        "Antivirüs ve Güvenlik"
+       ],
+       [
+        "https:\/\/www.epey.com\/hediye-karti\/",
+        "Hediye Kartı"
+       ],
+       [
+        "https:\/\/www.epey.com\/cadir\/",
+        "Çadır"
+       ],
+       [
+        "https:\/\/www.epey.com\/mat\/",
+        "Mat"
+       ],
+       [
+        "https:\/\/www.epey.com\/uyku-tulumu\/",
+        "Uyku Tulumu"
+       ],
+       [
+        "https:\/\/www.epey.com\/kamp-masasi\/",
+        "Kamp Masası"
+       ],
+       [
+        "https:\/\/www.epey.com\/kamp-sandalyesi\/",
+        "Kamp Sandalyesi"
+       ],
+       [
+        "https:\/\/www.epey.com\/kamp-ocagi\/",
+        "Kamp Ocağı"
+       ],
+       [
+        "https:\/\/www.epey.com\/mangal-komuru\/",
+        "Mangal Kömürü"
+       ],
+       [
+        "https:\/\/www.epey.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html#menu",
+        "menu"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html#yorumlar",
+        "Yorum Yaz"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/casio\/",
+        "Casio"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html",
+        "Casio A700W-1ADF Kol Saati"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/casio-a700w-1adf.html#rtab2168704",
+        ""
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/cinsiyet\/erkek\/",
+        "Erkek"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/tarz\/retro\/",
+        "Retro"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/mekanizma\/analog\/",
+        "Quartz (Pilli)"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-genisligi\/37-4-mm\/",
+        "37.4 mm"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/cam-tipi\/mineral\/",
+        "Mineral"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kordon-tipi\/celik\/",
+        "Çelik"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kadran-rengi\/gri\/",
+        "Gri"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/suya-dayaniklilik-seviyesi\/sadece-sicramalara-karsi\/",
+        "Sadece Sıçramalara Karşı"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/takvim\/var\/",
+        "Var"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/aydinlatma\/var\/",
+        "Var"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/alarm\/var\/",
+        "Var"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/mensei\/japonya\/",
+        "Japonya"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-sekli\/koseli\/",
+        "Köşeli"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-malzemesi\/silikon\/",
+        "Silikon"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-rengi\/gri\/",
+        "Gri"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-rengi\/siyah\/",
+        "Siyah"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-yuksekligi\/35-5\/",
+        "35.5 mm"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kasa-kalinligi\/6-0-mm\/",
+        "6.0 mm"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/agirlik\/50\/",
+        "50 gr"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kordon-rengi\/gri\/",
+        "Gri"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kadran-stili\/lcd\/",
+        "LCD"
+       ],
+       [
+        "https:\/\/www.epey.com\/saat\/kronometre\/var\/",
+        "Var"
+       ],
+       [
+        "https:\/\/www.epey.com\/info\/kullanim-sartlari.html",
+        "Kullanım Şartları"
+       ],
+       [
+        "https:\/\/www.epey.com\/info\/gizlilik-politikasi.html",
+        "Gizlilik Politikası"
+       ],
+       [
+        "https:\/\/www.epey.com\/info\/epey-hakkinda.html",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.epey.com\/contact\/",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.epey.com\/xiaomi\/",
+        "Xiaomi"
+       ],
+       [
+        "https:\/\/www.epey.com\/samsung\/",
+        "Samsung"
+       ],
+       [
+        "https:\/\/www.epey.com\/apple\/",
+        "Apple"
+       ],
+       [
+        "https:\/\/www.epey.com\/lg\/",
+        "LG"
+       ],
+       [
+        "https:\/\/www.epey.com\/huawei\/",
+        "Huawei"
+       ],
+       [
+        "https:\/\/www.epey.com\/philips\/",
+        "Philips"
+       ],
+       [
+        "https:\/\/www.epey.com\/lenovo\/",
+        "Lenovo"
+       ],
+       [
+        "https:\/\/www.epey.com\/asus\/",
+        "Asus"
+       ],
+       [
+        "https:\/\/www.epey.com\/bosch\/",
+        "Bosch"
+       ],
+       [
+        "https:\/\/www.epey.com\/dyson\/",
+        "Dyson"
+       ],
+       [
+        "https:\/\/www.epey.com\/einhell\/",
+        "Einhell"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-18.html",
+        "Apple iPhone 18"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-18-pro.html",
+        "Apple iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-18-pro-max.html",
+        "Apple iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-17.html",
+        "Apple iPhone 17"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-17-pro.html",
+        "Apple iPhone 17 Pro"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-17-pro-max.html",
+        "Apple iPhone 17 Pro Max"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-16.html",
+        "Apple iPhone 16"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-16-pro.html",
+        "Apple iPhone 16 Pro"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-16-pro-max.html",
+        "Apple iPhone 16 Pro Max"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-15.html",
+        "Apple iPhone 15"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-15-pro.html",
+        "Apple iPhone 15 Pro"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-15-pro-max.html",
+        "Apple iPhone 15 Pro Max"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-14.html",
+        "Apple iPhone 14"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-14-pro.html",
+        "Apple iPhone 14 Pro"
+       ],
+       [
+        "https:\/\/www.epey.com\/akilli-telefonlar\/apple-iphone-13.html",
+        "Apple iPhone 13"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "kara|910-007562|cimri": {
+   "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Acimri.com+910-007562",
+   "ts": "2026-12-17T22:21:36+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "site:cimri.com 910-007562 at DuckDuckGo",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "All Regions\nArgentina\nAustralia\nAustria\nBelgium (fr)\nBelgium (nl)\nBrazil\nBulgaria\nCanada (en)\nCanada (fr)\nCatalonia\nChile\nChina\nColombia\nCroatia\nCzech Republic\nDenmark\nEstonia\nFinland\nFrance\nGermany\nGreece\nHong Kong\nHungary\nIceland\nIndia (en)\nIndonesia (en)\nIreland\nIsrael (en)\nItaly\nJapan\nKorea\nLatvia\nLithuania\nMalaysia (en)\nMexico\nNetherlands\nNew Zealand\nNorway\nPakistan (en)\nPeru\nPhilippines (en)\nPoland\nPortugal\nRomania\nRussia\nSaudi Arabia\nSingapore\nSlovakia\nSlovenia\nSouth Africa\nSpain (ca)\nSpain (es)\nSweden\nSwitzerland (de)\nSwitzerland (fr)\nTaiwan\nThailand (en)\nTurkey\nUS (English)\nUS (Spanish)\nUkraine\nUnited Kingdom\nVietnam (en)\nAny Time\nPast Day\nPast Week\nPast Month\nPast Year\nLogitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse ...\n www.cimri.com\/mouse\/en-ucuz-logitech-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-fiyatlari,2583441253\nEn ucuz Logitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse fiyatları 6.323,07 TL'den başlayan tekliflerle Cimri'de! Logitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse özelliklerini incele, avantajlı fırsatları kaçırma!☝🏻.\nLogitech MX Master 4 Şarjlı Sessiz Kablosuz Mouse Fiyatları | Cimri\n www.cimri.com\/mouse\/en-ucuz-logitech-mx-master-4-sarjli-sessiz-kablosuz-mouse-fiyatlari,a2584868297\nEn ucuz Logitech MX Master 4 Şarjlı Sessiz Kablosuz Mouse fiyatları 5.663,42 TL'den başlayan tekliflerle Cimri'de! Logitech MX Master 4 Şarjlı Sessiz Kablosuz Mouse özelliklerini incele, avantajlı fırsatları kaçırma!☝🏻.\nLogitech Fiyatları | Cimri\n www.cimri.com\/marka\/logitech\nLogitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse 26 fiyatı incele En Ucuz 5.779 TL\nLogitech Mouse Fiyatları | Cimri\n www.cimri.com\/mouse\/en-ucuz-logitech-mouse-fiyatlari\nLogitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse 26 fiyatı incele En Ucuz 5.912,60 TL\nSessiz Mouse Fiyatları | Cimri\n www.cimri.com\/sessiz-mouse\nSessiz Mouse Modellerini Cimri'de Karşılaştır! Cimri.com, Sessiz Mouse modellerini birçok farklı satıcıdan gelen fiyatlarla listeler ve size en uygun fiyatı bulmanızı sağlar.\nÇevre Birimleri Fiyatları | Cimri\n www.cimri.com\/cevre-birimleri\nTürkiye'nin en kapsamlı ürün fiyatı ve mağaza karşılaştırma sitesinde milyonlarca kişiye ulaşın!\nMouse Fiyatları ve Modelleri | Cimri\n www.cimri.com\/mouse\nLogitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse 27 fiyatı incele En Ucuz 5.950 TL\nLogitech Mouse Fiyatları | Cimri - Sayfa 10\n www.cimri.com\/mouse\/en-ucuz-logitech-mouse-fiyatlari?page=10\nLogitech Mx Master 4 Performans 8000Dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562) Mağazaya git En Ucuz 7.067,07 TL\nCimri - En son kaça olur?\n www.cimri.com\nOnline alışverişte fiyat karşılaştırma kolaylığını farklı kolaylıklarla birlikte sunan Cimri, kullanıcı dostu bir alışveriş rehberi. Ürünleri incelemek, fiyatları karşılaştırmak, zengin çeşitliliğe ulaşmak ve fırsatları tek yerden görüntülemek üzere son derece işlevsel bir altyapı sunuyor.\nLogitech M720 910-004791 Mouse Fiyatları | Cimri\n www.cimri.com\/klavye-mouse\/en-ucuz-logitech-m720-910-004791-mouse-fiyatlari,32808158\n10 satıcı arasındaki en ucuz Logitech M720 Triathlon 910-004791 Optik Kablosuz Mouse fiyatı, 16.12.2026 tarihinde 2.001,00 TL. Son 3 ay içindeki en ucuz fiyatı 1.879,63 TL. Bir önceki tarihte gösterilen en düşük fiyat ile aradaki farkı gösterir.\nFeedback",
+      "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Acimri.com+910-007562",
+      "links": [
+       [
+        "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmx%2Dmaster%2D4%2Dsiyah%2Dsarjli%2Dsessiz%2Dkablosuz%2Dmouse%2Dfiyatlari%2C2583441253&rut=4226213fbb9009a49bb2332d201b56cc0c3c940d10ee626eb7139103d45fa7d7",
+        "Logitech MX Master 4 910-007562 Siyah Şarjlı Sessiz Kablosuz Mouse ..."
+       ]
+      ],
+      "git": [
+       {
+        "m": "Logitech Mx Master 4 Performans 8000Dpi Optik Sensörlü Sessi",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmouse%2Dfiyatlari%3Fpage%3D10&rut=81ce474594249081238e1c1827cf870fc6bd211285fc6a94f8f7740e4fd86777"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmouse%2Dfiyatlari%3Fpage%3D10&rut=81ce474594249081238e1c1827cf870fc6bd211285fc6a94f8f7740e4fd86777",
+        "kap": "Logitech Mouse Fiyatları | Cimri - Sayfa 10 www.cimri.com\/mouse\/en-ucuz-logitech-mouse-fiyatlari?page=10 Logitech Mx Master 4 Performans 8000Dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562) Mağazaya git En Ucuz 7.067,07 TL",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.cimri.com%2Fmouse%2Fen%2Ducuz%2Dlogitech%2Dmouse%2Dfiyatlari%3Fpage%3D10&amp;rut=81ce474594249081238e1c1827cf870fc6bd211285fc6a94f8f7740e4fd86777\">Logitech Mouse Fiyatları | Cimri - Sayfa 10<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n                          <span class=\"result__icon\">\n        "
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "kara|910-007562|epey": {
+   "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Aepey.com+910-007562",
+   "ts": "2026-12-17T22:21:43+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "site:epey.com 910-007562 at DuckDuckGo",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "All Regions\nArgentina\nAustralia\nAustria\nBelgium (fr)\nBelgium (nl)\nBrazil\nBulgaria\nCanada (en)\nCanada (fr)\nCatalonia\nChile\nChina\nColombia\nCroatia\nCzech Republic\nDenmark\nEstonia\nFinland\nFrance\nGermany\nGreece\nHong Kong\nHungary\nIceland\nIndia (en)\nIndonesia (en)\nIreland\nIsrael (en)\nItaly\nJapan\nKorea\nLatvia\nLithuania\nMalaysia (en)\nMexico\nNetherlands\nNew Zealand\nNorway\nPakistan (en)\nPeru\nPhilippines (en)\nPoland\nPortugal\nRomania\nRussia\nSaudi Arabia\nSingapore\nSlovakia\nSlovenia\nSouth Africa\nSpain (ca)\nSpain (es)\nSweden\nSwitzerland (de)\nSwitzerland (fr)\nTaiwan\nThailand (en)\nTurkey\nUS (English)\nUS (Spanish)\nUkraine\nUnited Kingdom\nVietnam (en)\nAny Time\nPast Day\nPast Week\nPast Month\nPast Year\nLogitech MX Master 4 Mouse (910-007562) Fiyatı ve Özellikleri - Epey\n www.epey.com\/klavye-mouse\/logitech-mx-master-4.html\nLogitech MX Master 4 Mouse 910-007562 detaylı özelliklerini inceleyin, benzer ürünlerle karşılaştırın, ürün yorumlarını okuyun ve en uygun fiyatı bulun.\nLogitech Signature M650 - Logitech MX Master 4 Karşılaştırması\n www.epey.com\/klavye-mouse\/karsilastir\/755549-1029240\/logitech-signature-m650_logitech-mx-master-4\/\nAna Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech Signature M650 - Logitech MX Master 4 Karşılaştırması ... Logitech Signature M650 (910-006253) Logitech MX Master 4 (910-007562) 1.227,59 TL Ücretsiz Kargo Satıcı: saytekteknoloji | Logitech M650 910-006255 Signature Kablosuz Sessiz Optik Mouse beyaz Siteye Git\nLogitech MX Master 4 - Philips SPK7858 Karşılaştırması - Epey\n www.epey.com\/klavye-mouse\/karsilastir\/1029240-1035882\/logitech-mx-master-4_philips-spk7858\/\nAna Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech MX Master 4 - Philips SPK7858 Karşılaştırması ... Logitech MX Master 4 (910-007562) Philips SPK7858 6.499,00 TL Ücretsiz Kargo Satıcı: VATAN BİLGİSAYAR | Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse-Grafit - G Siteye Git\nLogitech MX Master 4 - Throne Elite M1 Karşılaştırması - Epey\n www.epey.com\/klavye-mouse\/karsilastir\/1029240-1080351\/logitech-mx-master-4_throne-elite-m1\/\nLogitech MX Master 4 (910-007562) Throne Elite M1 5.299,00 TL Ücretsiz Kargo Satıcı: Teknosa | Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli Kablosuz Mouse, Bluetoo Siteye Git 5.099,00 TL Ücretsiz Kargo Satıcı: FsGaming | logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Blueto Siteye Git 5.232,00 TL\nLogitech Klavye ve Mouse Fiyatları - Epey\n www.epey.com\/klavye-mouse\/logitech\/\nPixArt PAW 3370 Optik Sensör Mouse Fiyat...\nLogitech MX Serisi Ürünler - Epey\n www.epey.com\/klavye-mouse\/urun-serisi\/logitech-mx\/\nPixArt PAW 3370 Optik Sensör Mouse Fiyat... Epey - Logitech MX Serisi Ürünler.\nErgonomik Tip Mouse Modelleri - Epey\n www.epey.com\/klavye-mouse\/mouse-tipi\/ergonomik\/\nEpey - Ergonomik Tip Mouse Modelleri .\nGenel Kullanım İçin Klavye ve Mouse - Epey\n www.epey.com\/klavye-mouse\/kullanim-amaci\/genel-kullanim\/\nEpey - Genel Kullanım İçin Klavye ve Mouse.\n8000 dpi Mouse Fiyatları - Epey\n www.epey.com\/klavye-mouse\/mouse-azami-hassasiyet\/8000\/\nEpey - 8000 dpi Mouse Fiyatları.\nMetal Kaydırma Tekerleği Özellikli Mouse - Epey\n www.epey.com\/klavye-mouse\/mouse-diger-ozellikler\/metal-kaydirma-tekerlegi\/\nEpey - Metal Kaydırma Tekerleği Özellikli Mouse.\nFeedback",
+      "url": "https:\/\/html.duckduckgo.com\/html\/?q=site%3Aepey.com+910-007562",
+      "links": [
+       [
+        "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Flogitech%2Dmx%2Dmaster%2D4.html&rut=6d9aa9178979b25f9e3058c5d48bfc29c1dddac38490f913f698546daab8ac1d",
+        "Logitech MX Master 4 Mouse (910-007562) Fiyatı ve Özellikleri - Epey"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları ",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F755549%2D1029240%2Flogitech%2Dsignature%2Dm650_logitech%2Dmx%2Dmaster%2D4%2F&rut=686e014287ba55893c8118139a9b12ed673f7334467af5578d0431a1b8b7ed52"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F755549%2D1029240%2Flogitech%2Dsignature%2Dm650_logitech%2Dmx%2Dmaster%2D4%2F&rut=686e014287ba55893c8118139a9b12ed673f7334467af5578d0431a1b8b7ed52",
+        "kap": "Logitech Signature M650 - Logitech MX Master 4 Karşılaştırması www.epey.com\/klavye-mouse\/karsilastir\/755549-1029240\/logitech-signature-m650_logitech-mx-master-4\/ Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech Signature",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F755549%2D1029240%2Flogitech%2Dsignature%2Dm650_logitech%2Dmx%2Dmaster%2D4%2F&amp;rut=686e014287ba55893c8118139a9b12ed673f7334467af5578d0431a1b8b7ed52\">Logitech Signature M650 - Logitech MX Master 4 Karşılaştırması<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url"
+       },
+       {
+        "m": "Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları ",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1035882%2Flogitech%2Dmx%2Dmaster%2D4_philips%2Dspk7858%2F&rut=e38242d4b0dd85ed6598bf49447dce1fbb126d7bc1f9019c651821fde44ecbbb"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1035882%2Flogitech%2Dmx%2Dmaster%2D4_philips%2Dspk7858%2F&rut=e38242d4b0dd85ed6598bf49447dce1fbb126d7bc1f9019c651821fde44ecbbb",
+        "kap": "Logitech MX Master 4 - Philips SPK7858 Karşılaştırması - Epey www.epey.com\/klavye-mouse\/karsilastir\/1029240-1035882\/logitech-mx-master-4_philips-spk7858\/ Ana Sayfa Klavye ve Mouse Klavye ve Mouse Karşılaştırmaları Logitech MX Master 4 - Phi",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1035882%2Flogitech%2Dmx%2Dmaster%2D4_philips%2Dspk7858%2F&amp;rut=e38242d4b0dd85ed6598bf49447dce1fbb126d7bc1f9019c651821fde44ecbbb\">Logitech MX Master 4 - Philips SPK7858 Karşılaştırması - Epey<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n       "
+       },
+       {
+        "m": "Logitech MX Master 4 (910-007562) Throne Elite M1 5.299,00 T",
+        "at": {
+         "class": "result__snippet",
+         "href": "\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1080351%2Flogitech%2Dmx%2Dmaster%2D4_throne%2Delite%2Dm1%2F&rut=5672be7f874616a8ab038a5a02330fbf8aed3f56be85e9d18c09669c4a5db8b1"
+        },
+        "a": "https:\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1080351%2Flogitech%2Dmx%2Dmaster%2D4_throne%2Delite%2Dm1%2F&rut=5672be7f874616a8ab038a5a02330fbf8aed3f56be85e9d18c09669c4a5db8b1",
+        "kap": "Logitech MX Master 4 - Throne Elite M1 Karşılaştırması - Epey www.epey.com\/klavye-mouse\/karsilastir\/1029240-1080351\/logitech-mx-master-4_throne-elite-m1\/ Logitech MX Master 4 (910-007562) Throne Elite M1 5.299,00 TL Ücretsiz Kargo Satıcı: T",
+        "html": "<div class=\"links_main links_deep result__body\"> <!-- This is the visible part -->\n                    \n                      <h2 class=\"result__title\">\n                        <a rel=\"nofollow\" class=\"result__a\" href=\"\/\/duckduckgo.com\/l\/?uddg=https%3A%2F%2Fwww.epey.com%2Fklavye%2Dmouse%2Fkarsilastir%2F1029240%2D1080351%2Flogitech%2Dmx%2Dmaster%2D4_throne%2Delite%2Dm1%2F&amp;rut=5672be7f874616a8ab038a5a02330fbf8aed3f56be85e9d18c09669c4a5db8b1\">Logitech MX Master 4 - Throne Elite M1 Karşılaştırması - Epey<\/a>\n                      <\/h2>\n\n                    \n\n                    \n                      <div class=\"result__extras\">\n                        <div class=\"result__extras__url\">\n     "
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "40fb2758bc": {
+   "url": "https:\/\/www.trendyol.com\/fully\/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
+   "ts": "2026-12-17T22:21:50+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "FULLY Philips 55Oled810\/12 4k Android Tv Kumandası - Fiyatı",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nYARIN\nKARGODA\nSİGORTAYA\nUYGUN\nFULLY Philips 55Oled810\/12 4k Android Tv Kumandası\nPeşin Fiyatına 3 Taksit\n3x 433,33 TL\nTükeniyor!\nÜcretsiz Kargo\nTeslimat Adresi\nŞişli, İstanbul\n\n1 saat 38 dakika içinde sipariş verirsen Yarın kargoda\n\nTahmini 21 Aralık Pazartesi Kapında!\nAdresini seç ne zaman teslim edileceğini öğren!\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nRenk: Çok Renkli, Menşei: CN, Tamir Edilebilirlik: Tamir Edilmez.\n+3\nGüvenlik Bilgileri\nDetayları Gör\nBu Ürünü Alanlar Bunları da Aldı\n6 Adet ve Üzeri %5 İndirim\nadornazzle5 Adet Kapı Duvar Askısı, Kendinden Yapışkanlı Şeffaf Askı, Güçlü Kapı Askısı, 6X6cm\n\n4.1\n\n(17)\n\n34,99 TL\nHızlı Teslimat\nSERAYRüzgar Kesici Menfez Doğalgaz Menfezi Siyah\n\n4.7\n\n(94)\n\n595 TL\nSon 1 Ürün\nPhilips65PUS8200 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Smart Ambilight LED TV\n\n3.0\n\n(2)\n\nSon 14 Günün En Düşük Fiyatı!\n\n89.999 TL\n74.999 TL\n499 TL'ye 80 TL İndirim\nFlexy MedicalTermal Yün Dizlik Lüx Yün Dizlik 2 Adet\n\n4.4\n\n(345)\n\nTrendyol Plus'a Özel\nSepette\n345,51 TL\n513,90 TL\nKargo Bedava\nbest ekranPhilip-s 55OLED810 TV EKRAN KORUYUCU 55\" inç 140 Ekran QLED LED 4K Tv Koruyucu 55OLED810\/12\n2.090,82 TL\n20 TL Kupon\nSveinPremium Kapı Pencere Soğuk Toz Geçirmez İzolasyon Fitili Kendinden Yapışkanlı Isı Yalıtım 2x5=10 mt\n\n4.6\n\n(634)\n\n308,15 TL\nHızlı Teslimat\nAmberDestan Eynesil Export Özel Siyah Çay 500 gr x4 Adet\n\n4.6\n\n(268)\n\nSon 14 Günün En Düşük Fiyatı!\n\n1.020 TL\n735,91 TL\n(367,96 TL \/ kg)\nEn çok satılan 1.\nThe Purest SolutionsYağlı Ve Karma Ciltler için ve Siyah Nokta Karşıtı Salisilik Asit Tonik 200 ml\n\n4.5\n\n(33946)\n\nSon 14 Günün En Düşük Fiyatı!\n\n389,90 TL\n311,34 TL\nPopüler Ürünler\nEn çok satılan 1.\nKUMTEL2300 Watt Kule Tipi Dik Isıtıcı MH-2300\n\n4.5\n\n(10126)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n2.399 TL\n\n2.449 TL\n\nEn çok satılan 1.\nKUMTEL2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331\n\n4.1\n\n(16821)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n899 TL\n\n949 TL\n\nTükeniyor\nFantomPratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit\n\n4.6\n\n(41870)\n\n2.580 TL\n1.000 TL Kupon\nAppleiPhone 18 Pro 256GB Burgundy\n\n4.6\n\n(81)\n\n130.899 TL\nEn çok satılan 2.\nSonyPlaystation 5 Slim Digital 825 GB İthalatçı Garantili\n\n4.6\n\n(707)\n\n52.200 TL\nEn çok satılan 3.\nAppleiPhone 15 128 GB Siyah\n\n4.7\n\n(2017)\n\n55.000 TL\nEn çok satılan 2.\nKUMTEL2200 Watt Siyah Çift Taraflı Elektrikli Şömine Isıtıcı KS-2760\n\n4.1\n\n(2432)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n1.798 TL\n\n1.848 TL\n\nEn çok ziyaret edilen 2.\nKiwiKHT-8407 Quartz Isıtıcı | 5 Yönlü Isıtma & Enerji Tasarruflu Kuvars Tüp & Taşınabilir Tasarım\n\n4.3\n\n(1868)\n\n1.609,67 TL\nDaha Fazla\nUzaktan Kumanda\nDaha Fazla\nUydu Alıcı Aksesuarları\nDaha Fazla\nTV Ekran Koruyucu\nDaha Fazla\nTV Askı Aparatı\nGeri Bildirim Ver\nTrendyol\nElektronik\nTV&Görüntü&Ses\nTV Aksesuarları\nUzaktan Kumanda\nPhilips 55Oled810\/12 4k Android Tv Kumandası\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\nPopüler Marka ve Mağazalar\nTümü\nPenti\nMango\nVivense\nWatsons\nEnglish Home\nBershka\nStradivarius\nThe North Face\nBeymen\nColumbia\nSamsung\nLumberjack\nPuma\nMudo\nDerimod\nApple\nNew Balance\nHuawei\nXiaomi\nOppo\nMonster Notebook\nBirkenstock\nArçelik\nDYSON\nAdidas\nNike\nSkechers\nLacoste\nAvva\nUnder Armour\nMadame Coco\nPull & Bear\nKoton\nDefacto\nMavi\nPierre Cardin\nTchibo\nFarmasi\nHelly Hansen\nNetwork\nBosch\nKaraca\nKiğılı\nCAT\nOrijinallik Takip Sistemi\nPopüler Sayfalar\nTümü\nSevgiliye Hediye Kutusu\niPhone\nSamsung Cep Telefonu\nTrendyol Luxe\nAnneler Günü Hediyesi\nRobot Süpürge\n2026 Öğrenci İndirimi\niPhone 15\niPhone 15 Plus\niPhone 15 Pro\niPhone 15 Pro Max\nBack to School Kampanyası\nInfluencer Koleksiyonları\nHesaplama Araçları\niPhone 16 Pro Max\niPhone 16 Pro\niPhone 16 Plus\niPhone 16\nAirpods Kulaklık\nTelevizyon\nKahve Makinesi\nSevgililer Günü Hediyesi\nGTA 6\nElbise\nPopüler Aramalar\nPopüler Sayfalar\nSamsung Galaxy S26\nSamsung Galaxy S26 Ultra\nTrendyol Blog\nMarkalar\niPhone 17\niPhone 17 Air\niPhone 17 Pro\niPhone 17 Pro Max\niPhone Duo\niPhone 18 Pro\niPhone 18 Pro Max\nÜrün Yorumları\nTrendyol Romanian\nTrendyol Bulgaria\nTrendyol Suudi Arabistan\nTrendyol Suudi Arabistan İngilizce\nTrendyol Greece\nTrendyol Serbia\nAlibaba.com\n1.300 TL\nKargo Bedava\n\nSepete Ekle\n\nTükeniyor\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/pd\/fully\/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fpd%2Ffully%2Fphilips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27447334",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/adornazzle\/5-adet-kapi-duvar-askisi-kendinden-yapiskanli-seffaf-aski-guclu-kapi-askisi-6x6cm-p-939498218",
+        "6 Adet ve Üzeri %5 İndirim adornazzle5 Adet Kapı Duvar Askısı, Kendinden Yapışkanlı Şeffaf Askı, Güçlü Kapı Askısı, 6X6cm 4.1 (17) 34,99 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/seray\/ruzgar-kesici-menfez-dogalgaz-menfezi-siyah-p-831390954",
+        "Hızlı Teslimat SERAYRüzgar Kesici Menfez Doğalgaz Menfezi Siyah 4.7 (94) 595 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/philips\/65pus8200-4k-ultra-hd-65-165-ekran-uydu-alicili-smart-ambilight-led-tv-p-1086219268",
+        "Son 1 Ürün Philips65PUS8200 4K Ultra HD 65\" 165 Ekran Uydu Alıcılı Smart Ambilight LED TV 3.0 (2) Son 14 Günün En Düşük Fiyatı! 89.999 TL 74.999 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/flexy-medical\/termal-yun-dizlik-lux-yun-dizlik-2-adet-p-882858754",
+        "499 TL'ye 80 TL İndirim Flexy MedicalTermal Yün Dizlik Lüx Yün Dizlik 2 Adet 4.4 (345) Trendyol Plus'a Özel Sepette 345,51 TL 513,90 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/best-ekran\/philip-s-55oled810-tv-ekran-koruyucu-55-inc-140-ekran-qled-led-4k-tv-koruyucu-55oled810-12-p-1058136243",
+        "Kargo Bedava best ekranPhilip-s 55OLED810 TV EKRAN KORUYUCU 55\" inç 140 Ekran QLED LED 4K Tv Koruyucu 55OLED810\/12 2.090,82 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/svein\/premium-kapi-pencere-soguk-toz-gecirmez-izolasyon-fitili-kendinden-yapiskanli-isi-yalitim-2x5-10-mt-p-834246083",
+        "20 TL Kupon SveinPremium Kapı Pencere Soğuk Toz Geçirmez İzolasyon Fitili Kendinden Yapışkanlı Isı Yalıtım 2x5=10 mt 4.6 (634) 308,15 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/amber\/destan-eynesil-export-ozel-siyah-cay-500-gr-x4-adet-p-50706572",
+        "Hızlı Teslimat AmberDestan Eynesil Export Özel Siyah Çay 500 gr x4 Adet 4.6 (268) Son 14 Günün En Düşük Fiyatı! 1.020 TL 735,91 TL (367,96 TL \/ kg)"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/the-purest-solutions\/yagli-ve-karma-ciltler-icin-ve-siyah-nokta-karsiti-salisilik-asit-tonik-200-ml-p-146938263",
+        "En çok satılan 1. The Purest SolutionsYağlı Ve Karma Ciltler için ve Siyah Nokta Karşıtı Salisilik Asit Tonik 200 ml 4.5 (33946) Son 14 Günün En Düşük Fiyatı! 3"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2300-watt-kule-tipi-dik-isitici-mh-2300-p-33685013",
+        "En çok satılan 1. KUMTEL2300 Watt Kule Tipi Dik Isıtıcı MH-2300 4.5 (10126) 750 TL'ye 50 TL İndirim Sepette 2.399 TL 2.449 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2000-w-3-kademeli-sicak-soguk-uflemeli-elektrikli-fanli-isitici-bej-lx-6331-p-3001714",
+        "En çok satılan 1. KUMTEL2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331 4.1 (16821) 750 TL'ye 50 TL İndirim Sepette 899 TL 949 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/fantom\/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+        "Tükeniyor FantomPratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit 4.6 (41870) 2.580 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-18-pro-256gb-burgundy-p-1198082308",
+        "1.000 TL Kupon AppleiPhone 18 Pro 256GB Burgundy 4.6 (81) 130.899 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sony\/playstation-5-slim-digital-825-gb-ithalatci-garantili-p-1030895689",
+        "En çok satılan 2. SonyPlaystation 5 Slim Digital 825 GB İthalatçı Garantili 4.6 (707) 52.200 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-15-128-gb-siyah-p-762254878",
+        "En çok satılan 3. AppleiPhone 15 128 GB Siyah 4.7 (2017) 55.000 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2200-watt-siyah-cift-tarafli-elektrikli-somine-isitici-ks-2760-p-82710131",
+        "En çok satılan 2. KUMTEL2200 Watt Siyah Çift Taraflı Elektrikli Şömine Isıtıcı KS-2760 4.1 (2432) 750 TL'ye 50 TL İndirim Sepette 1.798 TL 1.848 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kiwi\/kht-8407-quartz-isitici-5-yonlu-isitma-enerji-tasarruflu-kuvars-tup-tasinabilir-tasarim-p-1033325138",
+        "En çok ziyaret edilen 2. KiwiKHT-8407 Quartz Isıtıcı | 5 Yönlü Isıtma & Enerji Tasarruflu Kuvars Tüp & Taşınabilir Tasarım 4.3 (1868) 1.609,67 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/uzaktan-kumanda-x-c110304",
+        "Daha Fazla Uzaktan Kumanda"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/uydu-alici-aksesuarlari-x-c109334",
+        "Daha Fazla Uydu Alıcı Aksesuarları"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tv-ekran-koruyucu-x-c110303",
+        "Daha Fazla TV Ekran Koruyucu"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tv-aski-aparati-x-c110306",
+        "Daha Fazla TV Askı Aparatı"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Trendyol"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/elektronik-x-c104024",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tv-goruntu-ses-sistemleri-x-c104035",
+        "TV&Görüntü&Ses"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tv-aksesuari-x-c104461",
+        "TV Aksesuarları"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/penti-x-b125",
+        "Penti"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mango-x-b41",
+        "Mango"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/vivense-x-b106268",
+        "Vivense"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/watsons-x-b862",
+        "Watsons"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/english-home-x-b108306",
+        "English Home"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bershka-x-b486",
+        "Bershka"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/stradivarius-x-b147",
+        "Stradivarius"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/the-north-face-x-b768",
+        "The North Face"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/beymen-x-b1227",
+        "Beymen"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/columbia-x-b156",
+        "Columbia"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/samsung-x-b794",
+        "Samsung"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/lumberjack-x-b318",
+        "Lumberjack"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/puma-x-b160",
+        "Puma"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mudo-x-b137",
+        "Mudo"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/derimod-x-b131",
+        "Derimod"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple-x-b101470",
+        "Apple"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/new-balance-x-b128",
+        "New Balance"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/huawei-x-b103505",
+        "Huawei"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/xiaomi-x-b101939",
+        "Xiaomi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/oppo-x-b109251",
+        "Oppo"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/monster-laptop-x-b105536-c103108",
+        "Monster Notebook"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/birkenstock-x-b144",
+        "Birkenstock"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/arcelik-x-b626",
+        "Arçelik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/dyson-x-b102989",
+        "DYSON"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/adidas-x-b33",
+        "Adidas"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/nike-x-b44",
+        "Nike"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/skechers-x-b658",
+        "Skechers"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/lacoste-x-b138",
+        "Lacoste"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/avva-x-b257",
+        "Avva"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/under-armour-x-b104189",
+        "Under Armour"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/madame-coco-x-b52",
+        "Madame Coco"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/pull-bear-x-b592",
+        "Pull & Bear"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koton-x-b38",
+        "Koton"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/defacto-x-b37",
+        "Defacto"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mavi-x-b43",
+        "Mavi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/pierre-cardin-x-b122",
+        "Pierre Cardin"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tchibo-x-b993",
+        "Tchibo"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/farmasi-x-b102841",
+        "Farmasi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/helly-hansen-x-b103495",
+        "Helly Hansen"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/network-x-b149",
+        "Network"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bosch-x-b786",
+        "Bosch"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/karaca-x-b325",
+        "Karaca"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kigili-x-b234",
+        "Kiğılı"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/cat-x-b195",
+        "CAT"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-orijinallik-takip-sistemi",
+        "Orijinallik Takip Sistemi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sevgiliye-hediye-kutusu-y-s45074",
+        "Sevgiliye Hediye Kutusu"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple-cep-telefonu-x-b101470-c103498",
+        "iPhone"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/samsung-cep-telefonu-x-b794-c103498",
+        "Samsung Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-luxe",
+        "Trendyol Luxe"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/anneler-gunu-hediyesi-y-s1031570",
+        "Anneler Günü Hediyesi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/robot-supurge-x-c109453",
+        "Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/ogrenci-indirimi",
+        "2026 Öğrenci İndirimi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-15-cep-telefonu-x-c103498-a292-v1218519",
+        "iPhone 15"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-15-plus-cep-telefonu-x-c103498-a292-v1218521",
+        "iPhone 15 Plus"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-15-pro-cep-telefonu-x-c103498-a292-v1218520",
+        "iPhone 15 Pro"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-15-pro-max-cep-telefonu-x-c103498-a292-v1218522",
+        "iPhone 15 Pro Max"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/okul-alisverisi",
+        "Back to School Kampanyası"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/influencer-koleksiyonlari",
+        "Influencer Koleksiyonları"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hesaplama-araclari",
+        "Hesaplama Araçları"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-16-pro-max-256gb-siyah-titanyum-p-857296077",
+        "iPhone 16 Pro Max"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-16-pro-cep-telefonu-x-c103498-a292-v10577551",
+        "iPhone 16 Pro"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-16-plus-cep-telefonu-x-c103498-a292-v10591876",
+        "iPhone 16 Plus"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-16-cep-telefonu-x-c103498-a292-v10577547",
+        "iPhone 16"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple-airpods-y-s7269",
+        "Airpods Kulaklık"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/televizyon-x-c104156",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kahve-makinesi-x-c1079",
+        "Kahve Makinesi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sevgililer-gunu-hediyesi-y-s39350",
+        "Sevgililer Günü Hediyesi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/gta-6",
+        "GTA 6"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/elbise-x-c56",
+        "Elbise"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/populer-aramalar",
+        "Popüler Aramalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/populer-sayfalar",
+        "Popüler Sayfalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/samsung-galaxy-s26-cep-telefonu-x-c103498-a292-v10648568",
+        "Samsung Galaxy S26"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/samsung-galaxy-s26-ultra-cep-telefonu-x-c103498-a292-v10650306",
+        "Samsung Galaxy S26 Ultra"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/blog",
+        "Trendyol Blog"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/markalar",
+        "Markalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-17-cep-telefonu-x-c103498-a292-v10632549",
+        "iPhone 17"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-17-air-cep-telefonu-x-c103498-a292-v10632550",
+        "iPhone 17 Air"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-17-pro-cep-telefonu-x-c103498-a292-v10632551",
+        "iPhone 17 Pro"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-17-pro-max-cep-telefonu-x-c103498-a292-v10632552",
+        "iPhone 17 Pro Max"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-duo-cep-telefonu-x-c103498-a292-v24148359",
+        "iPhone Duo"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-18-pro-cep-telefonu-x-c103498-a292-v24147405",
+        "iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iphone-18-pro-max-cep-telefonu-x-c103498-a292-v24147401",
+        "iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/urun-yorumlari",
+        "Ürün Yorumları"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/ro",
+        "Trendyol Romanian"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bg",
+        "Trendyol Bulgaria"
+       ],
+       [
+        "https:\/\/www.trendyol.sa\/",
+        "Trendyol Suudi Arabistan"
+       ],
+       [
+        "https:\/\/www.trendyol.sa\/en",
+        "Trendyol Suudi Arabistan İngilizce"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/el",
+        "Trendyol Greece"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/rs",
+        "Trendyol Serbia"
+       ],
+       [
+        "https:\/\/turkish.alibaba.com\/",
+        "Alibaba.com"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "7d348ac9b7": {
+   "url": "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+   "ts": "2026-12-17T22:21:56+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda - Fiyatı",
+      "ld": [
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"Product\",\n \"@id\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n \"name\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\",\n \"manufacturer\": \"Philips\",\n \"image\": {\n  \"type\": \"ImageObject\",\n  \"contentUrl\": [\n   \"https:\/\/cdn.dsmcdn.com\/ty1989\/prod\/QC_PREP\/20261026\/14\/af3fe173-4d5e-33fd-ace1-9153f44848a3\/1_org_zoom.jpg\"\n  ],\n  \"embeddedTextCaption\": [\n   \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda - 1\"\n  ]\n },\n \"description\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"sku\": \"1223660753\",\n \"color\": \"Siyah\",\n \"pattern\": \"Uzaktan Kumanda\",\n \"audience\": {\n  \"@type\": \"PeopleAudience\",\n  \"suggestedGender\": \"unisex\"\n },\n \"brand\": {\n  \"@type\": \"Brand\",\n  \"name\": \"Philips\"\n },\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"url\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n  \"priceCurrency\": \"TRY\",\n  \"price\": \"999.00\",\n  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n  \"availability\": \"https:\/\/schema.org\/InStock\",\n  \"hasMerchantReturnPolicy\": {\n   \"@type\": \"MerchantReturnPolicy\",\n   \"applicableCountry\": \"TR\",\n   \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n   \"merchantReturnDays\": 15,\n   \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n   \"returnMethod\": [\n    \"https:\/\/schema.org\/ReturnAtKiosk\",\n    \"https:\/\/schema.org\/ReturnByMail\"\n   ],\n   \"inStoreReturnsOffered\": \"False\",\n   \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n  },\n  \"shippingDetails\": {\n   \"@context\": \"https:\/\/schema.org\/\",\n   \"@type\": \"OfferShippingDetails\",\n   \"shippingRate\": {\n    \"@type\": \"MonetaryAmount\",\n    \"value\": \"49.99\",\n    \"currency\": \"TRY\"\n   },\n   \"shippingDestination\": {\n    \"@type\": \"DefinedRegion\",\n    \"addressCountry\": \"TR\"\n   },\n   \"deliveryTime\": {\n    \"@type\": \"ShippingDeliveryTime\",\n    \"businessDays\": {\n     \"@type\": \"OpeningHoursSpecification\",\n     \"dayOfWeek\": [\n      \"https:\/\/schema.org\/Monday\",\n      \"https:\/\/schema.org\/Tuesday\",\n      \"https:\/\/schema.org\/Wednesday\",\n      \"https:\/\/schema.org\/Thursday\",\n      \"https:\/\/schema.org\/Friday\",\n      \"https:\/\/schema.org\/Saturday\",\n      \"https:\/\/schema.org\/Sunday\"\n     ]\n    },\n    \"handlingTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"0\",\n     \"maxValue\": \"1\"\n    },\n    \"cutoffTime\": \"16:30-08:30\",\n    \"transitTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"1\",\n     \"maxValue\": \"4\"\n    }\n   }\n  }\n },\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-sesli-komut-kumandasi-yeni-nesil-isikli-type-c-sarjli-oled-tv-kumandasi-p-1073344402\",\n  \"https:\/\/www.trendyol.com\/philips\/8000-serisi-yeni-ambilight-alexa-sesli-komut-pus-oled-uyumlu-tv-kumanda-orjinal-p-897163534\",\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-sesli-komut-oled-tv-kumandasi-2024-yeni-nesil-isikli-type-c-sarjli-p-874599672\",\n  \"https:\/\/www.trendyol.com\/philips\/ph-v17-ses-komutlu-kumanda-pil-hediyeli-p-1194936177\",\n  \"https:\/\/www.trendyol.com\/philips\/bluetooth-ses-komutlu-google-akilli-tv-lcd-kumanda-p-1234902352\",\n  \"https:\/\/www.trendyol.com\/philips\/ph-v26-sesli-kumanda-pil-hediyeli-p-1194936333\",\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-ses-komutlu-oled-tv-kumandasi-yeni-nesil-isikli-sarjli-degil-pus-ve-oled-serisi-uyumludur-orjinal-kalitesinde-p-1193506951\",\n  \"https:\/\/www.trendyol.com\/philips\/42oled810-12-48oled810-12-77oled810-12-50pus8050-62-50pus8909-62-smart-led-tv-kumandasi-mikrofonsuz-p-1220253885\"\n ],\n \"additionalProperty\": [\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Renk\",\n   \"unitText\": \"Siyah\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Menşei\",\n   \"unitText\": \"CN\"\n  }\n ]\n}",
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"WebPage\",\n \"name\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\",\n \"description\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"url\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n \"inLanguage\": \"tr-TR\",\n \"primaryImageOfPage\": \"https:\/\/cdn.dsmcdn.com\/ty1989\/prod\/QC_PREP\/20261026\/14\/af3fe173-4d5e-33fd-ace1-9153f44848a3\/1_org_zoom.jpg\",\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/elektronik-x-c104024\",\n  \"https:\/\/www.trendyol.com\/tv-goruntu-ses-sistemleri-x-c104035\",\n  \"https:\/\/www.trendyol.com\/tv-aksesuari-x-c104461\",\n  \"https:\/\/www.trendyol.com\/uzaktan-kumanda-x-c110304\",\n  \"https:\/\/www.trendyol.com\/philips-uzaktan-kumanda-x-b577-c110304\",\n  \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\"\n ],\n \"breadcrumb\": {\n  \"@type\": \"BreadcrumbList\",\n  \"numberOfItems\": 7,\n  \"itemListElement\": [\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 1,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\",\n     \"name\": \"Trendyol\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/elektronik-x-c104024\",\n     \"name\": \"Elektronik\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/tv-goruntu-ses-sistemleri-x-c104035\",\n     \"name\": \"TV&Görüntü&Ses\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/tv-aksesuari-x-c104461\",\n     \"name\": \"TV Aksesuarları\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/uzaktan-kumanda-x-c110304\",\n     \"name\": \"Uzaktan Kumanda\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/philips-uzaktan-kumanda-x-b577-c110304\",\n     \"name\": \"Philips Uzaktan Kumanda\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n     \"name\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\"\n    }\n   }\n  ]\n }\n}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nYARIN\nKARGODA\nKUPONLU\nÜRÜN\nPhilips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\n\n20 TL Kupon Fırsatı!\n\nKazan\nÜcretsiz Kargo\nTeslimat Adresi\nŞişli, İstanbul\n\n1 saat 38 dakika içinde sipariş verirsen Yarın kargoda\n\nTahmini 21 Aralık Pazartesi Kapında!\nAdresini seç ne zaman teslim edileceğini öğren!\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nRenk: Siyah, Menşei: CN\n+2\nGüvenlik Bilgileri\nDetayları Gör\nİlgini Çekebilecek Koleksiyonlar\nİndirimli Benzer Ürünler\n\n11 Ürün\n\n1\n\nKoleksiyona Git\nEşlik Eden Ürünler!\n\n5 Ürün\n\n130\n\nKoleksiyona Git\nSevebileceğin Renkteki Benzer Ürünler\n\n33 Ürün\n\nKoleksiyona Git\nKullanıcı Alternatifleri\n\n21 Ürün\n\n14\n\nKoleksiyona Git\nBirlikte Alınan İndirimli Ürünler\n\n8 Ürün\n\nKoleksiyona Git\nAkıllı TV Kumandaları\n\n31 Ürün\n\n31\n\nKoleksiyona Git\nPopüler Ürünler\nEn çok satılan 1.\nKUMTEL2300 Watt Kule Tipi Dik Isıtıcı MH-2300\n\n4.5\n\n(10126)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n2.399 TL\n\n2.449 TL\n\nEn çok satılan 1.\nKUMTEL2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331\n\n4.1\n\n(16821)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n899 TL\n\n949 TL\n\nTükeniyor\nFantomPratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit\n\n4.6\n\n(41870)\n\n2.580 TL\n1.000 TL Kupon\nAppleiPhone 18 Pro 256GB Burgundy\n\n4.6\n\n(81)\n\n130.899 TL\nEn çok satılan 2.\nSonyPlaystation 5 Slim Digital 825 GB İthalatçı Garantili\n\n4.6\n\n(707)\n\n52.200 TL\nEn çok satılan 3.\nAppleiPhone 15 128 GB Siyah\n\n4.7\n\n(2017)\n\n55.000 TL\nEn çok satılan 2.\nKUMTEL2200 Watt Siyah Çift Taraflı Elektrikli Şömine Isıtıcı KS-2760\n\n4.1\n\n(2432)\n\n750 TL'ye 50 TL İndirim\n\nSepette\n\n1.798 TL\n\n1.848 TL\n\nEn çok ziyaret edilen 2.\nKiwiKHT-8407 Quartz Isıtıcı | 5 Yönlü Isıtma & Enerji Tasarruflu Kuvars Tüp & Taşınabilir Tasarım\n\n4.3\n\n(1868)\n\n1.609,67 TL\nDaha Fazla\nPhilips Uzaktan Kumanda\nDaha Fazla\nUzaktan Kumanda\nDaha Fazla\nUydu Alıcı Aksesuarları\nDaha Fazla\nTV Ekran Koruyucu\nDaha Fazla\nTV Askı Aparatı\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\n\n20 TL Kupon Fırsatı!\n\nKazan\n999 TL\nKargo Bedava\n\nSepete Ekle\n\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fphilips%2F77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/philips-x-b577",
+        "Philips"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27606789",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/indirimli-benzer-urunler-k-b931d4d6-b169-43e4-b341-f832d9e9f46b?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/eslik-eden-urunler-k-5ddafc2a-f124-42d2-bafa-a2246e3f5725?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/sevebilecegin-renkteki-benzer-urunler-k-09cc3a5f-e4ca-4138-bf5e-87be0525888f?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/kullanici-alternatifleri-k-2fa52425-c480-49c9-899e-a3e6e00f0ca0?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/birlikte-alinan-indirimli-urunler-k-8ec7cb24-32b1-4cae-b71a-425affec0fed?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/akilli-tv-kumandalari-k-1f0c2de6-ec90-4366-a182-42d0a0c72182?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2300-watt-kule-tipi-dik-isitici-mh-2300-p-33685013",
+        "En çok satılan 1. KUMTEL2300 Watt Kule Tipi Dik Isıtıcı MH-2300 4.5 (10126) 750 TL'ye 50 TL İndirim Sepette 2.399 TL 2.449 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2000-w-3-kademeli-sicak-soguk-uflemeli-elektrikli-fanli-isitici-bej-lx-6331-p-3001714",
+        "En çok satılan 1. KUMTEL2000 W 3 Kademeli Sıcak-Soğuk Üflemeli Elektrikli Fanlı Isıtıcı Bej LX-6331 4.1 (16821) 750 TL'ye 50 TL İndirim Sepette 899 TL 949 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/fantom\/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
+        "Tükeniyor FantomPratıc-S P1200 Toz Torbasız Dikey Süpürge Antrasit 4.6 (41870) 2.580 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-18-pro-256gb-burgundy-p-1198082308",
+        "1.000 TL Kupon AppleiPhone 18 Pro 256GB Burgundy 4.6 (81) 130.899 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sony\/playstation-5-slim-digital-825-gb-ithalatci-garantili-p-1030895689",
+        "En çok satılan 2. SonyPlaystation 5 Slim Digital 825 GB İthalatçı Garantili 4.6 (707) 52.200 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/apple\/iphone-15-128-gb-siyah-p-762254878",
+        "En çok satılan 3. AppleiPhone 15 128 GB Siyah 4.7 (2017) 55.000 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kumtel\/2200-watt-siyah-cift-tarafli-elektrikli-somine-isitici-ks-2760-p-82710131",
+        "En çok satılan 2. KUMTEL2200 Watt Siyah Çift Taraflı Elektrikli Şömine Isıtıcı KS-2760 4.1 (2432) 750 TL'ye 50 TL İndirim Sepette 1.798 TL 1.848 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kiwi\/kht-8407-quartz-isitici-5-yonlu-isitma-enerji-tasarruflu-kuvars-tup-tasinabilir-tasarim-p-1033325138",
+        "En çok ziyaret edilen 2. KiwiKHT-8407 Quartz Isıtıcı | 5 Yönlü Isıtma & Enerji Tasarruflu Kuvars Tüp & Taşınabilir Tasarım 4.3 (1868) 1.609,67 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/philips-uzaktan-kumanda-x-b577-c110304",
+        "Daha Fazla Philips Uzaktan Kumanda"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/uzaktan-kumanda-x-c110304",
+        "Daha Fazla Uzaktan Kumanda"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/uydu-alici-aksesuarlari-x-c109334",
+        "Daha Fazla Uydu Alıcı Aksesuarları"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tv-ekran-koruyucu-x-c110303",
+        "Daha Fazla TV Ekran Koruyucu"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/tv-aski-aparati-x-c110306",
+        "Daha Fazla TV Askı Aparatı"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Çerez Tercihleri"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=818237",
+        "umurstore"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?boutiqueId=61&merchantId=818237&sav=true",
+        "Ürüne Git"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?boutiqueId=61&merchantId=818237&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?boutiqueId=61&merchantId=818237&sav=true",
+        "kap": "umurstore8.81 saat 38 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo Bedava996 TLÜrüne Git",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=818237\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">umurstore<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(8, 180, 73);\">8.8<\/div><\/div><div class=\"merchant-header-merchant"
+       }
+      ]
      }
     }
    ]
