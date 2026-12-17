@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-17T14:34:16+03:00",
+ "ev_ajan_son": "2026-12-17T14:35:12+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-15T20:06+03:00",
   "910-007562": "2026-12-15T22:13+03:00",
@@ -3251,11 +3251,11 @@
      "zaman": "2026-12-17T01:25+03:00"
     }
    },
-   "home_ts": "2026-12-17T07:57:53+03:00",
+   "home_ts": "2026-12-17T14:34:54+03:00",
    "id": "42ae402542",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T07:58+03:00",
+   "last_seen": "2026-12-17T14:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4059,11 +4059,11 @@
      "zaman": "2026-12-17T07:58+03:00"
     }
    },
-   "home_ts": "2026-12-17T07:58:02+03:00",
+   "home_ts": "2026-12-17T14:35:03+03:00",
    "id": "72f2d83e28",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T07:58+03:00",
+   "last_seen": "2026-12-17T14:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5162,11 +5162,11 @@
      "zaman": "2026-12-15T18:40+03:00"
     }
    },
-   "home_ts": "2026-12-17T07:58:09+03:00",
+   "home_ts": "2026-12-17T14:35:10+03:00",
    "id": "97d4b4a094",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-17T07:58+03:00",
+   "last_seen": "2026-12-17T14:35+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -6878,11 +6878,11 @@
      "zaman": "2026-12-17T01:25+03:00"
     }
    },
-   "home_ts": "2026-12-17T07:57:34+03:00",
+   "home_ts": "2026-12-17T14:34:35+03:00",
    "id": "c90874a6b6",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T07:58+03:00",
+   "last_seen": "2026-12-17T14:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7769,7 +7769,7 @@
    "confirmed_price": 10247.9,
    "confirmed_seller": "",
    "ev": true,
-   "fail_count": 0,
+   "fail_count": 1,
    "hist_last": {
     "-": {
      "fiyat": 10247.9,
@@ -7777,10 +7777,10 @@
      "zaman": "2026-12-17T01:24+03:00"
     }
    },
-   "home_ts": "2026-12-17T07:57:19+03:00",
+   "home_ts": "2026-12-17T14:34:26+03:00",
    "id": "ed07976661",
    "in_stock": true,
-   "last_error": "",
+   "last_error": "HTTP 403",
    "last_seen": "2026-12-17T07:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
@@ -8261,11 +8261,11 @@
      "zaman": "2026-12-17T01:25+03:00"
     }
    },
-   "home_ts": "2026-12-17T07:57:44+03:00",
+   "home_ts": "2026-12-17T14:34:43+03:00",
    "id": "f73d9f9c96",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T07:58+03:00",
+   "last_seen": "2026-12-17T14:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [

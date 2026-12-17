@@ -563,21 +563,6 @@
      "fark": 12.2
     },
     {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": 10247.9,
-     "stokta": true,
-     "son": "2026-12-17T07:57+03:00",
-     "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 10563.17,
-      "ts": "2026-12-16T18:48"
-     },
-     "fark": 63.3
-    },
-    {
      "magaza": "sinerji.gen.tr",
      "satici": "sayfa metni",
      "fiyat": 769.75,
@@ -612,6 +597,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 4.0
+    },
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 7199.0,
+     "stokta": true,
+     "son": "2026-12-17T13:23+03:00",
+     "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 14.7
     },
     {
      "magaza": "vatanbilgisayar.com",
