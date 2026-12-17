@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T12:18+03:00",
+ "guncelleme": "2026-12-17T12:20+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -41,7 +41,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-17T11:11+03:00",
+     "son": "2026-12-17T12:20+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -123,14 +123,14 @@
     {
      "magaza": "idefix.com",
      "satici": "sayfa metni",
-     "fiyat": 6521.07,
+     "fiyat": 499.9,
      "stokta": true,
-     "son": "2026-12-16T19:51+03:00",
+     "son": "2026-12-17T12:20+03:00",
      "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
-     "durum": "okunamıyor",
+     "durum": "çok ucuz (aksesuar olabilir)",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -24.7
+     "fark": -94.2
     }
    ]
   },
@@ -264,7 +264,7 @@
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-17T11:11+03:00",
+     "son": "2026-12-17T12:20+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -368,7 +368,7 @@
      "satici": "La casede tasarım",
      "fiyat": 120000.0,
      "stokta": true,
-     "son": "2026-12-17T11:13+03:00",
+     "son": "2026-12-17T12:20+03:00",
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -716,7 +716,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-17T11:11+03:00",
+     "son": "2026-12-17T12:20+03:00",
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
