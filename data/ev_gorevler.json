@@ -445,6 +445,96 @@
    "magaza": "bizdehesapli.com"
   },
   {
+   "id": "ara|55OLED810|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|trendyol",
+   "url": "https://www.trendyol.com/sr?q=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "trendyol",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|amazon",
+   "url": "https://www.amazon.com.tr/s?k=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "amazon",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|n11",
+   "url": "https://www.n11.com/arama?q=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "n11",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|pttavm",
+   "url": "https://www.pttavm.com/arama?q=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "pttavm",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "teknosa",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/55OLED810/",
+   "urun": "55OLED810",
+   "magaza": "vatan",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|idefix",
+   "url": "https://www.idefix.com/arama?q=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "idefix",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "ara|55OLED810|beymen",
+   "url": "https://www.beymen.com/tr/search?q=55OLED810",
+   "urun": "55OLED810",
+   "magaza": "beymen",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
    "id": "kara|55OLED810|cimri",
    "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+55OLED810",
    "urun": "55OLED810",
@@ -452,30 +542,6 @@
    "aranan": [
     "55oled810"
    ]
-  },
-  {
-   "id": "ac2ffcbb47",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=bilsoyteknoloji",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "ecaf4958b8",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "efea605b8e",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=tng",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "f4e04c9061",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim",
-   "urun": "910-007562",
-   "magaza": "n11.com"
   }
  ]
 }
