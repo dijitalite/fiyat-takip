@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T05:37+03:00",
+ "guncelleme": "2026-12-17T05:39+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -194,24 +194,24 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 3059.0,
+     "fiyat": 3008.0,
      "stokta": true,
-     "son": "2026-12-17T04:34+03:00",
+     "son": "2026-12-17T05:39+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 3027.95,
-      "ts": "2026-12-16T01:28"
+      "fiyat": 3059.0,
+      "ts": "2026-12-16T20:53"
      },
-     "fark": 9.1
+     "fark": 7.3
     },
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-17T04:34+03:00",
+     "son": "2026-12-17T05:39+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -562,7 +562,7 @@
      "satici": "Ucuz Sepet",
      "fiyat": 7421.57,
      "stokta": true,
-     "son": "2026-12-17T04:34+03:00",
+     "son": "2026-12-17T05:39+03:00",
      "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -671,7 +671,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-17T04:34+03:00",
+     "son": "2026-12-17T05:39+03:00",
      "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
