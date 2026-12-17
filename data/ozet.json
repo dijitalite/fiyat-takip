@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T23:27+03:00",
+ "guncelleme": "2026-12-17T23:29+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -53,7 +53,7 @@
      "satici": "sayfa metni",
      "fiyat": 8999.0,
      "stokta": true,
-     "son": "2026-12-17T22:15+03:00",
+     "son": "2026-12-17T23:29+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -138,17 +138,17 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": 2300.0,
-   "en_dusuk": 2799.0,
-   "en_dusuk_magaza": "idefix.com",
+   "en_dusuk": 2798.0,
+   "en_dusuk_magaza": "n11.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 2799.0,
-    "en_dusuk": 2798.27,
-    "en_dusuk_ts": "2026-12-17T07:54",
+    "simdi": 2798.0,
+    "en_dusuk": 2798.0,
+    "en_dusuk_ts": "2026-12-17T23:29",
     "en_yuksek": 2856.0,
     "dun": 2802.74,
-    "degisim_sayisi": 4,
+    "degisim_sayisi": 5,
     "seri": [
      [
       "2026-12-13T18:18",
@@ -169,10 +169,29 @@
      [
       "2026-12-17T21:11",
       2799.0
+     ],
+     [
+      "2026-12-17T23:29",
+      2798.0
      ]
     ]
    },
    "magazalar": [
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 2798.0,
+     "stokta": true,
+     "son": "2026-12-17T23:29+03:00",
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": {
+      "fiyat": 2802.74,
+      "ts": "2026-12-17T14:28"
+     },
+     "fark": 0.0
+    },
     {
      "magaza": "idefix.com",
      "satici": "",
@@ -181,27 +200,12 @@
      "son": "2026-12-17T22:26+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": {
       "fiyat": 2809.0,
       "ts": "2026-12-17T19:00"
      },
      "fark": 0.0
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 2802.74,
-     "stokta": true,
-     "son": "2026-12-17T22:15+03:00",
-     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 2866.71,
-      "ts": "2026-12-15T15:58"
-     },
-     "fark": 0.1
     },
     {
      "magaza": "tisaati.com",
@@ -228,7 +232,7 @@
       "fiyat": 3005.0,
       "ts": "2026-12-17T17:46"
      },
-     "fark": 5.5
+     "fark": 5.6
     },
     {
      "magaza": "hepsiburada.com",
@@ -240,19 +244,19 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 17.7
+     "fark": 17.8
     },
     {
      "magaza": "sonmezsaat.com",
      "satici": "Sönmez Saat",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
+     "son": "2026-12-17T23:29+03:00",
      "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 40.0
+     "fark": 40.1
     },
     {
      "magaza": "pttavm.com",
@@ -264,7 +268,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 40.0
+     "fark": 40.1
     },
     {
      "magaza": "boyner.com.tr",
@@ -276,7 +280,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 33.0
+     "fark": 33.1
     },
     {
      "magaza": "amazon.com.tr",
@@ -300,7 +304,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 19.0
+     "fark": 19.1
     }
    ]
   },
@@ -596,24 +600,12 @@
      "satici": "",
      "fiyat": 7199.0,
      "stokta": true,
-     "son": "2026-12-17T22:15+03:00",
+     "son": "2026-12-17T23:29+03:00",
      "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": 14.7
-    },
-    {
-     "magaza": "vatanbilgisayar.com",
-     "satici": "sayfa metni",
-     "fiyat": 7919.0,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 26.2
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -622,7 +614,7 @@
      "stokta": true,
      "son": "2026-12-17T22:24+03:00",
      "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
-     "durum": "çok ucuz (aksesuar olabilir)",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": -87.7
@@ -638,6 +630,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": -5.2
+    },
+    {
+     "magaza": "vatanbilgisayar.com",
+     "satici": "sayfa metni",
+     "fiyat": 7919.0,
+     "stokta": true,
+     "son": "2026-12-17T22:24+03:00",
+     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 26.2
     },
     {
      "magaza": "exbilisim.com",
