@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T20:04+03:00",
+ "guncelleme": "2026-12-17T20:05+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -113,7 +113,7 @@
      "satici": "Blacktech",
      "fiyat": 13500.0,
      "stokta": true,
-     "son": "2026-12-17T18:57+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -204,7 +204,7 @@
      "satici": "Tisaati",
      "fiyat": 2939.25,
      "stokta": true,
-     "son": "2026-12-17T18:57+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -255,7 +255,7 @@
      "satici": "Duru Saat",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-17T18:56+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -387,17 +387,17 @@
     {
      "magaza": "teknosa.com",
      "satici": "Blacktech",
-     "fiyat": 149163.32,
+     "fiyat": 148046.34,
      "stokta": true,
-     "son": "2026-12-17T18:57+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 154805.48,
-      "ts": "2026-12-16T18:46"
+      "fiyat": 149163.32,
+      "ts": "2026-12-17T06:51"
      },
-     "fark": 57.9
+     "fark": 56.7
     },
     {
      "magaza": "trendyol.com",
@@ -538,7 +538,7 @@
      "satici": "",
      "fiyat": 6668.39,
      "stokta": true,
-     "son": "2026-12-17T18:57+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -568,7 +568,7 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-17T18:57+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -737,7 +737,7 @@
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-17T18:57+03:00",
+     "son": "2026-12-17T20:05+03:00",
      "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
      "durum": "izleniyor",
      "en_ucuz": true,
