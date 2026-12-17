@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T14:33+03:00",
+ "guncelleme": "2026-12-17T14:35+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -468,7 +468,7 @@
      "satici": "",
      "fiyat": 6274.0,
      "stokta": true,
-     "son": "2026-12-17T13:29+03:00",
+     "son": "2026-12-17T14:35+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -565,17 +565,17 @@
     {
      "magaza": "idefix.com",
      "satici": "",
-     "fiyat": 9109.54,
+     "fiyat": 10247.9,
      "stokta": true,
      "son": "2026-12-17T07:57+03:00",
-     "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774",
+     "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 9104.84,
-      "ts": "2026-12-15T23:02"
+      "fiyat": 10563.17,
+      "ts": "2026-12-16T18:48"
      },
-     "fark": 45.2
+     "fark": 63.3
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -727,7 +727,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-17T13:29+03:00",
+     "son": "2026-12-17T14:35+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
