@@ -41,7 +41,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-17T20:04+03:00",
+     "son": "2026-12-17T21:10+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -68,7 +68,7 @@
      "satici": "",
      "fiyat": 9249.0,
      "stokta": true,
-     "son": "2026-12-17T20:04+03:00",
+     "son": "2026-12-17T21:10+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -98,7 +98,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-17T20:04+03:00",
+     "son": "2026-12-17T21:10+03:00",
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -138,17 +138,17 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": 2300.0,
-   "en_dusuk": 2802.74,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": 2799.0,
+   "en_dusuk_magaza": "idefix.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 2802.74,
+    "simdi": 2799.0,
     "en_dusuk": 2798.27,
     "en_dusuk_ts": "2026-12-17T07:54",
     "en_yuksek": 2856.0,
     "dun": 2802.74,
-    "degisim_sayisi": 3,
+    "degisim_sayisi": 4,
     "seri": [
      [
       "2026-12-13T18:18",
@@ -165,10 +165,29 @@
      [
       "2026-12-17T10:08",
       2802.74
+     ],
+     [
+      "2026-12-17T21:10",
+      2799.0
      ]
     ]
    },
    "magazalar": [
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 2799.0,
+     "stokta": true,
+     "son": "2026-12-17T21:10+03:00",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": {
+      "fiyat": 2809.0,
+      "ts": "2026-12-17T19:00"
+     },
+     "fark": 0.0
+    },
     {
      "magaza": "n11.com",
      "satici": "",
@@ -177,27 +196,12 @@
      "son": "2026-12-17T21:10+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": {
       "fiyat": 2866.71,
       "ts": "2026-12-15T15:58"
      },
-     "fark": 0.0
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": 2808.0,
-     "stokta": true,
-     "son": "2026-12-17T20:04+03:00",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 2818.0,
-      "ts": "2026-12-17T12:16"
-     },
-     "fark": 0.2
+     "fark": 0.1
     },
     {
      "magaza": "tisaati.com",
@@ -209,7 +213,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 4.9
+     "fark": 5.0
     },
     {
      "magaza": "trendyol.com",
@@ -224,7 +228,7 @@
       "fiyat": 3005.0,
       "ts": "2026-12-17T17:46"
      },
-     "fark": 5.4
+     "fark": 5.5
     },
     {
      "magaza": "hepsiburada.com",
@@ -236,7 +240,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 17.6
+     "fark": 17.7
     },
     {
      "magaza": "sonmezsaat.com",
@@ -248,7 +252,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 39.8
+     "fark": 40.0
     },
     {
      "magaza": "pttavm.com",
@@ -260,19 +264,19 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 39.8
+     "fark": 40.0
     },
     {
      "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-17T20:04+03:00",
+     "son": "2026-12-17T21:10+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 32.8
+     "fark": 33.0
     },
     {
      "magaza": "amazon.com.tr",
@@ -296,7 +300,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 18.9
+     "fark": 19.0
     }
    ]
   },
@@ -359,7 +363,7 @@
      "satici": "La casede tasarım",
      "fiyat": 115800.0,
      "stokta": true,
-     "son": "2026-12-17T20:04+03:00",
+     "son": "2026-12-17T21:10+03:00",
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
