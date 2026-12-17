@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T06:41+03:00",
+ "guncelleme": "2026-12-17T06:43+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -196,7 +196,7 @@
      "satici": "",
      "fiyat": 3008.0,
      "stokta": true,
-     "son": "2026-12-17T05:39+03:00",
+     "son": "2026-12-17T06:43+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -211,7 +211,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-17T05:39+03:00",
+     "son": "2026-12-17T06:43+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -562,7 +562,7 @@
      "satici": "Ucuz Sepet",
      "fiyat": 7421.57,
      "stokta": true,
-     "son": "2026-12-17T05:39+03:00",
+     "son": "2026-12-17T06:43+03:00",
      "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -648,7 +648,7 @@
    "ad": "mondaine solar",
    "hedef": 21000.0,
    "en_dusuk": 23550.0,
-   "en_dusuk_magaza": "hepsiburada.com",
+   "en_dusuk_magaza": "n11.com",
    "gecmis": {
     "ilk": 23550.0,
     "ilk_ts": "2026-12-14T02:42",
@@ -667,24 +667,24 @@
    },
    "magazalar": [
     {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-17T05:39+03:00",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
      "magaza": "n11.com",
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
      "son": "2026-12-17T05:40+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-17T06:43+03:00",
+     "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
