@@ -119,7 +119,7 @@
      "stokta": true,
      "son": "2026-12-18T00:45+03:00",
      "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
-     "durum": "çok ucuz (aksesuar olabilir)",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": -94.4
@@ -201,7 +201,7 @@
      "satici": "",
      "fiyat": 2798.0,
      "stokta": true,
-     "son": "2026-12-18T00:43+03:00",
+     "son": "2026-12-18T01:50+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -255,7 +255,7 @@
      "satici": "Sönmez Saat",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-18T00:43+03:00",
+     "son": "2026-12-18T01:50+03:00",
      "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -398,7 +398,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 138475.0,
      "stokta": true,
-     "son": "2026-12-18T00:43+03:00",
+     "son": "2026-12-18T01:50+03:00",
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -534,6 +534,18 @@
      "fark": 2.3
     },
     {
+     "magaza": "gamemar.com",
+     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+     "fiyat": 6524.99,
+     "stokta": true,
+     "son": "2026-12-18T01:50+03:00",
+     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 4.0
+    },
+    {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 6749.0,
@@ -585,13 +597,25 @@
      "fark": 14.7
     },
     {
+     "magaza": "vatanbilgisayar.com",
+     "satici": "sayfa metni",
+     "fiyat": 7919.0,
+     "stokta": true,
+     "son": "2026-12-18T01:50+03:00",
+     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 26.2
+    },
+    {
      "magaza": "sinerji.gen.tr",
      "satici": "sayfa metni",
      "fiyat": 769.75,
      "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
+     "son": "2026-12-18T01:50+03:00",
      "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
-     "durum": "okunamıyor",
+     "durum": "çok ucuz (aksesuar olabilir)",
      "en_ucuz": false,
      "onceki": null,
      "fark": -87.7
@@ -609,18 +633,6 @@
      "fark": -5.2
     },
     {
-     "magaza": "gamemar.com",
-     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-     "fiyat": 6524.99,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 4.0
-    },
-    {
      "magaza": "724alsak.com",
      "satici": "",
      "fiyat": 6668.39,
@@ -631,18 +643,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 6.3
-    },
-    {
-     "magaza": "vatanbilgisayar.com",
-     "satici": "sayfa metni",
-     "fiyat": 7919.0,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 26.2
     },
     {
      "magaza": "exbilisim.com",
@@ -730,6 +730,18 @@
      "fark": 0.0
     },
     {
+     "magaza": "boyner.com.tr",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-18T01:50+03:00",
+     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
      "magaza": "amazon.com.tr",
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
@@ -750,18 +762,6 @@
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "boyner.com.tr",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
      "onceki": null,
      "fark": 0.0
     }
