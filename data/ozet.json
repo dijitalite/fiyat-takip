@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-17T23:29+03:00",
+ "guncelleme": "2026-12-17T23:31+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "hedef": 6500.0,
-   "en_dusuk": 8660.0,
-   "en_dusuk_magaza": "memicioglu.com",
+   "en_dusuk": 8999.0,
+   "en_dusuk_magaza": "gumuscudtm.com",
    "gecmis": {
     "ilk": 8544.9,
     "ilk_ts": "2026-12-12T22:35",
-    "simdi": 8660.0,
+    "simdi": 8999.0,
     "en_dusuk": 8499.0,
     "en_dusuk_ts": "2026-12-13T16:27",
-    "en_yuksek": 8999.0,
-    "dun": 8660.0,
-    "degisim_sayisi": 3,
+    "en_yuksek": 9099.0,
+    "dun": 8999.0,
+    "degisim_sayisi": 4,
     "seri": [
      [
       "2026-12-12T22:35",
@@ -31,23 +31,15 @@
      ],
      [
       "2026-12-15T12:27",
-      8660.0
+      9099.0
+     ],
+     [
+      "2026-12-16T13:17",
+      8999.0
      ]
     ]
    },
    "magazalar": [
-    {
-     "magaza": "memicioglu.com",
-     "satici": "sayfa metni",
-     "fiyat": 8660.0,
-     "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
-     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
     {
      "magaza": "gumuscudtm.com",
      "satici": "sayfa metni",
@@ -56,12 +48,12 @@
      "son": "2026-12-17T23:29+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
-     "en_ucuz": false,
+     "en_ucuz": true,
      "onceki": {
       "fiyat": 9099.0,
       "ts": "2026-12-15T20:03"
      },
-     "fark": 3.9
+     "fark": 0.0
     },
     {
      "magaza": "trendyol.com",
@@ -76,7 +68,7 @@
       "fiyat": 8999.0,
       "ts": "2026-12-14T00:45"
      },
-     "fark": 6.8
+     "fark": 2.8
     },
     {
      "magaza": "pttavm.com",
@@ -91,7 +83,7 @@
       "fiyat": 9107.08,
       "ts": "2026-12-16T11:06"
      },
-     "fark": 9.4
+     "fark": 5.3
     },
     {
      "magaza": "hepsiburada.com",
@@ -106,7 +98,7 @@
       "fiyat": 8544.9,
       "ts": "2026-12-12T22:35"
      },
-     "fark": 17.2
+     "fark": 12.8
     },
     {
      "magaza": "teknosa.com",
@@ -118,7 +110,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 55.9
+     "fark": 50.0
     },
     {
      "magaza": "idefix.com",
@@ -130,7 +122,19 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -94.2
+     "fark": -94.4
+    },
+    {
+     "magaza": "memicioglu.com",
+     "satici": "sayfa metni",
+     "fiyat": 8660.0,
+     "stokta": true,
+     "son": "2026-12-17T22:26+03:00",
+     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": -3.8
     }
    ]
   },
@@ -275,7 +279,7 @@
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:31+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -367,7 +371,7 @@
      "satici": "La casede tasarım",
      "fiyat": 115800.0,
      "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:31+03:00",
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -394,7 +398,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 138475.0,
      "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
+     "son": "2026-12-17T23:31+03:00",
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -530,18 +534,6 @@
      "fark": 2.3
     },
     {
-     "magaza": "gamemar.com",
-     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-     "fiyat": 6524.99,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 4.0
-    },
-    {
      "magaza": "724alsak.com",
      "satici": "",
      "fiyat": 6668.39,
@@ -630,6 +622,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": -5.2
+    },
+    {
+     "magaza": "gamemar.com",
+     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+     "fiyat": 6524.99,
+     "stokta": true,
+     "son": "2026-12-17T22:24+03:00",
+     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 4.0
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -729,18 +733,6 @@
      "fark": 0.0
     },
     {
-     "magaza": "boyner.com.tr",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
      "magaza": "amazon.com.tr",
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
@@ -761,6 +753,18 @@
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "boyner.com.tr",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-17T22:24+03:00",
+     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
      "onceki": null,
      "fark": 0.0
     }
