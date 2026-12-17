@@ -1343,7 +1343,7 @@
   "MSM6M974|epey": "2026-12-17T18:59:17+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-18T00:49+03:00",
+ "last_check": "2026-12-18T00:50+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4123,7 +4123,7 @@
    "in_stock": true,
    "last_alert_price": 18144.55,
    "last_error": "",
-   "last_seen": "2026-12-18T00:49+03:00",
+   "last_seen": "2026-12-18T00:50+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -6595,7 +6595,7 @@
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T00:49+03:00",
+   "last_seen": "2026-12-18T00:50+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7729,7 +7729,7 @@
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T00:49+03:00",
+   "last_seen": "2026-12-18T00:50+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8106,7 +8106,7 @@
    "id": "edf6f49b14",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T00:49+03:00",
+   "last_seen": "2026-12-18T00:50+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8699,7 +8699,7 @@
    "in_stock": true,
    "last_alert_price": 6268.0,
    "last_error": "",
-   "last_seen": "2026-12-18T00:49+03:00",
+   "last_seen": "2026-12-18T00:50+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
