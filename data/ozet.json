@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T23:31+03:00",
+ "guncelleme": "2026-12-17T23:33+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -60,7 +60,7 @@
      "satici": "",
      "fiyat": 9249.0,
      "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:33+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -90,7 +90,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:33+03:00",
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -143,7 +143,7 @@
    "ad": "casio A700W-1ADF",
    "hedef": 2300.0,
    "en_dusuk": 2798.0,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk_magaza": "idefix.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
@@ -182,6 +182,21 @@
    },
    "magazalar": [
     {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 2798.0,
+     "stokta": true,
+     "son": "2026-12-17T23:33+03:00",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": {
+      "fiyat": 2808.0,
+      "ts": "2026-12-17T19:00"
+     },
+     "fark": 0.0
+    },
+    {
      "magaza": "n11.com",
      "satici": "",
      "fiyat": 2798.0,
@@ -197,26 +212,11 @@
      "fark": 0.0
     },
     {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": 2799.0,
-     "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 2809.0,
-      "ts": "2026-12-17T19:00"
-     },
-     "fark": 0.0
-    },
-    {
      "magaza": "tisaati.com",
      "satici": "Tisaati",
      "fiyat": 2939.25,
      "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:33+03:00",
      "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -267,7 +267,7 @@
      "satici": "Duru Saat",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:33+03:00",
      "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -568,7 +568,7 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-17T22:26+03:00",
+     "son": "2026-12-17T23:33+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
