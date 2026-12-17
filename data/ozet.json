@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T23:25+03:00",
+ "guncelleme": "2026-12-17T23:27+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -83,7 +83,7 @@
      "satici": "AYMETDTM",
      "fiyat": 9475.08,
      "stokta": true,
-     "son": "2026-12-17T22:15+03:00",
+     "son": "2026-12-17T23:27+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -348,7 +348,7 @@
      "satici": "",
      "fiyat": 94465.6,
      "stokta": true,
-     "son": "2026-12-17T22:15+03:00",
+     "son": "2026-12-17T23:27+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -496,26 +496,11 @@
      "fark": 0.0
     },
     {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 6323.07,
-     "stokta": true,
-     "son": "2026-12-17T22:24+03:00",
-     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6509.07,
-      "ts": "2026-12-15T11:27"
-     },
-     "fark": 0.8
-    },
-    {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 6406.1,
      "stokta": true,
-     "son": "2026-12-17T22:14+03:00",
+     "son": "2026-12-17T23:27+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -524,6 +509,21 @@
       "ts": "2026-12-16T12:16"
      },
      "fark": 2.1
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 6417.0,
+     "stokta": true,
+     "son": "2026-12-17T23:27+03:00",
+     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": {
+      "fiyat": 6323.07,
+      "ts": "2026-12-17T10:05"
+     },
+     "fark": 2.3
     },
     {
      "magaza": "gamemar.com",
@@ -717,7 +717,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-17T22:14+03:00",
+     "son": "2026-12-17T23:27+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,

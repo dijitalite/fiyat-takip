@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-17T23:24:49+03:00",
+ "ev_ajan_son": "2026-12-17T23:26:26+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -1343,7 +1343,7 @@
   "MSM6M974|epey": "2026-12-17T18:59:17+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-17T23:25+03:00",
+ "last_check": "2026-12-17T23:27+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2002,11 +2002,11 @@
      "zaman": "2026-12-17T04:35+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:13:31+03:00",
+   "home_ts": "2026-12-17T23:25:02+03:00",
    "id": "1a8cba0279",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:14+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2216,11 +2216,11 @@
      "zaman": "2026-12-17T14:28+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:14:13+03:00",
+   "home_ts": "2026-12-17T23:26:11+03:00",
    "id": "26876c932d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:15+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2266,12 +2266,12 @@
      "zaman": "2026-12-17T15:35+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:14:20+03:00",
+   "home_ts": "2026-12-17T23:26:19+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_alert_price": 9107.08,
    "last_error": "",
-   "last_seen": "2026-12-17T22:15+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2301,6 +2301,17 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0B51Y16T3"
   },
+  "295ac86c9b": {
+   "added": "2026-12-17T23:27+03:00",
+   "ev": true,
+   "id": "295ac86c9b",
+   "product": "910-007562",
+   "satici_adi": "NefesBilgisayar",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nefesbilgisayar"
+  },
   "2a09763820": {
    "added": "2026-12-13T21:54+03:00",
    "cand_count": 0,
@@ -2316,12 +2327,12 @@
      "zaman": "2026-12-17T15:34+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:13:53+03:00",
+   "home_ts": "2026-12-17T23:25:56+03:00",
    "id": "2a09763820",
    "in_stock": true,
    "last_alert_price": 7998.0,
    "last_error": "",
-   "last_seen": "2026-12-17T22:14+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4166,11 +4177,11 @@
      "zaman": "2026-12-17T04:35+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:13:38+03:00",
+   "home_ts": "2026-12-17T23:25:10+03:00",
    "id": "719f93c5e5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:14+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4334,28 +4345,28 @@
   },
   "7600c54cca": {
    "added": "2026-12-15T11:21+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 6417.0,
    "confirmed_price": 6323.07,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 6323.07,
+     "fiyat": 6417.0,
      "stokta": true,
-     "zaman": "2026-12-17T10:05+03:00"
+     "zaman": "2026-12-17T23:27+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:15:31+03:00",
+   "home_ts": "2026-12-17T23:25:18+03:00",
    "id": "7600c54cca",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:24+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 6323.07,
+     "fiyat": 6417.0,
      "satici": "",
      "stokta": true
     }
@@ -5652,11 +5663,11 @@
      "zaman": "2026-12-17T18:52+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:13:45+03:00",
+   "home_ts": "2026-12-17T23:25:41+03:00",
    "id": "a646d4dd10",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:14+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -5794,12 +5805,12 @@
      "zaman": "2026-12-17T18:52+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:14:04+03:00",
+   "home_ts": "2026-12-17T23:26:03+03:00",
    "id": "ab5976adde",
    "in_stock": true,
    "last_alert_price": 94465.6,
    "last_error": "",
-   "last_seen": "2026-12-17T22:15+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7883,29 +7894,29 @@
   },
   "ebbd21c2d5": {
    "added": "2026-12-15T11:27+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 6417.0,
    "confirmed_price": 6323.07,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 6323.07,
+     "fiyat": 6417.0,
      "stokta": true,
-     "zaman": "2026-12-17T17:50+03:00"
+     "zaman": "2026-12-17T23:27+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:15:40+03:00",
+   "home_ts": "2026-12-17T23:25:26+03:00",
    "id": "ebbd21c2d5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:24+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 6323.07,
+     "fiyat": 6417.0,
      "satici": "",
      "stokta": true
     }
@@ -8377,11 +8388,11 @@
      "zaman": "2026-12-17T03:31+03:00"
     }
    },
-   "home_ts": "2026-12-17T22:14:26+03:00",
+   "home_ts": "2026-12-17T23:26:26+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-17T22:15+03:00",
+   "last_seen": "2026-12-17T23:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
