@@ -551,6 +551,12 @@
    ]
   },
   {
+   "id": "kaysf|55OLED810|epey",
+   "url": "https://www.epey.com/televizyon/philips-55oled810.html",
+   "urun": "55OLED810",
+   "magaza": "epey"
+  },
+  {
    "id": "kaysf|MLE.41910.LBV|cimri",
    "url": "https://www.cimri.com/kol-saatleri/en-ucuz-mondaine-doppio-mle-41910-lbv-solar-erkek-kol-saati-fiyatlari,2554084352",
    "urun": "MLE.41910.LBV",
@@ -589,6 +595,12 @@
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
    "urun": "910-007562",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "ebbd21c2d5",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=techofuniverse",
+   "urun": "910-007562",
+   "magaza": "n11.com"
   },
   {
    "id": "ecaf4958b8",
@@ -693,6 +705,12 @@
    "magaza": "n11.com"
   },
   {
+   "id": "1352bfb022",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "2e573221d8",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW",
    "urun": "A700W-1ADF",
@@ -771,6 +789,18 @@
    "magaza": "n11.com"
   },
   {
+   "id": "b0a6d1290d",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "aae7332c41",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
    "id": "35b150a474",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline",
    "urun": "A700W-1ADF",
@@ -791,6 +821,12 @@
   {
    "id": "826b61ccdd",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "cbe6c4ee7f",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
    "urun": "A700W-1ADF",
    "magaza": "n11.com"
   },
@@ -829,6 +865,42 @@
    "url": "https://www.idefix.com/casio-retro-a700w-1adf-unisex-kol-saati-p-19593867",
    "urun": "A700W-1ADF",
    "magaza": "idefix.com"
+  },
+  {
+   "id": "d0362f39cf",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "f48c2881ee",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "76bd679287",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "d4ce10b2a2",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000PEH0NX",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "6ba5f31a21",
+   "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "73e6ea99dc",
+   "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-pm-HBC0000QP0186",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
   },
   {
    "id": "97d4b4a094",
