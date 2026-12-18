@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T00:25+03:00",
+ "guncelleme": "2026-12-19T00:27+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -441,30 +441,22 @@
    "en_dusuk": 6146.0,
    "en_dusuk_magaza": "n11.com",
    "gecmis": {
-    "ilk": 6258.0,
+    "ilk": 7421.57,
     "ilk_ts": "2026-12-13T22:02",
     "simdi": 6146.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 6281.0,
-    "dun": 6274.0,
+    "en_yuksek": 7421.57,
+    "dun": 6406.1,
     "degisim_sayisi": 9,
     "seri": [
      [
       "2026-12-13T22:02",
-      6258.0
+      7421.57
      ],
      [
-      "2026-12-14T09:54",
-      6261.0
-     ],
-     [
-      "2026-12-14T11:04",
-      6265.0
-     ],
-     [
-      "2026-12-15T09:16",
-      6268.0
+      "2026-12-15T11:27",
+      6417.0
      ],
      [
       "2026-12-16T00:19",
@@ -472,19 +464,27 @@
      ],
      [
       "2026-12-16T01:32",
-      6268.0
+      6417.0
      ],
      [
-      "2026-12-16T09:05",
-      6269.0
+      "2026-12-16T10:04",
+      6323.07
      ],
      [
-      "2026-12-17T10:10",
-      6274.0
+      "2026-12-17T23:27",
+      6406.1
      ],
      [
-      "2026-12-18T09:21",
-      6281.0
+      "2026-12-18T11:38",
+      6368.5
+     ],
+     [
+      "2026-12-18T12:43",
+      6323.07
+     ],
+     [
+      "2026-12-18T16:06",
+      6323.0
      ],
      [
       "2026-12-18T18:32",
@@ -507,21 +507,6 @@
       "ts": "2026-12-18T12:46"
      },
      "fark": 0.0
-    },
-    {
-     "magaza": "bizdehesapli.com",
-     "satici": "",
-     "fiyat": 6281.0,
-     "stokta": true,
-     "son": "2026-12-18T23:13+03:00",
-     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6274.0,
-      "ts": "2026-12-17T10:10"
-     },
-     "fark": 2.2
     },
     {
      "magaza": "hepsiburada.com",
@@ -656,6 +641,18 @@
      "fark": -3.2
     },
     {
+     "magaza": "bizdehesapli.com",
+     "satici": "",
+     "fiyat": 6281.0,
+     "stokta": true,
+     "son": "2026-12-18T23:13+03:00",
+     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 2.2
+    },
+    {
      "magaza": "exbilisim.com",
      "satici": "",
      "fiyat": null,
@@ -757,7 +754,7 @@
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-18T23:13+03:00",
+     "son": "2026-12-19T00:27+03:00",
      "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -769,7 +766,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-18T23:13+03:00",
+     "son": "2026-12-19T00:27+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
