@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T01:33:40+03:00",
+ "ev_ajan_son": "2026-12-19T01:34:33+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -65,7 +65,7 @@
   "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LBV": "2026-12-18T09:23+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
-  "MSM6M974": "2026-12-19T01:34+03:00",
+  "MSM6M974": "2026-12-19T01:45+03:00",
   "NF0A8D8XKX71": "2026-12-13T23:04+03:00"
  },
  "ev_arama_islenen": {
@@ -140,15 +140,15 @@
   "ara|MLE.41910.LDV|trendyol": "2026-12-12T23:49:34+03:00",
   "ara|MLE.41910.LDV|vatan": "2026-12-12T23:50:47+03:00",
   "ara|MSM6M974|amazon": "2026-12-19T01:33:31+03:00",
-  "ara|MSM6M974|beymen": "2026-12-17T01:22:51+03:00",
+  "ara|MSM6M974|beymen": "2026-12-19T01:34:32+03:00",
   "ara|MSM6M974|hepsiburada": "2026-12-19T01:33:17+03:00",
-  "ara|MSM6M974|idefix": "2026-12-17T01:22:42+03:00",
-  "ara|MSM6M974|mediamarkt": "2026-12-17T01:22:22+03:00",
+  "ara|MSM6M974|idefix": "2026-12-19T01:34:23+03:00",
+  "ara|MSM6M974|mediamarkt": "2026-12-19T01:34:09+03:00",
   "ara|MSM6M974|n11": "2026-12-19T01:33:40+03:00",
-  "ara|MSM6M974|pttavm": "2026-12-17T01:22:03+03:00",
-  "ara|MSM6M974|teknosa": "2026-12-17T01:22:13+03:00",
+  "ara|MSM6M974|pttavm": "2026-12-19T01:33:51+03:00",
+  "ara|MSM6M974|teknosa": "2026-12-19T01:34:00+03:00",
   "ara|MSM6M974|trendyol": "2026-12-19T01:33:25+03:00",
-  "ara|MSM6M974|vatan": "2026-12-17T01:22:30+03:00",
+  "ara|MSM6M974|vatan": "2026-12-19T01:34:16+03:00",
   "ara|NF0A8D8XKX71|amazon": "2026-12-13T23:00:49+03:00",
   "ara|NF0A8D8XKX71|beymen": "2026-12-13T23:01:47+03:00",
   "ara|NF0A8D8XKX71|hepsiburada": "2026-12-13T23:00:35+03:00",
@@ -1313,7 +1313,7 @@
   "MSM6M974|epey": "2026-12-18T19:50:45+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T01:34+03:00",
+ "last_check": "2026-12-19T01:45+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -6721,6 +6721,16 @@
    "status": "approved",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR"
+  },
+  "b4db90a3a7": {
+   "added": "2026-12-19T01:45+03:00",
+   "ev": true,
+   "id": "b4db90a3a7",
+   "product": "MSM6M974",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-p-2017887074"
   },
   "b4f22a152c": {
    "added": "2026-12-13T23:04+03:00",
