@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T09:30+03:00",
+ "guncelleme": "2026-12-18T10:25+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -147,7 +147,7 @@
     "en_dusuk": 2798.0,
     "en_dusuk_ts": "2026-12-17T23:29",
     "en_yuksek": 2856.0,
-    "dun": 2798.27,
+    "dun": 2802.74,
     "degisim_sayisi": 5,
     "seri": [
      [
@@ -446,7 +446,7 @@
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
     "en_yuksek": 6281.0,
-    "dun": 6269.0,
+    "dun": 6274.0,
     "degisim_sayisi": 8,
     "seri": [
      [
