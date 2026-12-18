@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T13:54+03:00",
+ "guncelleme": "2026-12-18T13:57+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -37,7 +37,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-18T12:47+03:00",
+     "son": "2026-12-18T13:57+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -49,7 +49,7 @@
      "satici": "",
      "fiyat": 9249.0,
      "stokta": true,
-     "son": "2026-12-18T12:50+03:00",
+     "son": "2026-12-18T13:57+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -79,7 +79,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-18T12:47+03:00",
+     "son": "2026-12-18T13:57+03:00",
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -183,7 +183,7 @@
      "satici": "",
      "fiyat": 2768.11,
      "stokta": true,
-     "son": "2026-12-18T12:47+03:00",
+     "son": "2026-12-18T13:57+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -276,7 +276,7 @@
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-18T12:47+03:00",
+     "son": "2026-12-18T13:57+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -364,21 +364,6 @@
      "fark": 0.0
     },
     {
-     "magaza": "pttavm.com",
-     "satici": "La casede tasarım",
-     "fiyat": 115800.0,
-     "stokta": true,
-     "son": "2026-12-18T12:47+03:00",
-     "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 120000.0,
-      "ts": "2026-12-16T22:04"
-     },
-     "fark": 22.6
-    },
-    {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 131461.0,
@@ -404,6 +389,21 @@
       "ts": "2026-12-17T16:44"
      },
      "fark": 46.6
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "Bizegel",
+     "fiyat": 142864.72,
+     "stokta": true,
+     "son": "2026-12-18T13:57+03:00",
+     "url": "https://www.pttavm.com/philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": {
+      "fiyat": 143942.61,
+      "ts": "2026-12-17T16:45"
+     },
+     "fark": 51.2
     },
     {
      "magaza": "teknosa.com",
