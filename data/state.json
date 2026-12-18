@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T01:34:33+03:00",
+ "ev_ajan_son": "2026-12-19T02:27:55+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -1313,7 +1313,7 @@
   "MSM6M974|epey": "2026-12-18T19:50:45+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T02:17+03:00",
+ "last_check": "2026-12-19T02:28+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -6714,22 +6714,70 @@
   },
   "b42fefa43f": {
    "added": "2026-12-19T01:34+03:00",
+   "cand_count": 1,
+   "cand_price": 14815.41,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 14815.41,
+     "stokta": true,
+     "zaman": "2026-12-19T02:28+03:00"
+    }
+   },
+   "home_ts": "2026-12-19T02:22:17+03:00",
    "id": "b42fefa43f",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-19T02:28+03:00",
+   "match": "model kodu eşleşti (barkod farklı)",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 14815.41,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR"
   },
   "b4db90a3a7": {
    "added": "2026-12-19T01:45+03:00",
+   "cand_count": 1,
+   "cand_price": 16191.71,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "Bizegel": {
+     "fiyat": 16191.71,
+     "stokta": true,
+     "zaman": "2026-12-19T02:28+03:00"
+    }
+   },
+   "home_ts": "2026-12-19T02:22:25+03:00",
    "id": "b4db90a3a7",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-19T02:28+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 16191.71,
+     "satici": "Bizegel",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "Bosch ErgoMaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974",
    "url": "https://www.pttavm.com/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-p-2017887074"
   },
   "b4f22a152c": {
