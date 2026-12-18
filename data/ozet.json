@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T17:19+03:00",
+ "guncelleme": "2026-12-18T17:21+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -64,7 +64,7 @@
      "satici": "AYMETDTM",
      "fiyat": 9475.08,
      "stokta": true,
-     "son": "2026-12-18T16:06+03:00",
+     "son": "2026-12-18T17:21+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -320,7 +320,7 @@
     "ilk_ts": "2026-12-13T19:30",
     "simdi": 94465.6,
     "en_dusuk": 94465.6,
-    "en_dusuk_ts": "2026-12-15T13:40",
+    "en_dusuk_ts": "2026-12-15T17:39",
     "en_yuksek": 96234.0,
     "dun": 94465.6,
     "degisim_sayisi": 4,
@@ -342,7 +342,7 @@
       94790.49
      ],
      [
-      "2026-12-15T13:40",
+      "2026-12-15T17:39",
       94465.6
      ]
     ]
@@ -353,13 +353,13 @@
      "satici": "",
      "fiyat": 94465.6,
      "stokta": true,
-     "son": "2026-12-18T16:06+03:00",
-     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
+     "son": "2026-12-18T16:16+03:00",
+     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": {
-      "fiyat": 94790.49,
-      "ts": "2026-12-15T10:18"
+      "fiyat": 96234.0,
+      "ts": "2026-12-18T09:27"
      },
      "fark": 0.0
     },
@@ -509,7 +509,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 6323.0,
      "stokta": true,
-     "son": "2026-12-18T16:06+03:00",
+     "son": "2026-12-18T17:21+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -605,7 +605,7 @@
      "satici": "",
      "fiyat": 7199.0,
      "stokta": true,
-     "son": "2026-12-18T16:06+03:00",
+     "son": "2026-12-18T17:21+03:00",
      "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
      "durum": "izleniyor",
      "en_ucuz": false,
