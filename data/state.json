@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-18T12:43:43+03:00",
+ "ev_ajan_son": "2026-12-18T12:45:56+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -1313,7 +1313,7 @@
   "MSM6M974|epey": "2026-12-17T18:59:17+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-18T12:44+03:00",
+ "last_check": "2026-12-18T12:46+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2618,12 +2618,12 @@
      "zaman": "2026-12-17T13:23+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:36:50+03:00",
+   "home_ts": "2026-12-18T12:44:06+03:00",
    "id": "325390d69c",
    "in_stock": true,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-18T11:38+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2644,10 +2644,10 @@
   "3453b68a72": {
    "added": "2026-12-15T22:13+03:00",
    "ev": true,
-   "fail_count": 50,
-   "home_ts": "2026-12-18T11:37:30+03:00",
+   "fail_count": 51,
+   "home_ts": "2026-12-18T12:44:48+03:00",
    "id": "3453b68a72",
-   "last_error": "fiyat bulunamadı",
+   "last_error": "zaman aşımı",
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
@@ -2706,11 +2706,11 @@
      "zaman": "2026-12-17T18:53+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:37:59+03:00",
+   "home_ts": "2026-12-18T12:45:15+03:00",
    "id": "35b39ec4eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2997,12 +2997,12 @@
      "zaman": "2026-12-17T17:50+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:38:10+03:00",
+   "home_ts": "2026-12-18T12:45:24+03:00",
    "id": "3b2292c5b7",
    "in_stock": true,
    "last_alert_price": 769.75,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3122,11 +3122,11 @@
      "zaman": "2026-12-18T01:50+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:38:20+03:00",
+   "home_ts": "2026-12-18T12:45:37+03:00",
    "id": "3fefe99039",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3228,11 +3228,11 @@
      "zaman": "2026-12-18T10:32+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:38:28+03:00",
+   "home_ts": "2026-12-18T12:45:46+03:00",
    "id": "40ce036388",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3298,11 +3298,11 @@
      "zaman": "2026-12-17T20:03+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:38:37+03:00",
+   "home_ts": "2026-12-18T12:45:56+03:00",
    "id": "4160679e1e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3778,12 +3778,36 @@
   },
   "58927545f4": {
    "added": "2026-12-18T12:43+03:00",
+   "cand_count": 1,
+   "cand_price": 6323.07,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6323.07,
+     "stokta": true,
+     "zaman": "2026-12-18T12:46+03:00"
+    }
+   },
+   "home_ts": "2026-12-18T12:43:57+03:00",
    "id": "58927545f4",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-18T12:46+03:00",
+   "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6323.07,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "nefesbilgisayar",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "n11.com",
+   "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar"
   },
   "5aafe210d7": {
@@ -5512,29 +5536,29 @@
   },
   "9d2e747509": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 2770.88,
    "confirmed_price": 2802.74,
    "confirmed_seller": "",
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 2798.0,
+     "fiyat": 2770.88,
      "stokta": true,
-     "zaman": "2026-12-17T23:29+03:00"
+     "zaman": "2026-12-18T12:46+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:37:50+03:00",
+   "home_ts": "2026-12-18T12:45:04+03:00",
    "id": "9d2e747509",
    "in_stock": true,
    "last_alert_price": 2866.71,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 2798.0,
+     "fiyat": 2770.88,
      "satici": "",
      "stokta": true
     }
@@ -6533,29 +6557,29 @@
   },
   "b0a6d1290d": {
    "added": "2026-12-16T14:23+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 2770.88,
    "confirmed_price": 2798.0,
    "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
     "-": {
-     "fiyat": 2798.0,
+     "fiyat": 2770.88,
      "stokta": true,
-     "zaman": "2026-12-17T23:38+03:00"
+     "zaman": "2026-12-18T12:46+03:00"
     }
    },
-   "home_ts": "2026-12-18T11:37:42+03:00",
+   "home_ts": "2026-12-18T12:44:56+03:00",
    "id": "b0a6d1290d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-18T11:41+03:00",
+   "last_seen": "2026-12-18T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 2798.0,
+     "fiyat": 2770.88,
      "satici": "",
      "stokta": true
     }
