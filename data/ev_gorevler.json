@@ -79,6 +79,18 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|cbae87f441",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1900035103",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|24dab42634",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1805293616",
+   "urun": "910-007562",
+   "magaza": "Hepsiburada"
+  },
+  {
    "id": "0011d570f4",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
    "urun": "MLE.41910.LBV",
@@ -449,6 +461,12 @@
    "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
    "urun": "910-007562",
    "magaza": "bizdehesapli.com"
+  },
+  {
+   "id": "d85c73b48f",
+   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "910-007562",
+   "magaza": "amazon.com.tr"
   }
  ]
 }
