@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T17:16+03:00",
+ "guncelleme": "2026-12-18T17:19+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -223,24 +223,24 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 2945.0,
+     "fiyat": 3030.0,
      "stokta": true,
-     "son": "2026-12-18T16:05+03:00",
+     "son": "2026-12-18T17:19+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 2954.0,
-      "ts": "2026-12-17T18:51"
+      "fiyat": 2945.0,
+      "ts": "2026-12-18T16:05"
      },
-     "fark": 6.4
+     "fark": 9.5
     },
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-18T16:05+03:00",
+     "son": "2026-12-18T17:19+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -288,7 +288,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-18T16:05+03:00",
+     "son": "2026-12-18T17:19+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -722,24 +722,24 @@
      "fark": 0.0
     },
     {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-18T16:05+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
      "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
      "son": "2026-12-18T16:07+03:00",
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-18T17:19+03:00",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
