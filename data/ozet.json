@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T13:46+03:00",
+ "guncelleme": "2026-12-18T13:49+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -573,7 +573,7 @@
      "satici": "",
      "fiyat": 6749.0,
      "stokta": true,
-     "son": "2026-12-18T12:41+03:00",
+     "son": "2026-12-18T13:49+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -600,7 +600,7 @@
      "satici": "exbilisim",
      "fiyat": 7039.0,
      "stokta": true,
-     "son": "2026-12-18T12:41+03:00",
+     "son": "2026-12-18T13:49+03:00",
      "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -698,7 +698,7 @@
    "ad": "mondaine solar",
    "hedef": 21000.0,
    "en_dusuk": 23550.0,
-   "en_dusuk_magaza": "hepsiburada.com",
+   "en_dusuk_magaza": "n11.com",
    "gecmis": {
     "ilk": 23550.0,
     "ilk_ts": "2026-12-14T02:42",
@@ -717,24 +717,24 @@
    },
    "magazalar": [
     {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-18T12:41+03:00",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
      "magaza": "n11.com",
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
      "son": "2026-12-18T12:44+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-18T13:49+03:00",
+     "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
