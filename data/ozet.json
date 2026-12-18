@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T18:30+03:00",
+ "guncelleme": "2026-12-18T18:32+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -223,24 +223,24 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 3030.0,
+     "fiyat": 2979.0,
      "stokta": true,
-     "son": "2026-12-18T17:19+03:00",
+     "son": "2026-12-18T18:32+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 2945.0,
-      "ts": "2026-12-18T16:05"
+      "fiyat": 3030.0,
+      "ts": "2026-12-18T17:19"
      },
-     "fark": 9.5
+     "fark": 7.6
     },
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-18T17:19+03:00",
+     "son": "2026-12-18T18:32+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -276,7 +276,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-18T17:19+03:00",
+     "son": "2026-12-18T18:32+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -435,17 +435,17 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": 6281.0,
-   "en_dusuk_magaza": "bizdehesapli.com",
+   "en_dusuk": 6146.0,
+   "en_dusuk_magaza": "n11.com",
    "gecmis": {
     "ilk": 6258.0,
     "ilk_ts": "2026-12-13T22:02",
-    "simdi": 6281.0,
+    "simdi": 6146.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
     "en_yuksek": 6281.0,
     "dun": 6274.0,
-    "degisim_sayisi": 8,
+    "degisim_sayisi": 9,
     "seri": [
      [
       "2026-12-13T22:02",
@@ -482,10 +482,29 @@
      [
       "2026-12-18T09:21",
       6281.0
+     ],
+     [
+      "2026-12-18T18:32",
+      6146.0
      ]
     ]
    },
    "magazalar": [
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 6146.0,
+     "stokta": true,
+     "son": "2026-12-18T18:32+03:00",
+     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": {
+      "fiyat": 6323.07,
+      "ts": "2026-12-18T12:43"
+     },
+     "fark": 0.0
+    },
     {
      "magaza": "bizdehesapli.com",
      "satici": "",
@@ -494,12 +513,12 @@
      "son": "2026-12-18T17:32+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": {
       "fiyat": 6274.0,
       "ts": "2026-12-17T10:10"
      },
-     "fark": 0.0
+     "fark": 2.2
     },
     {
      "magaza": "hepsiburada.com",
@@ -514,19 +533,7 @@
       "fiyat": 6368.5,
       "ts": "2026-12-18T11:38"
      },
-     "fark": 0.7
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 6323.07,
-     "stokta": true,
-     "son": "2026-12-18T12:46+03:00",
-     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 0.7
+     "fark": 2.9
     },
     {
      "magaza": "gamemar.com",
@@ -541,7 +548,7 @@
       "fiyat": 6524.99,
       "ts": "2026-12-17T12:18"
      },
-     "fark": 4.2
+     "fark": 6.5
     },
     {
      "magaza": "724alsak.com",
@@ -556,7 +563,7 @@
       "fiyat": 6668.39,
       "ts": "2026-12-17T16:47"
      },
-     "fark": 6.2
+     "fark": 8.5
     },
     {
      "magaza": "trendyol.com",
@@ -571,7 +578,7 @@
       "fiyat": 6410.55,
       "ts": "2026-12-17T14:25"
      },
-     "fark": 7.5
+     "fark": 9.8
     },
     {
      "magaza": "xaser.com.tr",
@@ -583,7 +590,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 7.8
+     "fark": 10.1
     },
     {
      "magaza": "pttavm.com",
@@ -595,7 +602,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 12.1
+     "fark": 14.5
     },
     {
      "magaza": "idefix.com",
@@ -607,7 +614,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 14.6
+     "fark": 17.1
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -619,7 +626,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 26.1
+     "fark": 28.8
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -631,7 +638,7 @@
      "durum": "çok ucuz (aksesuar olabilir)",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -87.7
+     "fark": -87.5
     },
     {
      "magaza": "ucuzbudur.com",
@@ -643,7 +650,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -5.3
+     "fark": -3.2
     },
     {
      "magaza": "exbilisim.com",
@@ -719,24 +726,24 @@
      "fark": 0.0
     },
     {
-     "magaza": "boyner.com.tr",
+     "magaza": "n11.com",
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-18T17:26+03:00",
-     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "son": "2026-12-18T18:32+03:00",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
      "fark": 0.0
     },
     {
-     "magaza": "n11.com",
+     "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-18T17:19+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
+     "son": "2026-12-18T17:26+03:00",
+     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
