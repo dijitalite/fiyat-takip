@@ -451,6 +451,140 @@
    "magaza": "bizdehesapli.com"
   },
   {
+   "id": "ara|MLE.41910.LBV|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|trendyol",
+   "url": "https://www.trendyol.com/sr?q=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "trendyol",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|amazon",
+   "url": "https://www.amazon.com.tr/s?k=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "amazon",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|n11",
+   "url": "https://www.n11.com/arama?q=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|pttavm",
+   "url": "https://www.pttavm.com/arama?q=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "pttavm",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "teknosa",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/MLE.41910.LBV/",
+   "urun": "MLE.41910.LBV",
+   "magaza": "vatan",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|idefix",
+   "url": "https://www.idefix.com/arama?q=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "idefix",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "ara|MLE.41910.LBV|beymen",
+   "url": "https://www.beymen.com/tr/search?q=MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "beymen",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "kaysf|MLE.41910.LBV|cimri",
+   "url": "https://www.cimri.com/kol-saatleri/en-ucuz-mondaine-doppio-mle-41910-lbv-solar-erkek-kol-saati-fiyatlari,2554084352",
+   "urun": "MLE.41910.LBV",
+   "magaza": "cimri"
+  },
+  {
+   "id": "kara|MLE.41910.LBV|epey",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+MLE.41910.LBV",
+   "urun": "MLE.41910.LBV",
+   "magaza": "epey",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "eed9b4fb9f",
+   "url": "https://www.pttavm.com/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "ce5c70f499",
+   "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2010005280",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "4220d1078e",
+   "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
+  },
+  {
    "id": "b1f9c9a92e",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
    "urun": "910-007562",
@@ -463,8 +597,20 @@
    "magaza": "n11.com"
   },
   {
+   "id": "7d60773d3b",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
    "id": "efea605b8e",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=tng",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "7b823d2f2e",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
    "urun": "910-007562",
    "magaza": "n11.com"
   },
@@ -475,10 +621,190 @@
    "magaza": "n11.com"
   },
   {
+   "id": "c90874a6b6",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=azomik",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "f73d9f9c96",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "42ae402542",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=parnet",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "35d14d2d91",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-001-156340128",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "e4671a0ee0",
+   "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
    "id": "4ce61ced57",
    "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638?magaza=shakkk",
    "urun": "910-007562",
    "magaza": "n11.com"
+  },
+  {
+   "id": "72f2d83e28",
+   "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-diger-145788828",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "1318feaa69",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-153057195?magaza=canticarett",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "1bc6078591",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-153057195",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "295ac86c9b",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nefesbilgisayar",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "2c786592ca",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-153057195?magaza=yigitelektromarket",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "841ca53c1f",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-153057195?magaza=azomik",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "2e573221d8",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B07T2VXZPJ?condition=NEW",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "67078c1018",
+   "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "eeb62100c6",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "94a65f05e7",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "5ef5f82a85",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000OK27N7",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "c487084b40",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000S0KTZ4",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "20dc7ab2db",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "5891bea802",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000GMZO8O",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "8f69d591cc",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "d20bae478a",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "4076ecca70",
+   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-36904774",
+   "urun": "910-007562",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "ed07976661",
+   "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
+   "urun": "910-007562",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "f069256949",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=aalisveris",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "35b150a474",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "8d2894f6a6",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "7c2ad97a42",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "826b61ccdd",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "bed5458e3f",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "d824de1092",
+   "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
+   "urun": "55OLED810",
+   "magaza": "pttavm.com"
   },
   {
    "id": "a5a6b119dd",
@@ -503,6 +829,12 @@
    "url": "https://www.idefix.com/casio-retro-a700w-1adf-unisex-kol-saati-p-19593867",
    "urun": "A700W-1ADF",
    "magaza": "idefix.com"
+  },
+  {
+   "id": "97d4b4a094",
+   "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
+   "urun": "A700W-1ADF",
+   "magaza": "pttavm.com"
   }
  ]
 }
