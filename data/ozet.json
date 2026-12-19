@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T17:48+03:00",
+ "guncelleme": "2026-12-19T17:50+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -106,7 +106,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-19T17:08:39+03:00",
+     "son": "2026-12-19T17:50+03:00",
      "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "bekliyor",
      "en_ucuz": false,
@@ -268,7 +268,7 @@
      "satici": "Sönmez Saat",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-19T17:10+03:00",
+     "son": "2026-12-19T17:50+03:00",
      "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -418,7 +418,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 138475.0,
      "stokta": true,
-     "son": "2026-12-19T17:10+03:00",
+     "son": "2026-12-19T17:50+03:00",
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -562,21 +562,6 @@
      "fark": 3.6
     },
     {
-     "magaza": "gamemar.com",
-     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-     "fiyat": 6544.98,
-     "stokta": true,
-     "son": "2026-12-19T17:10+03:00",
-     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6524.99,
-      "ts": "2026-12-17T12:18"
-     },
-     "fark": 6.5
-    },
-    {
      "magaza": "724alsak.com",
      "satici": "",
      "fiyat": 6670.83,
@@ -619,6 +604,18 @@
      "fark": 10.1
     },
     {
+     "magaza": "sinerji.gen.tr",
+     "satici": "",
+     "fiyat": 6945.12,
+     "stokta": true,
+     "son": "2026-12-19T17:50+03:00",
+     "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 13.0
+    },
+    {
      "magaza": "pttavm.com",
      "satici": "exbilisim",
      "fiyat": 7039.0,
@@ -635,7 +632,7 @@
      "satici": "",
      "fiyat": 7199.0,
      "stokta": true,
-     "son": "2026-12-19T17:10+03:00",
+     "son": "2026-12-19T17:50+03:00",
      "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -647,24 +644,12 @@
      "satici": "",
      "fiyat": 7499.0,
      "stokta": true,
-     "son": "2026-12-19T17:08:47+03:00",
+     "son": "2026-12-19T17:50+03:00",
      "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": 22.0
-    },
-    {
-     "magaza": "vatanbilgisayar.com",
-     "satici": "sayfa metni",
-     "fiyat": 7919.0,
-     "stokta": true,
-     "son": "2026-12-19T17:10+03:00",
-     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 28.8
     },
     {
      "magaza": "ucuzbudur.com",
@@ -679,16 +664,28 @@
      "fark": -3.2
     },
     {
-     "magaza": "sinerji.gen.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "2026-12-19T17:09:05+03:00",
-     "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
-     "durum": "ev cihazı bekleniyor",
+     "magaza": "gamemar.com",
+     "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
+     "fiyat": 6544.98,
+     "stokta": true,
+     "son": "2026-12-19T17:10+03:00",
+     "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": null
+     "fark": 6.5
+    },
+    {
+     "magaza": "vatanbilgisayar.com",
+     "satici": "sayfa metni",
+     "fiyat": 7919.0,
+     "stokta": true,
+     "son": "2026-12-19T17:10+03:00",
+     "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 28.8
     },
     {
      "magaza": "exbilisim.com",
