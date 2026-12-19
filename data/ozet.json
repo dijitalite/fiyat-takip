@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T12:42+03:00",
+ "guncelleme": "2026-12-19T12:43+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -131,17 +131,17 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": null,
-   "en_dusuk": 2774.29,
+   "en_dusuk": 2755.2,
    "en_dusuk_magaza": "idefix.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 2774.29,
-    "en_dusuk": 2768.11,
-    "en_dusuk_ts": "2026-12-18T12:47",
+    "simdi": 2755.2,
+    "en_dusuk": 2755.2,
+    "en_dusuk_ts": "2026-12-19T12:43",
     "en_yuksek": 2856.0,
     "dun": 2798.0,
-    "degisim_sayisi": 9,
+    "degisim_sayisi": 10,
     "seri": [
      [
       "2026-12-13T18:18",
@@ -182,6 +182,10 @@
      [
       "2026-12-19T05:57",
       2774.29
+     ],
+     [
+      "2026-12-19T12:43",
+      2755.2
      ]
     ]
    },
@@ -189,15 +193,15 @@
     {
      "magaza": "idefix.com",
      "satici": "",
-     "fiyat": 2774.29,
+     "fiyat": 2755.2,
      "stokta": true,
-     "son": "2026-12-19T12:35+03:00",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
+     "son": "2026-12-19T12:43+03:00",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": {
-      "fiyat": 2768.11,
-      "ts": "2026-12-18T12:47"
+      "fiyat": 2856.0,
+      "ts": "2026-12-18T16:17"
      },
      "fark": 0.0
     },
@@ -214,7 +218,7 @@
       "fiyat": 2770.88,
       "ts": "2026-12-18T12:46"
      },
-     "fark": 0.1
+     "fark": 0.8
     },
     {
      "magaza": "tisaati.com",
@@ -226,7 +230,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 5.9
+     "fark": 6.7
     },
     {
      "magaza": "trendyol.com",
@@ -241,7 +245,7 @@
       "fiyat": 3030.0,
       "ts": "2026-12-18T17:19"
      },
-     "fark": 7.4
+     "fark": 8.1
     },
     {
      "magaza": "hepsiburada.com",
@@ -253,7 +257,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 18.8
+     "fark": 19.6
     },
     {
      "magaza": "sonmezsaat.com",
@@ -265,7 +269,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 41.3
+     "fark": 42.2
     },
     {
      "magaza": "pttavm.com",
@@ -277,7 +281,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 41.3
+     "fark": 42.2
     },
     {
      "magaza": "boyner.com.tr",
@@ -289,7 +293,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 34.2
+     "fark": 35.1
     },
     {
      "magaza": "amazon.com.tr",
@@ -313,7 +317,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 20.1
+     "fark": 20.9
     }
    ]
   },
