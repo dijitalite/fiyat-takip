@@ -131,17 +131,17 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": null,
-   "en_dusuk": 2770.88,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": 2774.29,
+   "en_dusuk_magaza": "idefix.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 2770.88,
+    "simdi": 2774.29,
     "en_dusuk": 2768.11,
     "en_dusuk_ts": "2026-12-18T12:47",
     "en_yuksek": 2856.0,
     "dun": 2798.0,
-    "degisim_sayisi": 8,
+    "degisim_sayisi": 9,
     "seri": [
      [
       "2026-12-13T18:18",
@@ -178,25 +178,14 @@
      [
       "2026-12-19T01:31",
       2770.88
+     ],
+     [
+      "2026-12-19T05:57",
+      2774.29
      ]
     ]
    },
    "magazalar": [
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 2770.88,
-     "stokta": true,
-     "son": "2026-12-18T23:18+03:00",
-     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 2798.0,
-      "ts": "2026-12-17T23:29"
-     },
-     "fark": 0.0
-    },
     {
      "magaza": "idefix.com",
      "satici": "",
@@ -205,10 +194,25 @@
      "son": "2026-12-19T05:50+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
      "durum": "izleniyor",
-     "en_ucuz": false,
+     "en_ucuz": true,
      "onceki": {
       "fiyat": 2768.11,
       "ts": "2026-12-18T12:47"
+     },
+     "fark": 0.0
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 2777.06,
+     "stokta": true,
+     "son": "2026-12-19T05:49+03:00",
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": {
+      "fiyat": 2770.88,
+      "ts": "2026-12-18T12:46"
      },
      "fark": 0.1
     },
@@ -222,7 +226,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 6.1
+     "fark": 5.9
     },
     {
      "magaza": "trendyol.com",
@@ -237,7 +241,7 @@
       "fiyat": 3030.0,
       "ts": "2026-12-18T17:19"
      },
-     "fark": 7.5
+     "fark": 7.4
     },
     {
      "magaza": "hepsiburada.com",
@@ -249,7 +253,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 18.9
+     "fark": 18.8
     },
     {
      "magaza": "sonmezsaat.com",
@@ -261,7 +265,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 41.4
+     "fark": 41.3
     },
     {
      "magaza": "pttavm.com",
@@ -273,7 +277,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 41.4
+     "fark": 41.3
     },
     {
      "magaza": "boyner.com.tr",
@@ -285,7 +289,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 34.4
+     "fark": 34.2
     },
     {
      "magaza": "amazon.com.tr",
@@ -309,7 +313,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 20.2
+     "fark": 20.1
     }
    ]
   },
