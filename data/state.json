@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T12:37:21+03:00",
+ "ev_ajan_son": "2026-12-19T12:39:09+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -176,21 +176,12 @@
    "ilanlar": [
     {
      "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
-     "fiyat": 94465.6,
+     "fiyat": 110400.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1879625470",
      "magaza": "n11",
      "satici": "evimmm",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=evimmm"
-    },
-    {
-     "baslik": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV",
-     "fiyat": 94790.49,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1077509133&vd=11070&pg=1844774281",
-     "magaza": "n11",
-     "satici": "tekloji",
-     "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
     },
     {
      "baslik": "Philips 55Oled810 55\" 127 Ekran Uydu Alıcılı 4K Ultra Hd Google Smart Oled Tv",
@@ -221,7 +212,7 @@
     },
     {
      "baslik": "Philips 55Oled810 4K Ultra Hd 55\" 127 Ekran Uydu Alıcılı Google Smart Oled Tv",
-     "fiyat": 142864.72,
+     "fiyat": 147064.22,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1894813912",
      "magaza": "Pttavm",
@@ -230,7 +221,7 @@
     },
     {
      "baslik": "PHILIPS 55OLED810/12 SS5 55 inç 139 cm Dahili Uydu Alıcılı 4K UHD SMART TV OLED",
-     "fiyat": 152610.19,
+     "fiyat": 157123.19,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1077509133&vd=5460&pg=1892471166",
      "magaza": "MediaMarkt Pazaryeri",
@@ -238,7 +229,7 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
     }
    ],
-   "ts": "2026-12-18T12:38+03:00"
+   "ts": "2026-12-19T12:39+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -267,8 +258,17 @@
    },
    "ilanlar": [
     {
+     "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
+     "fiyat": 6146.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1900035103",
+     "magaza": "n11",
+     "satici": "nefesbilgisayar",
+     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar"
+    },
+    {
      "baslik": "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)",
-     "fiyat": 6156.64,
+     "fiyat": 6158.89,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=5547&pg=1792633278",
      "magaza": "exbilisim.com",
@@ -277,21 +277,12 @@
     },
     {
      "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli Kablosuz Mouse, Bluetooth, Ultra Hızlı Kaydırma, Çoklu Cihaz Özelliği, 8000 DPI, Optik Sensör, Sessiz, Koyu Gri",
-     "fiyat": 6323.07,
+     "fiyat": 6323.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
      "magaza": "Amazon Türkiye",
      "satici": "",
      "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
-    },
-    {
-     "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
-     "fiyat": 6323.07,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1900035103",
-     "magaza": "n11",
-     "satici": "nefesbilgisayar",
-     "url": ""
     },
     {
      "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
@@ -300,15 +291,6 @@
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1805293616",
      "magaza": "Hepsiburada",
      "satici": "muyubi",
-     "url": ""
-    },
-    {
-     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
-     "fiyat": 6388.06,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1897703464",
-     "magaza": "Hepsiburada",
-     "satici": "Tech Of Universe",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
     },
     {
@@ -375,8 +357,17 @@
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245"
     },
     {
+     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
+     "fiyat": 6579.06,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190",
+     "magaza": "Hepsiburada",
+     "satici": "TNG",
+     "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
+    },
+    {
      "baslik": "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah",
-     "fiyat": 6668.39,
+     "fiyat": 6670.83,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=3530&pg=1841090261",
      "magaza": "724alsak.com",
@@ -411,7 +402,7 @@
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
     }
    ],
-   "ts": "2026-12-18T12:38+03:00"
+   "ts": "2026-12-19T12:39+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -421,6 +412,7 @@
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1889468287": "",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898751412": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898848351": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=aalisveris",
     "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
@@ -438,7 +430,7 @@
    "ilanlar": [
     {
      "baslik": "Casio Unisex Retro Kol Saati A700W-1ADF",
-     "fiyat": 2768.11,
+     "fiyat": 2774.29,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=541525632&vd=13275&pg=1899891830",
      "magaza": "idefix",
@@ -447,7 +439,7 @@
     },
     {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 2770.88,
+     "fiyat": 2777.06,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898751412",
      "magaza": "n11",
@@ -455,22 +447,22 @@
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop"
     },
     {
-     "baslik": "Casio Unisex Retro Kol Saati A700W-1ADF",
-     "fiyat": 2799.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=13275&pg=1899891829",
-     "magaza": "idefix",
-     "satici": "Aalisveris",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845"
-    },
-    {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 2802.74,
+     "fiyat": 2809.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898848351",
      "magaza": "n11",
      "satici": "aalisveris",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=aalisveris"
+    },
+    {
+     "baslik": "Casio Unisex Retro Kol Saati A700W-1ADF",
+     "fiyat": 2849.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=13275&pg=1899891829",
+     "magaza": "idefix",
+     "satici": "Aalisveris",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845"
     },
     {
      "baslik": "Casio Unisex Retro Kol Saati A700W-1ADF",
@@ -519,15 +511,15 @@
     },
     {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 3213.58,
+     "fiyat": 3164.55,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1868531491",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1889468287",
      "magaza": "n11",
-     "satici": "kumrularsaat",
-     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat"
+     "satici": "sozensaat",
+     "url": ""
     }
    ],
-   "ts": "2026-12-18T12:38+03:00"
+   "ts": "2026-12-19T12:39+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -573,19 +565,19 @@
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
      "magaza": "n11",
-     "satici": "gunkutsaat",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
+     "satici": "kronossaat",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
     },
     {
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
      "magaza": "n11",
-     "satici": "kronossaat",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
+     "satici": "gunkutsaat",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
     },
     {
      "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
@@ -606,7 +598,7 @@
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
     }
    ],
-   "ts": "2026-12-18T12:38+03:00"
+   "ts": "2026-12-19T12:39+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -625,15 +617,6 @@
     "https://www.akakce.com/r/?pr=1320811476&vd=3785&pg=1481348454": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
    },
    "ilanlar": [
-    {
-     "baslik": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
-     "fiyat": 8999.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=3544&pg=1728424227",
-     "magaza": "Gumuscudtm.com",
-     "satici": "",
-     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
-    },
     {
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
      "fiyat": 9249.0,
@@ -699,7 +682,7 @@
     },
     {
      "baslik": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974 - Gümüş",
-     "fiyat": 18049.27,
+     "fiyat": 18336.02,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532",
      "magaza": "Hepsiburada",
@@ -716,7 +699,7 @@
      "url": "https://www.pttavm.com/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075"
     }
    ],
-   "ts": "2026-12-18T12:38+03:00"
+   "ts": "2026-12-19T12:39+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -1281,7 +1264,7 @@
   "MSM6M974|epey": "2026-12-18T19:50:45+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T12:37+03:00",
+ "last_check": "2026-12-19T12:40+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1759,11 +1742,11 @@
      "zaman": "2026-12-18T23:16+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:53:55+03:00",
+   "home_ts": "2026-12-19T12:38:57+03:00",
    "id": "1318feaa69",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1978,11 +1961,11 @@
      "zaman": "2026-12-19T05:55+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:53:05+03:00",
+   "home_ts": "2026-12-19T12:38:04+03:00",
    "id": "1bc6078591",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2746,11 +2729,11 @@
      "zaman": "2026-12-19T05:55+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:54:05+03:00",
+   "home_ts": "2026-12-19T12:39:09+03:00",
    "id": "35d14d2d91",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3371,14 +3354,14 @@
     "-": {
      "fiyat": 8371.44,
      "stokta": true,
-     "zaman": "2026-12-18T09:26+03:00"
+     "zaman": "2026-12-19T12:40+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:53:46+03:00",
+   "home_ts": "2026-12-19T12:38:44+03:00",
    "id": "42ae402542",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4545,11 +4528,11 @@
      "zaman": "2026-12-18T16:13+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:52:56+03:00",
+   "home_ts": "2026-12-19T12:37:53+03:00",
    "id": "7b823d2f2e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -4791,11 +4774,11 @@
      "zaman": "2026-12-18T16:13+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:52:47+03:00",
+   "home_ts": "2026-12-19T12:37:44+03:00",
    "id": "7d60773d3b",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -4964,11 +4947,11 @@
      "zaman": "2026-12-19T05:55+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:53:14+03:00",
+   "home_ts": "2026-12-19T12:38:18+03:00",
    "id": "841ca53c1f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6644,14 +6627,14 @@
     "-": {
      "fiyat": 6749.0,
      "stokta": true,
-     "zaman": "2026-12-18T09:24+03:00"
+     "zaman": "2026-12-19T12:40+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:52:34+03:00",
+   "home_ts": "2026-12-19T12:37:34+03:00",
    "id": "b1f9c9a92e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:53+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7222,14 +7205,14 @@
     "-": {
      "fiyat": 8369.07,
      "stokta": true,
-     "zaman": "2026-12-18T09:24+03:00"
+     "zaman": "2026-12-19T12:40+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:53:23+03:00",
+   "home_ts": "2026-12-19T12:38:26+03:00",
    "id": "c90874a6b6",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8603,14 +8586,14 @@
     "-": {
      "fiyat": 8369.07,
      "stokta": true,
-     "zaman": "2026-12-18T09:24+03:00"
+     "zaman": "2026-12-19T12:40+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:53:36+03:00",
+   "home_ts": "2026-12-19T12:38:36+03:00",
    "id": "f73d9f9c96",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:55+03:00",
+   "last_seen": "2026-12-19T12:40+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8937,6 +8920,12 @@
    "magaza": "epey",
    "satici": "95.271,66 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|9a90d607f7": {
+   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1889468287",
+   "magaza": "n11",
+   "satici": "sozensaat",
+   "urun": "A700W-1ADF"
   },
   "yon|9fd23f2c31": {
    "link": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fmsm6m974-bosch-uzun-mikser-p-1090218716%3FmerchantId%3D312016%26v%3Dtek-ebat",
