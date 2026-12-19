@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T13:47+03:00",
+ "guncelleme": "2026-12-19T13:49+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -37,7 +37,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-19T12:35+03:00",
+     "son": "2026-12-19T13:49+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -79,7 +79,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-19T12:35+03:00",
+     "son": "2026-12-19T13:49+03:00",
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -195,13 +195,13 @@
      "satici": "",
      "fiyat": 2755.2,
      "stokta": true,
-     "son": "2026-12-19T12:44+03:00",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856",
+     "son": "2026-12-19T13:49+03:00",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": {
-      "fiyat": 2856.0,
-      "ts": "2026-12-18T16:17"
+      "fiyat": 2774.29,
+      "ts": "2026-12-19T01:31"
      },
      "fark": 0.0
     },
@@ -288,7 +288,7 @@
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-19T12:35+03:00",
+     "son": "2026-12-19T13:49+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -384,7 +384,7 @@
      "satici": "La casede tasarım",
      "fiyat": 115800.0,
      "stokta": true,
-     "son": "2026-12-19T12:35+03:00",
+     "son": "2026-12-19T13:49+03:00",
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -761,7 +761,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-19T12:35+03:00",
+     "son": "2026-12-19T13:49+03:00",
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
