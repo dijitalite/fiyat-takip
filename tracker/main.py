@@ -371,6 +371,10 @@ def load_home() -> dict:
 def raw_to_pass(raw: dict, l, products) -> dict:
     """Telefon uygulamasının tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin)
     takip motorunun okuma biçimine çevirir; okuma ve eşleştirme kuralları burada, tek yerde kalır."""
+    if raw and str(raw.get("hata", "")).startswith(("HTTP 404", "HTTP 410")):
+        # Sayfa kaldırılmış: ürün bu mağazada artık satılmıyor (okuma hatası değil)
+        return {"ok": True, "error": "", "title": raw.get("title") or "", "offers": [], "match_ok": True,
+                "match_why": "ürün satışta değil (sayfa kaldırılmış)", "currency_ok": True, "satista_degil": True}
     if not raw or raw.get("hata"):
         return error_pass((raw or {}).get("hata") or "boş okuma")
     parts = [f"<title>{html.escape(raw.get('title') or '')}</title>"]

@@ -102,28 +102,28 @@
      "fark": 55.9
     },
     {
-     "magaza": "idefix.com",
-     "satici": "sayfa metni",
-     "fiyat": 499.9,
-     "stokta": true,
-     "son": "2026-12-18T23:11+03:00",
-     "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
-     "durum": "okunamıyor",
+     "magaza": "gumuscudtm.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-19T17:08:39+03:00",
+     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "durum": "bekliyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -94.2
+     "fark": null
     },
     {
-     "magaza": "gumuscudtm.com",
-     "satici": "sayfa metni",
-     "fiyat": 8999.0,
-     "stokta": true,
-     "son": "2026-12-18T12:46+03:00",
-     "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "okunamıyor",
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-19T17:10:03+03:00",
+     "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
+     "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 3.9
+     "fark": null
     }
    ]
   },
@@ -313,15 +313,15 @@
     },
     {
      "magaza": "teknosa.com",
-     "satici": "Megasaat",
-     "fiyat": 3331.15,
-     "stokta": true,
-     "son": "2026-12-14T08:45+03:00",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-19T16:05:14+03:00",
      "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
-     "durum": "okunamıyor",
+     "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 20.9
+     "fark": null
     }
    ]
   },
@@ -466,9 +466,9 @@
     "simdi": 6146.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 6281.0,
-    "dun": 6281.0,
-    "degisim_sayisi": 9,
+    "en_yuksek": 6268.0,
+    "dun": 5950.0,
+    "degisim_sayisi": 6,
     "seri": [
      [
       "2026-12-13T22:02",
@@ -487,28 +487,16 @@
       6268.0
      ],
      [
+      "2026-12-15T11:27",
+      5950.0
+     ],
+     [
       "2026-12-16T00:19",
       5699.0
      ],
      [
       "2026-12-16T01:32",
-      6268.0
-     ],
-     [
-      "2026-12-16T09:05",
-      6269.0
-     ],
-     [
-      "2026-12-17T10:10",
-      6274.0
-     ],
-     [
-      "2026-12-18T09:21",
-      6281.0
-     ],
-     [
-      "2026-12-18T18:32",
-      6146.0
+      5950.0
      ]
     ]
    },
@@ -556,6 +544,18 @@
       "fiyat": 6323.0,
       "ts": "2026-12-18T16:06"
      },
+     "fark": 3.6
+    },
+    {
+     "magaza": "amazon.com.tr",
+     "satici": "",
+     "fiyat": 6368.5,
+     "stokta": true,
+     "son": "2026-12-19T13:50:22+03:00",
+     "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
      "fark": 3.6
     },
     {
@@ -640,6 +640,18 @@
      "fark": 20.8
     },
     {
+     "magaza": "beymen.com",
+     "satici": "",
+     "fiyat": 7499.0,
+     "stokta": true,
+     "son": "2026-12-19T17:08:47+03:00",
+     "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 22.0
+    },
+    {
      "magaza": "vatanbilgisayar.com",
      "satici": "sayfa metni",
      "fiyat": 7919.0,
@@ -652,28 +664,28 @@
      "fark": 28.8
     },
     {
-     "magaza": "sinerji.gen.tr",
-     "satici": "sayfa metni",
-     "fiyat": 769.75,
-     "stokta": true,
-     "son": "2026-12-19T17:10+03:00",
-     "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
-     "durum": "çok ucuz (aksesuar olabilir)",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": -87.5
-    },
-    {
      "magaza": "ucuzbudur.com",
      "satici": "Ucuzbudur.com",
      "fiyat": 5950.0,
-     "stokta": true,
-     "son": "2026-12-15T18:40+03:00",
+     "stokta": false,
+     "son": "2026-12-19T16:05:02+03:00",
      "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
-     "durum": "okunamıyor",
+     "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": -3.2
+    },
+    {
+     "magaza": "sinerji.gen.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-19T17:09:05+03:00",
+     "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "exbilisim.com",
@@ -683,30 +695,6 @@
      "son": "2026-12-15T19:46+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
      "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "beymen.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "amazon.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-     "durum": "eşleşmiyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null

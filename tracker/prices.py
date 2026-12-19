@@ -139,13 +139,29 @@ def _types(node) -> set[str]:
 
 # ---------------------------------------------------------------- okuyucular
 
+def loose_json(text: str):
+    """Mağaza sitelerinin bozuk yazılmış yapısal verisini de okur: metin içinde satır sonu/sekme
+    (Beymen), sonda fazladan ';' ya da başka yazı (Sinerji), başta/sonda HTML yorumu."""
+    t = text.strip()
+    t = re.sub(r"^\s*<!--|-->\s*$", "", t).strip()
+    for attempt in (t, t.rstrip(";").strip()):
+        try:
+            return json.loads(attempt, strict=False)
+        except Exception:
+            pass
+    try:
+        obj, _ = json.JSONDecoder(strict=False).raw_decode(t)   # ilk nesneyi al, gerisini bırak
+        return obj
+    except Exception:
+        return None
+
+
 def read_jsonld(html: str, r: PageReading) -> None:
     for block in re.findall(
         r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', html, re.S | re.I
     ):
-        try:
-            data = json.loads(htmllib.unescape(block.strip()))
-        except Exception:
+        data = loose_json(htmllib.unescape(block.strip()))
+        if data is None:
             continue
         for node in _walk(data):
             if "Product" not in _types(node):
@@ -225,6 +241,20 @@ def read_amazon(html: str, r: PageReading) -> None:
         p = parse_tr_price(m.group(2))
         if p:
             r.offers.append(Offer(p, f"en düşük ({m.group(1)} satıcı)"))
+    if not r.offers:
+        # Amazon ana fiyatı iki kez yazar: "6.368,50 TL 6.368 , 50TL" (biri ekran okuyucu için).
+        # Öneri bölümlerinden önceki ilk böyle fiyat satış fiyatıdır.
+        cut = len(txt)
+        for stop in ("Müşteriler bu ürünleri", "Bu ürünü alan müşteriler", "Sponsorlu ürünler",
+                     "Benzer ürünler", "Bu ürünle ilgili ürünler"):
+            i = txt.find(stop)
+            if i > 0:
+                cut = min(cut, i)
+        m2 = re.search(r"(\d{1,3}(?:\.\d{3})*),(\d{2})\s*TL\s*\1\s*,\s*\2\s*TL", txt[:cut])
+        if m2:
+            p = parse_tr_price(f"{m2.group(1)},{m2.group(2)}")
+            if p:
+                r.offers.append(Offer(p))
     # Başka yerden fiyat ALINMAZ: Amazon sayfasında öneri ürünlerinin fiyatları da yazar
     # (Casio A700W stokta yokken "Casio B650 2.206 TL" bu yüzden yanlışlıkla okunmuştu).
     # Satış fiyatı varsa genel "Sepete Ekle yanındaki fiyat" kuralı onu bulur.
@@ -318,7 +348,8 @@ def code_regex(model_code: str) -> re.Pattern:
 
 # ---------------------------------------------------------------- görünür fiyat denetimi
 
-_PRICE_RX = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{2}))?\s*(?:TL|₺)|₺\s*(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{2}))?")
+_PRICE_RX = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:,\d{3})+(?!,?\d)|\d+)(?:,(\d{2}))?\s*(?:TL|₺)(?!\s*\d{1,3}(?:\.\d{3})*,\d{2})"
+                       r"|₺\s*(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{2}))?")
 _CART_RX = re.compile(r"sepete ekle|hemen al|satın al|add to cart|buy now|sepete at", re.I)
 
 
@@ -328,8 +359,11 @@ def visible_prices(text: str) -> list[tuple[float, int, int]]:
     for m in _PRICE_RX.finditer(text):
         whole = m.group(1) or m.group(3)
         dec = m.group(2) or m.group(4) or "00"
+        if "," in whole:                       # "5,950" -> binlik ayırıcı virgül
+            whole = whole.replace(",", "")
         before = text[max(0, m.start() - 8):m.start()].lower()
-        if re.search(r"\d\s*x\s*$", before) or "taksit" in text[m.end():m.end() + 25].lower():
+        after = text[m.end():m.end() + 14].lower()
+        if re.search(r"\d\s*x\s*$", before) or "taksit" in after or re.match(r"\s*[*x×]\s*\d", after):
             continue
         try:
             out.append((float(whole.replace(".", "") + "." + dec), m.start(), m.end()))

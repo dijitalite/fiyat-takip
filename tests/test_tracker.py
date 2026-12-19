@@ -511,3 +511,17 @@ def test_out_of_stock_pages_give_no_price():
           "text": "Casio A700W-1ADF Kol Saati 2.856,00 TL Sepete Ekle " + "x" * 1500 + " Beden 44 tükendi"}
     ps = m.raw_to_pass(ok, {**l, "url": "https://www.idefix.com/x-p-1", "store": "idefix.com"}, p)
     assert not ps.get("satista_degil") and [o["fiyat"] for o in ps["offers"]] == [2856.0]
+
+
+def test_broken_jsonld_and_price_formats():
+    """Beymen: yapısal veride metin içinde satır sonu; Sinerji: sonda ';' ve '₺ 6.945,12' + taksit
+    '769,75 TL * 12 aya'; Ucuzbudur: '5,950 TL'; Amazon: '6.368,50 TL 6.368 , 50TL'."""
+    from tracker.prices import loose_json, visible_prices, read_page
+    assert loose_json('{"@type":"Product","name":"a\nb","offers":{"price":"7499.00"}}')["offers"]["price"] == "7499.00"
+    assert loose_json('{"@type":"Product","offers":{"price":"6945.12"}}\n    };')["offers"]["price"] == "6945.12"
+    vp = [p for p, _, _ in visible_prices("SKU : 910-007562 ₺ 6.945,12 769,75 TL * 12 aya varan 6x 1.319,83 TL 5,950 TL")]
+    assert vp == [6945.12, 5950.0]
+    amz = ("<html><head><title>Logitech MX Master 4</title></head><body>Logitech MX Master 4 "
+           "6.368,50 TL 6.368 , 50TL 6 aya varan taksit Müşteriler bu ürünleri de görüntüledi 2.206,00TL 2.206,00TL</body></html>")
+    r = read_page(amz, "https://www.amazon.com.tr/dp/B0FHHS787D")
+    assert [o.price for o in r.offers] == [6368.5]

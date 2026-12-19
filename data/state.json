@@ -2590,9 +2590,9 @@
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 8999.0,
+   "confirmed_price": null,
    "confirmed_seller": "sayfa metni",
-   "fail_count": 25,
+   "fail_count": 0,
    "hist_last": {
     "-": {
      "fiyat": 9099.0,
@@ -2607,38 +2607,53 @@
    },
    "home_ts": "2026-12-19T17:08:39+03:00",
    "id": "325390d69c",
-   "in_stock": true,
+   "in_stock": false,
    "last_alert_price": 8499.0,
-   "last_error": "HTTP 404",
-   "last_seen": "2026-12-18T12:46+03:00",
-   "match": "model kodu eşleşti",
+   "last_error": "",
+   "last_seen": "2026-12-19T17:08:39+03:00",
+   "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 8999.0,
-     "satici": "sayfa metni",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "MSM6M974",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "gumuscudtm.com",
-   "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
+   "title": "Gümüşcü DTM | Bosch Beyaz Eşya ve Küçük Ev Aletleri",
    "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
   },
   "3453b68a72": {
    "added": "2026-12-15T22:13+03:00",
+   "cand_count": 1,
+   "cand_price": 7499.0,
    "ev": true,
-   "fail_count": 76,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 7499.0,
+     "stokta": true,
+     "zaman": "2026-12-19T17:32+03:00"
+    }
+   },
    "home_ts": "2026-12-19T17:08:47+03:00",
    "id": "3453b68a72",
-   "last_error": "fiyat bulunamadı",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-19T17:08:47+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 7499.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "beymen.com",
+   "title": "MX Master 4 Siyah Kablosuz Performans Mouse 910-007562",
    "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093"
   },
   "35b150a474": {
@@ -2971,13 +2986,18 @@
   },
   "3b2292c5b7": {
    "added": "2026-12-15T11:24+03:00",
-   "cand_count": 0,
-   "cand_price": null,
-   "confirmed_price": 769.75,
+   "cand_count": 1,
+   "cand_price": 6945.12,
+   "confirmed_price": null,
    "confirmed_seller": "sayfa metni",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
+    "-": {
+     "fiyat": 6945.12,
+     "stokta": true,
+     "zaman": "2026-12-19T17:32+03:00"
+    },
     "sayfa metni": {
      "fiyat": 769.75,
      "stokta": true,
@@ -2989,22 +3009,16 @@
    "in_stock": true,
    "last_alert_price": 769.75,
    "last_error": "",
-   "last_seen": "2026-12-19T17:10+03:00",
+   "last_seen": "2026-12-19T17:09:05+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 769.75,
-     "satici": "sayfa metni",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "sinerji.gen.tr",
-   "title": "Logitech MX Master 4 Grafit Kablosu Mouse , 910-007562",
+   "title": "Logitech MX Master 4 Grafit Kablosu Mouse ",
    "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873"
   },
   "3d13ab1630": {
@@ -3442,10 +3456,10 @@
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 499.9,
+   "confirmed_price": null,
    "confirmed_seller": "sayfa metni",
    "ev": true,
-   "fail_count": 16,
+   "fail_count": 0,
    "hist_last": {
     "sayfa metni": {
      "fiyat": 499.9,
@@ -3455,19 +3469,13 @@
    },
    "home_ts": "2026-12-19T17:10:03+03:00",
    "id": "462e420cb8",
-   "in_stock": true,
+   "in_stock": false,
    "last_alert_price": 299.5,
-   "last_error": "stokta yok (fiyat gösterilmiyor)",
-   "last_seen": "2026-12-18T23:11+03:00",
-   "match": "barkod eşleşti",
+   "last_error": "",
+   "last_seen": "2026-12-19T17:10:03+03:00",
+   "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 499.9,
-     "satici": "sayfa metni",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "MSM6M974",
    "satici_adi": "senalpazar",
    "source": "kaynak sitesi",
@@ -7670,17 +7678,36 @@
   },
   "d85c73b48f": {
    "added": "2026-12-15T11:21+03:00",
-   "fail_count": 4,
+   "cand_count": 1,
+   "cand_price": 6368.5,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 6368.5,
+     "stokta": true,
+     "zaman": "2026-12-19T17:32+03:00"
+    }
+   },
    "home_ts": "2026-12-19T13:50:22+03:00",
    "id": "d85c73b48f",
-   "last_error": "fiyat bulunamadı",
-   "match": "model kodu sayfada yok",
-   "mismatch": true,
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-19T13:50:22+03:00",
+   "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6368.5,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "Nepal Bilişim",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli Kablosuz Mouse, Bluetooth, Ultra Hızlı Kaydırma, Çoklu Cihaz Özelliği, 8000 DPI, Optik Sensör, S",
    "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
   },
   "d8ec3f87e3": {
@@ -7843,26 +7870,26 @@
    "confirmed_price": 5950.0,
    "confirmed_seller": "Ucuzbudur.com",
    "ev": true,
-   "fail_count": 77,
+   "fail_count": 0,
    "hist_last": {
     "Ucuzbudur.com": {
      "fiyat": 5950.0,
-     "stokta": true,
-     "zaman": "2026-12-15T11:29+03:00"
+     "stokta": false,
+     "zaman": "2026-12-19T17:32+03:00"
     }
    },
    "home_ts": "2026-12-19T16:05:02+03:00",
    "id": "e343b736d4",
-   "in_stock": true,
-   "last_error": "yapısal verideki fiyat sayfada görünmüyor",
-   "last_seen": "2026-12-15T18:40+03:00",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-19T16:05:02+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
      "fiyat": 5950.0,
      "satici": "Ucuzbudur.com",
-     "stokta": true
+     "stokta": false
     }
    ],
    "product": "910-007562",
@@ -7877,10 +7904,10 @@
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
    "cand_price": null,
-   "confirmed_price": 3331.15,
+   "confirmed_price": null,
    "confirmed_seller": "Megasaat",
    "ev": true,
-   "fail_count": 110,
+   "fail_count": 0,
    "hist_last": {
     "Megasaat": {
      "fiyat": 3331.15,
@@ -7890,23 +7917,17 @@
    },
    "home_ts": "2026-12-19T16:05:14+03:00",
    "id": "e3de7d02a5",
-   "in_stock": true,
-   "last_error": "stokta yok (fiyat gösterilmiyor)",
-   "last_seen": "2026-12-14T08:45+03:00",
-   "match": "model kodu eşleşti",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-19T16:05:14+03:00",
+   "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
-   "offers": [
-    {
-     "fiyat": 3331.15,
-     "satici": "Megasaat",
-     "stokta": true
-    }
-   ],
+   "offers": [],
    "product": "A700W-1ADF",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "teknosa.com",
-   "title": "Casio Retro Dijital Kol Saati A700w 1adf",
+   "title": "Casio Retro Dijital Kol Saati A700w-1adf Fiyatı ve Özellikleri - Teknosa",
    "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979"
   },
   "e4671a0ee0": {

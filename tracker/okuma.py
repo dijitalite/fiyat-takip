@@ -101,11 +101,11 @@ def make_pass(html: str, url: str, product: dict) -> dict:
         return {"ok": True, "error": "", "title": _page_title(html)[:150] or r.title[:150],
                 "offers": [], "match_ok": True, "match_why": f"ürün satışta değil ('{gone}')",
                 "currency_ok": True, "satista_degil": True}
+    if not r.ok and r.out_of_stock_hint:
+        return {"ok": True, "error": "", "title": _page_title(html)[:150] or r.title[:150],
+                "offers": [], "match_ok": True, "match_why": "ürün satışta değil (fiyat gösterilmiyor)",
+                "currency_ok": True, "satista_degil": True}
     if r.ok:
-        if gone:
-            return {"ok": True, "error": "", "title": _page_title(html)[:150] or r.title[:150],
-                    "offers": [], "match_ok": True, "match_why": f"ürün satışta değil ('{gone}')",
-                    "currency_ok": True, "satista_degil": True}
         offers, why_multi = main_product_offers(html, r, product["model_kodu"])
         r.offers = offers
         # Yapısal verideki fiyat sayfada müşteriye gösterilen fiyatla aynı olmalı. Trendyol gibi

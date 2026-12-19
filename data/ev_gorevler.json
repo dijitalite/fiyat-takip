@@ -439,6 +439,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "d85c73b48f",
+   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "910-007562",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "e343b736d4",
    "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
    "urun": "910-007562",
@@ -469,10 +475,22 @@
    "magaza": "n11.com"
   },
   {
+   "id": "bca7d49f9b",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-pm-HBC0000QCOD3B",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "efea605b8e",
    "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=tng",
    "urun": "910-007562",
    "magaza": "n11.com"
+  },
+  {
+   "id": "f6dcfe840a",
+   "url": "https://www.amazon.com.tr/Casio-A700W-1ADF-Erkek-Kol-Saati/dp/B0DJ1TZ1KM",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "20cb378af6",
