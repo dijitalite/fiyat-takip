@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T21:16+03:00",
+ "guncelleme": "2026-12-19T21:17+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -788,6 +788,15 @@
      "fark": 0.0
     }
    ]
+  },
+  {
+   "kod": "T1514221135100",
+   "ad": "tissot prc 100 solar 39mm",
+   "hedef": null,
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
+   "gecmis": null,
+   "magazalar": []
   }
  ]
 }
