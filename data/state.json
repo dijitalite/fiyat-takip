@@ -60,10 +60,10 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T22:39:07+03:00",
+ "ev_ajan_son": "2026-12-19T22:40:29+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
-  "910-007562": "2026-12-19T22:39+03:00",
+  "910-007562": "2026-12-19T22:41+03:00",
   "A700W-1ADF": "2026-12-19T19:04+03:00",
   "BULOVA 98K112": "2026-12-14T23:40+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
@@ -84,16 +84,16 @@
   "ara|55OLED810|teknosa": "2026-12-19T21:30:55+03:00",
   "ara|55OLED810|trendyol": "2026-12-19T21:30:22+03:00",
   "ara|55OLED810|vatan": "2026-12-19T21:31:12+03:00",
-  "ara|910-007562|amazon": "2026-12-17T22:20:18+03:00",
-  "ara|910-007562|beymen": "2026-12-17T22:21:20+03:00",
+  "ara|910-007562|amazon": "2026-12-19T22:39:17+03:00",
+  "ara|910-007562|beymen": "2026-12-19T22:40:15+03:00",
   "ara|910-007562|hepsiburada": "2026-12-19T22:39:00+03:00",
-  "ara|910-007562|idefix": "2026-12-17T22:21:14+03:00",
-  "ara|910-007562|mediamarkt": "2026-12-17T22:20:59+03:00",
-  "ara|910-007562|n11": "2026-12-17T22:20:27+03:00",
-  "ara|910-007562|pttavm": "2026-12-17T22:20:34+03:00",
-  "ara|910-007562|teknosa": "2026-12-17T22:20:46+03:00",
+  "ara|910-007562|idefix": "2026-12-19T22:40:08+03:00",
+  "ara|910-007562|mediamarkt": "2026-12-19T22:39:52+03:00",
+  "ara|910-007562|n11": "2026-12-19T22:39:27+03:00",
+  "ara|910-007562|pttavm": "2026-12-19T22:39:34+03:00",
+  "ara|910-007562|teknosa": "2026-12-19T22:39:43+03:00",
   "ara|910-007562|trendyol": "2026-12-19T22:39:07+03:00",
-  "ara|910-007562|vatan": "2026-12-17T22:21:07+03:00",
+  "ara|910-007562|vatan": "2026-12-19T22:40:00+03:00",
   "ara|A700W-1ADF|amazon": "2026-12-19T19:02:20+03:00",
   "ara|A700W-1ADF|beymen": "2026-12-19T19:03:20+03:00",
   "ara|A700W-1ADF|hepsiburada": "2026-12-19T19:02:06+03:00",
@@ -950,8 +950,8 @@
      "at": {
       "class": "nLPEi"
      },
-     "html": "<section class=\"XsC5F\" id=\"stickyHeaderInitiator\"><div class=\"SpdiL\"><div class=\"CywmY\"><img width=\"70\" height=\"30\" alt=\"idefix\" src=\"https://cdn.cimri.io/pictures/merchant-logos/9968.png?v=1\" class=\"\" loading=\"lazy\"></div><div><span class=\"AxFwm\">idefix</span></div></div><div class=\"k93Ie\"><span class=\"jjtPe D0VU4 Ry7zQ\"><i class=\"lMstt cimri-icon-shopping-bag\"></i><span class=\"Ry7zQ\">20 Fiyat Arasında En Ucuz</span></span><div class=\"l4yBQ\"><span class=\"K0cO0\">2.768<span class=\"UZyCS\">,11 TL</span></span></div><div class=\"oCwa7\">Ücretsiz Kargo</div></div><button class=\"nLPEi\"><span>Mağazaya Git</span><i class=\"cimri-icon-arrow-right\"></i></button></section>",
-     "kap": "idefix 20 Fiyat Arasında En Ucuz 2.768,11 TL Ücretsiz Kargo Mağazaya Git",
+     "html": "<section class=\"XsC5F\" id=\"stickyHeaderInitiator\"><div class=\"SpdiL\"><div class=\"CywmY\"><img width=\"70\" height=\"30\" alt=\"idefix\" src=\"https://cdn.cimri.io/pictures/merchant-logos/9968.png?v=1\" class=\"\" loading=\"lazy\"></div><div><span class=\"AxFwm\">idefix</span></div></div><div class=\"k93Ie\"><span class=\"jjtPe D0VU4 Ry7zQ\"><i class=\"lMstt cimri-icon-shopping-bag\"></i><span class=\"Ry7zQ\">19 Fiyat Arasında En Ucuz</span></span><div class=\"l4yBQ\"><span class=\"K0cO0\">2.754<span class=\"UZyCS\">,20 TL</span></span></div><div class=\"oCwa7\">Ücretsiz Kargo</div></div><button class=\"nLPEi\"><span>Mağazaya Git</span><i class=\"cimri-icon-arrow-right\"></i></button></section>",
+     "kap": "idefix 19 Fiyat Arasında En Ucuz 2.754,20 TL Ücretsiz Kargo Mağazaya Git",
      "m": "Mağazaya Git"
     },
     {
@@ -970,7 +970,7 @@
      "m": "Erkek"
     }
    ],
-   "text": "Ana Sayfa\nSaat, Moda, Takı\nSaat ve Gözlük\nKol Saati\nCasio Kol Saati\nCasio A700W-1ADF Kol Saati\nCasio A700W-1ADF Kol Saati\nidefix\n20 Fiyat Arasında En Ucuz\n2.768,11 TL\nÜcretsiz Kargo\nMağazaya Git\nFiyat Analizi\nFiyat daha ucuzdu\n30 gün önce\nBugün\nEn Ucuz Casio A700W-1ADF Kol Saati Fiyatları\n20 Adet Fiyat Bulundu\nMağazalar\nKredi Kartı Avantajları\nHepsiburada (1)\nn11 (1)\nPazarama (5)\nPttAVM (1)\nTrendyol (2)\nÜcretsiz Kargo\nAynı Gün Kargo\nReklam\nCasio A700W-1ADF Erkek Kol Saati\nclickshop\n2.770,88 TL\nÜcretsiz, 1 Günde Kargo\nSüper Ürünlerde Kaçmaz Fırsatlar n11'de.\n9 dk önce güncellendi\nEn Ucuz\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nClick Shop\n2.768,11 TL\nÜcretsiz, 2 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n19 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nAalisveris\n2.849 TL\nÜcretsiz, 1 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n19 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nSönmez Saat\n2.855 TL\nÜcretsiz, 1 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n19 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nDuru Saat\n2.856 TL\nÜcretsiz, 1 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n19 dk önce güncellendi\nCasio A700W-1ADF Kol Saati\nAalisveris\n2.859 TL\nÜcretsiz, Aynı Gün Kargo\nTek seferde yapılacak 3.000 TL ve üzeri ilk alışverişe 350 TL Pazaramapuan\n10 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nArkadaş Saat\n2.897,16 TL\nÜcretsiz, 2 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n19 dk önce güncellendi\nPeşin Fiyatına 3 Taksit\nCasio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)\nDuru Saat\n2.945 TL\nÜcretsiz, 1 Günde Kargo\nTüm İhtiyaçların Trendyol'da, Tek Tıkla Kapında!\n4 dk önce güncellendi\nCasio A700W-1ADF Kol Saati\nÇankaya Saat\n3.164,55 TL\nÜcretsiz, 2 Günde Kargo\nTek seferde yapılacak 3.000 TL ve üzeri ilk alışverişe 350 TL Pazaramapuan\n10 dk önce güncellendi\nCasio A700W-1ADF Kol Saati\nClick Shop\n3.223,93 TL\nÜcretsiz, 2 Günde Kargo\nTek seferde yapılacak 3.000 TL ve üzeri ilk alışverişe 350 TL Pazaramapuan\n10 dk önce güncellendi\n+10 Fiyat Teklifini Gör\nBu Ürüne Bakanlar Bunlara da Baktı\nCasio AW-48HE-7AVDF Siyah Erkek Kol Saati\n12 fiyatı incele\nEn Ucuz\nAmazon\n1.964,76 TL\nidefix\n1.964,76 TL\nCasio Mwa-100h-1avdf Kol Saati\n3 fiyatı incele\nEn Ucuz\nHepsiburada\n4.144,04 TL\nBoyner\n4.920,05 TL\nCasio MWQ-100-1AVDF Erkek Kol Saati\n8 fiyatı incele\nEn Ucuz\nidefix\n4.759,15 TL\nPazarama\n4.859,10 TL\nCasio MTP-V006L-1BUDF Erkek Kol Saati\n21 fiyatı incele\nEn Ucuz\nTrendyol\n1.605 TL\nidefix\n1.708 TL\nCasio Mtp-v002l-7b3udf Deri Kordon Erkek Kol Saati\n6 fiyatı incele\nEn Ucuz\nidefix\n1.828,76 TL\nTrendyol\n1.899 TL\nCasio DW-5600BBM-2DR Erkek Kol Saati\n3 fiyatı incele\nEn Ucuz\nidefix\n7.966,42 TL\n%4\nn11\n8.498,50 TL\nCasio DW-5600SR-1DR Erkek Kol Saati\n3 fiyatı incele\nEn Ucuz\nn11\n5.486,38 TL\n%9\nPttAVM\n7.703,10 TL\nTROY ile Sepette 200 TL: TROY200\nCasio DW-291HX-1AVDF Kol Saati\n17 fiyatı incele\nEn Ucuz\nPazarama\n3.419,10 TL\nidefix\n3.444 TL\nCasio MTP-V005L-7BUDF Erkek Kol Saati\n16 fiyatı incele\nEn Ucuz\nPazarama\n1.529,16 TL\nn11\n1.842,40 TL\nNacar NC40-292131-BBS7 Erkek Kol Saati\n4 fiyatı incele\nEn Ucuz\nidefix\n7.790 TL\nPttAVM\n7.790 TL\nTROY ile Sepette 200 TL: TROY200\nCasio AE-1400WH-1AVDF Erkek Kol Saati\n6 fiyatı incele\nEn Ucuz\nAmazon-prime\n2.707 TL\nidefix\n3.044,25 TL\nCasio GBX-100NS-1DR Erkek Kol Saati\n8 fiyatı incele\nEn Ucuz\nidefix\n12.926,80 TL\nBoyner\n15.389,05 TL\nCasio Mwa-100h-2avdf Erkek Kol Saati\n11 fiyatı incele\nEn Ucuz\nidefix\n3.987,83 TL\nHepsiburada\n4.144,04 TL\nCasio Standart MTP-M305D-1A2VDF Gri Kol Saati\n8 fiyatı incele\nEn Ucuz\nPasso\n7.349 TL\nidefix\n7.459 TL\nCasio A700W-1ADF Kol Saati Fiyat Analizi\nCasio A700W-1ADF Kol Saati Son 3 aylık fiyat değişimi\n\n8 satıcı arasındaki en ucuz Casio A700W-1ADF Kol Saati fiyatı, 18.12.2026 tarihinde 2.768,11 TL. Son 3 ay içindeki en ucuz fiyatı 2.500,00 TL.\n\nUcuz\nPahalı\nFiyat Alarmı Kur\nGrafik Görünümü\nTablo Görünümü\n1 Ay\n3 Ay\n6 Ay\n1 Yıl\nDönem içi en düşük\n2.500 TL\nDönem içi en yüksek\n3.919 TL\nOrtalama\n3.098,04 TL\nŞu an en ucuz\n2.768,11 TL\nidefix\nCasio A700W-1ADF Kol Saati Özellikleri\nGenel Özellikler\nCinsiyet\t\nErkek\n\nKayış Tipi\t\nÇelik\nTasarım\nKasa Şekli\t\nKöşeli\n\nKasa Materyali\t\nPlastik\n\nCam Materyali\t\nMineral\n\nRenk\t\nGümüş\n\nKasa Çapı\t\n35.5 mm\n\nKasa Kalınlığı\t\n12 mm\nTeknik Özellikler\nKronometre\t\nVar\n\nTakvim\t\nVar\n\nAlarm\t\nVar\n\nSu Geçirmezlik\t\n5 ATM\nİlgili Aramalar\nErkek Kol Saati\nCasio Erkek Kol Saati\nSorun Bildir\nÜrün İncelemesi\nCasio A700W 1ADF Kol Saati\n\nKol saatleri kategorisinde yer alan ürünler, tasarımları ve özellikleri ile seçeneklere ayrılıyor. Casio markasının saat kategorisinde geniş ürün yelpazesi bulunuyor. Casio kol saatleri kategorisinde yer alan A700W 1ADF modeli, erkek kullanıcılar için özel olarak tasarlanıyor. Retro tasarıma sahip kol saati, şık ve zarif bir görünüm sergiliyor. Casio marka kol saati modelinin üzerinde mineral özellikli cam malzeme tercih ediliyor. Bu cam malzeme sayesinde darbelere karşı direnç özelliği kazanıyor. Böylece uzun ömürlü ve dayanıklı bir kullanım gerçekleşiyor. Casio kol saati kordonu paslanmaz çelik malzemeden elde ediliyor. Gri renk ile tasarlanan kol saati modelinin gold renk seçeneği de satışa sunuluyor. Saat kadranı dijital göstergeye sahip. Bu gösterge üzerinden kolay bir saat takibi gerçekleşiyor. Casio A700W 1ADF kol saati hakkında detaylı bilgi sahibi olmak için inceleme sayfasını okumaya devam edebilirsiniz. Araştırma sırasında farklı alanlarda bilgi edinebilir, net fikirler kazanabilirsiniz. Aynı zamanda Casio A700W 1ADF kol saati kullananlar memnun mu sorusuna inceleme sayfasındaki yorumları okuyarak farklı yanıtlar bulabilirsiniz.\n\nCasio A700W 1ADF Kol Saati Özellikleri\n\nCasio A700W 1ADF kol saati özellikleri ve tasarımı geniş bir kullanıcı kitlesine hitap etmeyi başarıyor. Casio marka kol saati modeli erkek kullanıcılar için özel olarak tasarlanıyor. Kol saatinin kadranı dijital göstergeye sahip. Bu göstergesi sayesinde sportif bir görünüm ser"
+   "text": "Ana Sayfa\nSaat, Moda, Takı\nSaat ve Gözlük\nKol Saati\nCasio Kol Saati\nCasio A700W-1ADF Kol Saati\nCasio A700W-1ADF Kol Saati\nidefix\n19 Fiyat Arasında En Ucuz\n2.754,20 TL\nÜcretsiz Kargo\nMağazaya Git\nFiyat Analizi\nFiyat daha ucuzdu\n30 gün önce\nBugün\nEn Ucuz Casio A700W-1ADF Kol Saati Fiyatları\n19 Adet Fiyat Bulundu\nMağazalar\nKredi Kartı Avantajları\nHepsiburada (1)\nn11 (1)\nPazarama (5)\nPttAVM (1)\nTrendyol (1)\nÜcretsiz Kargo\nAynı Gün Kargo\nReklam\nCasio A700W-1ADF Erkek Kol Saati\nclickshop\n2.756,95 TL\nÜcretsiz, 1 Günde Kargo\nSüper Ürünlerde Kaçmaz Fırsatlar n11'de.\n11 dk önce güncellendi\nEn Ucuz\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nClick Shop\n2.754,20 TL\nÜcretsiz, 2 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n11 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nDuru Saat\n2.755,20 TL\nÜcretsiz, 1 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n11 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nAalisveris\n2.849 TL\nÜcretsiz, 1 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n11 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nSönmez Saat\n2.855 TL\nÜcretsiz, 1 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n11 dk önce güncellendi\nCasio A700W-1ADF Kol Saati\nAalisveris\n2.859 TL\nÜcretsiz, Aynı Gün Kargo\nTek seferde yapılacak 3.000 TL ve üzeri ilk alışverişe 350 TL Pazaramapuan\n11 dk önce güncellendi\n3 Yıldır Cimri'de\nCasio Unisex Retro Kol Saati A700W-1ADF\nArkadaş Saat\n2.897,16 TL\nÜcretsiz, 2 Günde Kargo\nTROY’a 2.000 TL’ye Varan İndirim\n11 dk önce güncellendi\nPeşin Fiyatına 3 Taksit\nCasio A700w-1adf Retro Dijital Kol Saati ( 2 Yıl Türkiye Tek Distribütörü Ersa Saat Garantilidir)\nDuru Saat\n2.975 TL\nÜcretsiz, 1 Günde Kargo\nTüm İhtiyaçların Trendyol'da, Tek Tıkla Kapında!\n6 dk önce güncellendi\nCasio A700W-1ADF Kol Saati\nSözen Saat\n3.164,55 TL\nÜcretsiz, 2 Günde Kargo\nTek seferde yapılacak 3.000 TL ve üzeri ilk alışverişe 350 TL Pazaramapuan\n11 dk önce güncellendi\nCasio A700W-1ADF Kol Saati\nÇankaya Saat\n3.164,55 TL\nÜcretsiz, 2 Günde Kargo\nTek seferde yapılacak 3.000 TL ve üzeri ilk alışverişe 350 TL Pazaramapuan\n11 dk önce güncellendi\n+9 Fiyat Teklifini Gör\nBu Ürüne Bakanlar Bunlara da Baktı\nCasio Retro A700WEV-7ADF Kol Saati\n11 fiyatı incele\nEn Ucuz\nidefix\n4.249,15 TL\nPazarama\n4.319,10 TL\nCasio A171WEGG-1ADF Kol Saati\n6 fiyatı incele\nEn Ucuz\nn11\n4.887,04 TL\nidefix\n6.383,16 TL\nCasio A168WA-8AY Unisex Kol Saati\n14 fiyatı incele\nEn Ucuz\nn11\n2.601,50 TL\nidefix\n2.679,60 TL\nCasio A171WE-1ADF Kol Saati\n20 fiyatı incele\nEn Ucuz\nn11\n2.279,05 TL\nidefix\n3.090 TL\nCasio LA680WA-1BDF Kadın Kol Saati\n32 fiyatı incele\nEn Ucuz\nn11\n2.281,50 TL\nTrendyol\n2.375 TL\nCasio A158WEGV-9ADF Unisex Kol Saati\n2 fiyatı incele\nEn Ucuz\nn11\n5.374,71 TL\nHepsiburada\n6.200 TL\nCasio A168WGG-1ADF Füme Erkek Kol Saati\n18 fiyatı incele\nEn Ucuz\nn11\n4.021 TL\nidefix\n4.419,46 TL\nCasio A168WGG-1BDF Erkek Kol Saati\n10 fiyatı incele\nEn Ucuz\nidefix\n4.476,50 TL\nn11\n4.480,98 TL\nCasio A700WM-7ADF Erkek Kol Saati\n14 fiyatı incele\nEn Ucuz\nLocca Saat\n3.359,30 TL\nn11\n3.445 TL\nCasio RETRO A168WEUC-1ADR Unisex Kol Saati\n23 fiyatı incele\nEn Ucuz\nLocca Saat\n9.043,30 TL\nAmazon\n9.043,30 TL\nCasio LA680WA-1DF Kadın Kol Saati\n32 fiyatı incele\nEn Ucuz\nn11\n2.227,88 TL\nidefix\n2.230,11 TL\nCasio B640WB-1ADFX Erkek Kol Saati\n14 fiyatı incele\nEn Ucuz\nArmada Saat\n4.000 TL\nPazarama\n4.309 TL\nCasio A500WA-1DF Erkek Kol Saati\n31 fiyatı incele\nEn Ucuz\nTrendyol\n2.407,50 TL\nidefix\n2.489 TL\nCasio A168XES-1BDF Kadın Kol Saati\n4 fiyatı incele\nEn Ucuz\nTrendyol\n2.662,26 TL\nHepsiburada\n4.897,53 TL\nCasio A700W-1ADF Kol Saati Fiyat Analizi\nCasio A700W-1ADF Kol Saati Son 3 aylık fiyat değişimi\n\n8 satıcı arasındaki en ucuz Casio A700W-1ADF Kol Saati fiyatı, 19.12.2026 tarihinde 2.754,20 TL. Son 3 ay içindeki en ucuz fiyatı 2.500,00 TL.\n\nUcuz\nPahalı\nFiyat Alarmı Kur\nGrafik Görünümü\nTablo Görünümü\n1 Ay\n3 Ay\n6 Ay\n1 Yıl\nDönem içi en düşük\n2.500 TL\nDönem içi en yüksek\n3.919 TL\nOrtalama\n3.099,17 TL\nŞu an en ucuz\n2.754,20 TL\nidefix\nCasio A700W-1ADF Kol Saati Özellikleri\nGenel Özellikler\nCinsiyet\t\nErkek\n\nKayış Tipi\t\nÇelik\nTasarım\nKasa Şekli\t\nKöşeli\n\nKasa Materyali\t\nPlastik\n\nCam Materyali\t\nMineral\n\nRenk\t\nGümüş\n\nKasa Çapı\t\n35.5 mm\n\nKasa Kalınlığı\t\n12 mm\nTeknik Özellikler\nKronometre\t\nVar\n\nTakvim\t\nVar\n\nAlarm\t\nVar\n\nSu Geçirmezlik\t\n5 ATM\nİlgili Aramalar\nErkek Kol Saati\nCasio Erkek Kol Saati\nSorun Bildir\nÜrün İncelemesi\nCasio A700W 1ADF Kol Saati\n\nKol saatleri kategorisinde yer alan ürünler, tasarımları ve özellikleri ile seçeneklere ayrılıyor. Casio markasının saat kategorisinde geniş ürün yelpazesi bulunuyor. Casio kol saatleri kategorisinde yer alan A700W 1ADF modeli, erkek kullanıcılar için özel olarak tasarlanıyor. Retro tasarıma sahip kol saati, şık ve zarif bir görünüm sergiliyor. Casio marka kol saati modelinin üzerinde mineral özellikli cam malzeme tercih ediliyor. Bu cam malzeme sayesinde darbelere karşı direnç özelliği kazanıyor. Böylece uzun ömürlü ve dayanıklı bir kullanım gerçekleşiyor. Casio kol saati kordonu paslanmaz çelik malzemeden elde ediliyor. Gri renk ile tasarlanan kol saati modelinin gold renk seçeneği de satışa sunuluyor. Saat kadranı dijital göstergeye sahip. Bu gösterge üzerinden kolay bir saat takibi gerçekleşiyor. Casio A700W 1ADF kol saati hakkında detaylı bilgi sahibi olmak için inceleme sayfasını okumaya devam edebilirsiniz. Araştırma sırasında farklı alanlarda bilgi edinebilir, net fikirler kazanabilirsiniz. Aynı zamanda Casio A700W 1ADF kol saati kullananlar memnun mu sorusuna inceleme sayfasındaki yorumları okuyarak farklı yanıtlar bulabilirsiniz.\n\nCasio A700W 1ADF Kol Saati Özellikleri\n\nCasio A700W 1ADF kol saati özellikleri ve tasarımı geniş bir kullanıcı kitlesine hitap etmeyi başarıyor. Casio marka kol saati modeli erkek kullanıcılar için özel olarak tasarlanıyor. Kol saatinin kadranı dijital göstergeye sahip. Bu göstergesi sayesinde sportif bir görünüm sergiliyor. Aynı zamanda dijital gösterge, kolay ve pratik bir takip avantajı sunuyor. Retro model şeklinde tasarlanan kol "
   },
   "A700W-1ADF|epey": {
    "git": [],
@@ -1153,7 +1153,7 @@
  "kaynak_islenen": {
   "kara|55OLED810|cimri": "2026-12-19T21:31:39+03:00",
   "kara|55OLED810|epey": "2026-12-13T18:54:43+03:00",
-  "kara|910-007562|cimri": "2026-12-17T22:21:36+03:00",
+  "kara|910-007562|cimri": "2026-12-19T22:40:29+03:00",
   "kara|910-007562|epey": "2026-12-17T22:21:43+03:00",
   "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
@@ -1168,7 +1168,7 @@
   "kara|T1514221135100|cimri": "2026-12-19T21:21:43+03:00",
   "kara|T1514221135100|epey": "2026-12-19T21:21:50+03:00",
   "kaysf|55OLED810|epey": "2026-12-19T10:23:12+03:00",
-  "kaysf|A700W-1ADF|cimri": "2026-12-18T22:03:59+03:00",
+  "kaysf|A700W-1ADF|cimri": "2026-12-19T22:40:22+03:00",
   "kaysf|A700W-1ADF|epey": "2026-12-19T00:26:48+03:00",
   "kaysf|MLE.41910.LBV|cimri": "2026-12-19T10:23:20+03:00",
   "kaysf|MSM6M974|cimri": "2026-12-19T20:20:37+03:00",
@@ -1280,14 +1280,14 @@
  },
  "kaynak_sayfa_okundu": {
   "55OLED810|epey": "2026-12-19T10:23:12+03:00",
-  "A700W-1ADF|cimri": "2026-12-18T22:03:59+03:00",
+  "A700W-1ADF|cimri": "2026-12-19T22:40:22+03:00",
   "A700W-1ADF|epey": "2026-12-19T00:26:48+03:00",
   "MLE.41910.LBV|cimri": "2026-12-19T10:23:20+03:00",
   "MSM6M974|cimri": "2026-12-19T20:20:37+03:00",
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T22:39+03:00",
+ "last_check": "2026-12-19T22:41+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -7884,6 +7884,16 @@
    "store": "amazon.com.tr",
    "title": "MLE.41910.LBV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW"
+  },
+  "e2a4b3aa34": {
+   "added": "2026-12-19T22:41+03:00",
+   "ev": true,
+   "id": "e2a4b3aa34",
+   "product": "910-007562",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-37550880"
   },
   "e3316bfd3f": {
    "added": "2026-12-13T23:05+03:00",
