@@ -60,7 +60,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T22:41:15+03:00",
+ "ev_ajan_son": "2026-12-19T23:35:11+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
   "910-007562": "2026-12-19T22:42+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T22:42+03:00",
+ "last_check": "2026-12-19T23:35+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -7887,12 +7887,36 @@
   },
   "e2a4b3aa34": {
    "added": "2026-12-19T22:42+03:00",
+   "cand_count": 1,
+   "cand_price": 14470.63,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 14470.63,
+     "stokta": true,
+     "zaman": "2026-12-19T23:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-19T23:28:59+03:00",
    "id": "e2a4b3aa34",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-19T23:35+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 14470.63,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562",
    "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-37550880"
   },
   "e3316bfd3f": {
