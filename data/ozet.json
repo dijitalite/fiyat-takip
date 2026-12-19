@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T12:43+03:00",
+ "guncelleme": "2026-12-19T12:44+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -138,7 +138,7 @@
     "ilk_ts": "2026-12-13T18:18",
     "simdi": 2755.2,
     "en_dusuk": 2755.2,
-    "en_dusuk_ts": "2026-12-19T12:43",
+    "en_dusuk_ts": "2026-12-19T12:44",
     "en_yuksek": 2856.0,
     "dun": 2798.0,
     "degisim_sayisi": 10,
@@ -184,7 +184,7 @@
       2774.29
      ],
      [
-      "2026-12-19T12:43",
+      "2026-12-19T12:44",
       2755.2
      ]
     ]
@@ -195,7 +195,7 @@
      "satici": "",
      "fiyat": 2755.2,
      "stokta": true,
-     "son": "2026-12-19T12:43+03:00",
+     "son": "2026-12-19T12:44+03:00",
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856",
      "durum": "izleniyor",
      "en_ucuz": true,
