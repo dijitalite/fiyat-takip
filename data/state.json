@@ -60,10 +60,10 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T22:40:29+03:00",
+ "ev_ajan_son": "2026-12-19T22:41:15+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
-  "910-007562": "2026-12-19T22:41+03:00",
+  "910-007562": "2026-12-19T22:42+03:00",
   "A700W-1ADF": "2026-12-19T19:04+03:00",
   "BULOVA 98K112": "2026-12-14T23:40+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
@@ -1154,7 +1154,7 @@
   "kara|55OLED810|cimri": "2026-12-19T21:31:39+03:00",
   "kara|55OLED810|epey": "2026-12-13T18:54:43+03:00",
   "kara|910-007562|cimri": "2026-12-19T22:40:29+03:00",
-  "kara|910-007562|epey": "2026-12-17T22:21:43+03:00",
+  "kara|910-007562|epey": "2026-12-19T22:40:40+03:00",
   "kara|A700W-1ADF|cimri": "2026-12-13T17:59:59+03:00",
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kara|BULOVA 98K112|cimri": "2026-12-14T23:40:27+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T22:41+03:00",
+ "last_check": "2026-12-19T22:42+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -5898,12 +5898,12 @@
      "zaman": "2026-12-19T01:28+03:00"
     }
    },
-   "home_ts": "2026-12-19T16:06:00+03:00",
+   "home_ts": "2026-12-19T22:40:59+03:00",
    "id": "ab5976adde",
    "in_stock": true,
    "last_alert_price": 94465.6,
    "last_error": "",
-   "last_seen": "2026-12-19T16:07+03:00",
+   "last_seen": "2026-12-19T22:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6756,11 +6756,11 @@
      "zaman": "2026-12-19T02:28+03:00"
     }
    },
-   "home_ts": "2026-12-19T16:06:19+03:00",
+   "home_ts": "2026-12-19T22:41:14+03:00",
    "id": "b42fefa43f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T16:07+03:00",
+   "last_seen": "2026-12-19T22:42+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -7886,7 +7886,7 @@
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW"
   },
   "e2a4b3aa34": {
-   "added": "2026-12-19T22:41+03:00",
+   "added": "2026-12-19T22:42+03:00",
    "ev": true,
    "id": "e2a4b3aa34",
    "product": "910-007562",
@@ -8133,11 +8133,11 @@
      "zaman": "2026-12-19T16:07+03:00"
     }
    },
-   "home_ts": "2026-12-19T16:05:52+03:00",
+   "home_ts": "2026-12-19T22:40:48+03:00",
    "id": "ecaf4958b8",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T16:07+03:00",
+   "last_seen": "2026-12-19T22:42+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -8578,11 +8578,11 @@
      "zaman": "2026-12-19T16:07+03:00"
     }
    },
-   "home_ts": "2026-12-19T16:06:12+03:00",
+   "home_ts": "2026-12-19T22:41:06+03:00",
    "id": "f6484dbc09",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T16:07+03:00",
+   "last_seen": "2026-12-19T22:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
