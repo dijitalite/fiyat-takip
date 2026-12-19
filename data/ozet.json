@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T21:22+03:00",
+ "guncelleme": "2026-12-19T21:23+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -229,7 +229,7 @@
      "satici": "",
      "fiyat": 2975.0,
      "stokta": true,
-     "son": "2026-12-19T20:13+03:00",
+     "son": "2026-12-19T21:23+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -244,7 +244,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-19T20:13+03:00",
+     "son": "2026-12-19T21:23+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -512,7 +512,7 @@
      "satici": "",
      "fiyat": 6146.0,
      "stokta": true,
-     "son": "2026-12-19T20:13+03:00",
+     "son": "2026-12-19T21:23+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -565,6 +565,21 @@
      "fark": 3.6
     },
     {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 6431.49,
+     "stokta": true,
+     "son": "2026-12-19T21:23+03:00",
+     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": {
+      "fiyat": 6749.0,
+      "ts": "2026-12-19T17:47"
+     },
+     "fark": 4.6
+    },
+    {
      "magaza": "724alsak.com",
      "satici": "",
      "fiyat": 6670.83,
@@ -578,21 +593,6 @@
       "ts": "2026-12-17T16:47"
      },
      "fark": 8.5
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 6749.0,
-     "stokta": true,
-     "son": "2026-12-19T20:13+03:00",
-     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6410.55,
-      "ts": "2026-12-17T14:25"
-     },
-     "fark": 9.8
     },
     {
      "magaza": "xaser.com.tr",
