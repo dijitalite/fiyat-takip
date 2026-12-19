@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T10:20:34+03:00",
+ "ev_ajan_son": "2026-12-19T10:22:01+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -1313,7 +1313,7 @@
   "MSM6M974|epey": "2026-12-18T19:50:45+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T10:21+03:00",
+ "last_check": "2026-12-19T10:22+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2056,13 +2056,37 @@
   },
   "20cb378af6": {
    "added": "2026-12-19T10:19+03:00",
+   "cand_count": 1,
+   "cand_price": 3164.55,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3164.55,
+     "stokta": true,
+     "zaman": "2026-12-19T10:22+03:00"
+    }
+   },
+   "home_ts": "2026-12-19T10:20:45+03:00",
    "id": "20cb378af6",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-19T10:22+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3164.55,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "A700W-1ADF",
    "satici_adi": "SözenSaat",
    "source": "diğer satıcı",
    "status": "approved",
    "store": "n11.com",
+   "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sozensaat"
   },
   "20dc7ab2db": {
@@ -4627,11 +4651,11 @@
      "zaman": "2026-12-18T17:26+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:14:19+03:00",
+   "home_ts": "2026-12-19T10:20:52+03:00",
    "id": "7ba5b1e135",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4663,11 +4687,11 @@
      "zaman": "2026-12-15T10:22+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:14:32+03:00",
+   "home_ts": "2026-12-19T10:21:06+03:00",
    "id": "7bd7dd07a4",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -5157,11 +5181,11 @@
      "zaman": "2026-12-18T12:50+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:14:40+03:00",
+   "home_ts": "2026-12-19T10:21:15+03:00",
    "id": "90aa40489a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5227,11 +5251,11 @@
      "zaman": "2026-12-18T12:50+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:14:48+03:00",
+   "home_ts": "2026-12-19T10:21:23+03:00",
    "id": "92787bc1ac",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5668,11 +5692,11 @@
      "zaman": "2026-12-18T22:03+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:14:55+03:00",
+   "home_ts": "2026-12-19T10:21:31+03:00",
    "id": "a44e452463",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5769,19 +5793,19 @@
    "confirmed_price": 13500.0,
    "confirmed_seller": "Blacktech",
    "ev": true,
-   "fail_count": 1,
+   "fail_count": 0,
    "hist_last": {
     "Blacktech": {
      "fiyat": 13500.0,
      "stokta": true,
-     "zaman": "2026-12-18T09:20+03:00"
+     "zaman": "2026-12-19T10:22+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:15:05+03:00",
+   "home_ts": "2026-12-19T10:21:42+03:00",
    "id": "a9823cc324",
    "in_stock": true,
-   "last_error": "HTTP 403",
-   "last_seen": "2026-12-19T08:12+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5920,11 +5944,11 @@
      "zaman": "2026-12-19T02:39+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:14:26+03:00",
+   "home_ts": "2026-12-19T10:20:59+03:00",
    "id": "ab9ba9a719",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5990,30 +6014,30 @@
   },
   "ad7b37f37a": {
    "added": "2026-12-13T18:57+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 152398.15,
    "confirmed_price": 148046.34,
    "confirmed_seller": "Blacktech",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
     "Blacktech": {
-     "fiyat": 148046.34,
+     "fiyat": 152398.15,
      "stokta": true,
-     "zaman": "2026-12-18T20:56+03:00"
+     "zaman": "2026-12-19T10:22+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:15:27+03:00",
+   "home_ts": "2026-12-19T10:22:01+03:00",
    "id": "ad7b37f37a",
    "in_stock": true,
    "last_alert_price": 149163.32,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
     {
-     "fiyat": 148046.34,
+     "fiyat": 152398.15,
      "satici": "Blacktech",
      "stokta": true
     }
@@ -7270,11 +7294,11 @@
      "zaman": "2026-12-18T19:50+03:00"
     }
    },
-   "home_ts": "2026-12-19T09:15:16+03:00",
+   "home_ts": "2026-12-19T10:21:52+03:00",
    "id": "c999a3543d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T09:16+03:00",
+   "last_seen": "2026-12-19T10:22+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [

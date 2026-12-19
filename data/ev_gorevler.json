@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "20cb378af6",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sozensaat",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -193,6 +187,18 @@
    "magaza": "n11.com"
   },
   {
+   "id": "9d2e747509",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "b0a6d1290d",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
    "id": "a646d4dd10",
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
    "urun": "910-007562",
@@ -251,18 +257,6 @@
    "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
    "urun": "910-007562",
    "magaza": "beymen.com"
-  },
-  {
-   "id": "9d2e747509",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "b0a6d1290d",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
   },
   {
    "id": "35b39ec4eb",
