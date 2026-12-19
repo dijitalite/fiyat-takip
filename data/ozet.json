@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T14:51+03:00",
+ "guncelleme": "2026-12-19T14:52+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -64,7 +64,7 @@
      "satici": "AYMETDTM",
      "fiyat": 9475.08,
      "stokta": true,
-     "son": "2026-12-19T13:45+03:00",
+     "son": "2026-12-19T14:52+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -208,17 +208,17 @@
     {
      "magaza": "n11.com",
      "satici": "",
-     "fiyat": 2777.06,
+     "fiyat": 2756.95,
      "stokta": true,
-     "son": "2026-12-19T13:45+03:00",
+     "son": "2026-12-19T14:52+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 2770.88,
-      "ts": "2026-12-18T12:46"
+      "fiyat": 2777.06,
+      "ts": "2026-12-19T01:30"
      },
-     "fark": 0.8
+     "fark": 0.1
     },
     {
      "magaza": "tisaati.com",
@@ -369,7 +369,7 @@
      "satici": "",
      "fiyat": 110400.0,
      "stokta": true,
-     "son": "2026-12-19T13:45+03:00",
+     "son": "2026-12-19T14:52+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -544,7 +544,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 6368.5,
      "stokta": true,
-     "son": "2026-12-19T13:45+03:00",
+     "son": "2026-12-19T14:52+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -749,7 +749,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-19T13:45+03:00",
+     "son": "2026-12-19T14:52+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
