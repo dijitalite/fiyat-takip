@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T17:12+03:00",
+ "guncelleme": "2026-12-19T17:13+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -47,17 +47,17 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 9249.0,
+     "fiyat": 9300.0,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 8999.0,
-      "ts": "2026-12-14T00:45"
+      "fiyat": 9249.0,
+      "ts": "2026-12-18T18:40"
      },
-     "fark": 6.8
+     "fark": 7.4
     },
     {
      "magaza": "pttavm.com",
@@ -94,7 +94,7 @@
      "satici": "Blacktech",
      "fiyat": 13500.0,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -229,7 +229,7 @@
      "satici": "Tisaati",
      "fiyat": 2939.25,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -280,7 +280,7 @@
      "satici": "Duru Saat",
      "fiyat": 3919.0,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -403,7 +403,7 @@
      "satici": "",
      "fiyat": 131461.0,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -430,7 +430,7 @@
      "satici": "Blacktech",
      "fiyat": 152398.15,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -608,7 +608,7 @@
      "satici": "SND BİLİŞİM VE OTOMOTİV TİC.LTD.ŞTİ.",
      "fiyat": 6768.22,
      "stokta": true,
-     "son": "2026-12-19T16:04+03:00",
+     "son": "2026-12-19T17:13+03:00",
      "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
