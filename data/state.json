@@ -56,7 +56,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-19T12:40:37+03:00",
+ "ev_ajan_son": "2026-12-19T12:41:56+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-17T21:14+03:00",
   "910-007562": "2026-12-17T22:26+03:00",
@@ -412,7 +412,7 @@
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1871806775": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875134816": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1875796580": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
-    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1889468287": "",
+    "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1889468287": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sozensaat",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898751412": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
     "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898848351": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=aalisveris",
     "https://www.akakce.com/r/?pr=541525632&vd=11281&pg=1879731095": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597",
@@ -1204,6 +1204,7 @@
   "yon|8f4a1c0db4": "2026-12-15T11:19:30+03:00",
   "yon|9610b60a5a": "2026-12-14T02:40:22+03:00",
   "yon|966690be94": "2026-12-15T11:20:58+03:00",
+  "yon|9a90d607f7": "2026-12-19T12:40:48+03:00",
   "yon|9bc3077d2d": "2026-12-13T23:02:36+03:00",
   "yon|9beb4a20c9": "2026-12-13T23:03:48+03:00",
   "yon|9d0c4f4793": "2026-12-13T16:24:44+03:00",
@@ -1264,7 +1265,7 @@
   "MSM6M974|epey": "2026-12-18T19:50:45+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-19T12:41+03:00",
+ "last_check": "2026-12-19T12:42+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2652,14 +2653,14 @@
     "-": {
      "fiyat": 2889.6,
      "stokta": true,
-     "zaman": "2026-12-18T09:28+03:00"
+     "zaman": "2026-12-19T12:42+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:57:00+03:00",
+   "home_ts": "2026-12-19T12:41:10+03:00",
    "id": "35b150a474",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:57+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3860,14 +3861,14 @@
     "öne çıkan satıcı": {
      "fiyat": 8873.98,
      "stokta": true,
-     "zaman": "2026-12-18T09:27+03:00"
+     "zaman": "2026-12-19T12:42+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:55:38+03:00",
+   "home_ts": "2026-12-19T12:41:56+03:00",
    "id": "5ef5f82a85",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:57+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4700,15 +4701,15 @@
     "-": {
      "fiyat": 3213.58,
      "stokta": true,
-     "zaman": "2026-12-18T09:28+03:00"
+     "zaman": "2026-12-19T12:42+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:57:23+03:00",
+   "home_ts": "2026-12-19T12:41:24+03:00",
    "id": "7c2ad97a42",
    "in_stock": true,
    "last_alert_price": 3213.58,
    "last_error": "",
-   "last_seen": "2026-12-19T05:59+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4859,14 +4860,14 @@
     "-": {
      "fiyat": 3358.74,
      "stokta": true,
-     "zaman": "2026-12-18T09:28+03:00"
+     "zaman": "2026-12-19T12:42+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:57:31+03:00",
+   "home_ts": "2026-12-19T12:41:33+03:00",
    "id": "826b61ccdd",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:59+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5057,15 +5058,15 @@
     "-": {
      "fiyat": 2889.6,
      "stokta": true,
-     "zaman": "2026-12-18T09:28+03:00"
+     "zaman": "2026-12-19T12:42+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:57:09+03:00",
+   "home_ts": "2026-12-19T12:41:17+03:00",
    "id": "8d2894f6a6",
    "in_stock": true,
    "last_alert_price": 2889.6,
    "last_error": "",
-   "last_seen": "2026-12-19T05:57+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5821,11 +5822,11 @@
      "zaman": "2026-12-19T05:57+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:56:50+03:00",
+   "home_ts": "2026-12-19T12:41:03+03:00",
    "id": "aae7332c41",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:57+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6947,11 +6948,11 @@
      "zaman": "2026-12-18T23:20+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:57:49+03:00",
+   "home_ts": "2026-12-19T12:41:48+03:00",
    "id": "bed5458e3f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:59+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7294,11 +7295,11 @@
      "zaman": "2026-12-18T23:20+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:57:41+03:00",
+   "home_ts": "2026-12-19T12:41:40+03:00",
    "id": "cbe6c4ee7f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:59+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8310,11 +8311,11 @@
      "zaman": "2026-12-19T05:57+03:00"
     }
    },
-   "home_ts": "2026-12-19T05:56:42+03:00",
+   "home_ts": "2026-12-19T12:40:55+03:00",
    "id": "f069256949",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-19T05:57+03:00",
+   "last_seen": "2026-12-19T12:42+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8920,12 +8921,6 @@
    "magaza": "epey",
    "satici": "95.271,66 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
-  },
-  "yon|9a90d607f7": {
-   "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1889468287",
-   "magaza": "n11",
-   "satici": "sozensaat",
-   "urun": "A700W-1ADF"
   },
   "yon|9fd23f2c31": {
    "link": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fmsm6m974-bosch-uzun-mikser-p-1090218716%3FmerchantId%3D312016%26v%3Dtek-ebat",
