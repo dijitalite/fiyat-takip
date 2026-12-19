@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T21:18+03:00",
+ "guncelleme": "2026-12-19T21:20+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -619,18 +619,6 @@
      "fark": 13.0
     },
     {
-     "magaza": "pttavm.com",
-     "satici": "exbilisim",
-     "fiyat": 7039.0,
-     "stokta": true,
-     "son": "2026-12-19T20:11+03:00",
-     "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 14.5
-    },
-    {
      "magaza": "idefix.com",
      "satici": "",
      "fiyat": 7199.0,
@@ -641,6 +629,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 17.1
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "Ucuz Sepet",
+     "fiyat": 7421.57,
+     "stokta": true,
+     "son": "2026-12-19T21:20+03:00",
+     "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 20.8
     },
     {
      "magaza": "beymen.com",
@@ -732,7 +732,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-19T20:11+03:00",
+     "son": "2026-12-19T21:20+03:00",
      "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
