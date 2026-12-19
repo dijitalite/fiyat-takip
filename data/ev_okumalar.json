@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-19T23:48:09+03:00",
+  "ts": "2026-12-19T23:48:21+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 80
+  "okunan": 81
  },
  "okumalar": {
   "e2a4b3aa34": {
@@ -50125,6 +50125,184 @@
        ]
       ],
       "git": []
+     }
+    }
+   ]
+  },
+  "7d348ac9b7": {
+   "url": "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+   "ts": "2026-12-19T23:48:19+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda - Fiyatı",
+      "ld": [
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"Product\",\n \"@id\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n \"name\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\",\n \"manufacturer\": \"Philips\",\n \"image\": {\n  \"type\": \"ImageObject\",\n  \"contentUrl\": [\n   \"https:\/\/cdn.dsmcdn.com\/ty1989\/prod\/QC_PREP\/20261026\/14\/af3fe173-4d5e-33fd-ace1-9153f44848a3\/1_org_zoom.jpg\"\n  ],\n  \"embeddedTextCaption\": [\n   \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda - 1\"\n  ]\n },\n \"description\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"sku\": \"1223660753\",\n \"color\": \"Siyah\",\n \"pattern\": \"Uzaktan Kumanda\",\n \"audience\": {\n  \"@type\": \"PeopleAudience\",\n  \"suggestedGender\": \"unisex\"\n },\n \"brand\": {\n  \"@type\": \"Brand\",\n  \"name\": \"Philips\"\n },\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"url\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n  \"priceCurrency\": \"TRY\",\n  \"price\": \"868.16\",\n  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n  \"availability\": \"https:\/\/schema.org\/InStock\",\n  \"hasMerchantReturnPolicy\": {\n   \"@type\": \"MerchantReturnPolicy\",\n   \"applicableCountry\": \"TR\",\n   \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n   \"merchantReturnDays\": 15,\n   \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n   \"returnMethod\": [\n    \"https:\/\/schema.org\/ReturnAtKiosk\",\n    \"https:\/\/schema.org\/ReturnByMail\"\n   ],\n   \"inStoreReturnsOffered\": \"False\",\n   \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n  },\n  \"shippingDetails\": {\n   \"@context\": \"https:\/\/schema.org\/\",\n   \"@type\": \"OfferShippingDetails\",\n   \"shippingRate\": {\n    \"@type\": \"MonetaryAmount\",\n    \"value\": \"49.99\",\n    \"currency\": \"TRY\"\n   },\n   \"shippingDestination\": {\n    \"@type\": \"DefinedRegion\",\n    \"addressCountry\": \"TR\"\n   },\n   \"deliveryTime\": {\n    \"@type\": \"ShippingDeliveryTime\",\n    \"businessDays\": {\n     \"@type\": \"OpeningHoursSpecification\",\n     \"dayOfWeek\": [\n      \"https:\/\/schema.org\/Monday\",\n      \"https:\/\/schema.org\/Tuesday\",\n      \"https:\/\/schema.org\/Wednesday\",\n      \"https:\/\/schema.org\/Thursday\",\n      \"https:\/\/schema.org\/Friday\",\n      \"https:\/\/schema.org\/Saturday\",\n      \"https:\/\/schema.org\/Sunday\"\n     ]\n    },\n    \"handlingTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"0\",\n     \"maxValue\": \"2\"\n    },\n    \"cutoffTime\": \"16:30-08:30\",\n    \"transitTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"1\",\n     \"maxValue\": \"3\"\n    }\n   }\n  }\n },\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-sesli-komut-kumandasi-yeni-nesil-isikli-type-c-sarjli-oled-tv-kumandasi-p-1073344402\",\n  \"https:\/\/www.trendyol.com\/philips\/ph-v17-ses-komutlu-kumanda-pil-hediyeli-p-1194936177\",\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-sesli-komut-oled-tv-kumandasi-2024-yeni-nesil-isikli-type-c-sarjli-p-874599672\",\n  \"https:\/\/www.trendyol.com\/philips\/8000-serisi-yeni-ambilight-alexa-sesli-komut-pus-oled-uyumlu-tv-kumanda-orjinal-p-897163534\",\n  \"https:\/\/www.trendyol.com\/philips\/bluetooth-ses-komutlu-google-akilli-tv-lcd-kumanda-p-1234902352\",\n  \"https:\/\/www.trendyol.com\/philips\/ph-v26-sesli-kumanda-pil-hediyeli-p-1194936333\",\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-ses-komutlu-oled-tv-kumandasi-yeni-nesil-isikli-sarjli-degil-pus-ve-oled-serisi-uyumludur-orjinal-kalitesinde-p-1193506951\",\n  \"https:\/\/www.trendyol.com\/philips\/ambilight-ses-komutlu-oled-tv-kumandasi-yeni-nesil-isikli-pus-ve-oled-serisi-uyumludur-orjinal-kalitesinde-p-1193961971\"\n ],\n \"additionalProperty\": [\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Renk\",\n   \"unitText\": \"Siyah\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Menşei\",\n   \"unitText\": \"CN\"\n  }\n ]\n}",
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"WebPage\",\n \"name\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\",\n \"description\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"url\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n \"inLanguage\": \"tr-TR\",\n \"primaryImageOfPage\": \"https:\/\/cdn.dsmcdn.com\/ty1989\/prod\/QC_PREP\/20261026\/14\/af3fe173-4d5e-33fd-ace1-9153f44848a3\/1_org_zoom.jpg\",\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/elektronik-x-c104024\",\n  \"https:\/\/www.trendyol.com\/tv-goruntu-ses-sistemleri-x-c104035\",\n  \"https:\/\/www.trendyol.com\/tv-aksesuari-x-c104461\",\n  \"https:\/\/www.trendyol.com\/uzaktan-kumanda-x-c110304\",\n  \"https:\/\/www.trendyol.com\/philips-uzaktan-kumanda-x-b577-c110304\",\n  \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\"\n ],\n \"breadcrumb\": {\n  \"@type\": \"BreadcrumbList\",\n  \"numberOfItems\": 7,\n  \"itemListElement\": [\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 1,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\",\n     \"name\": \"Trendyol\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/elektronik-x-c104024\",\n     \"name\": \"Elektronik\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/tv-goruntu-ses-sistemleri-x-c104035\",\n     \"name\": \"TV&Görüntü&Ses\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/tv-aksesuari-x-c104461\",\n     \"name\": \"TV Aksesuarları\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/uzaktan-kumanda-x-c110304\",\n     \"name\": \"Uzaktan Kumanda\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/philips-uzaktan-kumanda-x-b577-c110304\",\n     \"name\": \"Philips Uzaktan Kumanda\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753\",\n     \"name\": \"Philips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\"\n    }\n   }\n  ]\n }\n}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nKUPONLU\nÜRÜN\nPhilips 77OLED910\/12 65OLED910\/12 55OLED910\/12 42OLED810\/12 48OLED810\/12 55OLED810\/12 Mikrofonlu Google Smart Tv Kumanda\n\n30 TL Kupon Fırsatı!\n\nKazan\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nRenk: Siyah, Menşei: CN\n+2\nGüvenlik Bilgileri\nDetayları Gör\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\n\n30 TL Kupon Fırsatı!\n\nKazan\n868,16 TL\nKargo Bedava\n\nSepete Ekle\n\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fphilips%2F77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/philips-x-b577",
+        "Philips"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27404230",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Çerez Tercihleri"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=1253623",
+        "GLAMO ELEKTRONİK"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?boutiqueId=61&merchantId=1253623&sav=true",
+        "Ürüne Git"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?boutiqueId=61&merchantId=1253623&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/philips\/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753?boutiqueId=61&merchantId=1253623&sav=true",
+        "kap": "GLAMO ELEKTRONİK8.6Hızlı Teslimat: 2 gün içinde kargodaKargo Bedava999 TLÜrüne Git",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=1253623\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">GLAMO ELEKTRONİK<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(8, 180, 73);\">8.6<\/div><\/div><div class=\"merchant-header-"
+       }
+      ]
      }
     }
    ]
