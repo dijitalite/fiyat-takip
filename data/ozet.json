@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T14:54+03:00",
+ "guncelleme": "2026-12-19T14:55+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -37,7 +37,7 @@
      "satici": "sayfa metni",
      "fiyat": 8660.0,
      "stokta": true,
-     "son": "2026-12-19T13:49+03:00",
+     "son": "2026-12-19T14:55+03:00",
      "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -79,7 +79,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 10150.0,
      "stokta": true,
-     "son": "2026-12-19T13:49+03:00",
+     "son": "2026-12-19T14:55+03:00",
      "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -131,17 +131,17 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": null,
-   "en_dusuk": 2755.2,
+   "en_dusuk": 2754.2,
    "en_dusuk_magaza": "idefix.com",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
-    "simdi": 2755.2,
-    "en_dusuk": 2755.2,
-    "en_dusuk_ts": "2026-12-19T12:44",
+    "simdi": 2754.2,
+    "en_dusuk": 2754.2,
+    "en_dusuk_ts": "2026-12-19T14:55",
     "en_yuksek": 2856.0,
     "dun": 2768.11,
-    "degisim_sayisi": 10,
+    "degisim_sayisi": 11,
     "seri": [
      [
       "2026-12-13T18:18",
@@ -186,6 +186,10 @@
      [
       "2026-12-19T12:44",
       2755.2
+     ],
+     [
+      "2026-12-19T14:55",
+      2754.2
      ]
     ]
    },
@@ -193,10 +197,10 @@
     {
      "magaza": "idefix.com",
      "satici": "",
-     "fiyat": 2755.2,
+     "fiyat": 2754.2,
      "stokta": true,
-     "son": "2026-12-19T13:49+03:00",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
+     "son": "2026-12-19T14:55+03:00",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": {
@@ -269,7 +273,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 42.2
+     "fark": 42.3
     },
     {
      "magaza": "pttavm.com",
@@ -281,19 +285,19 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 42.2
+     "fark": 42.3
     },
     {
      "magaza": "boyner.com.tr",
      "satici": "",
      "fiyat": 3723.05,
      "stokta": false,
-     "son": "2026-12-19T13:49+03:00",
+     "son": "2026-12-19T14:55+03:00",
      "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 35.1
+     "fark": 35.2
     },
     {
      "magaza": "amazon.com.tr",
@@ -384,7 +388,7 @@
      "satici": "La casede tasarım",
      "fiyat": 115800.0,
      "stokta": true,
-     "son": "2026-12-19T13:49+03:00",
+     "son": "2026-12-19T14:55+03:00",
      "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -761,7 +765,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-19T13:49+03:00",
+     "son": "2026-12-19T14:55+03:00",
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
