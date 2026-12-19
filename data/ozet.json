@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T13:43+03:00",
+ "guncelleme": "2026-12-19T13:44+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -235,24 +235,24 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 2979.0,
+     "fiyat": 2975.0,
      "stokta": true,
-     "son": "2026-12-19T12:30+03:00",
+     "son": "2026-12-19T13:44+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 3030.0,
-      "ts": "2026-12-18T17:19"
+      "fiyat": 2979.0,
+      "ts": "2026-12-18T18:32"
      },
-     "fark": 8.1
+     "fark": 8.0
     },
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
      "fiyat": 3295.0,
      "stokta": true,
-     "son": "2026-12-19T12:30+03:00",
+     "son": "2026-12-19T13:44+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -300,7 +300,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-19T12:30+03:00",
+     "son": "2026-12-19T13:44+03:00",
      "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -514,7 +514,7 @@
      "satici": "",
      "fiyat": 6146.0,
      "stokta": true,
-     "son": "2026-12-19T12:30+03:00",
+     "son": "2026-12-19T13:44+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -589,7 +589,7 @@
      "satici": "",
      "fiyat": 6749.0,
      "stokta": true,
-     "son": "2026-12-19T12:30+03:00",
+     "son": "2026-12-19T13:44+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
