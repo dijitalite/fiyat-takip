@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T16:23+03:00",
+ "guncelleme": "2026-12-20T16:25+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -79,7 +79,7 @@
      "satici": "AYMETDTM",
      "fiyat": 10299.0,
      "stokta": true,
-     "son": "2026-12-20T14:58+03:00",
+     "son": "2026-12-20T16:25+03:00",
      "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -250,7 +250,7 @@
      "satici": "",
      "fiyat": 2756.95,
      "stokta": true,
-     "son": "2026-12-20T14:56+03:00",
+     "son": "2026-12-20T16:25+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -436,7 +436,7 @@
      "satici": "",
      "fiyat": 110400.0,
      "stokta": true,
-     "son": "2026-12-20T14:58+03:00",
+     "son": "2026-12-20T16:25+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -620,7 +620,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 6579.06,
      "stokta": true,
-     "son": "2026-12-20T14:58+03:00",
+     "son": "2026-12-20T16:25+03:00",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -1012,7 +1012,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T15:08+03:00",
+     "son": "2026-12-20T16:25+03:00",
      "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -1088,7 +1088,56 @@
    "en_dusuk": null,
    "en_dusuk_magaza": "",
    "gecmis": null,
-   "magazalar": []
+   "magazalar": [
+    {
+     "magaza": "amazon.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.amazon.com/Leaf-Shave-Two-Kit-single-edge/dp/B0GXKDSL1X",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "leafshave.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://leafshave.com/collections/leaf-two-razor-collection",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "ecomke.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://ecomke.com/products/leaf-two-razor-kit",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "healf.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://healf.com/products/leaf-shave-leaf-two-razor-chrome",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    }
+   ]
   }
  ]
 }
