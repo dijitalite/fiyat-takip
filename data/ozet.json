@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T21:44+03:00",
+ "guncelleme": "2026-12-20T21:46+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -121,7 +121,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T20:30+03:00",
+     "son": "2026-12-20T21:46+03:00",
      "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -554,15 +554,15 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": 6146.0,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": 6401.21,
+   "en_dusuk_magaza": "amazon.com.tr",
    "resim": "https://www.ucuzbudur.com/images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
    "durum": "var",
    "uyari": "",
    "gecmis": {
     "ilk": 7421.57,
     "ilk_ts": "2026-12-13T22:02",
-    "simdi": 6146.0,
+    "simdi": 6401.21,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
     "en_yuksek": 7421.57,
@@ -589,21 +589,6 @@
    },
    "magazalar": [
     {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 6146.0,
-     "stokta": true,
-     "son": "2026-12-20T20:30+03:00",
-     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 6323.07,
-      "ts": "2026-12-18T12:46"
-     },
-     "fark": 0.0
-    },
-    {
      "magaza": "amazon.com.tr",
      "satici": "",
      "fiyat": 6401.21,
@@ -611,16 +596,28 @@
      "son": "2026-12-20T19:28+03:00",
      "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
      "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 6417.0,
+     "stokta": true,
+     "son": "2026-12-20T19:29+03:00",
+     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji",
+     "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 4.2
+     "fark": 0.2
     },
     {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 6449.79,
      "stokta": true,
-     "son": "2026-12-20T20:30+03:00",
+     "son": "2026-12-20T21:46+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -628,7 +625,7 @@
       "fiyat": 6470.0,
       "ts": "2026-12-20T16:21"
      },
-     "fark": 4.9
+     "fark": 0.8
     },
     {
      "magaza": "hepsiburada.com",
@@ -643,7 +640,7 @@
       "fiyat": 6368.5,
       "ts": "2026-12-20T00:50"
      },
-     "fark": 7.0
+     "fark": 2.8
     },
     {
      "magaza": "724alsak.com",
@@ -658,7 +655,7 @@
       "fiyat": 6668.39,
       "ts": "2026-12-17T16:47"
      },
-     "fark": 8.5
+     "fark": 4.2
     },
     {
      "magaza": "xaser.com.tr",
@@ -670,7 +667,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.1
+     "fark": 5.7
     },
     {
      "magaza": "nevaelektronik.net",
@@ -682,19 +679,19 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.7
+     "fark": 6.2
     },
     {
      "magaza": "pazarama.com",
      "satici": "",
      "fiyat": 6827.83,
      "stokta": true,
-     "son": "2026-12-20T20:30+03:00",
+     "son": "2026-12-20T21:46+03:00",
      "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 11.1
+     "fark": 6.7
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -706,7 +703,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 13.0
+     "fark": 8.5
     },
     {
      "magaza": "pttavm.com",
@@ -718,7 +715,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 14.5
+     "fark": 10.0
     },
     {
      "magaza": "idefix.com",
@@ -730,7 +727,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 17.1
+     "fark": 12.5
     },
     {
      "magaza": "beymen.com",
@@ -742,7 +739,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 22.0
+     "fark": 17.1
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -754,7 +751,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 28.8
+     "fark": 23.7
     },
     {
      "magaza": "istshop.com.tr",
@@ -766,7 +763,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 30.3
+     "fark": 25.1
     },
     {
      "magaza": "ucuzbudur.com",
@@ -778,7 +775,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -3.2
+     "fark": -7.0
     },
     {
      "magaza": "bizdehesapli.com",
@@ -790,7 +787,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 2.2
+     "fark": -1.9
     },
     {
      "magaza": "gamemar.com",
@@ -802,7 +799,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 6.5
+     "fark": 2.2
     },
     {
      "magaza": "exbilisim.com",
