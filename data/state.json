@@ -53,6 +53,10 @@
     "https://www.akakce.com/bot/en-ucuz-the-north-face-clyffe-insulated-nf0a8d8xkx71-siyah-su-gecirmez-fiyati,1735139363.html"
    ],
    "ts": "2026-12-13T23:00+03:00"
+  },
+  "T1514221135100": {
+   "pages": [],
+   "ts": "2026-12-20T14:14+03:00"
   }
  },
  "erisim_testi_bitti": true,
@@ -229,11 +233,12 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
     }
    ],
-   "ts": "2026-12-20T12:56+03:00"
+   "ts": "2026-12-20T14:14+03:00"
   },
   "910-007562": {
    "cozulen": {
     "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "https://www.akakce.com/r/?pr=1302319509&vd=10694&pg=1604097454": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
@@ -315,15 +320,6 @@
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng"
     },
     {
-     "baslik": "logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562",
-     "fiyat": 6529.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1888408361",
-     "magaza": "Trendyol",
-     "satici": "NFS Bilişim",
-     "url": ""
-    },
-    {
      "baslik": "Logitech Mx Master 4 Siyah Bluetooth 910-007562 Lazer Kablosuz Mouse",
      "fiyat": 6544.98,
      "kaynak": "akakçe",
@@ -357,7 +353,7 @@
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1904597108",
      "magaza": "Hepsiburada",
      "satici": "exbilisim",
-     "url": ""
+     "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
     },
     {
      "baslik": "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah",
@@ -402,10 +398,19 @@
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=866&pg=1897384891",
      "magaza": "Nevaelektronik.net",
      "satici": "",
+     "url": "https://www.nevaelektronik.net/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse"
+    },
+    {
+     "baslik": "LOGITECH MX Master 4 Kablosuz Mouse Siyah 910-007562",
+     "fiyat": 6827.83,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=10694&pg=1604097454",
+     "magaza": "Pazarama",
+     "satici": "exbilisim",
      "url": ""
     }
    ],
-   "ts": "2026-12-20T12:56+03:00"
+   "ts": "2026-12-20T14:14+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -531,7 +536,7 @@
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T"
     }
    ],
-   "ts": "2026-12-20T12:56+03:00"
+   "ts": "2026-12-20T14:14+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -610,7 +615,7 @@
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
     }
    ],
-   "ts": "2026-12-20T12:56+03:00"
+   "ts": "2026-12-20T14:14+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -711,7 +716,7 @@
      "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A"
     }
    ],
-   "ts": "2026-12-20T12:56+03:00"
+   "ts": "2026-12-20T14:14+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -883,7 +888,7 @@
   "T1514221135100": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": null
+   "ts": "2026-12-20T14:14+03:00"
   }
  },
  "kaynak_ham": {
@@ -9021,6 +9026,12 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
+  "yon|1c627186aa": {
+   "link": "https://www.akakce.com/r/?pr=1302319509&vd=10694&pg=1604097454",
+   "magaza": "Pazarama",
+   "satici": "exbilisim",
+   "urun": "910-007562"
+  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
