@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T19:42+03:00",
+ "guncelleme": "2026-12-20T20:24+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -282,8 +282,8 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 3294.0,
-      "ts": "2026-12-20T18:07"
+      "fiyat": 3295.0,
+      "ts": "2026-12-19T22:32"
      },
      "fark": 25.2
     },
