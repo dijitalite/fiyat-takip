@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T14:52+03:00",
+ "guncelleme": "2026-12-20T14:55+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -140,7 +140,7 @@
     "en_dusuk": 2754.2,
     "en_dusuk_ts": "2026-12-19T14:55",
     "en_yuksek": 2856.0,
-    "dun": 2755.2,
+    "dun": 2754.2,
     "degisim_sayisi": 11,
     "seri": [
      [
@@ -229,7 +229,7 @@
      "satici": "",
      "fiyat": 2975.0,
      "stokta": true,
-     "son": "2026-12-20T13:49+03:00",
+     "son": "2026-12-20T14:55+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -540,17 +540,17 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 6504.0,
+     "fiyat": 6474.95,
      "stokta": true,
-     "son": "2026-12-20T13:49+03:00",
+     "son": "2026-12-20T14:55+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 6431.49,
-      "ts": "2026-12-19T21:23"
+      "fiyat": 6504.0,
+      "ts": "2026-12-20T11:00"
      },
-     "fark": 5.8
+     "fark": 5.4
     },
     {
      "magaza": "hepsiburada.com",
@@ -635,7 +635,7 @@
      "satici": "exbilisim",
      "fiyat": 7039.0,
      "stokta": true,
-     "son": "2026-12-20T13:48+03:00",
+     "son": "2026-12-20T14:55+03:00",
      "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -756,7 +756,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T13:48+03:00",
+     "son": "2026-12-20T14:55+03:00",
      "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
