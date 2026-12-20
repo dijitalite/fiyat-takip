@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:54+03:00",
+ "guncelleme": "2026-12-20T15:56+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1088,18 +1088,18 @@
    "en_dusuk": 1233.95,
    "en_dusuk_magaza": "etsy.com",
    "gecmis": {
-    "ilk": 1289.55,
+    "ilk": 1265.0,
     "ilk_ts": "2026-12-20T15:54",
     "simdi": 1233.95,
-    "en_dusuk": 1289.55,
+    "en_dusuk": 1265.0,
     "en_dusuk_ts": "2026-12-20T15:54",
-    "en_yuksek": 1289.55,
+    "en_yuksek": 1265.0,
     "dun": null,
     "degisim_sayisi": 0,
     "seri": [
      [
       "2026-12-20T15:54",
-      1289.55
+      1265.0
      ]
     ]
    },
@@ -1122,26 +1122,50 @@
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
-     "fiyat": 1699.0,
+     "fiyat": 1265.0,
      "stokta": true,
-     "son": "2026-12-20T15:54+03:00",
-     "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB",
+     "son": "2026-12-20T15:56+03:00",
+     "url": "https://www.hepsiburada.com/tangle-teezer-mini-ultimate-detangler-satin-pink-chrome-sac-fircasi-tarak-mini-boy-pm-HBC0000HKXII0",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 37.7
+     "fark": 2.5
     },
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 5817.5,
+     "fiyat": 1355.8,
      "stokta": true,
-     "son": "2026-12-20T15:54+03:00",
-     "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878",
+     "son": "2026-12-20T15:56+03:00",
+     "url": "https://www.trendyol.com/moon-dancer/chrome-hearts-essential-baskili-oversize-hoodie-100-pamuk-3-iplik-sardonlu-unisex-kapusonlu-sweatshirt-p-1199709771",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 371.5
+     "fark": 9.9
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 1422.05,
+     "stokta": true,
+     "son": "2026-12-20T15:56+03:00",
+     "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 15.2
+    },
+    {
+     "magaza": "amazon.com.tr",
+     "satici": "",
+     "fiyat": 4000.0,
+     "stokta": true,
+     "son": "2026-12-20T15:56+03:00",
+     "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 224.2
     },
     {
      "magaza": "boyner.com.tr",
@@ -1156,36 +1180,12 @@
      "fark": 371.5
     },
     {
-     "magaza": "amazon.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "teknosa.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
      "url": "https://www.teknosa.com/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.n11.com/urun/shark-super-chrome-tiras-bicagi-10-adet-5li-kutu-50-adet-cift-kenarli-yaprak-jilet-139119762",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,

@@ -71,7 +71,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T15:54:02+03:00",
+ "ev_ajan_son": "2026-12-20T15:55:31+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1719,7 +1719,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T15:54+03:00",
+ "last_check": "2026-12-20T15:56+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1865,12 +1865,36 @@
   },
   "05dd6d94a6": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 4000.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 4000.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:54:20+03:00",
    "id": "05dd6d94a6",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 4000.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "Azzaro Chrome Edt 100 ML Erkek Parfüm : Amazon.com.tr: Kişisel Bakım ve Kozmetik",
    "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU"
   },
   "066944acc1": {
@@ -2216,12 +2240,36 @@
   },
   "0c4b7cd8c0": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1669.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 1669.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:54:28+03:00",
    "id": "0c4b7cd8c0",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1669.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Tangle Teezer Ultimate Detangler Saç Fırçası-Tarak Düz ve Kıvırcık Saçlar için Chrome Choc Bronze",
    "url": "https://www.hepsiburada.com/tangle-teezer-ultimate-detangler-chrome-choc-bronze-5060926685991-pm-HBC00007SNERG"
   },
   "111cf560af": {
@@ -2584,12 +2632,36 @@
   },
   "1b98b0f2ac": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1265.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 1265.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:54:36+03:00",
    "id": "1b98b0f2ac",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1265.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Tangle Teezer Mini Ultimate Detangler Satin Pink Chrome Saç Fırçası-Tarak / Mini",
    "url": "https://www.hepsiburada.com/tangle-teezer-mini-ultimate-detangler-satin-pink-chrome-sac-fircasi-tarak-mini-boy-pm-HBC0000HKXII0"
   },
   "1bc6078591": {
@@ -2643,12 +2715,36 @@
   },
   "1d44cff6ed": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 237.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 237.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:54:46+03:00",
    "id": "1d44cff6ed",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 237.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Shark Super Chrome Tıraş Bıçağı 10 Adet 5'li Kutu 50 Adet Çift Kenarlı Yaprak Jilet Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/shark-super-chrome-tiras-bicagi-10-adet-5li-kutu-50-adet-cift-kenarli-yaprak-jilet-139119762"
   },
   "1f023597d1": {
@@ -2744,12 +2840,36 @@
   },
   "2199b7e59c": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1673.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1673.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:54:53+03:00",
    "id": "2199b7e59c",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1673.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Tangle Teezer Ultimate Detangler Chrome Champagne Gold Islak & Kuru Düz ve Kıvırcık Saçlar için Saç Fırçası-Tarak",
    "url": "https://www.trendyol.com/tangle-teezer/ultimate-detangler-chrome-champagne-gold-islak-kuru-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-p-887972886"
   },
   "21a0ae4ba9": {
@@ -3085,12 +3205,36 @@
   },
   "2b97b6df67": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1422.05,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1422.05,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:55:02+03:00",
    "id": "2b97b6df67",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1422.05,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Ultimate Detangler Chrome After Party Pink Pembe Düz Ve Kıvırcık Saçlar İçin Saç Fırçası Tarak Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225"
   },
   "2c786592ca": {
@@ -4196,12 +4340,36 @@
   },
   "44dbadcebc": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1355.8,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1355.8,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:55:09+03:00",
    "id": "44dbadcebc",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1355.8,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Moon Dancer Chrome Hearts Essential Baskılı Oversize Hoodie %100 Pamuk 3 İplik Şardonlu Unisex Kapüşonlu Sweatshirt",
    "url": "https://www.trendyol.com/moon-dancer/chrome-hearts-essential-baskili-oversize-hoodie-100-pamuk-3-iplik-sardonlu-unisex-kapusonlu-sweatshirt-p-1199709771"
   },
   "44e3e25a07": {
@@ -4459,12 +4627,36 @@
   },
   "51e862ac73": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 3799.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 3799.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:55:17+03:00",
    "id": "51e862ac73",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 3799.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Karaca Gastro Dem 2 in 1 Inox Çay Makinesi ve Su Isıtıcı Chrome",
    "url": "https://www.trendyol.com/karaca/gastro-dem-2-in-1-inox-cay-makinesi-ve-su-isitici-chrome-p-863303458"
   },
   "5255dec168": {
@@ -5194,12 +5386,36 @@
   },
   "6b7365918f": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 538.23,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "sayfa metni": {
+     "fiyat": 538.23,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:55:24+03:00",
    "id": "6b7365918f",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 538.23,
+     "satici": "sayfa metni",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "bovken Chrome Thorn Gotik Logo Baskılı Erkek Oversize Tişört - Fiyatı",
    "url": "https://www.trendyol.com/bovken/chrome-thorn-gotik-logo-baskili-erkek-oversize-tisort-p-1252582266"
   },
   "6ba5f31a21": {
@@ -6353,12 +6569,36 @@
   },
   "908af3b514": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1505.7,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1505.7,
+     "stokta": true,
+     "zaman": "2026-12-20T15:56+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:55:31+03:00",
    "id": "908af3b514",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:56+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1505.7,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "n11.com",
+   "title": "Tangle Teezer Ultimate Detangler Chrome Champagne Gold Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/tangle-teezer-ultimate-detangler-chrome-champagne-gold-117586288"
   },
   "90aa40489a": {
@@ -7078,6 +7318,17 @@
    "store": "hepsiburada.com",
    "title": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz",
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
+  },
+  "a7f69f4a1e": {
+   "added": "2026-12-20T15:56+03:00",
+   "ev": true,
+   "id": "a7f69f4a1e",
+   "product": "CHROME",
+   "satici_adi": "şahanestore",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225?magaza=sahanestore"
   },
   "a9823cc324": {
    "added": "2026-12-12T23:27+03:00",
@@ -8708,6 +8959,28 @@
    "status": "approved",
    "store": "tr.beincrypto.com",
    "url": "https://tr.beincrypto.com/fiyat/chrome-cat/price-prediction/"
+  },
+  "c77bf196af": {
+   "added": "2026-12-20T15:56+03:00",
+   "ev": true,
+   "id": "c77bf196af",
+   "product": "CHROME",
+   "satici_adi": "celebiistore",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225?magaza=celebiistore"
+  },
+  "c7f209151b": {
+   "added": "2026-12-20T15:56+03:00",
+   "ev": true,
+   "id": "c7f209151b",
+   "product": "CHROME",
+   "satici_adi": "YıldızMağazacılık",
+   "source": "diğer satıcı",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225?magaza=yildizmagazacilik"
   },
   "c864af3af8": {
    "added": "2026-12-20T15:05+03:00",

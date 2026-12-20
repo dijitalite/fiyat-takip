@@ -7,46 +7,10 @@
    "magaza": "cimri"
   },
   {
-   "id": "05dd6d94a6",
-   "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU",
-   "urun": "CHROME",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "0c4b7cd8c0",
-   "url": "https://www.hepsiburada.com/tangle-teezer-ultimate-detangler-chrome-choc-bronze-5060926685991-pm-HBC00007SNERG",
-   "urun": "CHROME",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "19b78a958e",
    "url": "https://www.teknosa.com/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449",
    "urun": "CHROME",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "1b98b0f2ac",
-   "url": "https://www.hepsiburada.com/tangle-teezer-mini-ultimate-detangler-satin-pink-chrome-sac-fircasi-tarak-mini-boy-pm-HBC0000HKXII0",
-   "urun": "CHROME",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "1d44cff6ed",
-   "url": "https://www.n11.com/urun/shark-super-chrome-tiras-bicagi-10-adet-5li-kutu-50-adet-cift-kenarli-yaprak-jilet-139119762",
-   "urun": "CHROME",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "2199b7e59c",
-   "url": "https://www.trendyol.com/tangle-teezer/ultimate-detangler-chrome-champagne-gold-islak-kuru-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-p-887972886",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "2b97b6df67",
-   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225",
-   "urun": "CHROME",
-   "magaza": "n11.com"
   },
   {
    "id": "3b54f606a3",
@@ -55,22 +19,10 @@
    "magaza": "pttavm.com"
   },
   {
-   "id": "44dbadcebc",
-   "url": "https://www.trendyol.com/moon-dancer/chrome-hearts-essential-baskili-oversize-hoodie-100-pamuk-3-iplik-sardonlu-unisex-kapusonlu-sweatshirt-p-1199709771",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "4b248a1395",
    "url": "https://www.teknosa.com/karaca-robotea-pro-4-in-1-black-chrome-konusan-cam-cay-makinesi-p-786920883",
    "urun": "CHROME",
    "magaza": "teknosa.com"
-  },
-  {
-   "id": "51e862ac73",
-   "url": "https://www.trendyol.com/karaca/gastro-dem-2-in-1-inox-cay-makinesi-ve-su-isitici-chrome-p-863303458",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
   },
   {
    "id": "54d6bc2169",
@@ -91,12 +43,6 @@
    "magaza": "mediamarkt.com.tr"
   },
   {
-   "id": "6b7365918f",
-   "url": "https://www.trendyol.com/bovken/chrome-thorn-gotik-logo-baskili-erkek-oversize-tisort-p-1252582266",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
-  },
-  {
    "id": "7d0452fc62",
    "url": "https://www.mediamarkt.com.tr/tr/product/_se-electronics-v7-chrome-mikrofon-190656723.html",
    "urun": "CHROME",
@@ -107,12 +53,6 @@
    "url": "https://www.idefix.com/voit-chrome-yuzucu-gozlugu-mavi-p-6549775",
    "urun": "CHROME",
    "magaza": "idefix.com"
-  },
-  {
-   "id": "908af3b514",
-   "url": "https://www.n11.com/urun/tangle-teezer-ultimate-detangler-chrome-champagne-gold-117586288",
-   "urun": "CHROME",
-   "magaza": "n11.com"
   },
   {
    "id": "931782a143",
@@ -191,6 +131,24 @@
    "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-834-464-mm-akilli-saat-dark-chrome-185580931.html",
    "urun": "CHROME",
    "magaza": "mediamarkt.com.tr"
+  },
+  {
+   "id": "c7f209151b",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225?magaza=yildizmagazacilik",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "a7f69f4a1e",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225?magaza=sahanestore",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "c77bf196af",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225?magaza=celebiistore",
+   "urun": "CHROME",
+   "magaza": "n11.com"
   },
   {
    "id": "yon|045905e38a",
@@ -487,8 +445,20 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "05dd6d94a6",
+   "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU",
+   "urun": "CHROME",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "066944acc1",
    "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB",
+   "urun": "CHROME",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "0c4b7cd8c0",
+   "url": "https://www.hepsiburada.com/tangle-teezer-ultimate-detangler-chrome-choc-bronze-5060926685991-pm-HBC00007SNERG",
    "urun": "CHROME",
    "magaza": "hepsiburada.com"
   },
@@ -583,6 +553,18 @@
    "magaza": "n11.com"
   },
   {
+   "id": "1d44cff6ed",
+   "url": "https://www.n11.com/urun/shark-super-chrome-tiras-bicagi-10-adet-5li-kutu-50-adet-cift-kenarli-yaprak-jilet-139119762",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "2b97b6df67",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
    "id": "1f87f4fd03",
    "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
    "urun": "T151.422.11.351.00",
@@ -611,6 +593,18 @@
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
    "urun": "910-007562",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "2199b7e59c",
+   "url": "https://www.trendyol.com/tangle-teezer/ultimate-detangler-chrome-champagne-gold-islak-kuru-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-p-887972886",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "44dbadcebc",
+   "url": "https://www.trendyol.com/moon-dancer/chrome-hearts-essential-baskili-oversize-hoodie-100-pamuk-3-iplik-sardonlu-unisex-kapusonlu-sweatshirt-p-1199709771",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
   },
   {
    "id": "21b3a3059f",
@@ -845,18 +839,6 @@
    "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
    "urun": "910-007562",
    "magaza": "xaser.com.tr"
-  },
-  {
-   "id": "92d9299288",
-   "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "dba56db81e",
-   "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
   },
   {
    "id": "a1f10195b6",
