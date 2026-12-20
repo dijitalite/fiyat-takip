@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T13:10+03:00",
+ "guncelleme": "2026-12-20T13:14+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -667,6 +667,18 @@
      "fark": -3.2
     },
     {
+     "magaza": "nevaelektronik.net",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.nevaelektronik.net/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse",
+     "durum": "bekliyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
      "magaza": "gamemar.com",
      "satici": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
      "fiyat": 6544.98,
@@ -732,7 +744,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T12:06+03:00",
+     "son": "2026-12-20T13:14+03:00",
      "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
