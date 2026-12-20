@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-20T14:50:44+03:00",
+  "ts": "2026-12-20T14:52:11+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 60
+  "okunan": 70
  },
  "okumalar": {
   "ara|T1514221135100|hepsiburada": {
@@ -8790,6 +8790,365 @@
     {
      "raw": {
       "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "aran|T151.422.11.351.00|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar",
+   "ts": "2026-12-20T14:51:01+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"tissot solar\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"BIX 25W Katlanabilir Taşınabilir IP67 Suya Dayanıklı USB-A ve USB-C Kamp Karavan Outdoor Şarj Paneli Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_183180265\",\"offers\":{\"@type\":\"Offer\",\"price\":3826,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bix-25w-katlanabilir-tasinabilir-ip67-suya-dayanikli-usb-a-ve-usb-c-kamp-karavan-outdoor-sarj-paneli-gunes-paneli-183179840.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"BIX 60W Katlanabilir Taşınabilir IP67 Suya Dayanıklı USB-A USB-C ve DC Power Station Uyumlu Kamp Karavan Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_183180286\",\"offers\":{\"@type\":\"Offer\",\"price\":6616,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bix-60w-katlanabilir-tasinabilir-ip67-suya-dayanikli-usb-a-usb-c-ve-dc-power-station-uyumlu-kamp-karavan-gunes-paneli-183179811.html\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"BIX 100W Katlanabilir Taşınabilir USB-A Type-C DC Power Station Uyumlu Konnektör Kit Outdoor Kamp Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_183180139\",\"offers\":{\"@type\":\"Offer\",\"price\":10696,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bix-100w-katlanabilir-tasinabilir-usb-a-type-c-dc-power-station-uyumlu-konnektor-kit-outdoor-kamp-gunes-paneli-183179817.html\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"BIX 200W Katlanabilir Taşınabilir USB-A Type-C DC Power Station Uyumlu Konnektör Kit Dahil Outdoor Kamp Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_183179897\",\"offers\":{\"@type\":\"Offer\",\"price\":19401,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bix-200w-katlanabilir-tasinabilir-usb-a-type-c-dc-power-station-uyumlu-konnektor-kit-dahil-outdoor-kamp-gunes-paneli-183179803.html\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"BLUETTI PV100 100W Taşınabilir Katlanabilir Yüksek Verimli Monokristal Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_189101461\",\"offers\":{\"@type\":\"Offer\",\"price\":11999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_bluetti-pv100-100w-tasinabilir-katlanabilir-yuksek-verimli-monokristal-gunes-paneli-189101452.html\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"SOLARIS KIP4570 Manuel 2000 W 2000 W Konvektör Isıtıcı Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_183908659\",\"offers\":{\"@type\":\"Offer\",\"price\":3365,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_solaris-kip4570-manuel-2000-w-2000-w-konvektor-isitici-beyaz-183908626.html\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"SOLARIS Manuel KIP4570M25 2500 W Konvektör Isıtıcı Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_182653082\",\"offers\":{\"@type\":\"Offer\",\"price\":3700,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_solaris-manuel-kip4570m25-2500-w-konvektor-isitici-beyaz-182652911.html\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"ANTIQ Gusto Serisi Tek Grill Camlı Elektrikli Barbekü Inox\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_177408966\",\"offers\":{\"@type\":\"Offer\",\"price\":33449,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_antiq-gusto-serisi-tek-grill-camli-elektrikli-barbeku-inox-177408697.html\"}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"ANTIQ Gusto Serisi Tek Düz Camlı Elektrikli Barbekü Inox\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_177408935\",\"offers\":{\"@type\":\"Offer\",\"price\":30499,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_antiq-gusto-serisi-tek-duz-camli-elektrikli-barbeku-inox-177408681.html\"}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"SOLARIS KIP4550E10 B Dijital 1000 W 2500 W Konvektör Isıtıcı Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_183908659\",\"offers\":{\"@type\":\"Offer\",\"price\":3805,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_solaris-kip4550e10-b-dijital-1000-w-2500-w-konvektor-isitici-beyaz-183920237.html\"}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"LEXIP Lexron 175W Polikristal Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_172530925\",\"offers\":{\"@type\":\"Offer\",\"price\":7221.6,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_lexip-lexron-175w-polikristal-gunes-paneli-172529183.html\"}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"LEXIP Lexron 55W Monokristal Güneş Paneli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_172531145\",\"offers\":{\"@type\":\"Offer\",\"price\":3366,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_lexip-lexron-55w-monokristal-gunes-paneli-172529255.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nMediaMarkt’ta Randevulu Hizmetler\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\ntissot solar için 12 arama sonucu\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nBIX 25W Katlanabilir Taşınabilir IP67 Suya Dayanıklı USB-A ve USB-C Kamp Karavan Outdoor Şarj Paneli Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 28.12.2026 - 30.12.2026\n₺3.826,–\n₺3826,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.275,33\n\nSatış ve sevkiyat Teknostore\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBIX 60W Katlanabilir Taşınabilir IP67 Suya Dayanıklı USB-A USB-C ve DC Power Station Uyumlu Kamp Karavan Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 28.12.2026 - 30.12.2026\n₺6.616,–\n₺6616,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.205,33\n\nSatış ve sevkiyat Teknostore\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBIX 100W Katlanabilir Taşınabilir USB-A Type-C DC Power Station Uyumlu Konnektör Kit Outdoor Kamp Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 28.12.2026 - 30.12.2026\n₺10.696,–\n₺10696,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺3.565,33\n\nSatış ve sevkiyat Teknostore\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBIX 200W Katlanabilir Taşınabilir USB-A Type-C DC Power Station Uyumlu Konnektör Kit Dahil Outdoor Kamp Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 28.12.2026 - 30.12.2026\n₺19.401,–\n₺19401,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺6.467,–\n\nSatış ve sevkiyat Teknostore\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nBLUETTI PV100 100W Taşınabilir Katlanabilir Yüksek Verimli Monokristal Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n-%16,24\nEn düşük fiyat (10 gün): ₺14.326,–\n₺14326,00\n₺11.999,–\n₺11999,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺3.999,67\n\nSatış ve sevkiyat Mil Enerji\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSOLARIS KIP4570 Manuel 2000 W 2000 W Konvektör Isıtıcı Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺3.365,–\n₺3365,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.121,67\n\nSatış ve sevkiyat İvigo\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSOLARIS Manuel KIP4570M25 2500 W Konvektör Isıtıcı Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺3.700,–\n₺3700,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.233,33\n\nSatış ve sevkiyat İvigo\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nANTIQ Gusto Serisi Tek Grill Camlı Elektrikli Barbekü Inox\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n-%7,59\nEn düşük fiyat (10 gün): ₺36.199,–\n₺36199,00\n₺33.449,–\n₺33449,00\n\nKDV dahil ücretsiz kargo\n\n5 taksitle ödeme ₺6.689,80\n\nSatış ve sevkiyat Antiq\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nANTIQ Gusto Serisi Tek Düz Camlı Elektrikli Barbekü Inox\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n-%7,57\nEn düşük fiyat (10 gün): ₺32.999,–\n₺32999,00\n₺30.499,–\n₺30499,00\n\nKDV dahil ücretsiz kargo\n\n5 taksitle ödeme ₺6.099,80\n\nSatış ve sevkiyat Antiq\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSOLARIS KIP4550E10 B Dijital 1000 W 2500 W Konvektör Isıtıcı Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺3.805,–\n₺3805,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.268,33\n\nSatış ve sevkiyat İvigo\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nLEXIP Lexron 175W Polikristal Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺7.221,60\n₺7221,60\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.407,20\n\nSatış ve sevkiyat Batı Teknoloji\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nLEXIP Lexron 55W Monokristal Güneş Paneli\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺3.366,–\n₺3366,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.122,–\n\nSatış ve sevkiyat Batı Teknoloji\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20solar#mms-search-sort",
+        "Sıralamaya atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_solaris-kip4570-manuel-2000-w-2000-w-konvektor-isitici-beyaz-183908626.html",
+        "SOLARIS KIP4570 Manuel 2000 W 2000 W Konvektör Isıtıcı Beyaz"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_solaris-manuel-kip4570m25-2500-w-konvektor-isitici-beyaz-182652911.html",
+        "SOLARIS Manuel KIP4570M25 2500 W Konvektör Isıtıcı Beyaz"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_solaris-kip4550e10-b-dijital-1000-w-2500-w-konvektor-isitici-beyaz-183920237.html",
+        "SOLARIS KIP4550E10 B Dijital 1000 W 2500 W Konvektör Isıtıcı Beyaz"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|T151.422.11.351.00|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/T151.422.11.351.00\/",
+   "ts": "2026-12-20T14:51:10+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T151.422.11.351.00 Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\nT151.422.11.351.00 aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/T151.422.11.351.00\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FT151.422.11.351.00%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FT151.422.11.351.00%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T151.422.11.351.00\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T151.422.11.351.00\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T151.422.11.351.00\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T151.422.11.351.00\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "arak|T151.422.11.351.00|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/",
+   "ts": "2026-12-20T14:51:17+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T1514221135100 Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\nT1514221135100 aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FT1514221135100%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FT1514221135100%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|T151.422.11.351.00|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20solar\/",
+   "ts": "2026-12-20T14:51:24+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot solar Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\ntissot solar aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20solar\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2Ftissot%2520solar%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2Ftissot%2520solar%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20solar\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20solar\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20solar\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20solar\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|T151.422.11.351.00|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=T151.422.11.351.00",
+   "ts": "2026-12-20T14:51:32+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T151.422.11.351.00",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=T151.422.11.351.00\",\"query-input\":\"required name=T151.422.11.351.00\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\nT151.422.11.351.00 arama sonuçları\n1 sonuç listeleniyor\nTissot Prc100 Solar Bayan Kol Saati T151.822.11.351.00\n43.632,\n63 TL\n1 üründen 1 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=T151.422.11.351.00",
+      "links": [],
+      "git": []
+     }
+    }
+   ]
+  },
+  "arak|T151.422.11.351.00|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=T1514221135100",
+   "ts": "2026-12-20T14:51:39+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T1514221135100",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=T1514221135100\",\"query-input\":\"required name=T1514221135100\"}}",
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"Organization\",\"name\":\"idefix\",\"url\":\"https:\/\/www.idefix.com\",\"logo\":\"https:\/\/www.idefix.com\/images\/app-icons\/logo.svg\",\"sameAs\":[\"https:\/\/tr-tr.facebook.com\/idefixcom\/\",\"https:\/\/www.instagram.com\/idefix\/\",\"https:\/\/twitter.com\/idefix\/\",\"https:\/\/www.youtube.com\/c\/idefix\"],\"contactPoint\":[{\"@type\":\"ContactPoint\",\"telephone\":\"0850-266-06-06\",\"contactType\":\"customer service\",\"areaServed\":\"TR\",\"availableLanguage\":\"TR\"},{\"@type\":\"ContactPoint\",\"telephone\":\"0850-266-06-06\",\"contactType\":\"customer service\",\"areaServed\":\"EN\",\"availableLanguage\":\"EN\"}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\n“T1514221135100” için arama sonuçları\nAradığınız kriterlere uygun ürün bulunamadı. Yeniden arayabilir ya da ana menüyü kullanarak istediğiniz ürünü ya da kategoriyi bulabilirsiniz.\nAna Sayfaya Dön\nNeden idefix?\nKolay İade\n\nSiparişinizi teslim aldığınız tarihten itibaren 14 gün içinde iade edebilir, iade sürecinin tamamlanmasının ardındansa ödemenizi hızla geri alabilirsiniz.\n\nMüşteri Odaklı Deneyim\n\nKullanıcı dostu ara yüzümüz tüm ihtiyaçlarınıza eksiksiz yanıt verebilmek için tasarlandı. Deneyiminizi uçtan uca kusursuz kılmak adına çağrı merkezimiz ve canlı destek hattımızla ihtiyaç duyduğunuz her anda yanınızdayız!\n\nHızlı ve Sorunsuz Teslimat\n\nSiparişlerinizin bir an önce ulaşması için sabırsızlandığınızın farkındayız. Sunduğumuz farklı teslimat seçenekleri arasından size en uygununu belirlemeniz, siparişinizi olabildiğince çabuk veya dilediğiniz zaman aralığında sorunsuz bir biçimde teslim etmemiz için yeterli.\n\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=T1514221135100",
+      "links": [],
+      "git": []
+     }
+    }
+   ]
+  },
+  "aran|T151.422.11.351.00|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=tissot%20solar",
+   "ts": "2026-12-20T14:51:46+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot solar",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=tissot%20solar\",\"query-input\":\"required name=tissot solar\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\ntissot solar arama sonuçları\n2 sonuç listeleniyor\nTissot Prc100 Solar Bayan Kol Saati T151.822.11.351.00\n43.632,\n63 TL\nTissot Prc 100 Solar Erkek Kol Saati T151.422.11.091.00\n43.632,\n63 TL\n2 üründen 2 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=tissot%20solar",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091#sortId=34588091",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186#sortId=34588186",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|T151.422.11.351.00|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=T151.422.11.351.00",
+   "ts": "2026-12-20T14:51:55+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "t151.422.11.351.00 | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"t151.422.11.351.00\"\nAradığınız kelimeyle herhangi bir ürün bulunamadı.\nYazdığınız kelimeyi kontrol ederek tekrar arayabilirsiniz veya sizlere uygun kategorileri ziyaret edebilirsiniz\nPopüler Kategoriler\nKadın Sneakers\nKadın Omuz Çantası\nErkek Sneakers\nKadın Elbise\nPopüler Aramalar\nÇanta\nAksesuar\nAyakkabı\nKADIN\nERKEK\nÇOCUK\nKOZMETİK\nEV\nYAŞAM\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=T151.422.11.351.00",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3DT151.422.11.351.00&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "arak|T151.422.11.351.00|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=T1514221135100",
+   "ts": "2026-12-20T14:52:02+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "t1514221135100 | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"t1514221135100\"\nAradığınız kelimeyle herhangi bir ürün bulunamadı.\nYazdığınız kelimeyi kontrol ederek tekrar arayabilirsiniz veya sizlere uygun kategorileri ziyaret edebilirsiniz\nPopüler Kategoriler\nKadın Sneakers\nKadın Omuz Çantası\nErkek Sneakers\nKadın Elbise\nPopüler Aramalar\nÇanta\nAksesuar\nAyakkabı\nKADIN\nERKEK\nÇOCUK\nKOZMETİK\nEV\nYAŞAM\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=T1514221135100",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3DT1514221135100&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "aran|T151.422.11.351.00|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=tissot%20solar",
+   "ts": "2026-12-20T14:52:11+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot solar | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"tissot solar\"\nAradığınız kelimeyle herhangi bir ürün bulunamadı.\nYazdığınız kelimeyi kontrol ederek tekrar arayabilirsiniz veya sizlere uygun kategorileri ziyaret edebilirsiniz\nPopüler Kategoriler\nKadın Sneakers\nKadın Omuz Çantası\nErkek Sneakers\nKadın Elbise\nPopüler Aramalar\nÇanta\nAksesuar\nAyakkabı\nKADIN\nERKEK\nÇOCUK\nKOZMETİK\nEV\nYAŞAM\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=tissot%20solar",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3Dtissot%2520solar&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ]
+      ],
+      "git": []
      }
     }
    ]
