@@ -71,13 +71,13 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T15:51:10+03:00",
+ "ev_ajan_son": "2026-12-20T15:52:35+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
   "A700W-1ADF": "2026-12-20T15:06+03:00",
   "BULOVA 98K112": "2026-12-14T23:40+03:00",
-  "CHROME": "2026-12-20T15:52+03:00",
+  "CHROME": "2026-12-20T15:53+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LBV": "2026-12-20T15:12+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
@@ -99,8 +99,13 @@
   "arak|T151.422.11.351.00|vatan": "2026-12-20T14:51:17+03:00",
   "aran|CHROME|amazon": "2026-12-20T15:50:47+03:00",
   "aran|CHROME|hepsiburada": "2026-12-20T15:50:15+03:00",
+  "aran|CHROME|idefix": "2026-12-20T15:52:35+03:00",
+  "aran|CHROME|mediamarkt": "2026-12-20T15:52:05+03:00",
   "aran|CHROME|n11": "2026-12-20T15:51:10+03:00",
+  "aran|CHROME|pttavm": "2026-12-20T15:51:27+03:00",
+  "aran|CHROME|teknosa": "2026-12-20T15:51:47+03:00",
   "aran|CHROME|trendyol": "2026-12-20T15:50:32+03:00",
+  "aran|CHROME|vatan": "2026-12-20T15:52:20+03:00",
   "aran|T151.422.11.351.00|amazon": "2026-12-20T14:43:25+03:00",
   "aran|T151.422.11.351.00|beymen": "2026-12-20T14:52:11+03:00",
   "aran|T151.422.11.351.00|hepsiburada": "2026-12-20T14:42:54+03:00",
@@ -163,8 +168,13 @@
   "ara|BULOVA 98K112|vatan": "2026-12-14T23:40:00+03:00",
   "ara|CHROME|amazon": "2026-12-20T15:50:39+03:00",
   "ara|CHROME|hepsiburada": "2026-12-20T15:50:06+03:00",
+  "ara|CHROME|idefix": "2026-12-20T15:52:28+03:00",
+  "ara|CHROME|mediamarkt": "2026-12-20T15:51:57+03:00",
   "ara|CHROME|n11": "2026-12-20T15:50:58+03:00",
+  "ara|CHROME|pttavm": "2026-12-20T15:51:21+03:00",
+  "ara|CHROME|teknosa": "2026-12-20T15:51:37+03:00",
   "ara|CHROME|trendyol": "2026-12-20T15:50:24+03:00",
+  "ara|CHROME|vatan": "2026-12-20T15:52:13+03:00",
   "ara|L41731600|amazon": "2026-12-13T20:51:12+03:00",
   "ara|L41731600|beymen": "2026-12-13T20:52:10+03:00",
   "ara|L41731600|hepsiburada": "2026-12-13T20:50:58+03:00",
@@ -1704,7 +1714,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T15:52+03:00",
+ "last_check": "2026-12-20T15:53+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2496,6 +2506,16 @@
    "status": "approved",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/casio-a700w-1adf-casio-a700w-1adf-erkek-kol-saati-pm-HBC0000HF9YSO"
+  },
+  "19b78a958e": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "19b78a958e",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449"
   },
   "1a8cba0279": {
    "added": "2026-12-14T02:36+03:00",
@@ -3697,6 +3717,16 @@
    "title": "Logitech MX Master 4 Grafit Kablosu Mouse ",
    "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873"
   },
+  "3b54f606a3": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "3b54f606a3",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/db-chrome-dacia-duster-cam-citasi-nikelaji-2010-2017-4-parca-paslanmaz-celik-p-975304227"
+  },
   "3d13ab1630": {
    "added": "2026-12-13T21:00+03:00",
    "cand_count": 0,
@@ -4229,6 +4259,16 @@
    "title": "Casio A700W-1ADF Kol Saati",
    "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36"
   },
+  "4b248a1395": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "4b248a1395",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/karaca-robotea-pro-4-in-1-black-chrome-konusan-cam-cay-makinesi-p-786920883"
+  },
   "4ce61ced57": {
    "added": "2026-12-15T14:48+03:00",
    "cand_count": 0,
@@ -4570,6 +4610,16 @@
    "title": "MLE.41910.LBV Mondaine Doppio Solar Erkek Kol Saati Fiyatları ve özellikleri, kampanya, indirim",
    "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati"
   },
+  "54d6bc2169": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "54d6bc2169",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/zippo-207-regular-street-chrome-cakmak-p-1330962"
+  },
   "550464d38e": {
    "added": "2026-12-13T23:05+03:00",
    "id": "550464d38e",
@@ -4750,6 +4800,16 @@
    "status": "approved",
    "store": "watchcharts.com",
    "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview"
+  },
+  "61d63ec80a": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "61d63ec80a",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/karaca-gastro-grill-glass-premium-2400-w-black-chrome-tost-makinesi-p-786692230"
   },
   "627765cd54": {
    "added": "2026-12-13T23:04+03:00",
@@ -5040,6 +5100,16 @@
    "store": "idefix.com",
    "title": "Casio Unisex Retro Kol Saati A700W-1ADF",
    "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=19040"
+  },
+  "6b5902c506": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "6b5902c506",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "mediamarkt.com.tr",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_acer-chromebook-spin-512-dokunmatik-ekran-chrome-os-intel-celeron-n4500-8-gb-ram-64-gb-emmc-12-inc-google-chromeos-laptop-siyah-189384303.html"
   },
   "6b7365918f": {
    "added": "2026-12-20T15:52+03:00",
@@ -5705,6 +5775,26 @@
    "title": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF"
   },
+  "7d0452fc62": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "7d0452fc62",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "mediamarkt.com.tr",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_se-electronics-v7-chrome-mikrofon-190656723.html"
+  },
+  "7d216ae630": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "7d216ae630",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/voit-chrome-yuzucu-gozlugu-mavi-p-6549775"
+  },
   "7d348ac9b7": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 1,
@@ -6328,6 +6418,16 @@
    "store": "trendyol.com",
    "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878"
   },
+  "931782a143": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "931782a143",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/db-chrome-ford-connect-cam-citasi-nikelaji-2002-2014-2-parca-p-celik-p-975298578"
+  },
   "93cff73fb2": {
    "added": "2026-12-15T22:13+03:00",
    "cand_count": 0,
@@ -6672,6 +6772,16 @@
    "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/dp/B0DQF23WPD?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+  },
+  "9f0d139a83": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "9f0d139a83",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "mediamarkt.com.tr",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-823-461-mm-akilli-saat-chrome-185580933.html"
   },
   "9f46681515": {
    "added": "2026-12-14T23:40+03:00",
@@ -7037,6 +7147,16 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Azzaro-Chrome-Legend-Erkek-Parf%C3%BCm%C3%BC/dp/B0CTHXYDYD"
   },
+  "ab4f873051": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "ab4f873051",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/rasasi-hawas-for-him-chrome-edp-100-ml-erkek-parfum-p-27010836"
+  },
   "ab5976adde": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 0,
@@ -7122,6 +7242,16 @@
    "store": "pttavm.com",
    "title": "Casio A700W-1ADF Erkek Kol Saati",
    "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812"
+  },
+  "aba68b88d1": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "aba68b88d1",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/woc-chrome-dacia-duster-krom-cam-citasi-2010-2017-4-parca-paslanmaz-celik-p-975260799"
   },
   "ac2ffcbb47": {
    "added": "2026-12-15T11:27+03:00",
@@ -8053,6 +8183,16 @@
    "store": "hepsiburada.com",
    "title": "The North Face  Clyffe Mıd Insulated Su Geçirmez Ayakkabı",
    "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-su-gecirmez-ayakkabi-nf0a8d8xkx71-p-HBCV0000A3CLW3"
+  },
+  "b959c7a28a": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "b959c7a28a",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/db-chrome-fiat-doblo-surgulu-kapi-cita-nikelaji-2010-2023-2-parca-p-celik-p-975298158"
   },
   "b9a8746f4e": {
    "added": "2026-12-13T21:54+03:00",
@@ -9410,6 +9550,16 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Shark-Super-Chrome-B%C4%B1%C3%A7a%C4%9F%C4%B1-Yaprak/dp/B0H16GRF9Q"
   },
+  "e9dbfaa2de": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "e9dbfaa2de",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/mosso-chrome-edition-29-jant-20k-hdisk-11-vites-silver-chrome-p-28602113"
+  },
   "eab0c61d15": {
    "added": "2026-12-12T23:51+03:00",
    "cand_count": 0,
@@ -10074,6 +10224,16 @@
    "title": "Logitech 910-007562 Mz Master 4 8 Tuşlu 8000dpi Bluetooth Kablosuz Performans Mouse 00301 Siyah Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945"
   },
+  "f930f56f2f": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "f930f56f2f",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "teknosa.com",
+   "url": "https://www.teknosa.com/fakir-lyric-poem-25mm-sac-masasi-beyaz-rose-chrome-p-120202124"
+  },
   "f963953124": {
    "added": "2026-12-14T23:40+03:00",
    "cand_count": 1,
@@ -10144,6 +10304,16 @@
    "store": "amazon.com.tr",
    "title": "MLE.41910.LDV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FJ8JMD88?condition=NEW"
+  },
+  "fb33eedf64": {
+   "added": "2026-12-20T15:53+03:00",
+   "ev": true,
+   "id": "fb33eedf64",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "mediamarkt.com.tr",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-834-464-mm-akilli-saat-dark-chrome-185580931.html"
   },
   "fb50f51ff7": {
    "added": "2026-12-13T23:04+03:00",
