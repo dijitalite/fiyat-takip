@@ -118,7 +118,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T15:08+03:00",
+     "son": "2026-12-20T16:21+03:00",
      "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -603,17 +603,17 @@
     {
      "magaza": "trendyol.com",
      "satici": "",
-     "fiyat": 6474.95,
+     "fiyat": 6470.0,
      "stokta": true,
-     "son": "2026-12-20T14:55+03:00",
+     "son": "2026-12-20T16:21+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 6504.0,
-      "ts": "2026-12-20T11:00"
+      "fiyat": 6474.95,
+      "ts": "2026-12-20T14:55"
      },
-     "fark": 5.4
+     "fark": 5.3
     },
     {
      "magaza": "hepsiburada.com",
@@ -698,7 +698,7 @@
      "satici": "exbilisim",
      "fiyat": 7039.0,
      "stokta": true,
-     "son": "2026-12-20T14:55+03:00",
+     "son": "2026-12-20T16:21+03:00",
      "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
      "durum": "izleniyor",
      "en_ucuz": false,
