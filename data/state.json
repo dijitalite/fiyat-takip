@@ -71,12 +71,13 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T15:13:45+03:00",
+ "ev_ajan_son": "2026-12-20T15:51:10+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
   "A700W-1ADF": "2026-12-20T15:06+03:00",
   "BULOVA 98K112": "2026-12-14T23:40+03:00",
+  "CHROME": "2026-12-20T15:52+03:00",
   "L41731600": "2026-12-13T20:52+03:00",
   "MLE.41910.LBV": "2026-12-20T15:12+03:00",
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
@@ -96,6 +97,10 @@
   "arak|T151.422.11.351.00|teknosa": "2026-12-20T14:45:04+03:00",
   "arak|T151.422.11.351.00|trendyol": "2026-12-20T14:44:24+03:00",
   "arak|T151.422.11.351.00|vatan": "2026-12-20T14:51:17+03:00",
+  "aran|CHROME|amazon": "2026-12-20T15:50:47+03:00",
+  "aran|CHROME|hepsiburada": "2026-12-20T15:50:15+03:00",
+  "aran|CHROME|n11": "2026-12-20T15:51:10+03:00",
+  "aran|CHROME|trendyol": "2026-12-20T15:50:32+03:00",
   "aran|T151.422.11.351.00|amazon": "2026-12-20T14:43:25+03:00",
   "aran|T151.422.11.351.00|beymen": "2026-12-20T14:52:11+03:00",
   "aran|T151.422.11.351.00|hepsiburada": "2026-12-20T14:42:54+03:00",
@@ -156,6 +161,10 @@
   "ara|BULOVA 98K112|teknosa": "2026-12-14T23:39:40+03:00",
   "ara|BULOVA 98K112|trendyol": "2026-12-14T23:39:10+03:00",
   "ara|BULOVA 98K112|vatan": "2026-12-14T23:40:00+03:00",
+  "ara|CHROME|amazon": "2026-12-20T15:50:39+03:00",
+  "ara|CHROME|hepsiburada": "2026-12-20T15:50:06+03:00",
+  "ara|CHROME|n11": "2026-12-20T15:50:58+03:00",
+  "ara|CHROME|trendyol": "2026-12-20T15:50:24+03:00",
   "ara|L41731600|amazon": "2026-12-13T20:51:12+03:00",
   "ara|L41731600|beymen": "2026-12-13T20:52:10+03:00",
   "ara|L41731600|hepsiburada": "2026-12-13T20:50:58+03:00",
@@ -229,12 +238,14 @@
   "bing|55OLED810": "2026-12-20T15:05:26+03:00",
   "bing|910-007562": "2026-12-20T15:05:32+03:00",
   "bing|A700W-1ADF": "2026-12-20T15:05:19+03:00",
+  "bing|CHROME": "2026-12-20T15:49:56+03:00",
   "bing|MLE.41910.LBV": "2026-12-20T15:11:42+03:00",
   "bing|MSM6M974": "2026-12-20T15:05:13+03:00",
   "bing|T151.422.11.351.00": "2026-12-20T15:05:07+03:00",
   "web|55OLED810": "2026-12-20T15:03:59+03:00",
   "web|910-007562": "2026-12-20T15:04:06+03:00",
   "web|A700W-1ADF": "2026-12-20T15:03:53+03:00",
+  "web|CHROME": "2026-12-20T15:49:49+03:00",
   "web|MLE.41910.LBV": "2026-12-20T15:04:13+03:00",
   "web|MSM6M974": "2026-12-20T15:03:46+03:00",
   "web|T151.422.11.351.00": "2026-12-20T15:03:39+03:00"
@@ -1693,7 +1704,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T15:47+03:00",
+ "last_check": "2026-12-20T15:52+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1836,6 +1847,26 @@
    "store": "trendyol.com",
    "title": "logitech MX Master 4 Kablosuz Mouse Açık Gri - 910-007563",
    "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257"
+  },
+  "05dd6d94a6": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "05dd6d94a6",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU"
+  },
+  "066944acc1": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "066944acc1",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB"
   },
   "0709a07c61": {
    "added": "2026-12-13T00:56+03:00",
@@ -2143,6 +2174,16 @@
    "store": "idefix.com",
    "title": "The North Face Clyffe İzolasyonlu Su Geçirmez Bot NF0A8D8XKX71",
    "url": "https://www.idefix.com/the-north-face-clyffe-izolasyonlu-su-gecirmez-bot-nf0a8d8xkx71-p-17610287"
+  },
+  "0c4b7cd8c0": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "0c4b7cd8c0",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/tangle-teezer-ultimate-detangler-chrome-choc-bronze-5060926685991-pm-HBC00007SNERG"
   },
   "111cf560af": {
    "added": "2026-12-12T15:02+03:00",
@@ -2492,6 +2533,16 @@
    "title": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943"
   },
+  "1b98b0f2ac": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "1b98b0f2ac",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/tangle-teezer-mini-ultimate-detangler-satin-pink-chrome-sac-fircasi-tarak-mini-boy-pm-HBC0000HKXII0"
+  },
   "1bc6078591": {
    "added": "2026-12-17T22:26+03:00",
    "cand_count": 0,
@@ -2540,6 +2591,16 @@
    "status": "pasif",
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/Salomon-Supercross-Outdoor-Ayakkab%C4%B1s%C4%B1-L41731600/dp/B0DLBG2T4Q"
+  },
+  "1d44cff6ed": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "1d44cff6ed",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/shark-super-chrome-tiras-bicagi-10-adet-5li-kutu-50-adet-cift-kenarli-yaprak-jilet-139119762"
   },
   "1f023597d1": {
    "added": "2026-12-14T23:42+03:00",
@@ -2631,6 +2692,16 @@
    "store": "hepsiburada.com",
    "title": "404 Sayfa Bulunamadı! - Hepsiburada",
    "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6"
+  },
+  "2199b7e59c": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "2199b7e59c",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/tangle-teezer/ultimate-detangler-chrome-champagne-gold-islak-kuru-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-p-887972886"
   },
   "21a0ae4ba9": {
    "added": "2026-12-13T20:52+03:00",
@@ -2774,6 +2845,16 @@
    "store": "n11.com",
    "title": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951"
+  },
+  "26995f561e": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "26995f561e",
+   "product": "CHROME",
+   "source": "web araması",
+   "status": "approved",
+   "store": "g2a.com",
+   "url": "https://www.g2a.com/tr/chrome-p10000044972"
   },
   "26d77995e5": {
    "added": "2026-12-13T20:58+03:00",
@@ -2949,6 +3030,16 @@
    "store": "n11.com",
    "title": "Salomon SUPERCROSS 4 GTX Erkek Outdoor Ayakkabı L41731600 Siyah 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-siyah-24862615?magaza=sporvol"
+  },
+  "2b97b6df67": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "2b97b6df67",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225"
   },
   "2c786592ca": {
    "added": "2026-12-17T23:19+03:00",
@@ -4041,6 +4132,26 @@
    "store": "amazon.com.tr",
    "url": "https://www.amazon.com.tr/dp/B0DQF3DSLT?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
   },
+  "44dbadcebc": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "44dbadcebc",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/moon-dancer/chrome-hearts-essential-baskili-oversize-hoodie-100-pamuk-3-iplik-sardonlu-unisex-kapusonlu-sweatshirt-p-1199709771"
+  },
+  "44e3e25a07": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "44e3e25a07",
+   "product": "CHROME",
+   "source": "web araması",
+   "status": "approved",
+   "store": "etsy.com",
+   "url": "https://www.etsy.com/market/chrome_leaf"
+  },
   "4564d0024c": {
    "added": "2026-12-13T23:08+03:00",
    "ev": true,
@@ -4224,6 +4335,16 @@
    "store": "memicioglu.com",
    "title": "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti",
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti"
+  },
+  "51e862ac73": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "51e862ac73",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/karaca/gastro-dem-2-in-1-inox-cay-makinesi-ve-su-isitici-chrome-p-863303458"
   },
   "5255dec168": {
    "added": "2026-12-14T23:40+03:00",
@@ -4919,6 +5040,16 @@
    "store": "idefix.com",
    "title": "Casio Unisex Retro Kol Saati A700W-1ADF",
    "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=19040"
+  },
+  "6b7365918f": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "6b7365918f",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/bovken/chrome-thorn-gotik-logo-baskili-erkek-oversize-tisort-p-1252582266"
   },
   "6ba5f31a21": {
    "added": "2026-12-14T16:24+03:00",
@@ -6049,6 +6180,16 @@
    "title": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji"
   },
+  "908af3b514": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "908af3b514",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/tangle-teezer-ultimate-detangler-chrome-champagne-gold-117586288"
+  },
   "90aa40489a": {
    "added": "2026-12-17T12:13+03:00",
    "cand_count": 0,
@@ -6176,6 +6317,16 @@
    "store": "xaser.com.tr",
    "title": "Logitech MX Master 4 Grafit Kablosu Mouse",
    "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse"
+  },
+  "92d9299288": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "92d9299288",
+   "product": "CHROME",
+   "source": "web araması",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878"
   },
   "93cff73fb2": {
    "added": "2026-12-15T22:13+03:00",
@@ -6630,6 +6781,16 @@
    "title": "Philips Ambilight TV 55OLED810/12 4K UHD OLED 139cm 55\" Smart Dolby Atmos Google TV",
    "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668"
   },
+  "a4623e62e5": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "a4623e62e5",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/bic-chrome-platinum-cift-tarafli-tiras-bicagi-5-x-20li-356148"
+  },
   "a5a6b119dd": {
    "added": "2026-12-13T18:03+03:00",
    "cand_count": 0,
@@ -6752,6 +6913,16 @@
    "store": "chrono24.com.tr",
    "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm"
   },
+  "aa2203c242": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "aa2203c242",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/karaca-robotea-pro-quartz-4-in-1-konusan-cay-makinesi-black-chrome-p-HBCV000054T68B"
+  },
   "aa3e596cbc": {
    "added": "2026-12-20T15:05+03:00",
    "cand_count": 1,
@@ -6855,6 +7026,16 @@
    "store": "n11.com",
    "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru"
+  },
+  "ab332de60c": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "ab332de60c",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Azzaro-Chrome-Legend-Erkek-Parf%C3%BCm%C3%BC/dp/B0CTHXYDYD"
   },
   "ab5976adde": {
    "added": "2026-12-13T18:57+03:00",
@@ -7909,6 +8090,16 @@
    "title": "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562",
    "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704"
   },
+  "bb31168fc4": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "bb31168fc4",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/X-11-Chrome-Silver-Parlak-Akrilik/dp/B000BX5EKC"
+  },
   "bba1d4037e": {
    "added": "2026-12-13T23:05+03:00",
    "id": "bba1d4037e",
@@ -8225,6 +8416,26 @@
    "store": "trendyol.com",
    "title": "The North Face CLYFFE MID INSULATED WP NF0A8D8XKX71",
    "url": "https://www.trendyol.com/the-north-face/clyffe-mid-insulated-wp-nf0a8d8xkx71-p-989837587"
+  },
+  "c63814b78d": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "c63814b78d",
+   "product": "CHROME",
+   "source": "web araması",
+   "status": "approved",
+   "store": "boyner.com.tr",
+   "url": "https://www.boyner.com.tr/azzaro-chrome-edt-200-ml-erkek-parfum-p-1144554"
+  },
+  "c6dcdd7933": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "c6dcdd7933",
+   "product": "CHROME",
+   "source": "web araması",
+   "status": "approved",
+   "store": "tr.beincrypto.com",
+   "url": "https://tr.beincrypto.com/fiyat/chrome-cat/price-prediction/"
   },
   "c864af3af8": {
    "added": "2026-12-20T15:05+03:00",
@@ -8864,6 +9075,16 @@
    "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 46 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-135894770"
   },
+  "dba56db81e": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "dba56db81e",
+   "product": "CHROME",
+   "source": "web araması",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753"
+  },
   "dbe54ec64c": {
    "added": "2026-12-13T23:04+03:00",
    "cand_count": 1,
@@ -9178,6 +9399,16 @@
    "store": "pttavm.com",
    "title": "Salomon Supercross 4 Gore-Tex Siyah Erkek Koşu & Antrenman Ayakkabısı L41731600",
    "url": "https://www.pttavm.com/salomon-supercross-4-gore-tex-siyah-erkek-kosu-antrenman-ayakkabisi-l41731600-p-2001095691"
+  },
+  "e936845567": {
+   "added": "2026-12-20T15:52+03:00",
+   "ev": true,
+   "id": "e936845567",
+   "product": "CHROME",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Shark-Super-Chrome-B%C4%B1%C3%A7a%C4%9F%C4%B1-Yaprak/dp/B0H16GRF9Q"
   },
   "eab0c61d15": {
    "added": "2026-12-12T23:51+03:00",

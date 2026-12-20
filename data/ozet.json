@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:47+03:00",
+ "guncelleme": "2026-12-20T15:52+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1088,7 +1088,104 @@
    "en_dusuk": null,
    "en_dusuk_magaza": "",
    "gecmis": null,
-   "magazalar": []
+   "magazalar": [
+    {
+     "magaza": "g2a.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.g2a.com/tr/chrome-p10000044972",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "tr.beincrypto.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://tr.beincrypto.com/fiyat/chrome-cat/price-prediction/",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "etsy.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.etsy.com/market/chrome_leaf",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "boyner.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.boyner.com.tr/azzaro-chrome-edt-200-ml-erkek-parfum-p-1144554",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "amazon.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.n11.com/urun/bic-chrome-platinum-cift-tarafli-tiras-bicagi-5-x-20li-356148",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    }
+   ]
   }
  ]
 }

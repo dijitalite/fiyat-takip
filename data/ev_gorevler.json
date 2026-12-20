@@ -1,284 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "web|CHROME",
-   "url": "https://html.duckduckgo.com/html/?q=%22CHROME%22%20fiyat",
-   "urun": "CHROME",
-   "magaza": "web",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "bing|CHROME",
-   "url": "https://www.bing.com/search?q=CHROME%20Leaf%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
-   "urun": "CHROME",
-   "magaza": "bing",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "ara|CHROME|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=CHROME",
-   "urun": "CHROME",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|trendyol",
-   "url": "https://www.trendyol.com/sr?q=CHROME",
-   "urun": "CHROME",
-   "magaza": "trendyol",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|trendyol",
-   "url": "https://www.trendyol.com/sr?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "trendyol",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|amazon",
-   "url": "https://www.amazon.com.tr/s?k=CHROME",
-   "urun": "CHROME",
-   "magaza": "amazon",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|amazon",
-   "url": "https://www.amazon.com.tr/s?k=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "amazon",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|n11",
-   "url": "https://www.n11.com/arama?q=CHROME",
-   "urun": "CHROME",
-   "magaza": "n11",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|n11",
-   "url": "https://www.n11.com/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "n11",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|pttavm",
-   "url": "https://www.pttavm.com/arama?q=CHROME",
-   "urun": "CHROME",
-   "magaza": "pttavm",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|pttavm",
-   "url": "https://www.pttavm.com/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "pttavm",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=CHROME",
-   "urun": "CHROME",
-   "magaza": "teknosa",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "teknosa",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=CHROME",
-   "urun": "CHROME",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/CHROME/",
-   "urun": "CHROME",
-   "magaza": "vatan",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome/",
-   "urun": "CHROME",
-   "magaza": "vatan",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|idefix",
-   "url": "https://www.idefix.com/arama?q=CHROME",
-   "urun": "CHROME",
-   "magaza": "idefix",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|idefix",
-   "url": "https://www.idefix.com/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "idefix",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
-   "id": "ara|CHROME|beymen",
-   "url": "https://www.beymen.com/tr/search?q=CHROME",
-   "urun": "CHROME",
-   "magaza": "beymen",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "aran|CHROME|beymen",
-   "url": "https://www.beymen.com/tr/search?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
-   "urun": "CHROME",
-   "magaza": "beymen",
-   "aranan": [
-    "blade",
-    "chrome",
-    "double",
-    "kit",
-    "leaf",
-    "pivoting",
-    "razor",
-    "the",
-    "two"
-   ]
-  },
-  {
    "id": "kara|CHROME|cimri",
    "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+CHROME",
    "urun": "CHROME",
@@ -303,6 +25,204 @@
    "magaza": "milagron.com"
   },
   {
+   "id": "26995f561e",
+   "url": "https://www.g2a.com/tr/chrome-p10000044972",
+   "urun": "CHROME",
+   "magaza": "g2a.com"
+  },
+  {
+   "id": "c6dcdd7933",
+   "url": "https://tr.beincrypto.com/fiyat/chrome-cat/price-prediction/",
+   "urun": "CHROME",
+   "magaza": "tr.beincrypto.com"
+  },
+  {
+   "id": "dba56db81e",
+   "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "92d9299288",
+   "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "44e3e25a07",
+   "url": "https://www.etsy.com/market/chrome_leaf",
+   "urun": "CHROME",
+   "magaza": "etsy.com"
+  },
+  {
+   "id": "c63814b78d",
+   "url": "https://www.boyner.com.tr/azzaro-chrome-edt-200-ml-erkek-parfum-p-1144554",
+   "urun": "CHROME",
+   "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "066944acc1",
+   "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB",
+   "urun": "CHROME",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "1b98b0f2ac",
+   "url": "https://www.hepsiburada.com/tangle-teezer-mini-ultimate-detangler-satin-pink-chrome-sac-fircasi-tarak-mini-boy-pm-HBC0000HKXII0",
+   "urun": "CHROME",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "aa2203c242",
+   "url": "https://www.hepsiburada.com/karaca-robotea-pro-quartz-4-in-1-konusan-cay-makinesi-black-chrome-p-HBCV000054T68B",
+   "urun": "CHROME",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "0c4b7cd8c0",
+   "url": "https://www.hepsiburada.com/tangle-teezer-ultimate-detangler-chrome-choc-bronze-5060926685991-pm-HBC00007SNERG",
+   "urun": "CHROME",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "6b7365918f",
+   "url": "https://www.trendyol.com/bovken/chrome-thorn-gotik-logo-baskili-erkek-oversize-tisort-p-1252582266",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "44dbadcebc",
+   "url": "https://www.trendyol.com/moon-dancer/chrome-hearts-essential-baskili-oversize-hoodie-100-pamuk-3-iplik-sardonlu-unisex-kapusonlu-sweatshirt-p-1199709771",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "51e862ac73",
+   "url": "https://www.trendyol.com/karaca/gastro-dem-2-in-1-inox-cay-makinesi-ve-su-isitici-chrome-p-863303458",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "2199b7e59c",
+   "url": "https://www.trendyol.com/tangle-teezer/ultimate-detangler-chrome-champagne-gold-islak-kuru-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-p-887972886",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "05dd6d94a6",
+   "url": "https://www.amazon.com.tr/Azzaro-Chrome-Edt-Erkek-Parf%C3%BCm/dp/B00017XGDU",
+   "urun": "CHROME",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "ab332de60c",
+   "url": "https://www.amazon.com.tr/Azzaro-Chrome-Legend-Erkek-Parf%C3%BCm%C3%BC/dp/B0CTHXYDYD",
+   "urun": "CHROME",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "e936845567",
+   "url": "https://www.amazon.com.tr/Shark-Super-Chrome-B%C4%B1%C3%A7a%C4%9F%C4%B1-Yaprak/dp/B0H16GRF9Q",
+   "urun": "CHROME",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "bb31168fc4",
+   "url": "https://www.amazon.com.tr/X-11-Chrome-Silver-Parlak-Akrilik/dp/B000BX5EKC",
+   "urun": "CHROME",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "a4623e62e5",
+   "url": "https://www.n11.com/urun/bic-chrome-platinum-cift-tarafli-tiras-bicagi-5-x-20li-356148",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "908af3b514",
+   "url": "https://www.n11.com/urun/tangle-teezer-ultimate-detangler-chrome-champagne-gold-117586288",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "1d44cff6ed",
+   "url": "https://www.n11.com/urun/shark-super-chrome-tiras-bicagi-10-adet-5li-kutu-50-adet-cift-kenarli-yaprak-jilet-139119762",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "2b97b6df67",
+   "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225",
+   "urun": "CHROME",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "yon|045905e38a",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1808375021",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|08f608c432",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11707&pg=1431646757",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|13a6c6a93f",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=10694&pg=1431544721",
+   "urun": "CHROME",
+   "magaza": "Pazarama"
+  },
+  {
+   "id": "yon|1bc9496f41",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11707&pg=1744994640",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|21177462dc",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=13275&pg=1899566206",
+   "urun": "CHROME",
+   "magaza": "idefix"
+  },
+  {
+   "id": "yon|2ebbacf451",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1431528087",
+   "urun": "CHROME",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|31d1bc5a2e",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892488563",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|3b4fbdbce6",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1900041628",
+   "urun": "CHROME",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|46afdf827c",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=2870&pg=1430224203",
+   "urun": "CHROME",
+   "magaza": "Karaca"
+  },
+  {
+   "id": "yon|4bbeddb902",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=10694&pg=1426961721",
+   "urun": "CHROME",
+   "magaza": "Pazarama"
+  },
+  {
+   "id": "yon|50e3ec5fcb",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1591319261",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -315,10 +235,34 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|6b1eb99f24",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11707&pg=1427737114",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
    "id": "yon|6cae65f826",
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|6df07d80a1",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=3674&pg=1715524293",
+   "urun": "CHROME",
+   "magaza": "Desibela.com"
+  },
+  {
+   "id": "yon|6f249cd4b1",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=10402&pg=1899898138",
+   "urun": "CHROME",
+   "magaza": "Teknosa"
+  },
+  {
+   "id": "yon|706c3ab0a6",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892464208",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
   },
   {
    "id": "yon|7b8bce7e5b",
@@ -333,10 +277,28 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|86344bb943",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1898941453",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
    "id": "yon|8a7ad98928",
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|8d0df660d2",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11707&pg=1430925481",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|8db6ba7886",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=335&pg=1431676802",
+   "urun": "CHROME",
+   "magaza": "Boyner"
   },
   {
    "id": "yon|8dc942a17b",
@@ -349,6 +311,12 @@
    "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|9bba96bede",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1809675062",
+   "urun": "CHROME",
+   "magaza": "n11"
   },
   {
    "id": "yon|9fd23f2c31",
@@ -369,6 +337,30 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|a94474e8d3",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=3008&pg=1591477575",
+   "urun": "CHROME",
+   "magaza": "Beymen"
+  },
+  {
+   "id": "yon|aad3b39327",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=13275&pg=1431590118",
+   "urun": "CHROME",
+   "magaza": "idefix"
+  },
+  {
+   "id": "yon|af0a324bae",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11281&pg=1888342752",
+   "urun": "CHROME",
+   "magaza": "Pttavm"
+  },
+  {
+   "id": "yon|b7f626ae06",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=10001&pg=1882884556",
+   "urun": "CHROME",
+   "magaza": "Amazon Türkiye"
+  },
+  {
    "id": "yon|b88c82944b",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36%3Fmagaza%3DYANARDA%C4%9E+AVM",
    "urun": "MSM6M974",
@@ -379,6 +371,24 @@
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|bde7bcecb4",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1451838713",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|d771c9f515",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892605245",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|dae093a35f",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=10001&pg=1455301701",
+   "urun": "CHROME",
+   "magaza": "Amazon Türkiye"
   },
   {
    "id": "yon|e4b16f1751",
@@ -393,166 +403,10 @@
    "magaza": "epey"
   },
   {
-   "id": "yon|2ebbacf451",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1431528087",
-   "urun": "CHROME",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|13a6c6a93f",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=10694&pg=1431544721",
-   "urun": "CHROME",
-   "magaza": "Pazarama"
-  },
-  {
-   "id": "yon|dae093a35f",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=10001&pg=1455301701",
-   "urun": "CHROME",
-   "magaza": "Amazon Türkiye"
-  },
-  {
-   "id": "yon|aad3b39327",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=13275&pg=1431590118",
-   "urun": "CHROME",
-   "magaza": "idefix"
-  },
-  {
-   "id": "yon|08f608c432",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=11707&pg=1431646757",
-   "urun": "CHROME",
-   "magaza": "Trendyol"
-  },
-  {
-   "id": "yon|46afdf827c",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=2870&pg=1430224203",
-   "urun": "CHROME",
-   "magaza": "Karaca"
-  },
-  {
    "id": "yon|fe0f8883ec",
    "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1684506196",
    "urun": "CHROME",
    "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|8db6ba7886",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=335&pg=1431676802",
-   "urun": "CHROME",
-   "magaza": "Boyner"
-  },
-  {
-   "id": "yon|86344bb943",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1898941453",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|045905e38a",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1808375021",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|21177462dc",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=13275&pg=1899566206",
-   "urun": "CHROME",
-   "magaza": "idefix"
-  },
-  {
-   "id": "yon|1bc9496f41",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=11707&pg=1744994640",
-   "urun": "CHROME",
-   "magaza": "Trendyol"
-  },
-  {
-   "id": "yon|9bba96bede",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1809675062",
-   "urun": "CHROME",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|6f249cd4b1",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=10402&pg=1899898138",
-   "urun": "CHROME",
-   "magaza": "Teknosa"
-  },
-  {
-   "id": "yon|3b4fbdbce6",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1900041628",
-   "urun": "CHROME",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|bde7bcecb4",
-   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1451838713",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|b7f626ae06",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=10001&pg=1882884556",
-   "urun": "CHROME",
-   "magaza": "Amazon Türkiye"
-  },
-  {
-   "id": "yon|50e3ec5fcb",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1591319261",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|a94474e8d3",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=3008&pg=1591477575",
-   "urun": "CHROME",
-   "magaza": "Beymen"
-  },
-  {
-   "id": "yon|4bbeddb902",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=10694&pg=1426961721",
-   "urun": "CHROME",
-   "magaza": "Pazarama"
-  },
-  {
-   "id": "yon|6b1eb99f24",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11707&pg=1427737114",
-   "urun": "CHROME",
-   "magaza": "Trendyol"
-  },
-  {
-   "id": "yon|8d0df660d2",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11707&pg=1430925481",
-   "urun": "CHROME",
-   "magaza": "Trendyol"
-  },
-  {
-   "id": "yon|6df07d80a1",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=3674&pg=1715524293",
-   "urun": "CHROME",
-   "magaza": "Desibela.com"
-  },
-  {
-   "id": "yon|31d1bc5a2e",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892488563",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|706c3ab0a6",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892464208",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|d771c9f515",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892605245",
-   "urun": "CHROME",
-   "magaza": "Hepsiburada"
-  },
-  {
-   "id": "yon|af0a324bae",
-   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11281&pg=1888342752",
-   "urun": "CHROME",
-   "magaza": "Pttavm"
   },
   {
    "id": "0011d570f4",
