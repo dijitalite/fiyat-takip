@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:06+03:00",
+ "guncelleme": "2026-12-20T15:08+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -102,11 +102,23 @@
      "fark": 55.9
     },
     {
+     "magaza": "bosch-home.com.tr",
+     "satici": "BSH",
+     "fiyat": 6990.0,
+     "stokta": false,
+     "son": "2026-12-20T15:08+03:00",
+     "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": -19.3
+    },
+    {
      "magaza": "pazarama.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "",
+     "son": "2026-12-20T15:08+03:00",
      "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -144,18 +156,6 @@
      "stokta": null,
      "son": "",
      "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "bosch-home.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -958,10 +958,61 @@
    "kod": "T151.422.11.351.00",
    "ad": "tissot solar",
    "hedef": null,
-   "en_dusuk": null,
-   "en_dusuk_magaza": "",
-   "gecmis": null,
+   "en_dusuk": 28920.0,
+   "en_dusuk_magaza": "marmarisgoldcenter.com.tr",
+   "gecmis": {
+    "ilk": 28920.0,
+    "ilk_ts": "2026-12-20T15:08",
+    "simdi": 28920.0,
+    "en_dusuk": 28920.0,
+    "en_dusuk_ts": "2026-12-20T15:08",
+    "en_yuksek": 28920.0,
+    "dun": null,
+    "degisim_sayisi": 0,
+    "seri": [
+     [
+      "2026-12-20T15:08",
+      28920.0
+     ]
+    ]
+   },
    "magazalar": [
+    {
+     "magaza": "marmarisgoldcenter.com.tr",
+     "satici": "Marmaris Gold Center / CNM Kuyumculuk Ticaret Turizm A.Ş.",
+     "fiyat": 28920.0,
+     "stokta": true,
+     "son": "2026-12-20T15:08+03:00",
+     "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "samiwatches.com",
+     "satici": "Sami Saat",
+     "fiyat": 28920.0,
+     "stokta": true,
+     "son": "2026-12-20T15:08+03:00",
+     "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "sinansaat.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-20T15:08+03:00",
+     "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
     {
      "magaza": "chrono24.com",
      "satici": "",
@@ -969,7 +1020,7 @@
      "stokta": null,
      "son": "",
      "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -981,19 +1032,7 @@
      "stokta": null,
      "son": "",
      "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "sinansaat.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -1005,19 +1044,7 @@
      "stokta": null,
      "son": "",
      "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "marmarisgoldcenter.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -1029,7 +1056,7 @@
      "stokta": null,
      "son": "",
      "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -1041,19 +1068,7 @@
      "stokta": null,
      "son": "",
      "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "samiwatches.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null

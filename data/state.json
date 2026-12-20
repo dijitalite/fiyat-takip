@@ -64,7 +64,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T15:06:16+03:00",
+ "ev_ajan_son": "2026-12-20T15:07:49+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -75,7 +75,7 @@
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-20T15:06+03:00",
   "NF0A8D8XKX71": "2026-12-13T23:04+03:00",
-  "T151.422.11.351.00": "2026-12-20T15:06+03:00",
+  "T151.422.11.351.00": "2026-12-20T15:08+03:00",
   "T1514221135100": "2026-12-20T14:37+03:00"
  },
  "ev_arama_islenen": {
@@ -223,11 +223,13 @@
   "bing|910-007562": "2026-12-20T15:05:32+03:00",
   "bing|A700W-1ADF": "2026-12-20T15:05:19+03:00",
   "bing|MSM6M974": "2026-12-20T15:05:13+03:00",
+  "bing|T151.422.11.351.00": "2026-12-20T15:05:07+03:00",
   "web|55OLED810": "2026-12-20T15:03:59+03:00",
   "web|910-007562": "2026-12-20T15:04:06+03:00",
   "web|A700W-1ADF": "2026-12-20T15:03:53+03:00",
   "web|MLE.41910.LBV": "2026-12-20T15:04:13+03:00",
-  "web|MSM6M974": "2026-12-20T15:03:46+03:00"
+  "web|MSM6M974": "2026-12-20T15:03:46+03:00",
+  "web|T151.422.11.351.00": "2026-12-20T15:03:39+03:00"
  },
  "ev_uyarildi": false,
  "kaynak": {
@@ -1406,7 +1408,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T15:06+03:00",
+ "last_check": "2026-12-20T15:08+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1589,12 +1591,24 @@
   },
   "07cfa72280": {
    "added": "2026-12-20T15:05+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
+   "fail_count": 0,
+   "home_ts": "2026-12-20T15:07:49+03:00",
    "id": "07cfa72280",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:08+03:00",
+   "match": "ürün satışta değil ('tükendi')",
+   "mismatch": false,
+   "offers": [],
    "product": "MSM6M974",
    "source": "web araması",
    "status": "approved",
    "store": "pazarama.com",
+   "title": "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974 Fiyatları ve Modelleri - Pazarama",
    "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974"
   },
   "0830fc26ee": {
@@ -2110,7 +2124,10 @@
   "18f49981e7": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:07:01+03:00",
    "id": "18f49981e7",
+   "last_error": "HTTP 403",
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "pasif",
@@ -2225,7 +2242,10 @@
   "1f87f4fd03": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:07:33+03:00",
    "id": "1f87f4fd03",
+   "last_error": "fiyat bulunamadı",
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "pasif",
@@ -2339,12 +2359,24 @@
   },
   "21b3a3059f": {
    "added": "2026-12-20T15:05+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
+   "fail_count": 0,
+   "home_ts": "2026-12-20T15:06:32+03:00",
    "id": "21b3a3059f",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:08+03:00",
+   "match": "ürün satışta değil ('tükendi')",
+   "mismatch": false,
+   "offers": [],
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "approved",
    "store": "sinansaat.com",
+   "title": "Tissot PRC 100 Solar T1514221135100 Erkek Kol Saati T151.422.11.351.00",
    "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00"
   },
   "23fee1fde6": {
@@ -4228,7 +4260,10 @@
   "6185136818": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:07:10+03:00",
    "id": "6185136818",
+   "last_error": "HTTP 403",
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "pasif",
@@ -4271,12 +4306,36 @@
   },
   "632ae8d654": {
    "added": "2026-12-20T15:05+03:00",
+   "cand_count": 1,
+   "cand_price": 28920.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "Marmaris Gold Center / CNM Kuyumculuk Ticaret Turizm A.Ş.": {
+     "fiyat": 28920.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:08+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:06:41+03:00",
    "id": "632ae8d654",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:08+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 28920.0,
+     "satici": "Marmaris Gold Center / CNM Kuyumculuk Ticaret Turizm A.Ş.",
+     "stokta": true
+    }
+   ],
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "approved",
    "store": "marmarisgoldcenter.com.tr",
+   "title": "Tissot Prc 100 Solar 39mm Erkek Saati T151.422.11.351.00",
    "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00"
   },
   "6432f10e29": {
@@ -6016,7 +6075,10 @@
   "a1f10195b6": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:07:26+03:00",
    "id": "a1f10195b6",
+   "last_error": "HTTP 403",
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "pasif",
@@ -7158,7 +7220,10 @@
   "b3beeea688": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:07:19+03:00",
    "id": "b3beeea688",
+   "last_error": "fiyat bulunamadı",
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "pasif",
@@ -8512,12 +8577,36 @@
   },
   "e6524a726d": {
    "added": "2026-12-20T15:05+03:00",
+   "cand_count": 1,
+   "cand_price": 28920.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "Sami Saat": {
+     "fiyat": 28920.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:08+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:06:50+03:00",
    "id": "e6524a726d",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:08+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 28920.0,
+     "satici": "Sami Saat",
+     "stokta": true
+    }
+   ],
    "product": "T151.422.11.351.00",
    "source": "web araması",
    "status": "approved",
    "store": "samiwatches.com",
+   "title": "PRC 100 Solar",
    "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/"
   },
   "e71107c220": {
@@ -8920,12 +9009,36 @@
   },
   "f32f464461": {
    "added": "2026-12-20T15:05+03:00",
+   "cand_count": 0,
+   "cand_price": null,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "BSH": {
+     "fiyat": 6990.0,
+     "stokta": false,
+     "zaman": "2026-12-20T15:08+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:07:41+03:00",
    "id": "f32f464461",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:08+03:00",
+   "match": "barkod eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6990.0,
+     "satici": "BSH",
+     "stokta": false
+    }
+   ],
    "product": "MSM6M974",
    "source": "web araması",
    "status": "approved",
    "store": "bosch-home.com.tr",
+   "title": "Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik",
    "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974"
   },
   "f48c2881ee": {

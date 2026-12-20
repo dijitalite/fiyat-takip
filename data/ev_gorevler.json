@@ -1,58 +1,16 @@
 {
  "gorevler": [
   {
-   "id": "web|T151.422.11.351.00",
-   "url": "https://html.duckduckgo.com/html/?q=%22T151.422.11.351.00%22%20fiyat",
-   "urun": "T151.422.11.351.00",
-   "magaza": "web",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "bing|T151.422.11.351.00",
-   "url": "https://www.bing.com/search?q=T151.422.11.351.00%20tissot%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
-   "urun": "T151.422.11.351.00",
-   "magaza": "bing",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "07cfa72280",
-   "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
-   "urun": "MSM6M974",
-   "magaza": "pazarama.com"
-  },
-  {
    "id": "08a4944b89",
    "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
    "urun": "55OLED810",
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "18f49981e7",
-   "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
-   "urun": "T151.422.11.351.00",
-   "magaza": "chrono24.com"
-  },
-  {
    "id": "194ed7709f",
    "url": "https://www.hepsiburada.com/casio-a700w-1adf-casio-a700w-1adf-erkek-kol-saati-pm-HBC0000HF9YSO",
    "urun": "A700W-1ADF",
    "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "1f87f4fd03",
-   "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "thewatchconnection.com"
-  },
-  {
-   "id": "21b3a3059f",
-   "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "sinansaat.com"
   },
   {
    "id": "4a564f7423",
@@ -65,18 +23,6 @@
    "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
    "urun": "MLE.41910.LBV",
    "magaza": "kronossaat.com"
-  },
-  {
-   "id": "6185136818",
-   "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview",
-   "urun": "T151.422.11.351.00",
-   "magaza": "watchcharts.com"
-  },
-  {
-   "id": "632ae8d654",
-   "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "marmarisgoldcenter.com.tr"
   },
   {
    "id": "68ed987381",
@@ -109,12 +55,6 @@
    "magaza": "teksaat.com"
   },
   {
-   "id": "a1f10195b6",
-   "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
-   "urun": "T151.422.11.351.00",
-   "magaza": "laguardajoiers.com"
-  },
-  {
    "id": "a9b31694a5",
    "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm",
    "urun": "MLE.41910.LBV",
@@ -131,12 +71,6 @@
    "url": "https://www.hepsiburada.com/philips-55oled810-55-inch-4k-ultra-hd-uydu-alicili-google-smart-oled-tv-philips-turkiye-garantili-pm-HBC0000I36BZ6",
    "urun": "55OLED810",
    "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "b3beeea688",
-   "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
-   "urun": "T151.422.11.351.00",
-   "magaza": "harveystore.com"
   },
   {
    "id": "c864af3af8",
@@ -161,18 +95,6 @@
    "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
    "urun": "910-007562",
    "magaza": "mediamarkt.com.tr"
-  },
-  {
-   "id": "e6524a726d",
-   "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
-   "urun": "T151.422.11.351.00",
-   "magaza": "samiwatches.com"
-  },
-  {
-   "id": "f32f464461",
-   "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
-   "urun": "MSM6M974",
-   "magaza": "bosch-home.com.tr"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -307,6 +229,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "07cfa72280",
+   "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "pazarama.com"
+  },
+  {
    "id": "cfd99efcd8",
    "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
    "urun": "A700W-1ADF",
@@ -361,6 +289,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "18f49981e7",
+   "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
+   "urun": "T151.422.11.351.00",
+   "magaza": "chrono24.com"
+  },
+  {
    "id": "1a8cba0279",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
    "urun": "MLE.41910.LBV",
@@ -371,6 +305,12 @@
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
    "urun": "MLE.41910.LBV",
    "magaza": "n11.com"
+  },
+  {
+   "id": "1f87f4fd03",
+   "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "thewatchconnection.com"
   },
   {
    "id": "9d2e747509",
@@ -395,6 +335,12 @@
    "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
    "urun": "910-007562",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "21b3a3059f",
+   "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "sinansaat.com"
   },
   {
    "id": "26876c932d",
@@ -511,6 +457,18 @@
    "magaza": "boyner.com.tr"
   },
   {
+   "id": "6185136818",
+   "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview",
+   "urun": "T151.422.11.351.00",
+   "magaza": "watchcharts.com"
+  },
+  {
+   "id": "632ae8d654",
+   "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "marmarisgoldcenter.com.tr"
+  },
+  {
    "id": "683487841a",
    "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
    "urun": "55OLED810",
@@ -583,6 +541,12 @@
    "magaza": "xaser.com.tr"
   },
   {
+   "id": "a1f10195b6",
+   "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
+   "urun": "T151.422.11.351.00",
+   "magaza": "laguardajoiers.com"
+  },
+  {
    "id": "a44e452463",
    "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
    "urun": "55OLED810",
@@ -625,6 +589,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "b3beeea688",
+   "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
+   "urun": "T151.422.11.351.00",
+   "magaza": "harveystore.com"
+  },
+  {
    "id": "d85c73b48f",
    "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
    "urun": "910-007562",
@@ -643,10 +613,22 @@
    "magaza": "teknosa.com"
   },
   {
+   "id": "e6524a726d",
+   "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
+   "urun": "T151.422.11.351.00",
+   "magaza": "samiwatches.com"
+  },
+  {
    "id": "edf6f49b14",
    "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
    "urun": "MLE.41910.LBV",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "f32f464461",
+   "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "bosch-home.com.tr"
   },
   {
    "id": "fd53dfc64f",
