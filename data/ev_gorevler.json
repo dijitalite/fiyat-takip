@@ -1,6 +1,24 @@
 {
  "gorevler": [
   {
+   "id": "web|T151.422.11.351.00",
+   "url": "https://html.duckduckgo.com/html/?q=%22T151.422.11.351.00%22%20fiyat",
+   "urun": "T151.422.11.351.00",
+   "magaza": "web",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "bing|T151.422.11.351.00",
+   "url": "https://www.bing.com/search?q=T151.422.11.351.00%20tissot%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
+   "urun": "T151.422.11.351.00",
+   "magaza": "bing",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
    "id": "07cfa72280",
    "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
    "urun": "MSM6M974",
@@ -638,7 +656,7 @@
   },
   {
    "id": "bing|MLE.41910.LBV",
-   "url": "https://www.bing.com/search?q=%22MLE.41910.LBV%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "url": "https://www.bing.com/search?q=MLE.41910.LBV%20mondaine%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
    "urun": "MLE.41910.LBV",
    "magaza": "bing",
    "aranan": [

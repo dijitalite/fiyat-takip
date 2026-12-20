@@ -13,6 +13,7 @@ Dosyalar:
 from __future__ import annotations
 
 import html
+import re
 import sys
 import time
 from datetime import datetime, timedelta
@@ -414,7 +415,8 @@ def search_tasks(st, products):
     for code in products:
         # Web araması kendi zamanlamasıyla: pazaryeri aramaları bitmiş olsa da yapılmadıysa sıraya girer
         for eng, url in (("web", "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat')),
-                         ("bing", "https://www.bing.com/search?q=" + quote(f'"{code}" fiyat') + "&setlang=tr&cc=TR&count=30")):
+                         ("bing", "https://www.bing.com/search?q=" + quote(f'{code} {brand_of(products[code])} fiyat'.replace("  ", " "))
+                          + "&setlang=tr&cc=TR&mkt=tr-TR")):
             wts = st.get("ev_arama_islenen", {}).get(f"{eng}|{code}")
             if not wts or (now - datetime.fromisoformat(wts)).total_seconds() >= ARAMA_EVERY_H * 3600:
                 tasks.append({"id": f"{eng}|{code}", "url": url, "urun": code, "magaza": eng,
@@ -441,6 +443,26 @@ def search_tasks(st, products):
 WEB_SKIP = ("duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
             "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
             "letgo.com", "dolap.com", "gittigidiyor.com", "eksisozluk.com", "reddit.com")
+
+
+def brand_of(p: dict) -> str:
+    ad = str(p.get("ad") or "").split()
+    return ad[0] if ad and norm_code(ad[0]) != norm_code(p["model_kodu"]) else ""
+
+
+TR_WORDS = ("erkek", "kadın", "kadin", "kol saati", "fiyat", "fiyatı", "ürün", "urun", "satın", "indirim",
+            "kargo", "taksit", "siyah", "beyaz", "çelik", "celik", "akıllı", "şarj", "kablosuz", "mağaza")
+
+
+def looks_turkish_shop(url: str, text: str) -> bool:
+    """Türkiye'ye satış yapan site mi? (.tr uzantısı ya da Türkçe başlık/adres). Yabancı mağazaların
+    fiyatı dövizle ve KDV'siz olur; onlar alınmaz."""
+    from urllib.parse import urlsplit, unquote
+    host = urlsplit(url).netloc.lower()
+    if host.endswith(".tr") or re.search(r"/tr(?:-tr)?(?:/|$)|[?&](?:lang|language)=tr", url.lower()):
+        return True
+    hay = (text + " " + unquote(url)).lower()
+    return any(w in hay for w in TR_WORDS) or bool(re.search(r"[çğışöü]", hay))
 
 
 def real_result_url(href: str) -> str:
@@ -473,7 +495,7 @@ def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
         if not href.startswith("http") or any(d in href for d in WEB_SKIP):
             continue
         hay = (text + " " + unquote(href).replace("-", " ").replace("_", " ")).upper().replace("İ", "I")
-        if not rx.search(hay) or is_accessory(text, p.get("ad", "")):
+        if not rx.search(hay) or is_accessory(text, p.get("ad", "")) or not looks_turkish_shop(href, text):
             continue
         url = clean_url(href)
         if urlsplit(url).path in ("", "/") or url in out:
