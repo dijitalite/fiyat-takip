@@ -1,6 +1,226 @@
 {
  "gorevler": [
   {
+   "id": "ara|T1514221135100|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|trendyol",
+   "url": "https://www.trendyol.com/sr?q=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "trendyol",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|trendyol",
+   "url": "https://www.trendyol.com/sr?q=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "trendyol",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|amazon",
+   "url": "https://www.amazon.com.tr/s?k=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "amazon",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|amazon",
+   "url": "https://www.amazon.com.tr/s?k=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "amazon",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|n11",
+   "url": "https://www.n11.com/arama?q=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "n11",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|n11",
+   "url": "https://www.n11.com/arama?q=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "n11",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|pttavm",
+   "url": "https://www.pttavm.com/arama?q=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "pttavm",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|pttavm",
+   "url": "https://www.pttavm.com/arama?q=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "pttavm",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "teknosa",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "teknosa",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/T1514221135100/",
+   "urun": "T1514221135100",
+   "magaza": "vatan",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/tissot%20prc%20100%20solar%2039mm/",
+   "urun": "T1514221135100",
+   "magaza": "vatan",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|idefix",
+   "url": "https://www.idefix.com/arama?q=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "idefix",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|idefix",
+   "url": "https://www.idefix.com/arama?q=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "idefix",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T1514221135100|beymen",
+   "url": "https://www.beymen.com/tr/search?q=T1514221135100",
+   "urun": "T1514221135100",
+   "magaza": "beymen",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T1514221135100|beymen",
+   "url": "https://www.beymen.com/tr/search?q=tissot%20prc%20100%20solar%2039mm",
+   "urun": "T1514221135100",
+   "magaza": "beymen",
+   "aranan": [
+    "100",
+    "39mm",
+    "prc",
+    "solar",
+    "tissot"
+   ]
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",

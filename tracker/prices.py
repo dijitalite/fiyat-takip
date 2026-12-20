@@ -342,7 +342,10 @@ def code_regex(model_code: str) -> re.Pattern:
     """MLE.41910.LDV -> 'MLE41910LDV', 'MLE.41910.LDV', 'MLE 41910 LDV' biçimlerini yakalar,
     ama daha uzun bir kodun parçasını (MSM6M974X) yakalamaz."""
     parts = re.findall(r"[A-Z0-9]+", model_code.upper())
-    body = r"[\s.\-_/]*".join(re.escape(p) for p in parts)
+    sep = r"[\s.\-_/]*"
+    # Uzun parçalar mağazalarda bölünerek yazılabilir: T1514221135100 = T151.422.11.351.00
+    body = sep.join((r"[\s.\-_/]?".join(re.escape(ch) for ch in p) if len(p) >= 6 else re.escape(p))
+                    for p in parts)
     return re.compile(r"(?<![A-Z0-9])" + body + r"(?![A-Z0-9])")
 
 

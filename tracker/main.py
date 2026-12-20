@@ -25,7 +25,7 @@ from .browser import fetch_pages
 from .discover import find_candidate_urls
 from . import akakce
 from .okuma import best_offer, make_pass, error_pass
-from .prices import clean_url, domain_of
+from .prices import clean_url, domain_of, norm_code
 from .store import append_history, listing_id, load_state, now_tr, save_state
 
 DISCOVER_EVERY_H = 48
@@ -418,7 +418,32 @@ def search_tasks(st, products):
         for name, (tpl, _) in PAZARYERLERI.items():
             tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(code)), "urun": code, "magaza": name,
                           "aranan": search_tokens(code)})
+            # Ürün adıyla da ara: mağazalar kodu farklı yazabilir (T151.422.11.351.00) ya da hiç yazmayabilir.
+            # Bulunan sayfalar okunurken sayfada model kodu aranır; kod yoksa ilan "eşleşmiyor" olur.
+            ad = name_query(products[code])
+            if ad:
+                tasks.append({"id": f"aran|{code}|{name}", "url": tpl.format(q=quote(ad)), "urun": code,
+                              "magaza": name, "aranan": name_tokens(ad)})
     return tasks
+
+
+GENERIC_WORDS = {"erkek", "kadın", "kadin", "unisex", "kol", "saati", "saat", "siyah", "beyaz", "gri", "mavi",
+                 "yeni", "orijinal", "ve", "ile", "için", "icin", "model", "mm"}
+
+
+def name_query(p: dict) -> str:
+    """Ürün adından arama sorgusu (model kodu ve genel sözcükler çıkarılmış)."""
+    import re as _re
+    ad = str(p.get("ad") or "").strip()
+    if not ad or norm_code(ad) == norm_code(p["model_kodu"]) or len(name_tokens(ad)) < 2:
+        return ""
+    return ad
+
+
+def name_tokens(ad: str) -> list[str]:
+    import re as _re
+    return sorted({w for w in (_re.sub(r"[^a-z0-9]", "", x) for x in ad.lower().split())
+                   if len(w) >= 3 and w not in GENERIC_WORDS})
 
 
 def search_tokens(code: str) -> list[str]:
@@ -453,6 +478,30 @@ def links_from_search(raw: dict, store: str, code: str) -> list[str]:
         if rx.search(hay) and url not in out:
             out.append(url)
         if len(out) >= MAX_PER_STORE:
+            break
+    return out
+
+
+def links_by_name(raw: dict, store: str, p: dict, limit: int = 3) -> list[str]:
+    """Ad ile yapılan aramanın sonuçlarından, adın ayırt edici sözcüklerinin çoğunu taşıyan ürün
+    bağlantıları (en fazla 3). Doğru ürün olup olmadığı sayfa okunurken model koduyla denetlenir."""
+    import re as _re
+    pat = _re.compile(PAZARYERLERI[store][1])
+    toks = name_tokens(name_query(p))
+    if len(toks) < 2:
+        return []
+    out = []
+    for a in raw.get("links") or []:
+        href, text = (a[0], a[1]) if isinstance(a, list) else (a.get("h", ""), a.get("t", ""))
+        m = pat.match(href or "")
+        if not m:
+            continue
+        url = clean_url(m.group(0))
+        hay = _re.sub(r"[^a-z0-9]", "", (text + " " + url).lower())
+        hit = sum(1 for t in toks if t in hay)
+        if hit >= max(2, round(len(toks) * 0.7)) and not is_accessory(text + " " + url, p.get("ad", "")) and url not in out:
+            out.append(url)
+        if len(out) >= limit:
             break
     return out
 
@@ -629,7 +678,7 @@ def process_searches(st, products, readings: dict) -> int:
     added = 0
     finished = set()
     for rid, r in readings.items():
-        if not rid.startswith("ara|") or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
+        if not rid.startswith(("ara|", "aran|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
             continue
         st["ev_arama_islenen"][rid] = r["ts"]
         _, code, store = rid.split("|", 2)
@@ -639,14 +688,17 @@ def process_searches(st, products, readings: dict) -> int:
         if raw.get("hata") or "links" not in raw:
             continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
         finished.add(code)
-        for url in links_from_search(raw, store, code):
+        found = (links_from_search(raw, store, code) if rid.startswith("ara|")
+                 else links_by_name(raw, store, products[code]))
+        for url in found:
             if is_excluded(products[code], url):
                 continue
             lid = listing_id(url)
             if lid in st["listings"]:
                 continue
             st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
-                                   "status": "approved", "source": "pazaryeri arama", "ev": True,
+                                   "status": "approved", "ev": True,
+                                   "source": "pazaryeri arama" if rid.startswith("ara|") else "ad ile arama",
                                    "added": now_tr().isoformat(timespec="minutes")}
             added += 1
     for code in finished:
@@ -828,7 +880,8 @@ def run_akakce(st, products, cfg, history, events):
                 (now - datetime.fromisoformat(c["ts"])).total_seconds() < AKAKCE_FIND_EVERY_H * 3600
             if not fresh:
                 try:
-                    c = {"ts": now.isoformat(timespec="minutes"), "pages": akakce.find_pages(code, sess)}
+                    c = {"ts": now.isoformat(timespec="minutes"),
+                         "pages": akakce.find_pages(code, sess, name=str(p.get("ad") or ""))}
                 except Exception as e:
                     print(f"akakçe arama hatası {code}: {e}")
                     c = {"ts": now.isoformat(timespec="minutes"), "pages": c.get("pages") or []}
@@ -1041,7 +1094,8 @@ def run_kaynak(st, products, cfg, force=False):
             c = pages_cache.get(code) or {}
             if not c.get("pages"):
                 try:
-                    c = {"ts": now.isoformat(timespec="minutes"), "pages": akakce.find_pages(code, sess)}
+                    c = {"ts": now.isoformat(timespec="minutes"),
+                         "pages": akakce.find_pages(code, sess, name=str(p.get("ad") or ""))}
                 except Exception as e:
                     print(f"akakçe arama hatası {code}: {e}")
                     c = {}

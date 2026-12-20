@@ -100,9 +100,14 @@ def parse_product(page: str) -> dict:
     return {"name": meta.get("name") or "", "offers": offers, "notification": meta.get("notification")}
 
 
+def _flat(t: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", t.lower())
+
+
 def page_is_exact(url: str, model_code: str) -> bool:
-    """Sayfa adresi tam model kodunu (varyant eki dahil) içeriyor mu?"""
-    return "-".join(_slug_tokens(model_code)) in url.lower()
+    """Sayfa adresi tam model kodunu (varyant eki dahil) içeriyor mu? Ayraçlar yok sayılır:
+    'tissot-t151-422-11-351-00' adresi 'T1514221135100' kodunu içerir."""
+    return _flat(model_code) in _flat(url.split(",")[0])
 
 
 def usable_offers(offers: list[dict], model_code: str, exclude_codes: list[str] | None = None,
@@ -140,7 +145,7 @@ def _slug_tokens(code: str) -> list[str]:
     return [p.lower() for p in re.findall(r"[A-Za-z0-9]+", code)]
 
 
-def find_pages(model_code: str, session: requests.Session | None = None) -> list[str]:
+def find_pages(model_code: str, session: requests.Session | None = None, name: str = "") -> list[str]:
     """Model koduna ait akakçe ürün sayfalarını bulur.
 
     Önce tam kodla arar; tam kodlu sayfa yoksa (ör. renk varyantının ayrı sayfası yoksa)
@@ -148,7 +153,7 @@ def find_pages(model_code: str, session: requests.Session | None = None) -> list
     """
     toks = _slug_tokens(model_code)
     found: list[str] = []
-    for q in (model_code, " ".join(toks[:-1]) if len(toks) > 1 else None):
+    for q in (model_code, " ".join(toks[:-1]) if len(toks) > 1 else None, name or None):
         if not q:
             continue
         status, page = fetch(f"{BASE}/arama/?q={quote(q)}", session)
@@ -157,10 +162,10 @@ def find_pages(model_code: str, session: requests.Session | None = None) -> list
         raw = re.findall(r'(?:https://www\.akakce\.com)?(/[a-z0-9\-]+/en-ucuz-[^"\'\s<>]*?fiyati,\d+\.html)', page)
         links = list(dict.fromkeys(BASE + l for l in raw))
         print(f"akakçe arama '{q}': HTTP {status}, {len(links)} ürün bağlantısı")
-        exact = [l for l in links if "-".join(toks) in l.lower()]
+        exact = [l for l in links if page_is_exact(l, model_code)]
         if exact:
             return exact[:2]
-        if len(toks) > 1:
+        if len(toks) > 1 and q != name:
             base = "-".join(toks[:-1])
             # Genel sayfa: ana kodu içeren ama ardından kısa bir varyant eki (lbv, sm...) gelmeyen.
             generic = [l for l in links if base in l.lower()

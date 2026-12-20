@@ -320,7 +320,7 @@ def test_marketplace_search_flow():
                 "MSM6M974": {"ad": "Blender", "model_kodu": "MSM6M974"}}
     st = {"listings": {}}
     tasks = m.search_tasks(st, products)
-    assert len(tasks) == 2 * len(m.PAZARYERLERI)
+    assert len([t for t in tasks if t["id"].startswith("ara|")]) == 2 * len(m.PAZARYERLERI)
     raw_tr = {"links": [
         ["https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-123456?boutiqueId=1", "Bosch MSM6M974 Uzun Mikser"],
         ["https://www.trendyol.com/bosch/msm6m874-blender-p-999", "Bosch MSM6M874"],
@@ -525,3 +525,21 @@ def test_broken_jsonld_and_price_formats():
            "6.368,50 TL 6.368 , 50TL 6 aya varan taksit Müşteriler bu ürünleri de görüntüledi 2.206,00TL 2.206,00TL</body></html>")
     r = read_page(amz, "https://www.amazon.com.tr/dp/B0FHHS787D")
     assert [o.price for o in r.offers] == [6368.5]
+
+
+def test_split_codes_and_name_search():
+    """Tissot kodu T1514221135100 mağazalarda T151.422.11.351.00 yazılır; ad ile de aranır."""
+    import tracker.main as m
+    from tracker.prices import code_regex
+    rx = code_regex("T1514221135100")
+    assert rx.search("TISSOT PRC 100 SOLAR T151.422.11.351.00 39MM")
+    assert not rx.search("T151.422.11.351.001")
+    p = {"T1514221135100": {"ad": "tissot prc 100 solar 39mm", "model_kodu": "T1514221135100"}}
+    tasks = m.search_tasks({"listings": {}}, p)
+    assert any(t["id"].startswith("aran|") and "tissot" in t["url"] for t in tasks)
+    raw = {"links": [["https://www.trendyol.com/tissot/prc-100-solar-39-mm-erkek-kol-saati-p-555", "Tissot PRC 100 Solar 39mm"],
+                     ["https://www.trendyol.com/tissot/seastar-p-777", "Tissot Seastar 1000"]]}
+    ts = m.now_tr().isoformat(timespec="seconds")
+    st = {"listings": {}}
+    assert m.process_searches(st, p, {"aran|T1514221135100|trendyol": {"ts": ts, "passes": [{"raw": raw}]}}) == 1
+    assert next(iter(st["listings"].values()))["source"] == "ad ile arama"
