@@ -1,42 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "4aa2b7bdec",
-   "url": "https://leafshave.com/collections/leaf-two-razor-collection",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "leafshave.com"
-  },
-  {
-   "id": "6c78ce9371",
-   "url": "https://healf.com/products/leaf-shave-leaf-two-razor-chrome",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "healf.com"
-  },
-  {
-   "id": "ac6f7d3ad1",
-   "url": "https://ecomke.com/products/leaf-two-razor-kit",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "ecomke.com"
-  },
-  {
-   "id": "c53576ccbe",
-   "url": "https://www.amazon.com/Leaf-Shave-Two-Kit-single-edge/dp/B0GXKDSL1X",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "amazon.com"
-  },
-  {
-   "id": "c9b25617ca",
-   "url": "https://leafshave.com/products/leaf-two-razor",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "leafshave.com"
-  },
-  {
-   "id": "f944b76f53",
-   "url": "https://www.amazon.com/Leaf-Shave-All-Metal-Two-Blade-Pivoting/dp/B0H6CPNBQ7",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "amazon.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -385,6 +349,18 @@
    "magaza": "ersasaat.com.tr"
   },
   {
+   "id": "4aa2b7bdec",
+   "url": "https://leafshave.com/collections/leaf-two-razor-collection",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "leafshave.com"
+  },
+  {
+   "id": "c9b25617ca",
+   "url": "https://leafshave.com/products/leaf-two-razor",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "leafshave.com"
+  },
+  {
    "id": "4f376642f9",
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
    "urun": "MSM6M974",
@@ -461,6 +437,12 @@
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35",
    "urun": "MSM6M974",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "6c78ce9371",
+   "url": "https://healf.com/products/leaf-shave-leaf-two-razor-chrome",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "healf.com"
   },
   {
    "id": "9cbdd448fc",
@@ -547,6 +529,12 @@
    "magaza": "beymen.com"
   },
   {
+   "id": "ac6f7d3ad1",
+   "url": "https://ecomke.com/products/leaf-two-razor-kit",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "ecomke.com"
+  },
+  {
    "id": "ad7b37f37a",
    "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
    "urun": "55OLED810",
@@ -575,6 +563,18 @@
    "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
    "urun": "T151.422.11.351.00",
    "magaza": "harveystore.com"
+  },
+  {
+   "id": "c53576ccbe",
+   "url": "https://www.amazon.com/Leaf-Shave-Two-Kit-single-edge/dp/B0GXKDSL1X",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "amazon.com"
+  },
+  {
+   "id": "f944b76f53",
+   "url": "https://www.amazon.com/Leaf-Shave-All-Metal-Two-Blade-Pivoting/dp/B0H6CPNBQ7",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "amazon.com"
   },
   {
    "id": "c864af3af8",

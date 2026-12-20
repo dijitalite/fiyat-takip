@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T16:25:34+03:00",
+ "ev_ajan_son": "2026-12-20T16:27:11+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T16:26+03:00",
+ "last_check": "2026-12-20T16:28+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4538,12 +4538,12 @@
      "zaman": "2026-12-18T23:11+03:00"
     }
    },
-   "home_ts": "2026-12-20T14:58:19+03:00",
+   "home_ts": "2026-12-20T16:26:42+03:00",
    "id": "462e420cb8",
    "in_stock": false,
    "last_alert_price": 299.5,
    "last_error": "",
-   "last_seen": "2026-12-20T14:59+03:00",
+   "last_seen": "2026-12-20T16:28+03:00",
    "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
    "offers": [],
@@ -4557,8 +4557,10 @@
   },
   "4a564f7423": {
    "added": "2026-12-20T15:05+03:00",
-   "cand_count": 1,
-   "cand_price": 3723.05,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3723.05,
+   "confirmed_seller": "Ersa Saat Mağazacılık A.Ş",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -4568,11 +4570,11 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-20T15:08:31+03:00",
+   "home_ts": "2026-12-20T16:26:51+03:00",
    "id": "4a564f7423",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T15:11+03:00",
+   "last_seen": "2026-12-20T16:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4592,7 +4594,10 @@
   "4aa2b7bdec": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T16:26:08+03:00",
    "id": "4aa2b7bdec",
+   "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
    "status": "approved",
@@ -4694,11 +4699,11 @@
      "zaman": "2026-12-19T18:59+03:00"
     }
    },
-   "home_ts": "2026-12-20T14:58:29+03:00",
+   "home_ts": "2026-12-20T16:27:02+03:00",
    "id": "4f376642f9",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T14:59+03:00",
+   "last_seen": "2026-12-20T16:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4837,11 +4842,11 @@
      "zaman": "2026-12-20T13:18+03:00"
     }
    },
-   "home_ts": "2026-12-20T14:58:37+03:00",
+   "home_ts": "2026-12-20T16:27:11+03:00",
    "id": "52ce125ab5",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T14:59+03:00",
+   "last_seen": "2026-12-20T16:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5549,7 +5554,10 @@
   "6c78ce9371": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T16:26:34+03:00",
    "id": "6c78ce9371",
+   "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
    "status": "approved",
@@ -7760,7 +7768,10 @@
   "ac6f7d3ad1": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T16:26:25+03:00",
    "id": "ac6f7d3ad1",
+   "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
    "status": "approved",
@@ -9027,7 +9038,10 @@
   "c53576ccbe": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T16:25:49+03:00",
    "id": "c53576ccbe",
+   "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
    "status": "approved",
@@ -9215,7 +9229,10 @@
   "c9b25617ca": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T16:26:16+03:00",
    "id": "c9b25617ca",
+   "last_error": "SSL hatası",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
    "status": "approved",
@@ -10797,7 +10814,10 @@
   "f944b76f53": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T16:25:58+03:00",
    "id": "f944b76f53",
+   "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
    "status": "approved",
