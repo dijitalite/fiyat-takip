@@ -10,6 +10,15 @@
    ]
   },
   {
+   "id": "bing|T151.422.11.351.00",
+   "url": "https://www.bing.com/search?q=%22T151.422.11.351.00%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "urun": "T151.422.11.351.00",
+   "magaza": "bing",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -499,10 +508,29 @@
    ]
   },
   {
+   "id": "bing|MSM6M974",
+   "url": "https://www.bing.com/search?q=%22MSM6M974%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "urun": "MSM6M974",
+   "magaza": "bing",
+   "aranan": [
+    "msm6m974"
+   ]
+  },
+  {
    "id": "web|A700W-1ADF",
    "url": "https://html.duckduckgo.com/html/?q=%22A700W-1ADF%22%20fiyat",
    "urun": "A700W-1ADF",
    "magaza": "web",
+   "aranan": [
+    "a700w",
+    "a700w1adf"
+   ]
+  },
+  {
+   "id": "bing|A700W-1ADF",
+   "url": "https://www.bing.com/search?q=%22A700W-1ADF%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "urun": "A700W-1ADF",
+   "magaza": "bing",
    "aranan": [
     "a700w",
     "a700w1adf"
@@ -518,6 +546,15 @@
    ]
   },
   {
+   "id": "bing|55OLED810",
+   "url": "https://www.bing.com/search?q=%2255OLED810%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "urun": "55OLED810",
+   "magaza": "bing",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
    "id": "web|910-007562",
    "url": "https://html.duckduckgo.com/html/?q=%22910-007562%22%20fiyat",
    "urun": "910-007562",
@@ -528,10 +565,30 @@
    ]
   },
   {
+   "id": "bing|910-007562",
+   "url": "https://www.bing.com/search?q=%22910-007562%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "urun": "910-007562",
+   "magaza": "bing",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
+  },
+  {
    "id": "web|MLE.41910.LBV",
    "url": "https://html.duckduckgo.com/html/?q=%22MLE.41910.LBV%22%20fiyat",
    "urun": "MLE.41910.LBV",
    "magaza": "web",
+   "aranan": [
+    "41910",
+    "mle41910lbv"
+   ]
+  },
+  {
+   "id": "bing|MLE.41910.LBV",
+   "url": "https://www.bing.com/search?q=%22MLE.41910.LBV%22%20fiyat&setlang=tr&cc=TR&count=30",
+   "urun": "MLE.41910.LBV",
+   "magaza": "bing",
    "aranan": [
     "41910",
     "mle41910lbv"

@@ -569,3 +569,17 @@ def test_web_search_finds_own_site_shops():
     assert m.links_from_web(raw, p["T151.422.11.351.00"]) == ["https://www.gunduzsaat.com.tr/tissot-t151-422-11-351-00"]
     ts = m.now_tr().isoformat(timespec="seconds"); st = {"listings": {}}
     assert m.process_searches(st, p, {"web|T151.422.11.351.00": {"ts": ts, "passes": [{"raw": raw}]}}) == 1
+
+
+def test_bing_results_decoded():
+    import base64, tracker.main as m
+    target = "https://www.tissotwatches.com/tr-tr/t1514221135100.html"
+    enc = base64.urlsafe_b64encode(target.encode()).decode().rstrip("=")
+    raw = {"links": [[f"https://www.bing.com/ck/a?!&&p=abc&u=a1{enc}&ntb=1", "PRC 100 Solar T151.422.11.351.00 | Tissot"],
+                     ["https://www.bing.com/search?q=x", "Görseller"]]}
+    p = {"T151.422.11.351.00": {"ad": "tissot solar", "model_kodu": "T151.422.11.351.00"}}
+    assert m.links_from_web(raw, p["T151.422.11.351.00"]) == [target]
+    ts = m.now_tr().isoformat(timespec="seconds"); st = {"listings": {}}
+    assert m.process_searches(st, p, {"bing|T151.422.11.351.00": {"ts": ts, "passes": [{"raw": raw}]}}) == 1
+    tasks = m.search_tasks({"listings": {}}, p)
+    assert {"web|T151.422.11.351.00", "bing|T151.422.11.351.00"} <= {t["id"] for t in tasks}

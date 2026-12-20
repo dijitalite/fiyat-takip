@@ -413,10 +413,12 @@ def search_tasks(st, products):
     tasks = []
     for code in products:
         # Web araması kendi zamanlamasıyla: pazaryeri aramaları bitmiş olsa da yapılmadıysa sıraya girer
-        web_ts = st.get("ev_arama_islenen", {}).get(f"web|{code}")
-        if not web_ts or (now - datetime.fromisoformat(web_ts)).total_seconds() >= ARAMA_EVERY_H * 3600:
-            tasks.append({"id": f"web|{code}", "url": "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat'),
-                          "urun": code, "magaza": "web", "aranan": search_tokens(code)})
+        for eng, url in (("web", "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat')),
+                         ("bing", "https://www.bing.com/search?q=" + quote(f'"{code}" fiyat') + "&setlang=tr&cc=TR&count=30")):
+            wts = st.get("ev_arama_islenen", {}).get(f"{eng}|{code}")
+            if not wts or (now - datetime.fromisoformat(wts)).total_seconds() >= ARAMA_EVERY_H * 3600:
+                tasks.append({"id": f"{eng}|{code}", "url": url, "urun": code, "magaza": eng,
+                              "aranan": search_tokens(code)})
         ts = done.get(code)
         if ts and (now - datetime.fromisoformat(ts)).total_seconds() < ARAMA_EVERY_H * 3600:
             continue
@@ -436,9 +438,26 @@ def search_tasks(st, products):
     return tasks
 
 
-WEB_SKIP = ("duckduckgo.", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
+WEB_SKIP = ("duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
             "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
             "letgo.com", "dolap.com", "gittigidiyor.com", "eksisozluk.com", "reddit.com")
+
+
+def real_result_url(href: str) -> str:
+    """Arama motorunun yönlendirme bağlantısından asıl adresi çıkarır (DuckDuckGo uddg=, Bing /ck/a?u=a1...)."""
+    import base64
+    from urllib.parse import urlsplit, parse_qs, unquote
+    sp = urlsplit(href or "")
+    q = parse_qs(sp.query)
+    if "uddg" in q:
+        return unquote(q["uddg"][0])
+    if sp.netloc.endswith("bing.com") and sp.path.startswith("/ck/") and q.get("u", [""])[0].startswith("a1"):
+        b = q["u"][0][2:]
+        try:
+            return base64.urlsafe_b64decode(b + "=" * (-len(b) % 4)).decode("utf-8", "ignore")
+        except Exception:
+            return href
+    return href
 
 
 def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
@@ -450,9 +469,7 @@ def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
     out = []
     for a in raw.get("links") or []:
         href, text = (a[0], a[1]) if isinstance(a, list) else (a.get("h", ""), a.get("t", ""))
-        q = parse_qs(urlsplit(href).query)
-        if "uddg" in q:
-            href = unquote(q["uddg"][0])
+        href = real_result_url(href)
         if not href.startswith("http") or any(d in href for d in WEB_SKIP):
             continue
         hay = (text + " " + unquote(href).replace("-", " ").replace("_", " ")).upper().replace("İ", "I")
@@ -742,10 +759,10 @@ def process_searches(st, products, readings: dict) -> int:
     added = 0
     finished = set()
     for rid, r in readings.items():
-        if not rid.startswith(("ara|", "aran|", "arak|", "web|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
+        if not rid.startswith(("ara|", "aran|", "arak|", "web|", "bing|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
             continue
         st["ev_arama_islenen"][rid] = r["ts"]
-        if rid.startswith("web|"):
+        if rid.startswith(("web|", "bing|")):
             code, store = rid.split("|", 1)[1], "web"
         else:
             _, code, store = rid.split("|", 2)
@@ -755,7 +772,7 @@ def process_searches(st, products, readings: dict) -> int:
         if raw.get("hata") or "links" not in raw:
             continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
         finished.add(code)
-        if rid.startswith("web|"):
+        if rid.startswith(("web|", "bing|")):
             found = links_from_web(raw, products[code])
         elif rid.startswith(("ara|", "arak|")):
             found = links_from_search(raw, store, code)
@@ -769,7 +786,7 @@ def process_searches(st, products, readings: dict) -> int:
                 continue
             st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
                                    "status": "approved", "ev": True,
-                                   "source": {"aran": "ad ile arama", "web": "web araması"}.get(rid.split("|")[0], "pazaryeri arama"),
+                                   "source": {"aran": "ad ile arama", "web": "web araması", "bing": "web araması"}.get(rid.split("|")[0], "pazaryeri arama"),
                                    "added": now_tr().isoformat(timespec="minutes")}
             added += 1
     for code in finished:
