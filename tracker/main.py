@@ -418,6 +418,10 @@ def search_tasks(st, products):
         for name, (tpl, _) in PAZARYERLERI.items():
             tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(code)), "urun": code, "magaza": name,
                           "aranan": search_tokens(code)})
+            flat = norm_code(code)
+            if flat != code.upper().replace(" ", ""):
+                tasks.append({"id": f"arak|{code}|{name}", "url": tpl.format(q=quote(flat)), "urun": code,
+                              "magaza": name, "aranan": search_tokens(code)})
             # Ürün adıyla da ara: mağazalar kodu farklı yazabilir (T151.422.11.351.00) ya da hiç yazmayabilir.
             # Bulunan sayfalar okunurken sayfada model kodu aranır; kod yoksa ilan "eşleşmiyor" olur.
             ad = name_query(products[code])
@@ -482,6 +486,28 @@ def links_from_search(raw: dict, store: str, code: str) -> list[str]:
     return out
 
 
+def other_variant(text: str, code: str) -> str | None:
+    """Metinde aynı ailenin BAŞKA bir kodu geçiyor ve bizim kod geçmiyorsa onu döndürür.
+    Aile: harfler aynı, rakam sayısı aynı (T1514221135100 için T1514221109100, T151.822.11.351.00 ...)."""
+    import re as _re
+    from .prices import code_regex
+    up = text.upper().replace("İ", "I")
+    if code_regex(code).search(up):
+        return None
+    flat = norm_code(code)
+    shape = _re.sub(r"\d", "9", flat)
+    if len(flat) < 6 or not _re.search(r"\d", flat):
+        return None
+    for tok in _re.findall(r"[A-Z0-9](?:[A-Z0-9.\-_/ ]*[A-Z0-9])?", up):
+        f = norm_code(tok)
+        for i in range(0, max(1, len(f) - len(flat) + 1)):
+            part = f[i:i + len(flat)]
+            if len(part) == len(flat) and _re.sub(r"\d", "9", part) == shape and part != flat \
+                    and part[:2] == flat[:2]:
+                return part
+    return None
+
+
 def links_by_name(raw: dict, store: str, p: dict, limit: int = 3) -> list[str]:
     """Ad ile yapılan aramanın sonuçlarından, adın ayırt edici sözcüklerinin çoğunu taşıyan ürün
     bağlantıları (en fazla 3). Doğru ürün olup olmadığı sayfa okunurken model koduyla denetlenir."""
@@ -498,6 +524,8 @@ def links_by_name(raw: dict, store: str, p: dict, limit: int = 3) -> list[str]:
             continue
         url = clean_url(m.group(0))
         hay = _re.sub(r"[^a-z0-9]", "", (text + " " + url).lower())
+        if other_variant(text + " " + url, p["model_kodu"]):
+            continue    # aynı serinin başka bir rengi/modeli (ör. T151.422.11.051.00), bizim kod değil
         hit = sum(1 for t in toks if t in hay)
         if hit >= max(2, round(len(toks) * 0.7)) and not is_accessory(text + " " + url, p.get("ad", "")) and url not in out:
             out.append(url)
@@ -678,7 +706,7 @@ def process_searches(st, products, readings: dict) -> int:
     added = 0
     finished = set()
     for rid, r in readings.items():
-        if not rid.startswith(("ara|", "aran|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
+        if not rid.startswith(("ara|", "aran|", "arak|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
             continue
         st["ev_arama_islenen"][rid] = r["ts"]
         _, code, store = rid.split("|", 2)
@@ -688,7 +716,7 @@ def process_searches(st, products, readings: dict) -> int:
         if raw.get("hata") or "links" not in raw:
             continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
         finished.add(code)
-        found = (links_from_search(raw, store, code) if rid.startswith("ara|")
+        found = (links_from_search(raw, store, code) if rid.startswith(("ara|", "arak|"))
                  else links_by_name(raw, store, products[code]))
         for url in found:
             if is_excluded(products[code], url):
@@ -698,7 +726,7 @@ def process_searches(st, products, readings: dict) -> int:
                 continue
             st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
                                    "status": "approved", "ev": True,
-                                   "source": "pazaryeri arama" if rid.startswith("ara|") else "ad ile arama",
+                                   "source": "ad ile arama" if rid.startswith("aran|") else "pazaryeri arama",
                                    "added": now_tr().isoformat(timespec="minutes")}
             added += 1
     for code in finished:

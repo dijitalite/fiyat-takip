@@ -543,3 +543,16 @@ def test_split_codes_and_name_search():
     st = {"listings": {}}
     assert m.process_searches(st, p, {"aran|T1514221135100|trendyol": {"ts": ts, "passes": [{"raw": raw}]}}) == 1
     assert next(iter(st["listings"].values()))["source"] == "ad ile arama"
+
+
+def test_name_search_rejects_other_colors():
+    import tracker.main as m
+    p = {"T151.422.11.351.00": {"ad": "tissot prc 100 solar", "model_kodu": "T151.422.11.351.00"}}
+    raw = {"links": [
+        ["https://www.n11.com/urun/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-gri-151135112", "Tissot Prc 100 Solar T151.422.11.091.00"],
+        ["https://www.n11.com/urun/tissot-prc100-solar-bayan-kol-saati-t1518221135100-gri-151135017", "Tissot Prc100 Solar Bayan T151.822.11.351.00"],
+        ["https://www.n11.com/urun/tissot-prc-100-solar-t1514221135100-151135999", "Tissot PRC 100 Solar T151.422.11.351.00"],
+    ]}
+    assert m.links_by_name(raw, "n11", p["T151.422.11.351.00"]) == ["https://www.n11.com/urun/tissot-prc-100-solar-t1514221135100-151135999"]
+    tasks = m.search_tasks({"listings": {}}, p)
+    assert any(t["id"].startswith("arak|") and "T1514221135100" in t["url"] for t in tasks)
