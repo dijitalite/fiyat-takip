@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T16:50+03:00",
+ "guncelleme": "2026-12-20T16:51+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -118,7 +118,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T16:21+03:00",
+     "son": "2026-12-20T16:51+03:00",
      "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -177,7 +177,7 @@
     "en_dusuk_ts": "2026-12-19T14:55",
     "en_yuksek": 2856.0,
     "dun": 2754.2,
-    "degisim_sayisi": 11,
+    "degisim_sayisi": 10,
     "seri": [
      [
       "2026-12-13T18:18",
@@ -194,10 +194,6 @@
      [
       "2026-12-17T10:08",
       2802.74
-     ],
-     [
-      "2026-12-17T21:11",
-      2799.0
      ],
      [
       "2026-12-17T23:29",
@@ -220,7 +216,7 @@
       2774.29
      ],
      [
-      "2026-12-19T12:44",
+      "2026-12-19T13:49",
       2755.2
      ],
      [
@@ -578,7 +574,7 @@
      "satici": "",
      "fiyat": 6146.0,
      "stokta": true,
-     "son": "2026-12-20T16:23+03:00",
+     "son": "2026-12-20T16:51+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -605,7 +601,7 @@
      "satici": "",
      "fiyat": 6470.0,
      "stokta": true,
-     "son": "2026-12-20T16:21+03:00",
+     "son": "2026-12-20T16:51+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -674,7 +670,7 @@
      "satici": "",
      "fiyat": 6827.83,
      "stokta": true,
-     "son": "2026-12-20T16:23+03:00",
+     "son": "2026-12-20T16:51+03:00",
      "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
      "durum": "izleniyor",
      "en_ucuz": false,
