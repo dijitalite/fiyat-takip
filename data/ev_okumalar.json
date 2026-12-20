@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-20T11:07:03+03:00",
+  "ts": "2026-12-20T11:07:23+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 80
+  "okunan": 81
  },
  "okumalar": {
   "yon|5a43aa9eba": {
@@ -52945,6 +52945,929 @@
         "html": "<tr><td data-label=\"Özellik\">Cinsiyet<\/td><td data-label=\"Değer\"><div><span class=\"T97Hv\" data-href=\"\/erkek-kol-saati\" title=\"Erkek Kol Saati\" data-link-label=\"Cinsiyet: Erkek\" role=\"link\" tabindex=\"0\" aria-label=\"Cinsiyet: Erkek\">Erkek<\/span><\/div><\/td><\/tr>"
        }
       ]
+     }
+    }
+   ]
+  },
+  "f4e04c9061": {
+   "url": "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim",
+   "ts": "2026-12-20T11:07:22+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"Organization\",\"name\":\"n11.com\",\"url\":\"https:\/\/www.n11.com\/\",\"logo\":\"https:\/\/n11scdn.akamaized.net\/custom\/upload\/71\/66\/4965340334011337307.svg\",\"sameAs\":[\"https:\/\/www.facebook.com\/n11official\",\"https:\/\/x.com\/n11official\",\"https:\/\/instagram.com\/n11resmi\",\"https:\/\/www.youtube.com\/user\/n11comkanal\",\"https:\/\/www.linkedin.com\/company\/n11-com?trk=hb_tab_compy_id_2954403\",\"https:\/\/www.tiktok.com\/@n11official\",\"https:\/\/whatsapp.com\/channel\/0029VaD3SRmD8SDx3KIMNx1q\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"telephone\":\"+90-850-333-0011\",\"contactType\":\"customer service\",\"areaServed\":\"TR\",\"availableLanguage\":\"Turkish\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent 3 Binası Blok No: 4 İç Kapı No: 902\",\"addressLocality\":\"Sarıyer\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34467\",\"addressCountry\":\"TR\"},\"foundingDate\":\"2013\",\"description\":\"Türkiye'nin en büyük online alışveriş platformlarından biri olan n11, geniş ürün yelpazesi ve güvenilir alışveriş deneyimi sunar.\",\"keywords\":\"online alışveriş, e-ticaret, güvenilir alışveriş\"}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"WebPage\",\"@id\":\"https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183#webpage\",\"name\":\"Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri\",\"description\":\"Logitech MX Master 4 Kablosuz Lazer Mouse Grafit en iyi özellikleri ve gerçek kullanıcı yorumları uygun fiyatlarla n11'de. Kampanyalı ve uygun fiyatlarla satın al.\",\"url\":\"https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183\",\"inLanguage\":\"tr-TR\",\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https:\/\/n11scdn2-im.akamaized.net\/a1\/640\/20\/09\/21\/84\/44\/56\/86\/11\/27\/49\/86\/67\/01624004745729654692.jpg\"},\"breadcrumb\":{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183#breadcrumb\",\"numberOfItems\":8,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https:\/\/www.n11.com\/\",\"name\":\"Anasayfa\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https:\/\/www.n11.com\/elektronik\",\"name\":\"Elektronik\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https:\/\/www.n11.com\/bilgisayar\",\"name\":\"Bilgisayar\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@id\":\"https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\",\"name\":\"Çevre Birimleri\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@id\":\"https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\/klavye-ve-mouse\",\"name\":\"Klavye & Mouse\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@id\":\"https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\/mouse\",\"name\":\"Mouse\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@id\":\"https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\/mouse?m=Logitech\",\"name\":\"Logitech Mouse\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@id\":\"https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183\",\"name\":\"Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri\"}}]}}",
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"Product\",\"name\":\"Logitech MX Master 4 Kablosuz Lazer Mouse Grafit Fiyatları ve Özellikleri\",\"image\":[\"https:\/\/n11scdn2-im.akamaized.net\/a1\/640\/20\/09\/21\/84\/44\/56\/86\/11\/27\/49\/86\/67\/01624004745729654692.jpg\"],\"description\":\"Logitech MX Master 4 Kablosuz Lazer Mouse Grafit en iyi özellikleri ve gerçek kullanıcı yorumları uygun fiyatlarla n11'de. Kampanyalı ve uygun fiyatlarla satın al.\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Logitech\"},\"sku\":\"127368559409\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183\",\"priceCurrency\":\"TRY\",\"price\":\"6695.07\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"priceType\":\"https:\/\/schema.org\/ListPrice\",\"price\":\"7199.00\",\"priceCurrency\":\"TRY\"},\"availability\":\"https:\/\/schema.org\/InStock\",\"shippingDetails\":{\"@type\":\"OfferShippingDetails\",\"shippingRate\":{\"@type\":\"MonetaryAmount\",\"value\":0,\"currency\":\"TRY\"}}},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":\"5.0\",\"ratingCount\":\"16\",\"reviewCount\":\"12\",\"bestRating\":\"5\",\"worstRating\":\"1\"},\"review\":[{\"@type\":\"Review\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5.0\"},\"author\":{\"@type\":\"Person\",\"name\":\"İ*** B*** A*** Ö***\"}},{\"@type\":\"Review\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5.0\"},\"author\":{\"@type\":\"Person\",\"name\":\"K*** H***\"}},{\"@type\":\"Review\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":\"5.0\"},\"author\":{\"@type\":\"Person\",\"name\":\"n*** ü***\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana Sayfa\nKategoriler\n Hesabım\nTüm işlemlerinizi görmek ve alışveriş yapmak için lütfen üye girişi yapın\nGiriş Yap\nMağaza Mesajlarım\nPOPÜLER SAYFALAR\npet11\nKaçmaz Teklifler\nHediye Rehberi\nDİĞER\nHakkımızda\nGizlilik Politikası\nElektronik\nBilgisayar\nÇevre Birimleri\nKlavye & Mouse\nMouse\nLogitech Mouse\nTüm Özellikler\nLogitech MX Master 4 Kablosuz Lazer Mouse\n5.0\n16 Değerlendirme 📷\n177\nBu üründen 30 UçUç Puan kazanabilirsin.\nPeşin fiyatına 3 Taksit!\n(3 x 2231,69 TL)\nMarka\nLogitech\nDistribütör Garantili\nDPI\n8000\nBağlantı Arayüzü\nKablosuz\nButon Sayısı\n8\nnepalbilisim\n10\nBaşarılı Mağaza\nMağazaya Sor\nTakip Et\nAras Kargo - Ücretsiz Kargo\n\nTahmini kargoya verilme: 1 gün içinde\n\nYurt Dışına Gönderim\n\nEn geç 21 Aralık Pazartesi günü kargoya verilir.\n\nÜrün Seçenekleri\n\nGrafit\n\nDeğiştir\nÜrün Rozetleri\nDetaylı bilgi için Ürün Rozetleri Rehberi'ni inceleyebilirsin.\nDiğer Mağazalar\nMağaza Sıralaması Nasıl Yapılıyor?\nTümünü Gör\nNefesBilgisayar\nTahmini kargoya verilme: 1 gün içinde\n\nÜcretsiz Kargo\n6.146 TL\nBilsoyTeknoloji\n10\nTahmini kargoya verilme: 1 gün içinde\n\nÜcretsiz Kargo\nSEPETTE\n6.417 TL\nTNG\n10\nTahmini kargoya verilme: 1 gün içinde\n\nÜcretsiz Kargo\nSEPETTE\n6.509,07 TL\nBunlar İlgini Çekebilir 🧐\nTümünü Gör\nÜCRETSİZ KARGO\nLogitech MX Master 4 Kablosuz Lazer Mouse\n(16)\n6.323,07 TL\n6.146 TL\nÜCRETSİZ KARGO\nLogitech 910-007576 Mx Master 4 Kablosuz Mouse For Mac\n(2)\n5.997,57 TL\n5.798 TL\nÜCRETSİZ KARGO\nLogitech MX Master 3S Kablosuz 8000 DPI Sessiz Optik Mouse\n(129)\n6.999 TL\nSEPETTE\n5.250 TL\nÜCRETSİZ KARGO\nMx Master Performans 1000 Hz 8000dpi Oled Ekranlı Sessiz Ergonomik Kablosuz Mouse Siyah 001 Siyah\n1.879,06 TL\nSEPETTE\n1.859,07 TL\nÜCRETSİZ KARGO\nLogitech MX Vertical Advanced Ergonomic Mouse\n(43)\n5.299 TL\nSEPETTE\n4.928,07 TL\nÜCRETSİZ KARGO\nLogitech MX Anywhere 3S Kompakt Kablosuz Lazer Mouse\n(42)\n4.099 TL\nÜCRETSİZ KARGO\nAsus Proart MD300 Kablosuz Bluetooth Mouse\n(2)\n2.649,86 TL\nSEPETTE\n2.621,67 TL\nÜCRETSİZ KARGO\nLogitech G502 X Plus RGB Kablosuz Hero 25K Sensörlü Optik Oyuncu Mouse\n(11)\n9.940 TL\nSEPETTE\n8.099,90 TL\nÜCRETSİZ KARGO\nLogitech Mx Master 3s Bluetooth Edition Performans 8000 Dpı Optik Sensörlü Sessiz Kablosuz Mouse, Siyah 910-007501\n(1)\n4.975,50 TL\nSEPETTE\n4.929 TL\nÜCRETSİZ KARGO\nLogitech Lift Sessiz Kablosuz Ergonomik Dikey Mouse\n(57)\n3.189 TL\nSEPETTE\n2.359 TL\nÜCRETSİZ KARGO\nPhilips SPK7858 Bluetooth Kablosuz Çift Modlu 4000DPI 7 Tuşlu Optik Mouse\n(23)\n1.646 TL\nSEPETTE\n1.530,78 TL\nÜCRETSİZ KARGO\nLogitech MX Anywhere 3S Kompakt Kablosuz Optik Mouse\n(6)\n5.999 TL\nSEPETTE\n3.628 TL\nBunu Alanlar Bunları da Aldı 🛒\nTümünü Gör\nÜCRETSİZ KARGO\nLogitech MX Keys S 920-011594 Aydınlatmalı Kablosuz Türkçe Q Klavye\n(49)\n4.800 TL\nÜCRETSİZ KARGO\nLogitech MX Keys Mini 920-010504 Aydınlatmalı Kablosuz Türkçe Q Klavye\n(79)\n4.302 TL\n3.888 TL\nÜCRETSİZ KARGO\nLogitech MX Keys For Business Aydınlatmalı Kablosuz Türkçe Q Klavye\n(22)\n6.490,80 TL\nSEPETTE\n6.036,44 TL\nÜCRETSİZ KARGO\nLogitech MX Keys Mini For Mac Minimalist Kablosuz Aydınlatmalı İngilizce Q Klavye\n(7)\n6.999,99 TL\nSEPETTE\n4.313 TL\nÜCRETSİZ KARGO\nLogitech MX Keys 920-010254 Kablosuz Aydınlatmalı Türkçe Q Klavye\n(23)\n5.923,53 TL\nSEPETTE\n5.508,88 TL\nÜCRETSİZ KARGO\nApple MMMR3TQ\/A Touch Id ve Sayısal Tuş Takım Magic Keyboard\n8.250 TL\nSEPETTE\n7.589,68 TL\nÜCRETSİZ KARGO\nLogitech MX Keys 920-010087 Aydınlatmalı Kablosuz Türkçe Q Klavye\n(171)\n6.510,74 TL\n6.299 TL\nÜCRETSİZ KARGO\nLogitech Wave Keys Kablosuz Bluetooth Türkçe Q Klavye\n(6)\n3.665,91 TL\nSEPETTE\n3.626,91 TL\nÜCRETSİZ KARGO\nMXK73TQ\/A WH-TRQ Magic Keyboard Touch Q Klavye\n(1)\n7.950 TL\nSEPETTE\n7.791 TL\nÜCRETSİZ KARGO\nUgreen Kablosuz Ultra İnce Sessiz Bluetooth İngilizce Q Klavye, Siyah, 15258\n2.099 TL\nSEPETTE\n1.952,07 TL\nÜCRETSİZ KARGO\nApple MK2C3TQ\/A Magic Keyboard Türkçe Q Klavye\n(2)\n7.700 TL\nSEPETTE\n7.161 TL\nÜCRETSİZ KARGO\nMXCL3TQ\/A Magic Klavye-TRQ\n(1)\n5.579,07 TL\nSEPETTE\n5.299 TL\nÖdeme Kolaylıkları\nAlışveriş Kredisi\n\n384.96 TL x 36 ay'a varan alışveriş kredisi taksit seçenekleriyle\n\nTaksit Seçenekleri\n\n869,83 TL'den başlayan taksitlerle\n\nÜrün Bilgileri\nBağlantı Tipi\nKablosuz\nMouse Tipi\nLazer\nGaranti Türü\nDistribütör Garantili\nScroll\nVar\nButon Sayısı\n8\nDaha Fazla Bilgi\nİptal & İade Bilgileri\nÜrün Değerlendirmeleri\n5\n\n16 Değerlendirme\n\n12 Yorum\n\n12.12.2026\n\nGün içerisinde bilgisayar başında uzun saatler geçiren, yazılım ve web tasarımla uğraşan biri olarak Logitech MX Master 4’ü tercih ettim. Ergonomik tasarımı, malzeme kalitesi, sessiz tıklama özelliği ve dokunsal geri bildirimi oldukça başarılı. Özelleştirilebilir tuşları ve yatay kaydırma tekerleği profesyonel kullanım için büyük avantaj sağlıyor. Fiyatı biraz yüksek olsa da konfor ve verimliliğe önem verenler için kesinlikle değerlendirilmeye değer. İlk izlenimlerim oldukça olumlu.\nDevamını Oku\nİsmail Bahadır Atakan Öz\n\n0\n\nERATEKNOLOJİ mağazasından satın alındı.\n\n03.12.2026\n\nKalitesini hissettiren bir ürün. Özelleştirilebilir çok yönlü özellikleri var. Özellikle büyük eli olanlar rahat kullanabilir.\nDevamını Oku\nK*** H***\n\n0\n\nGÖKTÜRK-TEKNOLOJİ mağazasından satın alındı.\n\n16.11.2026\n\nİyi mal iyi para\nn11 üyesi\n\n0\n\nTeknosa mağazasından satın alındı.\n\nTüm Yorumları Gör (12)\n\nMağazaların Seçimi\nSponsorlu\nÜCRETSİZ KARGO\nPivotExpert\nTruebo Alien RGB Ofis Performans Mouse\n(10)\n1.199 TL\nSEPETTE\n1.115,07 TL\nÜCRETSİZ KARGO\nViaLivaOYUNCAKveAVM\nŞarjlı Ergonomik Fare 1600 Dpı, Sessiz Tıklama Özellikli Diğer\n698,23 TL\nSEPETTE\n649,35 TL\nÜCRETSİZ KARGO\nAKPA38\nLogıtech M185 910-002235 Kablosuz Mouse\n(32)\n450 TL\nÜCRETSİZ KARGO\nyigitelektromarket\nLecoo Ws212 Kablosuz Optic 1600dpi Pembe Mouse Diğer\n819,69 TL\nÜCRETSİZ KARGO\nFA-AKSESUAR\nŞeffaf Tasarımlı Bluetooth Kablosuz Mouse Pilli Kullanım Yeni Nesil - Lisinya\n976,11 TL\nSEPETTE\n907,78 TL\nÜCRETSİZ KARGO\nKarahanElektronik\nHp S500 1600dp Wireless Mouse Kablosuz\n1.082 TL\nSEPETTE\n1.006,26 TL\nÜCRETSİZ KARGO\nşahanestore\nA5 V2 Ultra White 8k Hz Kablolu + 4k Hz Kablosuz Gaming Mouse Mc-a5v2-5\n10 günün en düşük fiyatı!\n11.228,40 TL\n9.357 TL\nÜCRETSİZ KARGO\nCHAOSZONE\nMofıı M60 Şarjlı Kablosuz Mouse 3 Modlu Bluetooth + 2.4g + Kablolu 6400 Dpı Sessiz Rgb Mouse\n829 TL\nÜCRETSİZ KARGO\nNorveSSa\nKablosuz Bağlantı Yüksek Hassasiyetli Kablosuz Wireless Siyah Mouse -\n10 günün en düşük fiyatı!\n562,01 TL\n530,52 TL\nÜCRETSİZ KARGO\nsilaserenstore\nWt425 Kablosuz Optik Sessiz Tıklama Özellikli Beyaz Mouse\n10 günün en düşük fiyatı!\n3.596,40 TL\n2.997 TL\nÜCRETSİZ KARGO\ntoyigoo\nErgonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya\n1.159,98 TL\nSEPETTE\n1.078,78 TL\nÜCRETSİZ KARGO\nMiraGlow\nErgonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya\n1.027,17 TL\nSEPETTE\n821,53 TL\nÜCRETSİZ KARGO\nPivotExpert\nTruebo Alien RGB Ofis Performans Mouse\n(10)\n1.199 TL\nSEPETTE\n1.115,07 TL\nÜCRETSİZ KARGO\nViaLivaOYUNCAKveAVM\nŞarjlı Ergonomik Fare 1600 Dpı, Sessiz Tıklama Özellikli Diğer\n698,23 TL\nSEPETTE\n649,35 TL\nÜCRETSİZ KARGO\nAKPA38\nLogıtech M185 910-002235 Kablosuz Mouse\n(32)\n450 TL\nÜCRETSİZ KARGO\nyigitelektromarket\nLecoo Ws212 Kablosuz Optic 1600dpi Pembe Mouse Diğer\n819,69 TL\nÜCRETSİZ KARGO\nFA-AKSESUAR\nŞeffaf Tasarımlı Bluetooth Kablosuz Mouse Pilli Kullanım Yeni Nesil - Lisinya\n976,11 TL\nSEPETTE\n907,78 TL\nÜCRETSİZ KARGO\nKarahanElektronik\nHp S500 1600dp Wireless Mouse Kablosuz\n1.082 TL\nSEPETTE\n1.006,26 TL\nÜCRETSİZ KARGO\nşahanestore\nA5 V2 Ultra White 8k Hz Kablolu + 4k Hz Kablosuz Gaming Mouse Mc-a5v2-5\n10 günün en düşük fiyatı!\n11.228,40 TL\n9.357 TL\nÜCRETSİZ KARGO\nCHAOSZONE\nMofıı M60 Şarjlı Kablosuz Mouse 3 Modlu Bluetooth + 2.4g + Kablolu 6400 Dpı Sessiz Rgb Mouse\n829 TL\nÜCRETSİZ KARGO\nNorveSSa\nKablosuz Bağlantı Yüksek Hassasiyetli Kablosuz Wireless Siyah Mouse -\n10 günün en düşük fiyatı!\n562,01 TL\n530,52 TL\nÜCRETSİZ KARGO\nsilaserenstore\nWt425 Kablosuz Optik Sessiz Tıklama Özellikli Beyaz Mouse\n10 günün en düşük fiyatı!\n3.596,40 TL\n2.997 TL\nÜCRETSİZ KARGO\ntoyigoo\nErgonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya\n1.159,98 TL\nSEPETTE\n1.078,78 TL\nÜCRETSİZ KARGO\nMiraGlow\nErgonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya\n1.027,17 TL\nSEPETTE\n821,53 TL\nÜCRETSİZ KARGO\nPivotExpert\nTruebo Alien RGB Ofis Performans Mouse\n(10)\n1.199 TL\nSEPETTE\n1.115,07 TL\nÜCRETSİZ KARGO\nViaLivaOYUNCAKveAVM\nŞarjlı Ergonomik Fare 1600 Dpı, Sessiz Tıklama Özellikli Diğer\n698,23 TL\nSEPETTE\n649,35 TL\nÜCRETSİZ KARGO\nAKPA38\nLogıtech M185 910-002235 Kablosuz Mouse\n(32)\n450 TL\nÜCRETSİZ KARGO\nyigitelektromarket\nLecoo Ws212 Kablosuz Optic 1600dpi Pembe Mouse Diğer\n819,69 TL\nÜCRETSİZ KARGO\nFA-AKSESUAR\nŞeffaf Tasarımlı Bluetooth Kablosuz Mouse Pilli Kullanım Yeni Nesil - Lisinya\n976,11 TL\nSEPETTE\n907,78 TL\nÜCRETSİZ KARGO\nKarahanElektronik\nHp S500 1600dp Wireless Mouse Kablosuz\n1.082 TL\nSEPETTE\n1.006,26 TL\nÜCRETSİZ KARGO\nşahanestore\nA5 V2 Ultra White 8k Hz Kablolu + 4k Hz Kablosuz Gaming Mouse Mc-a5v2-5\n10 günün en düşük fiyatı!\n11.228,40 TL\n9.357 TL\nÜCRETSİZ KARGO\nCHAOSZONE\nMofıı M60 Şarjlı Kablosuz Mouse 3 Modlu Bluetooth + 2.4g + Kablolu 6400 Dpı Sessiz Rgb Mouse\n829 TL\nÜCRETSİZ KARGO\nNorveSSa\nKablosuz Bağlantı Yüksek Hassasiyetli Kablosuz Wireless Siyah Mouse -\n10 günün en düşük fiyatı!\n562,01 TL\n530,52 TL\nÜCRETSİZ KARGO\nsilaserenstore\nWt425 Kablosuz Optik Sessiz Tıklama Özellikli Beyaz Mouse\n10 günün en düşük fiyatı!\n3.596,40 TL\n2.997 TL\nÜCRETSİZ KARGO\ntoyigoo\nErgonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya\n1.159,98 TL\nSEPETTE\n1.078,78 TL\nÜCRETSİZ KARGO\nMiraGlow\nErgonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya\n1.027,17 TL\nSEPETTE\n821,53 TL\nBuna Bakanların Seçtikleri 👀\nTümünü Gör\nÜCRETSİZ KARGO\nLogitech G305 Lightspeed Kablosuz Oyuncu Mouse\n(305)\n2.235,19 TL\nSEPETTE\n1.544,61 TL\nÜCRETSİZ KARGO\nHavit MS48GT Kablosuz Sessiz Mouse - 1600 DPI Siyah\n(141)\n399 TL\nSEPETTE\n371,07 TL\nÜCRETSİZ KARGO\nLenovo 150 2.4ghz Kablosuz Mouse Gy51l52638 Siyah\n(18)\n430 TL\nSEPETTE\n399,90 TL\nÜCRETSİZ KARGO\nLenovo 300 Wireless Compact Mouse Gri\n(1)\n999 TL\nSEPETTE\n929,07 TL\nÜCRETSİZ KARGO\nLenovo Mice Bo M210 Rgb Mice GY51M74265 Gaming Mouse\n(31)\n610 TL\nSEPETTE\n549 TL\nÜCRETSİZ KARGO\nHavit MS48GT Kablosuz Sessiz Mouse 1600 DPI\n(29)\n399 TL\nSEPETTE\n371,07 TL\nÜCRETSİZ KARGO\nHavit Ms93rf Kablosuz Mouse - 2.4ghz, 1600 Dpı, Ergonomik Tasarım\n(1)\n349 TL\nSEPETTE\n324,57 TL\nÜCRETSİZ KARGO\nLenovo WL310 Bluetooth Silent Mouse GY51Q65621\n(15)\n776,67 TL\nSEPETTE\n699 TL\nÜCRETSİZ KARGO\nHP S1000 Plus Kablosuz Optik Mouse\n(338)\n379 TL\nSEPETTE\n352,47 TL\nÜCRETSİZ KARGO\nSprange SR-M1 Kablosuz Optik Mouse\n(49)\n328,06 TL\nSEPETTE\n324,57 TL\nÜCRETSİZ KARGO\nLenovo 400 GY50R91293 Kablosuz Optik Mouse\n(1502)\n588 TL\nSEPETTE\n546,84 TL\nÜCRETSİZ KARGO\nEverest SMW-973 USB 2.4 GHz Kablosuz Mouse\n(182)\n271,66 TL\nSEPETTE\n268,77 TL\nSon Baktıkların\nPhilips 55OLED810\/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV\n(3)\nCasio A700W-1ADF Erkek Kol Saati\n(63)\nMondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri\nMondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri\nLogitech MX Master 4 Kablosuz Lazer Mouse\n(16)\nPhilips 55OLED810\/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV\n(3)\nCasio A700W-1ADF Erkek Kol Saati\n(63)\nCasio A700W-1ADF Erkek Kol Saati\n(63)\nCasio A700w-1adf Erkek Kol Saati Gri\nCasio A700W-1ADF Erkek Kol Saati\n(63)\nDaha Fazla Elektronik\nDaha Fazla Bilgisayar\nDaha Fazla Çevre Birimleri\nDaha Fazla Klavye & Mouse\nDaha Fazla Mouse\n7.199 TL\nSEPETTE\n6.695,07 TL\nSepete Ekle\nEn iyi deneyimi yaşa,\nmobile özel fırsatları yakala\nUygulamada Aç\n\nHer Alışverişte Kupon Fırsatları\n\nHer gün Yeni Ürünler ve Fırsatlar\n\nHerkese Uygun Ödeme Yöntemleri\n\nKolay İade ve İptal\n\nMağazalar\nMağaza Girişi\nÜcretsiz Mağaza Aç\nYeni Mağaza Rehberi\nMağaza Puanı Hesaplaması\nMağaza Yardım Merkezi\nKargo Rehberi\nPopüler Sayfalar\nAltın\nAkıllı Saat\nAirpods Kulaklık\nPlaystation 5\nÖğrenci İndirimleri\nBluetooth Kulaklık\nErkek Bot\nErkek Mont\nCep Telefonu\niPhone 18 Pro\nn11.com\nMarka Koruma Merkezi\nMarkalar\nİletişim\nÖne Çıkan Sayfalar\niPhone 15\nKadın Bot\niPhone 17\nKadın Mont\niPhone 16\nLaptop\nElektrikli Isıtıcı\nDyson Hava Temizleyici\nKahve Makinesi\nKombi\niPhone 18 Pro Max\nMüşteriler\nÜye Ol\nYardım\nBanka Kampanyaları\nÖdeme Seçenekleri\nİptal & İade\nİşlem Rehberi\nKullanıcı Güvenliği\nÜrün Güvenliği\nSite Haritası\nKupon Kullanım Rehberi\nÜrün Rozetleri Rehberi\nn11 Influencer Programı\n\nn11 uygulamasını ücretsiz indir mobile özel avantajlardan yararlan!\n\nBizi Takip Edin\n    \nBloga Göz At\n\n© Telif Hakkı 2012-2026 n11.com\n\nKişisel Verilerin Korunması\nKullanım Koşullarımız Çerez Ayarları",
+      "url": "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim",
+      "links": [
+       [
+        "https:\/\/www.n11.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.n11.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.n11.com\/giris-yap",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.n11.com\/hesabim\/urun-sorularim",
+        "Mağaza Mesajlarım"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/pet-shop",
+        "pet11"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/kampanyalar\/hediye-rehberi-ile-tum-hediye-alternatiflerine-ulas",
+        "Hediye Rehberi"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/hakkimizda-65207",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/gizlilik-politikasi-116361795",
+        "Gizlilik Politikası"
+       ],
+       [
+        "https:\/\/www.n11.com\/giyim-ayakkabi",
+        "Moda"
+       ],
+       [
+        "https:\/\/www.n11.com\/ayakkabi-ve-canta",
+        "Ayakkabı & Çanta"
+       ],
+       [
+        "https:\/\/www.n11.com\/kadin-giyim-aksesuar",
+        "Kadın Giyim & Aksesuar"
+       ],
+       [
+        "https:\/\/www.n11.com\/erkek-giyim-aksesuar",
+        "Erkek Giyim & Aksesuar"
+       ],
+       [
+        "https:\/\/www.n11.com\/cocuk-giyim-aksesuar",
+        "Çocuk Giyim & Aksesuar"
+       ],
+       [
+        "https:\/\/www.n11.com\/elektronik",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari",
+        "Telefon & Aksesuarları"
+       ],
+       [
+        "https:\/\/www.n11.com\/bilgisayar",
+        "Bilgisayar"
+       ],
+       [
+        "https:\/\/www.n11.com\/televizyon-ve-ses-sistemleri",
+        "Televizyon & Ses Sistemleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/elektrikli-ev-aletleri",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/beyaz-esya",
+        "Beyaz Eşya"
+       ],
+       [
+        "https:\/\/www.n11.com\/fotograf-ve-kamera",
+        "Fotoğraf & Kamera"
+       ],
+       [
+        "https:\/\/www.n11.com\/video-oyun-konsol",
+        "Video Oyun & Konsol"
+       ],
+       [
+        "https:\/\/www.n11.com\/ev-yasam",
+        "Ev & Yaşam"
+       ],
+       [
+        "https:\/\/www.n11.com\/mobilya",
+        "Mobilya"
+       ],
+       [
+        "https:\/\/www.n11.com\/ev-tekstili",
+        "Ev Tekstili"
+       ],
+       [
+        "https:\/\/www.n11.com\/dekorasyon-ve-aydinlatma",
+        "Dekorasyon & Aydınlatma"
+       ],
+       [
+        "https:\/\/www.n11.com\/mutfak-gerecleri",
+        "Mutfak Gereçleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/banyo-ve-ev-gerecleri",
+        "Banyo & Ev Gereçleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/yapi-market-ve-bahce",
+        "Yapı Market & Bahçe"
+       ],
+       [
+        "https:\/\/www.n11.com\/evcil-hayvan-urunleri",
+        "Evcil Hayvan Ürünleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/kirtasiye-ve-ofis",
+        "Kırtasiye & Ofis"
+       ],
+       [
+        "https:\/\/www.n11.com\/supermarket",
+        "Süpermarket"
+       ],
+       [
+        "https:\/\/www.n11.com\/anne-bebek",
+        "Anne & Bebek"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-bezi-ve-islak-mendil",
+        "Bebek Bezi & Islak Mendil"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-giyim",
+        "Bebek Giyim"
+       ],
+       [
+        "https:\/\/www.n11.com\/hamile-giyim",
+        "Hamile Giyim"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-arabalari",
+        "Bebek Arabaları"
+       ],
+       [
+        "https:\/\/www.n11.com\/oto-koltugu-ve-ana-kucagi",
+        "Oto Koltuğu & Ana Kucağı"
+       ],
+       [
+        "https:\/\/www.n11.com\/beslenme-ve-mama-sandalyesi",
+        "Beslenme & Mama Sandalyesi"
+       ],
+       [
+        "https:\/\/www.n11.com\/biberon-ve-aksesuarlari",
+        "Biberon ve Aksesuarları"
+       ],
+       [
+        "https:\/\/www.n11.com\/emzirme-urunleri",
+        "Emzirme Ürünleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/yurutec-ve-yurume-yardimcilari",
+        "Yürüteç & Yürüme Yardımcıları"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-odasi-ve-park-yatak",
+        "Bebek Odası & Park Yatak"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-bakim-ve-saglik",
+        "Bebek Bakım & Sağlık"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-guvenlik",
+        "Bebek Güvenlik"
+       ],
+       [
+        "https:\/\/www.n11.com\/bebek-oyuncaklari",
+        "Bebek Oyuncakları"
+       ],
+       [
+        "https:\/\/www.n11.com\/banyo-ve-tuvalet",
+        "Banyo & Tuvalet"
+       ],
+       [
+        "https:\/\/www.n11.com\/cocuk-oyuncaklari-ve-parti",
+        "Çocuk Oyuncakları & Parti"
+       ],
+       [
+        "https:\/\/www.n11.com\/kozmetik-kisisel-bakim",
+        "Kozmetik & Kişisel Bakım"
+       ],
+       [
+        "https:\/\/www.n11.com\/parfum-ve-deodorant",
+        "Parfüm & Deodorant"
+       ],
+       [
+        "https:\/\/www.n11.com\/sac-bakim-ve-sekillendirme",
+        "Saç Bakım & Şekillendirme"
+       ],
+       [
+        "https:\/\/www.n11.com\/yuz-ve-vucut-bakimi",
+        "Cilt Bakımı"
+       ],
+       [
+        "https:\/\/www.n11.com\/makyaj",
+        "Makyaj"
+       ],
+       [
+        "https:\/\/www.n11.com\/saglik-ve-medikal-urunler",
+        "Sağlık & Medikal Ürünler"
+       ],
+       [
+        "https:\/\/www.n11.com\/kadin-bakim-urunleri",
+        "Kadın Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/erkek-bakim-urunleri",
+        "Erkek Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/guzellik-salonu-ve-kuafor-urunleri",
+        "Güzellik Salonu & Kuaför Ürünleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/agiz-dis-bakimi",
+        "Ağız & Diş Bakımı"
+       ],
+       [
+        "https:\/\/www.n11.com\/cinsel-urunler",
+        "Cinsel Ürünler"
+       ],
+       [
+        "https:\/\/www.n11.com\/mucevher-saat",
+        "Mücevher & Saat"
+       ],
+       [
+        "https:\/\/www.n11.com\/altin-ve-gumus",
+        "Yatırımlık Altın & Gümüş"
+       ],
+       [
+        "https:\/\/www.n11.com\/saat",
+        "Saat"
+       ],
+       [
+        "https:\/\/www.n11.com\/gunes-gozlugu",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.n11.com\/altin-takilar",
+        "Altın Takılar"
+       ],
+       [
+        "https:\/\/www.n11.com\/pirlanta-takilar",
+        "Pırlanta Takılar"
+       ],
+       [
+        "https:\/\/www.n11.com\/gumus-takilar",
+        "Gümüş Takılar"
+       ],
+       [
+        "https:\/\/www.n11.com\/celik-takilar",
+        "Çelik Takılar"
+       ],
+       [
+        "https:\/\/www.n11.com\/bijuteri-takilar",
+        "Bijuteri Takılar"
+       ],
+       [
+        "https:\/\/www.n11.com\/aksesuar",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.n11.com\/taki-aksesuarlari",
+        "Takı Aksesuarları"
+       ],
+       [
+        "https:\/\/www.n11.com\/antika-ve-koleksiyon",
+        "2.El Antika & Koleksiyon"
+       ],
+       [
+        "https:\/\/www.n11.com\/spor-outdoor",
+        "Spor & Outdoor"
+       ],
+       [
+        "https:\/\/www.n11.com\/fitness-ve-kondisyon",
+        "Fitness & Kondisyon"
+       ],
+       [
+        "https:\/\/www.n11.com\/spor-giyim-ve-ayakkabi",
+        "Spor Giyim & Ayakkabı"
+       ],
+       [
+        "https:\/\/www.n11.com\/outdoor-ve-kamp",
+        "Outdoor & Kamp"
+       ],
+       [
+        "https:\/\/www.n11.com\/bireysel-ve-takim-sporlari",
+        "Bireysel & Takım Sporları"
+       ],
+       [
+        "https:\/\/www.n11.com\/avcilik-ve-balikcilik",
+        "Avcılık & Balıkçılık"
+       ],
+       [
+        "https:\/\/www.n11.com\/kis-sporlari",
+        "Kış Sporları"
+       ],
+       [
+        "https:\/\/www.n11.com\/bisiklet-ve-scooter",
+        "Bisiklet & Scooter"
+       ],
+       [
+        "https:\/\/www.n11.com\/tekne-ve-yat-malzemeleri",
+        "Tekne & Yat Malzemeleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/su-sporlari",
+        "Su Sporları"
+       ],
+       [
+        "https:\/\/www.n11.com\/kitap-muzik-film-oyun",
+        "Kitap, Müzik, Film, Oyun"
+       ],
+       [
+        "https:\/\/www.n11.com\/kitap",
+        "Kitap"
+       ],
+       [
+        "https:\/\/www.n11.com\/film",
+        "Film"
+       ],
+       [
+        "https:\/\/www.n11.com\/muzik",
+        "Müzik"
+       ],
+       [
+        "https:\/\/www.n11.com\/yetiskin-hobi-ve-oyun",
+        "Yetişkin Hobi & Oyun"
+       ],
+       [
+        "https:\/\/www.n11.com\/dijital-kodlar-urunler",
+        "Dijital Kodlar & Ürünler"
+       ],
+       [
+        "https:\/\/www.n11.com\/dugun-davet-organizasyon",
+        "Düğün, Davet, Organizasyon"
+       ],
+       [
+        "https:\/\/www.n11.com\/ilginc-akilli-urunler",
+        "El İşi Ürünleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/otomotiv-motosiklet",
+        "Otomotiv & Motosiklet"
+       ],
+       [
+        "https:\/\/www.n11.com\/aksesuar-ve-tuning",
+        "Aksesuar & Tuning"
+       ],
+       [
+        "https:\/\/www.n11.com\/yedek-parca-otomobil",
+        "Yedek Parça"
+       ],
+       [
+        "https:\/\/www.n11.com\/ses-sistemleri-ve-navigasyon",
+        "Ses Sistemleri & Navigasyon"
+       ],
+       [
+        "https:\/\/www.n11.com\/lastik-ve-jant",
+        "Lastik & Jant"
+       ],
+       [
+        "https:\/\/www.n11.com\/motosiklet",
+        "Motosiklet"
+       ],
+       [
+        "https:\/\/www.n11.com\/traktor",
+        "Traktör"
+       ],
+       [
+        "https:\/\/www.n11.com\/supermarket-ve-petshop",
+        "Süpermarket & Evcil Hayvan"
+       ],
+       [
+        "https:\/\/www.n11.com\/yapi-ve-market",
+        "Yapı Market"
+       ],
+       [
+        "https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri",
+        "Çevre Birimleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\/klavye-ve-mouse",
+        "Klavye & Mouse"
+       ],
+       [
+        "https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\/mouse",
+        "Mouse"
+       ],
+       [
+        "https:\/\/www.n11.com\/bilgisayar\/cevre-birimleri\/mouse?m=Logitech",
+        "Logitech Mouse"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183-yorumlari",
+        "16 Değerlendirme 📷"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/installments",
+        "Peşin fiyatına 3 Taksit! (3 x 2231,69 TL)"
+       ],
+       [
+        "https:\/\/www.n11.com\/magaza\/nepalbilisim",
+        "nepalbilisim"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/questions\/ask",
+        "Mağazaya Sor"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/shipment",
+        "Aras Kargo - Ücretsiz Kargo Tahmini kargoya verilme: 1 gün içinde"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/badgeGuide",
+        "Ürün Rozetleri Detaylı bilgi için Ürün Rozetleri Rehberi'ni inceleyebilirsin."
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#unification\/products",
+        "Tümünü Gör"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nefesbilgisayar",
+        "NefesBilgisayar"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=bilsoyteknoloji",
+        "BilsoyTeknoloji 10"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=tng",
+        "TNG 10"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-910-007576-mx-master-4-kablosuz-mouse-for-mac-123962728?magaza=gursoybilgisayar",
+        "ÜCRETSİZ KARGO Logitech 910-007576 Mx Master 4 Kablosuz Mouse For Mac (2) 5.997,57 TL 5.798 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-3s-kablosuz-8000-dpi-sessiz-optik-mouse-16049283?magaza=erateknoloji",
+        "ÜCRETSİZ KARGO Logitech MX Master 3S Kablosuz 8000 DPI Sessiz Optik Mouse (129) 6.999 TL SEPETTE 5.250 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/mx-master-performans-1000-hz-8000dpi-oled-ekranli-sessiz-ergonomik-kablosuz-mouse-siyah-001-siyah-134080098?magaza=yakalauyguna",
+        "ÜCRETSİZ KARGO Mx Master Performans 1000 Hz 8000dpi Oled Ekranlı Sessiz Ergonomik Kablosuz Mouse Siyah 001 Siyah 1.879,06 TL SEPETTE 1.859,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-vertical-advanced-ergonomic-mouse-1573823?magaza=elmacik",
+        "ÜCRETSİZ KARGO Logitech MX Vertical Advanced Ergonomic Mouse (43) 5.299 TL SEPETTE 4.928,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-anywhere-3s-kompakt-kablosuz-lazer-mouse-1684738?magaza=tzcgroup",
+        "ÜCRETSİZ KARGO Logitech MX Anywhere 3S Kompakt Kablosuz Lazer Mouse (42) 4.099 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/asus-proart-md300-kablosuz-bluetooth-mouse-49097883?magaza=betaplusteknoloji",
+        "ÜCRETSİZ KARGO Asus Proart MD300 Kablosuz Bluetooth Mouse (2) 2.649,86 TL SEPETTE 2.621,67 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-g502-x-plus-rgb-kablosuz-hero-25k-sensorlu-optik-oyuncu-mouse-27520862?magaza=drmstores",
+        "ÜCRETSİZ KARGO Logitech G502 X Plus RGB Kablosuz Hero 25K Sensörlü Optik Oyuncu Mouse (11) 9.940 TL SEPETTE 8.099,90 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-3s-bluetooth-edition-performans-8000-dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007501-114027507?magaza=muhendiselektronik",
+        "ÜCRETSİZ KARGO Logitech Mx Master 3s Bluetooth Edition Performans 8000 Dpı Optik Sensörlü Sessiz Kablosuz Mouse, Siyah 910-007501 (1) 4.975,50 TL SEPETTE 4.929 "
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-lift-sessiz-kablosuz-ergonomik-dikey-mouse-17764424?magaza=elmacik",
+        "ÜCRETSİZ KARGO Logitech Lift Sessiz Kablosuz Ergonomik Dikey Mouse (57) 3.189 TL SEPETTE 2.359 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/philips-spk7858-bluetooth-kablosuz-cift-modlu-4000dpi-7-tuslu-optik-mouse-112546017?magaza=maxitekno",
+        "ÜCRETSİZ KARGO Philips SPK7858 Bluetooth Kablosuz Çift Modlu 4000DPI 7 Tuşlu Optik Mouse (23) 1.646 TL SEPETTE 1.530,78 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-anywhere-3s-kompakt-kablosuz-optik-mouse-40691751?magaza=mertel",
+        "ÜCRETSİZ KARGO Logitech MX Anywhere 3S Kompakt Kablosuz Optik Mouse (6) 5.999 TL SEPETTE 3.628 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-keys-s-920-011594-aydinlatmali-kablosuz-turkce-q-klavye-43595903?magaza=mediamarkt",
+        "ÜCRETSİZ KARGO Logitech MX Keys S 920-011594 Aydınlatmalı Kablosuz Türkçe Q Klavye (49) 4.800 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-keys-mini-920-010504-aydinlatmali-kablosuz-turkce-q-klavye-2355939?magaza=adimist",
+        "ÜCRETSİZ KARGO Logitech MX Keys Mini 920-010504 Aydınlatmalı Kablosuz Türkçe Q Klavye (79) 4.302 TL 3.888 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-keys-for-business-aydinlatmali-kablosuz-turkce-q-klavye-28875475?magaza=netsiparis",
+        "ÜCRETSİZ KARGO Logitech MX Keys For Business Aydınlatmalı Kablosuz Türkçe Q Klavye (22) 6.490,80 TL SEPETTE 6.036,44 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-keys-mini-for-mac-minimalist-kablosuz-aydinlatmali-ingilizce-q-klavye-2536061?magaza=trendbilimum",
+        "ÜCRETSİZ KARGO Logitech MX Keys Mini For Mac Minimalist Kablosuz Aydınlatmalı İngilizce Q Klavye (7) 6.999,99 TL SEPETTE 4.313 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-keys-920-010254-kablosuz-aydinlatmali-turkce-q-klavye-59219042?magaza=teknomarket",
+        "ÜCRETSİZ KARGO Logitech MX Keys 920-010254 Kablosuz Aydınlatmalı Türkçe Q Klavye (23) 5.923,53 TL SEPETTE 5.508,88 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/apple-mmmr3tqa-touch-id-ve-sayisal-tus-takim-magic-keyboard-3624747?magaza=tbmticaret",
+        "ÜCRETSİZ KARGO Apple MMMR3TQ\/A Touch Id ve Sayısal Tuş Takım Magic Keyboard 8.250 TL SEPETTE 7.589,68 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-keys-920-010087-aydinlatmali-kablosuz-turkce-q-klavye-1724728?magaza=hacioglumarket",
+        "ÜCRETSİZ KARGO Logitech MX Keys 920-010087 Aydınlatmalı Kablosuz Türkçe Q Klavye (171) 6.510,74 TL 6.299 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-wave-keys-kablosuz-bluetooth-turkce-q-klavye-45766787?magaza=jetklik",
+        "ÜCRETSİZ KARGO Logitech Wave Keys Kablosuz Bluetooth Türkçe Q Klavye (6) 3.665,91 TL SEPETTE 3.626,91 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/mxk73tqa-wh-trq-magic-keyboard-touch-q-klavye-69194152?magaza=mediamarkt",
+        "ÜCRETSİZ KARGO MXK73TQ\/A WH-TRQ Magic Keyboard Touch Q Klavye (1) 7.950 TL SEPETTE 7.791 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/ugreen-kablosuz-ultra-ince-sessiz-bluetooth-ingilizce-q-klavye-siyah-15258-132414187?magaza=decide",
+        "ÜCRETSİZ KARGO Ugreen Kablosuz Ultra İnce Sessiz Bluetooth İngilizce Q Klavye, Siyah, 15258 2.099 TL SEPETTE 1.952,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/apple-mk2c3tqa-magic-keyboard-turkce-q-klavye-2181317?magaza=ek-ay",
+        "ÜCRETSİZ KARGO Apple MK2C3TQ\/A Magic Keyboard Türkçe Q Klavye (2) 7.700 TL SEPETTE 7.161 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/mxcl3tqa-magic-klavye-trq-68496676?magaza=opexteknoloji",
+        "ÜCRETSİZ KARGO MXCL3TQ\/A Magic Klavye-TRQ (1) 5.579,07 TL SEPETTE 5.299 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/installments\/credit",
+        "Alışveriş Kredisi 384.96 TL x 36 ay'a varan alışveriş kredisi taksit seçenekleriyle"
+       ],
+       [
+        "https:\/\/www.n11.com\/arama?m=Logitech",
+        "Logitech"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/description",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nepalbilisim#product\/returnAndExchange",
+        "İptal & İade Bilgileri"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/truebo-alien-rgb-ofis-performans-mouse-82762857?magaza=pivotexpert&adBidding=true",
+        "ÜCRETSİZ KARGO PivotExpert Truebo Alien RGB Ofis Performans Mouse (10) 1.199 TL SEPETTE 1.115,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/sarjli-ergonomik-fare-1600-dpi-sessiz-tiklama-ozellikli-diger-111655263?magaza=vialivaoyuncakveavm&adBidding=true",
+        "ÜCRETSİZ KARGO ViaLivaOYUNCAKveAVM Şarjlı Ergonomik Fare 1600 Dpı, Sessiz Tıklama Özellikli Diğer 698,23 TL SEPETTE 649,35 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-m185-910-002235-kablosuz-mouse-29950440?magaza=akpa38&adBidding=true",
+        "ÜCRETSİZ KARGO AKPA38 Logıtech M185 910-002235 Kablosuz Mouse (32) 450 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/lecoo-ws212-kablosuz-optic-1600dpi-pembe-mouse-diger-125780644?magaza=yigitelektromarket&adBidding=true",
+        "ÜCRETSİZ KARGO yigitelektromarket Lecoo Ws212 Kablosuz Optic 1600dpi Pembe Mouse Diğer 819,69 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/seffaf-tasarimli-bluetooth-kablosuz-mouse-pilli-kullanim-yeni-nesil-lisinya-133007255?magaza=fa-aksesuar&adBidding=true",
+        "ÜCRETSİZ KARGO FA-AKSESUAR Şeffaf Tasarımlı Bluetooth Kablosuz Mouse Pilli Kullanım Yeni Nesil - Lisinya 976,11 TL SEPETTE 907,78 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/hp-s500-1600dp-wireless-mouse-kablosuz-149709969?magaza=karahanelektronik&adBidding=true",
+        "ÜCRETSİZ KARGO KarahanElektronik Hp S500 1600dp Wireless Mouse Kablosuz 1.082 TL SEPETTE 1.006,26 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/a5-v2-ultra-white-8k-hz-kablolu-4k-hz-kablosuz-gaming-mouse-mc-a5v2-5-154603257?magaza=sahanestore&adBidding=true",
+        "ÜCRETSİZ KARGO şahanestore A5 V2 Ultra White 8k Hz Kablolu + 4k Hz Kablosuz Gaming Mouse Mc-a5v2-5 10 günün en düşük fiyatı! 11.228,40 TL 9.357 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/mofii-m60-sarjli-kablosuz-mouse-3-modlu-bluetooth-24g-kablolu-6400-dpi-sessiz-rgb-mouse-140873058?magaza=chaoszone&adBidding=true",
+        "ÜCRETSİZ KARGO CHAOSZONE Mofıı M60 Şarjlı Kablosuz Mouse 3 Modlu Bluetooth + 2.4g + Kablolu 6400 Dpı Sessiz Rgb Mouse 829 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/kablosuz-baglanti-yuksek-hassasiyetli-kablosuz-wireless-siyah-mouse-113819895?magaza=norvessa&adBidding=true",
+        "ÜCRETSİZ KARGO NorveSSa Kablosuz Bağlantı Yüksek Hassasiyetli Kablosuz Wireless Siyah Mouse - 10 günün en düşük fiyatı! 562,01 TL 530,52 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/wt425-kablosuz-optik-sessiz-tiklama-ozellikli-beyaz-mouse-147757014?magaza=silaserenstore&adBidding=true",
+        "ÜCRETSİZ KARGO silaserenstore Wt425 Kablosuz Optik Sessiz Tıklama Özellikli Beyaz Mouse 10 günün en düşük fiyatı! 3.596,40 TL 2.997 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/ergonomik-tasarimli-kablosuz-mouse-bluetooth-ve-usb-alicili-lisinya-133007139?magaza=toyigoo&adBidding=true",
+        "ÜCRETSİZ KARGO toyigoo Ergonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya 1.159,98 TL SEPETTE 1.078,78 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/ergonomik-tasarimli-kablosuz-mouse-bluetooth-ve-usb-alicili-lisinya-133007139?magaza=miraglow&adBidding=true",
+        "ÜCRETSİZ KARGO MiraGlow Ergonomik Tasarımlı Kablosuz Mouse Bluetooth Ve Usb Alıcılı - Lisinya 1.027,17 TL SEPETTE 821,53 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-g305-lightspeed-kablosuz-oyuncu-mouse-783581?magaza=jetklik",
+        "ÜCRETSİZ KARGO Logitech G305 Lightspeed Kablosuz Oyuncu Mouse (305) 2.235,19 TL SEPETTE 1.544,61 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/havit-ms48gt-kablosuz-sessiz-mouse-1600-dpi-siyah-134160522?magaza=havit",
+        "ÜCRETSİZ KARGO Havit MS48GT Kablosuz Sessiz Mouse - 1600 DPI Siyah (141) 399 TL SEPETTE 371,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/lenovo-150-24ghz-kablosuz-mouse-gy51l52638-siyah-90533026?magaza=surecbilisim",
+        "ÜCRETSİZ KARGO Lenovo 150 2.4ghz Kablosuz Mouse Gy51l52638 Siyah (18) 430 TL SEPETTE 399,90 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/lenovo-300-wireless-compact-mouse-gri-83850931?magaza=emperorteknoloji",
+        "ÜCRETSİZ KARGO Lenovo 300 Wireless Compact Mouse Gri (1) 999 TL SEPETTE 929,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/lenovo-mice-bo-m210-rgb-mice-gy51m74265gaming-mouse-68278535?magaza=n11",
+        "ÜCRETSİZ KARGO Lenovo Mice Bo M210 Rgb Mice GY51M74265 Gaming Mouse (31) 610 TL SEPETTE 549 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/havit-ms48gt-kablosuz-sessiz-mouse-1600-dpi-134163397?magaza=havit",
+        "ÜCRETSİZ KARGO Havit MS48GT Kablosuz Sessiz Mouse 1600 DPI (29) 399 TL SEPETTE 371,07 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/havit-ms93rf-kablosuz-mouse-24ghz-1600-dpi-ergonomik-tasarim-88144266?magaza=teknostor24",
+        "ÜCRETSİZ KARGO Havit Ms93rf Kablosuz Mouse - 2.4ghz, 1600 Dpı, Ergonomik Tasarım (1) 349 TL SEPETTE 324,57 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/lenovo-wl310-bluetooth-silent-mouse-gy51q65621-121266132?magaza=n11",
+        "ÜCRETSİZ KARGO Lenovo WL310 Bluetooth Silent Mouse GY51Q65621 (15) 776,67 TL SEPETTE 699 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/hp-s1000-plus-kablosuz-optik-mouse-1328087?magaza=eco-shop",
+        "ÜCRETSİZ KARGO HP S1000 Plus Kablosuz Optik Mouse (338) 379 TL SEPETTE 352,47 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/sprange-sr-m1-kablosuz-optik-mouse-64362111?magaza=teknotimer",
+        "ÜCRETSİZ KARGO Sprange SR-M1 Kablosuz Optik Mouse (49) 328,06 TL SEPETTE 324,57 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/lenovo-400-gy50r91293-kablosuz-optik-mouse-1576515?magaza=yuromer",
+        "ÜCRETSİZ KARGO Lenovo 400 GY50R91293 Kablosuz Optik Mouse (1502) 588 TL SEPETTE 546,84 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/everest-smw-973-usb-24-ghz-kablosuz-mouse-46427590?magaza=hizliteknoloji",
+        "ÜCRETSİZ KARGO Everest SMW-973 USB 2.4 GHz Kablosuz Mouse (182) 271,66 TL SEPETTE 268,77 TL"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
+        "Philips 55OLED810\/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV (3)"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
+        "Casio A700W-1ADF Erkek Kol Saati (63)"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
+        "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+        "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/logitech-mx-master-4-kablosuz-lazer-mouse-121245183",
+        "Logitech MX Master 4 Kablosuz Lazer Mouse (16)"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
+        "Philips 55OLED810\/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV (3)"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
+        "Casio A700W-1ADF Erkek Kol Saati (63)"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
+        "Casio A700W-1ADF Erkek Kol Saati (63)"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi",
+        "Casio A700w-1adf Erkek Kol Saati Gri"
+       ],
+       [
+        "https:\/\/www.n11.com\/urun\/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
+        "Casio A700W-1ADF Erkek Kol Saati (63)"
+       ],
+       [
+        "https:\/\/so.n11.com\/",
+        "Mağaza Girişi"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/magaza-ac-116969220",
+        "Yeni Mağaza Rehberi"
+       ],
+       [
+        "https:\/\/magazadestek.n11.com\/satis-surecleri\/magaza-puani-hesaplama-5",
+        "Mağaza Puanı Hesaplaması"
+       ],
+       [
+        "https:\/\/magazadestek.n11.com\/",
+        "Mağaza Yardım Merkezi"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/ozel-kargo-kampanyasi",
+        "Kargo Rehberi"
+       ],
+       [
+        "https:\/\/www.n11.com\/altin-ve-gumus\/kulce-altin",
+        "Altın"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/giyilebilir-teknoloji\/akilli-saat",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.n11.com\/arama?q=airpods+kulakl%C4%B1k",
+        "Airpods Kulaklık"
+       ],
+       [
+        "https:\/\/www.n11.com\/video-oyun-konsol\/playstation-5",
+        "Playstation 5"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/ogrenci-indirimleri",
+        "Öğrenci İndirimleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu-aksesuarlari\/bluetooth-kulaklik",
+        "Bluetooth Kulaklık"
+       ],
+       [
+        "https:\/\/www.n11.com\/ayakkabi-ve-canta\/erkek-ayakkabi\/erkek-botu",
+        "Erkek Bot"
+       ],
+       [
+        "https:\/\/www.n11.com\/erkek-giyim-aksesuar\/erkek-dis-giyim\/erkek-mont",
+        "Erkek Mont"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu?md=iPhone+18+Pro",
+        "iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/ipr.n11.com\/ipr\/main.xhtml",
+        "Marka Koruma Merkezi"
+       ],
+       [
+        "https:\/\/www.n11.com\/markalar",
+        "Markalar"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/iletisim-61307",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu?md=Iphone+15",
+        "iPhone 15"
+       ],
+       [
+        "https:\/\/www.n11.com\/ayakkabi-ve-canta\/kadin-ayakkabi\/kadin-bot",
+        "Kadın Bot"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu?md=iPhone%2017",
+        "iPhone 17"
+       ],
+       [
+        "https:\/\/www.n11.com\/kadin-giyim-aksesuar\/dis-giyim\/mont",
+        "Kadın Mont"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu?md=Iphone+16",
+        "iPhone 16"
+       ],
+       [
+        "https:\/\/www.n11.com\/bilgisayar\/dizustu-bilgisayar",
+        "Laptop"
+       ],
+       [
+        "https:\/\/www.n11.com\/beyaz-esya\/isitma-ve-sogutma\/isitici",
+        "Elektrikli Isıtıcı"
+       ],
+       [
+        "https:\/\/www.n11.com\/elektrikli-ev-aletleri\/hava-temizleme-cihazlari\/hava-temizleme-cihazlari?m=Dyson",
+        "Dyson Hava Temizleyici"
+       ],
+       [
+        "https:\/\/www.n11.com\/elektrikli-ev-aletleri\/elektrikli-mutfak-aletleri\/kahve-makineleri",
+        "Kahve Makinesi"
+       ],
+       [
+        "https:\/\/www.n11.com\/beyaz-esya\/isitma-ve-sogutma\/kombi",
+        "Kombi"
+       ],
+       [
+        "https:\/\/www.n11.com\/telefon-ve-aksesuarlari\/cep-telefonu?md=iPhone%2018%20Pro%20Max",
+        "iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.n11.com\/uye-ol",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.n11.com\/destek-merkezi",
+        "Yardım"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/banka-kampanyalari",
+        "Banka Kampanyaları"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/odeme-secenekleri-393251",
+        "Ödeme Seçenekleri"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/urun-iadesi-2082300",
+        "İptal & İade"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/islem-rehberi-916308",
+        "İşlem Rehberi"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/internetten-guvenli-online-alisveris-yapmanin-yollari-2059401",
+        "Kullanıcı Güvenliği"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/urun-guvenligi-118258224",
+        "Ürün Güvenliği"
+       ],
+       [
+        "https:\/\/www.n11.com\/site-haritasi",
+        "Site Haritası"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/kupon-kullanim-rehberi",
+        "Kupon Kullanım Rehberi"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/urun-rozetleri-rehberi",
+        "Ürün Rozetleri Rehberi"
+       ],
+       [
+        "https:\/\/www.n11.com\/kampanyalar\/n11-influencer-programi",
+        "n11 Influencer Programı"
+       ],
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.dmall.mfandroid",
+        "Google Play"
+       ],
+       [
+        "https:\/\/appgallery.huawei.com\/#\/app\/C101803793",
+        "App Gallery"
+       ],
+       [
+        "https:\/\/www.facebook.com\/n11official",
+        "facebook"
+       ],
+       [
+        "https:\/\/twitter.com\/n11official",
+        "twitter"
+       ],
+       [
+        "https:\/\/www.instagram.com\/n11resmi\/",
+        "instagram"
+       ],
+       [
+        "https:\/\/www.youtube.com\/channel\/UC6dbgN83JwpcupkZdwCXdGg",
+        "youtube"
+       ],
+       [
+        "https:\/\/tr.pinterest.com\/n11com\/",
+        "pinterest"
+       ],
+       [
+        "https:\/\/blog.n11.com\/",
+        "blog-11"
+       ],
+       [
+        "https:\/\/etbis.eticaret.gov.tr\/sitedogrulama\/4C79A5CE1759448C97EB57D5E6E10CD1",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=b23c99b2-aed3-11ea-8718-48df373f4850",
+        "Güven Damgasi"
+       ],
+       [
+        "https:\/\/www.n11.com\/genel\/kullanim-sozlesmesi-61305",
+        "Kullanım Koşullarımız"
+       ],
+       [
+        "javascript:void(0)",
+        "Çerez Ayarları"
+       ]
+      ],
+      "git": []
      }
     }
    ]
