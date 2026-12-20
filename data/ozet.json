@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T14:40+03:00",
+ "guncelleme": "2026-12-20T14:43+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -677,6 +677,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": -3.2
+    },
+    {
+     "magaza": "pazarama.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
+     "durum": "bekliyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "amazon.com.tr",

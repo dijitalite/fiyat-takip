@@ -64,7 +64,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T14:37:11+03:00",
+ "ev_ajan_son": "2026-12-20T14:42:34+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
   "910-007562": "2026-12-19T22:42+03:00",
@@ -263,7 +263,7 @@
   "910-007562": {
    "cozulen": {
     "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-    "https://www.akakce.com/r/?pr=1302319509&vd=10694&pg=1604097454": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=10694&pg=1604097454": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1668491159": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nepalbilisim",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1792221510": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=bilsoyteknoloji",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1838577406": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
@@ -1223,6 +1223,7 @@
   "yon|0e258969ef": "2026-12-14T23:40:41+03:00",
   "yon|153208fe5c": "2026-12-15T11:20:03+03:00",
   "yon|175d735260": "2026-12-13T16:23:14+03:00",
+  "yon|1c627186aa": "2026-12-20T14:37:44+03:00",
   "yon|1fd10ba788": "2026-12-13T16:23:33+03:00",
   "yon|2228535e1d": "2026-12-15T11:19:40+03:00",
   "yon|22cee8b3a5": "2026-12-15T11:20:44+03:00",
@@ -1331,7 +1332,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T14:40+03:00",
+ "last_check": "2026-12-20T14:43+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1620,6 +1621,16 @@
    "store": "n11.com",
    "title": "Mondaıne Doppıo Solar Mle.41910.ldv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910ldv-erkek-kol-saati-metalik-gri-118444356"
+  },
+  "0a6c5e8f84": {
+   "added": "2026-12-20T14:43+03:00",
+   "id": "0a6c5e8f84",
+   "product": "910-007562",
+   "satici_adi": "exbilisim",
+   "source": "kaynak sitesi",
+   "status": "approved",
+   "store": "pazarama.com",
+   "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082"
   },
   "0b08182ffa": {
    "added": "2026-12-13T01:02+03:00",
@@ -9096,12 +9107,6 @@
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
-  "yon|1c627186aa": {
-   "link": "https://www.akakce.com/r/?pr=1302319509&vd=10694&pg=1604097454",
-   "magaza": "Pazarama",
-   "satici": "exbilisim",
-   "urun": "910-007562"
-  },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "magaza": "epey",
