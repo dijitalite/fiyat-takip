@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-20T05:24:46+03:00",
+  "ts": "2026-12-20T05:25:06+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 80
+  "okunan": 82
  },
  "okumalar": {
   "yon|5a43aa9eba": {
@@ -53598,6 +53598,1794 @@
        [
         "javascript:void(0)",
         "Çerez Ayarları"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "f6484dbc09": {
+   "url": "https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+   "ts": "2026-12-20T05:24:57+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "PTTAVM: BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"Product\",\"name\":\"BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\",\"description\":\"BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\",\"sku\":\"2015491075\",\"mpn\":\"2015491075\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Bosch\"},\"category\":\"Blenderler\",\"url\":\"https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075\",\"image\":[\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/549\/149182fa-5c7d-40e6-ae33-94fc72ef59b2.webp\",\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/549\/32cc6632-2f4a-4e96-b694-006b2315da57.webp\",\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/201\/549\/4610d9e4-78a9-482c-8a2e-1d9136c14187.webp\"],\"offers\":{\"@type\":\"Offer\",\"price\":18446,\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"ithalpazar\"},\"highPrice\":18446,\"lowPrice\":18446,\"shippingDetails\":{\"@type\":\"OfferShippingDetails\",\"shippingRate\":{\"@type\":\"MonetaryAmount\",\"value\":0,\"currency\":\"TRY\"}}},\"review\":null,\"warranty\":null,\"itemCondition\":\"https:\/\/schema.org\/NewCondition\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"External Source\",\"value\":\"Bosch\"},{\"@type\":\"PropertyValue\",\"name\":\"External ID\",\"value\":\"173897523\"}]}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"Organization\",\"name\":\"ithalpazar\",\"url\":\"https:\/\/www.pttavm.com\/magaza\/ithalpazar\",\"logo\":\"\"}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Anasayfa\",\"item\":\"https:\/\/www.pttavm.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Elektronik\",\"item\":\"https:\/\/www.pttavm.com\/elektronik-c-1\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Elektrikli Ev & Mutfak Aletleri\",\"item\":\"https:\/\/www.pttavm.com\/elektrikli-ev-ve-mutfak-aleti-c-19\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Elektrikli Mutfak Aletleri\",\"item\":\"https:\/\/www.pttavm.com\/elektrikli-mutfak-aleti-c-49\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Blender, Mikser ve Mutfak Robotları\",\"item\":\"https:\/\/www.pttavm.com\/blender-mikser-ve-mutfak-robotu-c-146\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Blenderler\",\"item\":\"https:\/\/www.pttavm.com\/blender-c-310\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\",\"item\":\"https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075\"}]}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"WebSite\",\"name\":\"PTTAVM\",\"url\":\"https:\/\/www.pttavm.com\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\/\/www.pttavm.com\/arama?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}",
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Anasayfa\",\"item\":\"https:\/\/www.pttavm.com\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Elektronik\",\"item\":\"https:\/\/www.pttavm.com\/elektronik-c-1\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Elektrikli Ev & Mutfak Aletleri\",\"item\":\"https:\/\/www.pttavm.com\/elektrikli-ev-ve-mutfak-aleti-c-19\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Elektrikli Mutfak Aletleri\",\"item\":\"https:\/\/www.pttavm.com\/elektrikli-mutfak-aleti-c-49\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Blender, Mikser ve Mutfak Robotları\",\"item\":\"https:\/\/www.pttavm.com\/blender-mikser-ve-mutfak-robotu-c-146\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Blenderler\",\"item\":\"https:\/\/www.pttavm.com\/blender-c-310\"},{\"@type\":\"ListItem\",\"position\":7,\"name\":\"Bosch Blenderler\",\"item\":\"https:\/\/www.pttavm.com\/bosch\/blender-c-310\"},{\"@type\":\"ListItem\",\"position\":8,\"name\":\"BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\",\"item\":\"https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075\"}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Elektronik\nElektrikli Ev & Mutfak Aletleri\nElektrikli Mutfak Aletleri\nBlender, Mikser ve Mutfak Robotları\nBlenderler\nBosch Blenderler\nBOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\nBosch\nÜrünleri gör\nBOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\nBu ürüne henüz yorum yapılmadı.\nithalpazar\n9.4\nSatıcıya sor\nKoruma paketi ekle\nKazaen Kırılma & Hırsızlık\n1.246 TL\nEkle\n1 Yıl Uzatılmış Garanti\n1.010 TL\nEkle\n2 Yıl Uzatılmış Garanti\n1.800 TL\nEkle\n3 Yıl Uzatılmış Garanti\n2.526 TL\nEkle\nKazaen Kırılma & Hırsızlık ve 1 Yıl Uzatılmış Garanti\n2.256 TL\nEkle\nKazaen Kırılma & Hırsızlık ve 2 Yıl Uzatılmış Garanti\n3.046 TL\nEkle\nKazaen Kırılma & Hırsızlık ve 3 Yıl Uzatılmış Garanti\n3.772 TL\nEkle\nDeğerlendirmeler\nHenüz bir değerlendirme yapılmamış.\nİlk sen değerlendir\nSoru & Cevap\nHenüz soru sorulmamış\nSatıcıya Sor\nÜrün Açıklaması\nTümü\nHenüz bir açıklama eklenmemiş\nÖdeme Seçenekleri\nTümü\nKartsız taksitle al\nEn Uygun\n36 x 1.122,95 TL\n36 x 1.141,68 TL\n36 x 1.141,68 TL\n12 ay taksit\nPeşin 3 taksit\nPeşin 2 taksit\nPeşin 2 taksit\nPeşin 2 taksit\n+5\nBanka\nBenzer ürünler\nBosch MSM4B674 El Blender Seti ErgoMaster 1000 w\n6.000\nTL\nBosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti\nSepete Özel\n9.475\n,08\nTL\nBosch BHZUB1840 Unlimited Şarjı Süpürge Bahçe aletleri için Batarya Akü 18v-4Ah\n5.990\nTL\nBosch BHZUB1830 Unlimited Şarjı Süpürge Bahçe aletleri için Batarya Akü 18v-3Ah\n5.160\nTL\nBosch MSM4B654-Bosch Uzun Mikser\n5.500\nTL\nBosch Msm4b624 Blender Set\n5.524\nTL\nBOSCH MSM6M910 Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik\n5.530\nTL\nBosch MMR08A1 400 W Doğrayıcı\n4.999\nTL\nPhilips HR1832 Viva Collection 500 W Katı Meyve Sıkacağı\n14.999\nTL\nPhilips 7000 Serisi Aqua 25.2 V Kablosuz Dik Süpürge, PowerCyclone 12, 80 dk'ya Kadar Kullanım, XC7153\/10\n18.998\nTL\nBosch MSM66120 600 W El Blender Seti\n6.190\nTL\nBosch Unlimited Bcs Seri Şarjı Süpürge Başlığı Siyah Renk Orijinal-Yeni Tip\n3.690\nTL\nBosch Serie 4, El Blenderı, ErgoMaster, 1000 W, Siyah, Antrasit MSM4B674 Uyumlu\n6.800\nTL\nPhilips 5000 Serisi HR2695\/00 1200 W El Blender\n4.499\nTL\nPhilips 5000 Serisi Problend Plus HR3030\/00 1200 W Smoothie Blender\n9.999\nTL\nTam Otomatik Espresse Makinesi Philips Tam Kahve Makinesi -Yetkili Satıcı Evrekala-New\n19.860\nTL\n900 GPD Endüstriyel Direk Akışlı Su Arıtma Cihazı – 20'' Jumbo\n99.999\nTL\nPhilips NEW EP5543 Tam Otomatik LatteGo Espresso Makinesi,5500 Serisi,SilentBrew , 20 Sıcak ve Soğuk İçecek\n29.999\nTL\nPHİLİPS PowerPro Max Torbasız elektrikli süpürge FC9749\/07\n19.999\nTL\nPhilips 4400 Serisi LatteGo EP4446\/70 Tam Otomatik Espresso Makinesi 1,8 L 1500 W\n27.159\nTL\nKategorinin çok satanları\n3,7\n(3)\nULCHEM Espresso ve Kahve Makinası Gres Yağı NSF H1 100 g\nSepete Özel\n329\nTL\n5,0\n(2)\nPhilips Airfryer XL HD9270\/90 Essential 6,2 L Yağsız Fritöz 2000 W Dokunmatik\n6.999\nTL\nPhilips 5000 Serisi HD6301\/90 2200 W Tost Makinesi\nSepete Özel\n4.761\n,48\nTL\n5,0\n(1)\nPolham 3000W Dijital Göstergeli Elektrikli Ani Su Isıtıcı, Musluk Tipi Hızlı Isıtma, Sıcak Soğuk Su Sistemi\n2.398\n,76\nTL\nBosch TKA6A043 ComfortLine Filtre Kahve Makinesi 1200 W 1,25 L Siyah\nSepete Özel\n3.220\nTL\n4,5\n(2)\nTeba Çay Makinesi TH-333CM 1500 W 0.8 L Demlik Kapasiteli\nSepete Özel\n1.910\n,40\nTL\n4,6\n(136)\nSimfer 4242 Beyaz 42 L Turbo Fan Mini\/Midi Fırın 6 Fonksiyonlu\nSepete Özel\n3.429\nTL\nSinbo SCM-2980 Elektrikli Kahve ve Baharat Öğütücü Paslanmaz Çelik Beyaz\nSepete Özel\n634\n,71\nTL\n3,8\n(4)\nLG Su Arıtma Filtresi Kapalı Kasa Çift Taraflı Quick 6'lı Mineralli Filtre Seti\n750\nTL\n3'lü Bina Girişi Daire Sayaç Girişli Silifoz Filtreli Kireç Ve Klor Önleyici Su Arıtma Cihazı\n1.850\nTL\nBosch TKA6A044 ComfortLine Filtre Kahve Makinesi 1200 W 1250 ml\nSepete Özel\n2.944\nTL\nVatan VTN 40 Bardak Standart Çay Makinesi Inox 4 L\nSepete Özel\n1.380\nTL\nSchafer Hitze Paslanmaz Çelik Su Isıtıcı (Kettle) Rosegold 1500 W\nSepete Özel\n1.094\n,79\nTL\nSinbo SK-8030 Cam Su Isıtıcı Kettle 1,8 L\nSepete Özel\n781\n,91\nTL\nSunny Flora SN5KTL38 Paslanmaz Çelik Kettle Su Isıtıcı 1.7 L 1500 W\n710\nTL\nArzum Uyumlu AR1101 Shake'n Take Joy Kişisel Blender Motor Dişlisi\n209\n,65\nTL\nArzum Hestia Multi Blender Seti 1500 W Gün Batımı AR1103\nSepete Özel\n4.002\nTL\nTANER Kebapçı XXL Battal Boy Çift Telli Elektrikli Et ve Balık Izgarası 44x27 cm 1450 Watt Kırmızı\n2.999\nTL\nFakir KM6151 Öğütücülü Kahve Makinesi\nSepete Özel\n6.882\n,56\nTL\nSinbo SSM-2594 1000 W Izgara ve Tost Makinesi\nSepete Özel\n1.407\n,51\nTL\nKategorinin çok bakılanları\nSinbo SK-8030 Cam Su Isıtıcı Kettle 1,8 L\nSepete Özel\n781\n,91\nTL\n4,0\n(4)\nSinbo SSM-2590 2000 W Izgara Tost Makinesi Açılabilir Gövde\n2.499\nTL\nSchafer Hitze Paslanmaz Çelik Su Isıtıcı (Kettle) Rosegold 1500 W\nSepete Özel\n1.094\n,79\nTL\n3,7\n(3)\nUğur Büyük Boy Elektrikli 2200 W Termostatlı Katmer Gözleme Yufka Sacı 50 cm\nSepete Özel\n2.111\n,04\nTL\n4,4\n(99)\nSinbo Shb-3147 El Blender Seti Beyaz\nSepete Özel\n1.376\n,44\nTL\n5,0\n(4)\nMizan MC216 Çift Demlikli Pleytsiz Elektrikli Çay Kazanı 20 L 2 Adet Demlik 2500 W\nSepete Özel\n5.469\n,89\nTL\n3,7\n(3)\nPhilips Series 5000 HDA150\/61 Inox Türk Kahve Makinesi GARANTİLİ KUTUSUZ\nSepete Özel\n1.748\nTL\n4,6\n(136)\nSimfer 4242 Beyaz 42 L Turbo Fan Mini\/Midi Fırın 6 Fonksiyonlu\nSepete Özel\n3.429\nTL\nPhilips 5000 Serisi HR2695\/01 1200 W Blender Seti\nSepete Özel\n3.984\nTL\nPhilips HD7301\/00 Daily Collection 1700 W Cam Demlikli Çay Makinesi\nSepete Özel\n2.029\nTL\n4,2\n(40)\nUğur Teflon Kaplama Elektrikli Tandır Pizza Lahmacun Çok Amaçlı Pişirici Fırın 48 cm\nSepete Özel\n3.119\n,04\nTL\n3,5\n(8)\nSuled Bigpro Kahve & Baharat Öğütücü 280 W Paslanmaz Çelik 220 V Fişli\n599\nTL\n4,8\n(55)\nUğur Elektrikli 2000w Termostatlı Katmer Gözleme Yufka Sacı\nSepete Özel\n1.793\n,08\nTL\nVatan VTN 40 Bardak Standart Çay Makinesi Inox 4 L\nSepete Özel\n1.380\nTL\n4,5\n(2)\nTeba Çay Makinesi TH-333CM 1500 W 0.8 L Demlik Kapasiteli\nSepete Özel\n1.910\n,40\nTL\nPhilips 3300 Serisi EP3341\/50 Tam Otomatik Espresso Makinesi 1500 W\nSepete Özel\n15.569\n,16\nTL\nArzum Hestia Multi Blender Seti 1500 W Gün Batımı AR1103\nSepete Özel\n4.002\nTL\nRowenger D-8028A İnox Elektrikli Narenciye Sıkacağı 500 W\n998\n,71\nTL\nSinbo SSM-2594 1000 W Izgara ve Tost Makinesi\nSepete Özel\n1.407\n,51\nTL\n3,3\n(11)\nFakir Maxi Chailand Çay Makinesi Inox 41005656 2 L Su Haznesi 1650 W\nSepete Özel\n3.291\n,84\nTL\nKategorinin çok beğenilenleri\n3,5\n(13)\nAWOX Kafija Rose Gold Türk Kahve Makinesi 5 Fincan 500 W\nSepete Özel\n1.190\nTL\nPhilips 5000 Serisi HR2695\/01 1200 W Blender Seti\nSepete Özel\n3.984\nTL\nAT610 46 cm Gri Elektrikli Katmer, Bazlama, Gözleme Sacı, Termostatlı, Büyük Boy, Eşit Isı Dağılımı\nSepete Özel\n1.810\n,71\nTL\n4,6\n(136)\nSimfer 4242 Beyaz 42 L Turbo Fan Mini\/Midi Fırın 6 Fonksiyonlu\nSepete Özel\n3.429\nTL\n4,6\n(61)\n3426 İnox Gri 34 LT Statik Mini\/Midi Fırın - 4 Fonksiyon, Programlanabilir Pişirme & Isı Kontrol\nSepete Özel\n2.599\nTL\n4,5\n(2)\nTeba Çay Makinesi TH-333CM 1500 W 0.8 L Demlik Kapasiteli\nSepete Özel\n1.910\n,40\nTL\n4,2\n(12)\nSimfer 4546 Beyaz 45 L Turbo Fan Mini\/Midi Fırın 6 Fonksiyon\nSepete Özel\n3.867\n,84\nTL\nArçelik CM 6964 g 1900 W 0,7 L Cam Çay Makinesi\nSepete Özel\n5.186\n,70\nTL\n3,5\n(8)\nSuled Bigpro Kahve & Baharat Öğütücü 280 W Paslanmaz Çelik 220 V Fişli\n599\nTL\n5,0\n(1)\nCVS Kırmızı Burgaz Çelik Kettle DN00010\n699\nTL\n3,0\n(2)\nSinbo SCM-2938 Filtre Kahve Makinesi 800 W\nSepete Özel\n1.149\n,08\nTL\n4,0\n(1)\nAltus AL 4034 g 2200 W 1.7 L Kettle\nSepete Özel\n1.535\n,04\nTL\n3,7\n(3)\nPhilips Series 5000 HDA150\/61 Inox Türk Kahve Makinesi GARANTİLİ KUTUSUZ\nSepete Özel\n1.748\nTL\n4,8\n(98)\nFakir Chailand Çay Makinesi & Kettle Inox\nSepete Özel\n3.898\n,80\nTL\nSinbo SHB 3137 1000 W El Tipi Blender Seti 700 ml\n1.599\n,99\nTL\nKiwi KSM-2405K Elektrikli Waffle Makinesi 750 W Siyah\nSepete Özel\n1.029\nTL\n4,8\n(55)\nUğur Elektrikli 2000w Termostatlı Katmer Gözleme Yufka Sacı\nSepete Özel\n1.793\n,08\nTL\n4,0\n(4)\nPiksel Aqua 5 Aşamalı Standart Membranlı Çelik Tanklı Su Arıtma Cihazı\n3.499\nTL\nArçelik TKM 9961 S Telve Türk Kahve Makinesi\n11.999\nTL\n4,2\n(40)\nUğur Teflon Kaplama Elektrikli Tandır Pizza Lahmacun Çok Amaçlı Pişirici Fırın 48 cm\nSepete Özel\n3.119\n,04\nTL\nSon gezdiğin ürünler\nCasio A700W-1ADF Erkek Kol Saati\n3.919\nTL\nPhilips 55OLED810 4K Ultra HD 55\" 127 Ekran Uydu Alıcılı Google Smart OLED TV\nSepete Özel\n147.064\n,22\nTL\nPhilips 55OLED810 55\" 127 Ekran Uydu Alıcılı 4K Ultra HD Google Smart OLED TV\nSepete Özel\n115.800\nTL\nBosch ErgoMaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974\n16.191\n,71\nTL\nBosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti\nSepete Özel\n9.475\n,08\nTL\nLogitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562\n7.421\n,57\nTL\nLOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)\n7.039\nTL\nLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\n13.139\n,50\nTL\nLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\n9.342\n,76\nTL\nLogitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse Koyu Gri 910-007562\n7.499\nTL\nBOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah\n18.446\nTL\nSalomon Supercross 4 Gore-Tex Siyah Erkek Koşu & Antrenman Ayakkabısı L41731600\n10.500\nTL\nSalomon SUPERCROSS 4 GTX Erkek Koşu Ayakkabısı L41731600\n9.974\n,99\nTL\nSalomon Süpercross 4 Gtx Gore-Tex® L41731600 Outdoor Erkek Spor Ayakkabı\n11.999\n,99\nTL\nSalomon Supercross 4 Gtx Erkek Outdoor Ayakkabı L41731600\n13.747\n,51\nTL\nThe North Face Clyffe İzolasyonlu Mid Unisex Su Geçirmez Bot NF0A8D8XKX71 Sığır Derisi\n7.820\n,29\nTL\n18.446 TL\nSepete Ekle\npttavm.com\nBlog Sayfamız\nHakkımızda\nSite Haritası\nGüvenli E-Ticaret\nKVKK Politikamız\nÜyelik Sözleşmesi\nSatıcı Ol\nTelevizyon Kurulum Rehberi\nAraç KM Sorgulama\nMağazalar\nMTV Ödeme\nHasar Sorgula\nKargomat'a Teslimat\nYatırımcı İlişkileri\nPopüler Sayfalar\nKozmetik & Sağlık\nSüpermarket\nKampanyalar\nCep Telefonu\nBebek Bezi\nKuruyemiş\nTelevizyon\nModa\nKadın Giyim ve Aksesuar\nErkek Giyim ve Aksesuar\nBavul ve Valiz\nTakı ve Mücevher\nZiynet ve Külçe Altın\nGözlük\nKol Saatleri\nOtomobil & Motosiklet\nOto Lastik ve Jant\nOto Bakım Ürünleri\nOto Ses ve Görüntü Sistemleri\nModifiye ve Tuning\nOto Aksesuar\n4x4 Off Road\nMotosiklet, Utv ve Atv\nYenilenmiş Ürünler\nYenilenmiş İkinci El Bilgisayar\nYenilenmiş İkinci El Tablet\nTeknoloji\nCep Telefonu\nMasaüstü Bilgisayar\nLaptop\nAkıllı Saat\nTablet\nBeyaz Eşya\nAnkastre Set\nOcak\nBuzdolabı\nFırın\nDavlumbaz\nÇamaşır Makinesi\nBulaşık Makinesi\nKurutma Makineleri\nDerin Dondurucu\nMikrodalga Fırın\nDestek Hattı\nİletişim\nSıkça Sorulan Sorular\nÜrün İade\nÇerez Politikası\nİşlem Rehberi\nHediye Çeki Kullanım Kılavuzu\npttavm Mobil Uygulamalar\nHGS Mobil Uygulamalar\nBizi Takip Edin\n© 2026 Ptt A.Ş. Genel Müdürlüğü - Tüm hakları saklıdır. PtteM Teknoloji ve Elektronik Hizmetleri A.Ş. tarafından geliştirilmiştir.\nPttAVM.com'da bulunan çerezler (cookies); alışveriş deneyiminizi iyileştirmek için yasal mevzuata uygun olarak düzenlenmiştir. Detaylı bilgiye ulaşmak için Çerez Politikası sayfasını ziyaret edebilirsiniz.\nANLADIM",
+      "url": "https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+      "links": [
+       [
+        "https:\/\/www.pttavm.com\/",
+        "PTTAVM ana sayfa"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/my\/tr\/sepet",
+        "Sepet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/elektronik-c-1",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bilgisayar-ve-tablet-c-17",
+        "Bilgisayar & Tablet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/beyaz-esya-c-18",
+        "Beyaz Eşya"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/elektrikli-ev-ve-mutfak-aleti-c-19",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/telefon-ve-aksesuar-c-20",
+        "Telefonlar & Aksesuarları"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/televizyon-ve-ses-sistemi-c-21",
+        "Televizyon & Ses Sistemleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/isitma-ve-sogutma-sistemi-c-22",
+        "Klima ve Isıtıcılar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/fotograf-ve-kamera-c-7",
+        "Foto & Kamera"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/giyim-ve-aksesuar-c-2",
+        "Giyim & Aksesuar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kadin-giyim-kiyafet-ve-aksesuar-c-349",
+        "Kadın"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/erkek-giyim-ve-aksesuar-c-350",
+        "Erkek"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kadin-ayakkabi-c-357",
+        "Ayakkabı & Çanta"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bavul-ve-valiz-c-353",
+        "Bavul & Valiz"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/taki-gozluk-ve-saat-c-3",
+        "Takı & Gözlük & Saat"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/taki-c-753",
+        "Takı"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/mucevher-ve-degerli-tas-c-754",
+        "Mücevher ve Değerli Taş"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/saat-c-755",
+        "Saat"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/gozluk-c-756",
+        "Gözlük"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ziynet-ve-kulce-altin-c-757",
+        "Ziynet ve Külçe Altın"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/gumus-c-758",
+        "Gümüş"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kozmetik-ve-kisisel-bakim-c-4",
+        "Kozmetik & Kişisel Bakım"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kozmetik-c-868",
+        "Kozmetik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kisisel-bakim-c-1000",
+        "Kişisel Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/saglik-urunleri-c-1044",
+        "Sağlık Ürünleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/anne-bebek-ve-oyuncak-c-5",
+        "Anne & Bebek & Oyuncak"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bebek-giyim-c-1178",
+        "Bebek Giyim"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/erkek-cocuk-giyim-kiyafet-c-369",
+        "Erkek Çocuk"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kiz-cocuk-giyim-kiyafet-c-368",
+        "Kız Çocuk"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bebek-arabalari-ve-aksesuarlari-c-4144",
+        "Araç Gereç"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/hobi-ve-oyuncak-c-6",
+        "Oyuncak"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/biberon-emzik-ve-aksesuarlari-c-1257",
+        "Emzirme & Bebek Besleme"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bebek-odasi-ve-mobilya-c-1265",
+        "Bebek Odası & Güvenlik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bebek-bakim-ve-saglik-c-4153",
+        "Bebek Bakım"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bebek-alt-degistirme-c-1168",
+        "Bebek Bezi & Islak Mendil"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/film-muzik-ve-oyun-c-16",
+        "Kitap, Film, Müzik, Hobi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kitap-c-15",
+        "Kitap"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/film-c-4094",
+        "Film"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/muzik-c-4099",
+        "Müzik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/muzik-aletleri-c-4100",
+        "Müzik Enstrümanları"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/drone-ve-multikopter-c-1440",
+        "Drone"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ev-dekorasyon-c-8",
+        "Ev Dekorasyon"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/mobilya-c-1487",
+        "Mobilya"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ev-tekstili-c-1553",
+        "Ev Tekstili"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/mutfak-araclari-ve-gerecleri-c-1632",
+        "Mutfak Araçları ve Gereçleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/aydinlatma-2-c-6884",
+        "Aydınlatma"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/dekorasyon-c-1716",
+        "Dekorasyon"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/banyo-c-1776",
+        "Banyo"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ev-gerecleri-c-6615",
+        "Ev Gereçleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/spor-ve-outdoor-c-9",
+        "Spor & Outdoor"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/paten-kaykay-ve-scooter-c-1973",
+        "Elektrikli Scooter, Paten - Kaykay"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/fitness-ve-kondisyon-c-1788",
+        "Fitness ve Kondisyon"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bisiklet-c-1832",
+        "Bisiklet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/outdoor-c-2089",
+        "Outdoor"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/spor-giyim-ve-aksesuarlari-c-2057",
+        "Spor Giyim & Ayakkabı"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ayakkabi-c-2058",
+        "Ayakkabı"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/vucut-gelistirme-giyim-c-1915",
+        "Giyim"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/aksiyon-kameralari-c-7064",
+        "Aksiyon Kameralar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/supermarket-c-10",
+        "Süpermarket"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bebek-bezi-islak-mendil-havlu-c-1169",
+        "Bebek Bezi & Islak Mendil & Havlu"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/deterjan-temizlik-urunleri-c-2274",
+        "Deterjan Temizlik Ürünleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kagit-urunleri-c-2311",
+        "Kağıt Ürünleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/mutfak-sarf-malzemeleri-c-2330",
+        "Mutfak Sarf Malzemeleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/icecek-c-2339",
+        "İçecekler"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/gida-c-2365",
+        "Gıda"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kuru-gidalar-c-2594",
+        "Kuru Gıdalar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/yapi-market-ve-bahce-c-11",
+        "Yapı Market & Bahçe"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/elektrikli-el-aletleri-c-2788",
+        "Elektrikli El Aletleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/el-aletleri-c-2857",
+        "El Aletleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/guvenlik-urunleri-c-3045",
+        "Güvenlik Ürünleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/hirdavat-urunleri-c-2995",
+        "Hırdavat Ürünleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bahce-makineleri-c-3127",
+        "Bahçe"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/elektrik-ve-tesisat-malzemeleri-c-2939",
+        "Elektrik ve Tesisat Malzemeleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/otomobil-ve-motosiklet-c-12",
+        "Otomobil & Motosiklet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/oto-aksesuar-c-3273",
+        "Oto Aksesuar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/oto-lastik-ve-jant-c-3361",
+        "Lastik & Jantlar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/oto-bakim-urunleri-c-3384",
+        "Motor Yağı ve Yakıt Katkıları"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/otomobil-ve-motosiklet-yedek-parcalari-c-3368",
+        "Yedek Parçalar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/oto-ses-ve-goruntu-sistemleri-c-3349",
+        "Oto Ses Ve Görüntü Sistemleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/motosiklet-aksesuarlari-c-3468",
+        "Motosiklet ve Aksesuarlar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/pet-shop-c-13",
+        "Pet Shop"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kedi-c-3616",
+        "Kedi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kopek-c-3534",
+        "Köpek"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kus-c-3682",
+        "Kuş"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/balik-c-3702",
+        "Balık"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/hamster-ve-tavsan-c-3763",
+        "Hamster & Tavşan"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kaplumbaga-c-3774",
+        "Kaplumbağa"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/elektrikli-mutfak-aleti-c-49",
+        "Elektrikli Mutfak Aletleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/blender-mikser-ve-mutfak-robotu-c-146",
+        "Blender, Mikser ve Mutfak Robotları"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/blender-c-310",
+        "Blenderler"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch\/blender-c-310",
+        "Bosch Blenderler"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm6m974-serie-6-ergomaster-1600-w-el-blender-seti-siyah-p-2015491075",
+        "BOSCH MSM6M974 Serie 6 Ergomaster 1600 W El Blender Seti Siyah"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch",
+        "Ürünleri gör"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/magaza\/ithalpazar",
+        "ithalpazar 9.4"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm4b674-el-blender-seti-ergomaster-1000-w-p-1585087922",
+        "Bosch MSM4B674 El Blender Seti ErgoMaster 1000 w 6.000 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+        "Bosch Serie 6 ErgoMaster MSM6M974 1600 W El Blender Seti Sepete Özel 9.475 ,08 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-bhzub1840-unlimited-sarji-supurge-bahce-aletleri-icin-batarya-aku-18v-4ah-p-1415637045",
+        "Bosch BHZUB1840 Unlimited Şarjı Süpürge Bahçe aletleri için Batarya Akü 18v-4Ah 5.990 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-bhzub1830-unlimited-sarji-supurge-bahce-aletleri-icin-batarya-aku-18v-3ah-p-1415633970",
+        "Bosch BHZUB1830 Unlimited Şarjı Süpürge Bahçe aletleri için Batarya Akü 18v-3Ah 5.160 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm4b654-bosch-uzun-mikser-p-1512137479",
+        "Bosch MSM4B654-Bosch Uzun Mikser 5.500 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm4b624-blender-set-p-1568415209",
+        "Bosch Msm4b624 Blender Set 5.524 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm6m910-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-p-1461777265",
+        "BOSCH MSM6M910 Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik 5.530 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-mmr08a1-400-w-dograyici-p-1448848825",
+        "Bosch MMR08A1 400 W Doğrayıcı 4.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-hr1832-viva-collection-500-w-kati-meyve-sikacagi-p-1429617402",
+        "Philips HR1832 Viva Collection 500 W Katı Meyve Sıkacağı 14.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-7000-serisi-aqua-25-2-v-kablosuz-dik-supurge-powercyclone-12-80-dk-ya-kadar-kullanim-xc7153-10-p-2013448707",
+        "Philips 7000 Serisi Aqua 25.2 V Kablosuz Dik Süpürge, PowerCyclone 12, 80 dk'ya Kadar Kullanım, XC7153\/10 18.998 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-msm66120-600-w-el-blender-seti-p-998749077",
+        "Bosch MSM66120 600 W El Blender Seti 6.190 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-unlimited-bcs-seri-sarji-supurge-basligi-siyah-renk-orijinal-yeni-tip-p-1140819266",
+        "Bosch Unlimited Bcs Seri Şarjı Süpürge Başlığı Siyah Renk Orijinal-Yeni Tip 3.690 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-serie-4-el-blenderi-ergomaster-1000-w-siyah-antrasit-msm4b674-uyumlu-p-1512137284",
+        "Bosch Serie 4, El Blenderı, ErgoMaster, 1000 W, Siyah, Antrasit MSM4B674 Uyumlu 6.800 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-5000-serisi-hr2695-00-1200-w-el-blender-p-1314352934",
+        "Philips 5000 Serisi HR2695\/00 1200 W El Blender 4.499 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-5000-serisi-problend-plus-hr3030-00-1200-w-smoothie-blender-p-1346297634",
+        "Philips 5000 Serisi Problend Plus HR3030\/00 1200 W Smoothie Blender 9.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/tam-otomatik-espresse-makinesi-philips-tam-kahve-makinesi-yetkili-satici-evrekala-new-p-2014654897",
+        "Tam Otomatik Espresse Makinesi Philips Tam Kahve Makinesi -Yetkili Satıcı Evrekala-New 19.860 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/900-gpd-endustriyel-direk-akisli-su-aritma-cihazi-20-jumbo-p-1506287025",
+        "900 GPD Endüstriyel Direk Akışlı Su Arıtma Cihazı – 20'' Jumbo 99.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-new-ep5543-tam-otomatik-lattego-espresso-makinesi-5500-serisi-silentbrew-20-sicak-ve-soguk-icecek-p-1109329004",
+        "Philips NEW EP5543 Tam Otomatik LatteGo Espresso Makinesi,5500 Serisi,SilentBrew , 20 Sıcak ve Soğuk İçecek 29.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-powerpro-max-torbasiz-elektrikli-supurge-fc9749-07-p-1299536890",
+        "PHİLİPS PowerPro Max Torbasız elektrikli süpürge FC9749\/07 19.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-4400-serisi-lattego-ep4446-70-tam-otomatik-espresso-makinesi-1-8-l-1500-w-p-1202659899",
+        "Philips 4400 Serisi LatteGo EP4446\/70 Tam Otomatik Espresso Makinesi 1,8 L 1500 W 27.159 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ulchem-espresso-ve-kahve-makinasi-gres-yagi-nsf-h1-100-g-p-918322352",
+        "3,7 (3) ULCHEM Espresso ve Kahve Makinası Gres Yağı NSF H1 100 g Sepete Özel 329 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-airfryer-xl-hd9270-90-essential-6-2-l-yagsiz-fritoz-2000-w-dokunmatik-p-332691548",
+        "5,0 (2) Philips Airfryer XL HD9270\/90 Essential 6,2 L Yağsız Fritöz 2000 W Dokunmatik 6.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-5000-serisi-hd6301-90-2200-w-tost-makinesi-p-1214022519",
+        "Philips 5000 Serisi HD6301\/90 2200 W Tost Makinesi Sepete Özel 4.761 ,48 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/polham-3000w-dijital-gostergeli-elektrikli-ani-su-isitici-musluk-tipi-hizli-isitma-sicak-soguk-su-sistemi-p-2001919605",
+        "5,0 (1) Polham 3000W Dijital Göstergeli Elektrikli Ani Su Isıtıcı, Musluk Tipi Hızlı Isıtma, Sıcak Soğuk Su Sistemi 2.398 ,76 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-tka6a043-comfortline-filtre-kahve-makinesi-1200-w-1-25-l-siyah-p-144497280",
+        "Bosch TKA6A043 ComfortLine Filtre Kahve Makinesi 1200 W 1,25 L Siyah Sepete Özel 3.220 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/teba-cay-makinesi-th-333cm-1500-w-0-8-l-demlik-kapasiteli-p-958467422",
+        "4,5 (2) Teba Çay Makinesi TH-333CM 1500 W 0.8 L Demlik Kapasiteli Sepete Özel 1.910 ,40 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/simfer-4242-beyaz-42-l-turbo-fan-mini-midi-firin-6-fonksiyonlu-p-1006499811",
+        "4,6 (136) Simfer 4242 Beyaz 42 L Turbo Fan Mini\/Midi Fırın 6 Fonksiyonlu Sepete Özel 3.429 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-scm-2980-elektrikli-kahve-ve-baharat-ogutucu-paslanmaz-celik-beyaz-p-1465106593",
+        "Sinbo SCM-2980 Elektrikli Kahve ve Baharat Öğütücü Paslanmaz Çelik Beyaz Sepete Özel 634 ,71 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/lg-su-aritma-filtresi-kapali-kasa-cift-tarafli-quick-6-li-mineralli-filtre-seti-p-1537702694",
+        "3,8 (4) LG Su Arıtma Filtresi Kapalı Kasa Çift Taraflı Quick 6'lı Mineralli Filtre Seti 750 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/3-lu-bina-girisi-daire-sayac-girisli-silifoz-filtreli-kirec-ve-klor-onleyici-su-aritma-cihazi-p-1552022609",
+        "3'lü Bina Girişi Daire Sayaç Girişli Silifoz Filtreli Kireç Ve Klor Önleyici Su Arıtma Cihazı 1.850 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-tka6a044-comfortline-filtre-kahve-makinesi-1200-w-1250-ml-p-144497287",
+        "Bosch TKA6A044 ComfortLine Filtre Kahve Makinesi 1200 W 1250 ml Sepete Özel 2.944 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/vatan-vtn-40-bardak-standart-cay-makinesi-inox-4-l-p-553621009",
+        "Vatan VTN 40 Bardak Standart Çay Makinesi Inox 4 L Sepete Özel 1.380 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/schafer-hitze-paslanmaz-celik-su-isitici-kettle-rosegold-1500-w-p-1449655659",
+        "Schafer Hitze Paslanmaz Çelik Su Isıtıcı (Kettle) Rosegold 1500 W Sepete Özel 1.094 ,79 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-sk-8030-cam-su-isitici-kettle-1-8-l-p-1512406982",
+        "Sinbo SK-8030 Cam Su Isıtıcı Kettle 1,8 L Sepete Özel 781 ,91 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sunny-flora-sn5ktl38-paslanmaz-celik-kettle-su-isitici-1-7-l-1500-w-p-1537805733",
+        "Sunny Flora SN5KTL38 Paslanmaz Çelik Kettle Su Isıtıcı 1.7 L 1500 W 710 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arzum-uyumlu-ar1101-shake-n-take-joy-kisisel-blender-motor-dislisi-p-1541266723",
+        "Arzum Uyumlu AR1101 Shake'n Take Joy Kişisel Blender Motor Dişlisi 209 ,65 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arzum-hestia-multi-blender-seti-1500-w-gun-batimi-ar1103-p-1560608544",
+        "Arzum Hestia Multi Blender Seti 1500 W Gün Batımı AR1103 Sepete Özel 4.002 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/taner-kebapci-xxl-battal-boy-cift-telli-elektrikli-et-ve-balik-izgarasi-44x27-cm-1450-watt-kirmizi-p-1584639794",
+        "TANER Kebapçı XXL Battal Boy Çift Telli Elektrikli Et ve Balık Izgarası 44x27 cm 1450 Watt Kırmızı 2.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/fakir-km6151-ogutuculu-kahve-makinesi-p-1646735567",
+        "Fakir KM6151 Öğütücülü Kahve Makinesi Sepete Özel 6.882 ,56 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-ssm-2594-1000-w-izgara-ve-tost-makinesi-p-2009412638",
+        "Sinbo SSM-2594 1000 W Izgara ve Tost Makinesi Sepete Özel 1.407 ,51 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-ssm-2590-2000-w-izgara-tost-makinesi-acilabilir-govde-p-1406575868",
+        "4,0 (4) Sinbo SSM-2590 2000 W Izgara Tost Makinesi Açılabilir Gövde 2.499 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ugur-buyuk-boy-elektrikli-2200-w-termostatli-katmer-gozleme-yufka-saci-50-cm-p-682639898",
+        "3,7 (3) Uğur Büyük Boy Elektrikli 2200 W Termostatlı Katmer Gözleme Yufka Sacı 50 cm Sepete Özel 2.111 ,04 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-shb-3147-el-blender-seti-beyaz-p-885874008",
+        "4,4 (99) Sinbo Shb-3147 El Blender Seti Beyaz Sepete Özel 1.376 ,44 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/mizan-mc216-cift-demlikli-pleytsiz-elektrikli-cay-kazani-20-l-2-adet-demlik-2500-w-p-106448144",
+        "5,0 (4) Mizan MC216 Çift Demlikli Pleytsiz Elektrikli Çay Kazanı 20 L 2 Adet Demlik 2500 W Sepete Özel 5.469 ,89 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-series-5000-hda150-61-inox-turk-kahve-makinesi-garantili-kutusuz-p-1206689119",
+        "3,7 (3) Philips Series 5000 HDA150\/61 Inox Türk Kahve Makinesi GARANTİLİ KUTUSUZ Sepete Özel 1.748 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-5000-serisi-hr2695-01-1200-w-blender-seti-p-1069417776",
+        "Philips 5000 Serisi HR2695\/01 1200 W Blender Seti Sepete Özel 3.984 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-hd7301-00-daily-collection-1700-w-cam-demlikli-cay-makinesi-p-1495916467",
+        "Philips HD7301\/00 Daily Collection 1700 W Cam Demlikli Çay Makinesi Sepete Özel 2.029 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ugur-teflon-kaplama-elektrikli-tandir-pizza-lahmacun-cok-amacli-pisirici-firin-48-cm-p-1194321649",
+        "4,2 (40) Uğur Teflon Kaplama Elektrikli Tandır Pizza Lahmacun Çok Amaçlı Pişirici Fırın 48 cm Sepete Özel 3.119 ,04 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/suled-bigpro-kahve-baharat-ogutucu-280-w-paslanmaz-celik-220-v-fisli-p-1509423024",
+        "3,5 (8) Suled Bigpro Kahve & Baharat Öğütücü 280 W Paslanmaz Çelik 220 V Fişli 599 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ugur-elektrikli-2000w-termostatli-katmer-gozleme-yufka-saci-p-270970033",
+        "4,8 (55) Uğur Elektrikli 2000w Termostatlı Katmer Gözleme Yufka Sacı Sepete Özel 1.793 ,08 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-3300-serisi-ep3341-50-tam-otomatik-espresso-makinesi-1500-w-p-1652615141",
+        "Philips 3300 Serisi EP3341\/50 Tam Otomatik Espresso Makinesi 1500 W Sepete Özel 15.569 ,16 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/rowenger-d-8028a-inox-elektrikli-narenciye-sikacagi-500-w-p-1436952872",
+        "Rowenger D-8028A İnox Elektrikli Narenciye Sıkacağı 500 W 998 ,71 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/fakir-maxi-chailand-cay-makinesi-inox-41005656-2-l-su-haznesi-1650-w-p-1403861076",
+        "3,3 (11) Fakir Maxi Chailand Çay Makinesi Inox 41005656 2 L Su Haznesi 1650 W Sepete Özel 3.291 ,84 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/awox-kafija-rose-gold-turk-kahve-makinesi-5-fincan-500-w-p-958187030",
+        "3,5 (13) AWOX Kafija Rose Gold Türk Kahve Makinesi 5 Fincan 500 W Sepete Özel 1.190 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/at610-46-cm-gri-elektrikli-katmer-bazlama-gozleme-saci-termostatli-buyuk-boy-esit-isi-dagilimi-p-1134692264",
+        "AT610 46 cm Gri Elektrikli Katmer, Bazlama, Gözleme Sacı, Termostatlı, Büyük Boy, Eşit Isı Dağılımı Sepete Özel 1.810 ,71 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/3426-inox-gri-34-lt-statik-mini-midi-firin-4-fonksiyon-programlanabilir-pisirme-isi-kontrol-p-1048359374",
+        "4,6 (61) 3426 İnox Gri 34 LT Statik Mini\/Midi Fırın - 4 Fonksiyon, Programlanabilir Pişirme & Isı Kontrol Sepete Özel 2.599 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/simfer-4546-beyaz-45-l-turbo-fan-mini-midi-firin-6-fonksiyon-p-1298468194",
+        "4,2 (12) Simfer 4546 Beyaz 45 L Turbo Fan Mini\/Midi Fırın 6 Fonksiyon Sepete Özel 3.867 ,84 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arcelik-cm-6964-g-1900-w-0-7-l-cam-cay-makinesi-p-1482732024",
+        "Arçelik CM 6964 g 1900 W 0,7 L Cam Çay Makinesi Sepete Özel 5.186 ,70 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/cvs-kirmizi-burgaz-celik-kettle-dn00010-p-1645739126",
+        "5,0 (1) CVS Kırmızı Burgaz Çelik Kettle DN00010 699 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-scm-2938-filtre-kahve-makinesi-800-w-p-1149761492",
+        "3,0 (2) Sinbo SCM-2938 Filtre Kahve Makinesi 800 W Sepete Özel 1.149 ,08 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/altus-al-4034-g-2200-w-1-7-l-kettle-p-1506592703",
+        "4,0 (1) Altus AL 4034 g 2200 W 1.7 L Kettle Sepete Özel 1.535 ,04 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/fakir-chailand-cay-makinesi-kettle-inox-p-1418651068",
+        "4,8 (98) Fakir Chailand Çay Makinesi & Kettle Inox Sepete Özel 3.898 ,80 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/sinbo-shb-3137-1000-w-el-tipi-blender-seti-700-ml-p-1438764488",
+        "Sinbo SHB 3137 1000 W El Tipi Blender Seti 700 ml 1.599 ,99 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kiwi-ksm-2405k-elektrikli-waffle-makinesi-750-w-siyah-p-1653285880",
+        "Kiwi KSM-2405K Elektrikli Waffle Makinesi 750 W Siyah Sepete Özel 1.029 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/piksel-aqua-5-asamali-standart-membranli-celik-tankli-su-aritma-cihazi-p-696386903",
+        "4,0 (4) Piksel Aqua 5 Aşamalı Standart Membranlı Çelik Tanklı Su Arıtma Cihazı 3.499 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arcelik-tkm-9961-s-telve-turk-kahve-makinesi-p-1119193895",
+        "Arçelik TKM 9961 S Telve Türk Kahve Makinesi 11.999 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
+        "Casio A700W-1ADF Erkek Kol Saati 3.919 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
+        "Philips 55OLED810 4K Ultra HD 55\" 127 Ekran Uydu Alıcılı Google Smart OLED TV Sepete Özel 147.064 ,22 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
+        "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı 4K Ultra HD Google Smart OLED TV Sepete Özel 115.800 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-p-2017887074",
+        "Bosch ErgoMaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974 16.191 ,71 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+        "Logitech MX Master 4 Şarj Edilebilir Mouse Siyah - 910-007562 7.421 ,57 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
+        "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562) 7.039 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
+        "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse 13.139 ,50 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2010005280",
+        "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse 9.342 ,76 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954",
+        "Logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse Koyu Gri 910-007562 7.499 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/salomon-supercross-4-gore-tex-siyah-erkek-kosu-antrenman-ayakkabisi-l41731600-p-2001095691",
+        "Salomon Supercross 4 Gore-Tex Siyah Erkek Koşu & Antrenman Ayakkabısı L41731600 10.500 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-1537787388",
+        "Salomon SUPERCROSS 4 GTX Erkek Koşu Ayakkabısı L41731600 9.974 ,99 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/salomon-supercross-4-gtx-gore-tex-l41731600-outdoor-erkek-spor-ayakkabi-p-966981109",
+        "Salomon Süpercross 4 Gtx Gore-Tex® L41731600 Outdoor Erkek Spor Ayakkabı 11.999 ,99 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/salomon-supercross-4-gtx-erkek-outdoor-ayakkabi-l41731600-p-1545449118",
+        "Salomon Supercross 4 Gtx Erkek Outdoor Ayakkabı L41731600 13.747 ,51 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-sigir-derisi-p-1384308247",
+        "The North Face Clyffe İzolasyonlu Mid Unisex Su Geçirmez Bot NF0A8D8XKX71 Sığır Derisi 7.820 ,29 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/blog\/",
+        "Blog Sayfamız"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/hakkimizda",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-page\/site-haritasi",
+        "Site Haritası"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-page\/guvenli-alisveris",
+        "Güvenli E-Ticaret"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/gizlilik-politikasi",
+        "KVKK Politikamız"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/uyelik-sozlesmesi",
+        "Üyelik Sözleşmesi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/satici-ol",
+        "Satıcı Ol"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-page\/televizyon-kurulum-rehberi",
+        "Televizyon Kurulum Rehberi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/arac-km-sorgulama",
+        "Araç KM Sorgulama"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/magaza",
+        "Mağazalar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/mtv-odeme",
+        "MTV Ödeme"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/aracim360\/hasar-sorgula",
+        "Hasar Sorgula"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/kargomat",
+        "Kargomat'a Teslimat"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/yatirimci-iliskileri",
+        "Yatırımcı İlişkileri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/cep-telefonu-c-53",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kuruyemis-c-2403",
+        "Kuruyemiş"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/televizyon-c-59",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/modifiye-ve-tuning-c-3431",
+        "Modifiye ve Tuning"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/4x4-off-road-c-3525",
+        "4x4 Off Road"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/motosiklet-utv-ve-atv-c-3458",
+        "Motosiklet, Utv ve Atv"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/yenilenmis-ve-ikinci-el-bilgisayar-c-133",
+        "Yenilenmiş İkinci El Bilgisayar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/yenilenmis-ve-ikinci-el-tablet-c-134",
+        "Yenilenmiş İkinci El Tablet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/masaustu-bilgisayar-c-25",
+        "Masaüstü Bilgisayar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/dizustu-bilgisayar-c-24",
+        "Laptop"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/akilli-saat-c-186",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/tablet-c-26",
+        "Tablet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ankastre-set-c-40",
+        "Ankastre Set"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/ocak-c-43",
+        "Ocak"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/buzdolabi-c-37",
+        "Buzdolabı"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/firin-c-44",
+        "Fırın"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/davlumbaz-c-41",
+        "Davlumbaz"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/camasir-makinesi-c-38",
+        "Çamaşır Makinesi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/bulasik-makinesi-c-39",
+        "Bulaşık Makinesi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kurutma-makineleri-c-4123",
+        "Kurutma Makineleri"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/derin-dondurucu-c-47",
+        "Derin Dondurucu"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/mikrodalga-firin-c-45",
+        "Mikrodalga Fırın"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-page\/bize-ulasin.html",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-page\/sikca-sorulan-sorular.html",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/urun-iade-proseduru",
+        "Ürün İade"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/cerez-politikasi",
+        "Çerez Politikası"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-content\/islem-rehberi",
+        "İşlem Rehberi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/static-page\/hediye-ceki-kullanim-kilavuzu.html",
+        "Hediye Çeki Kullanım Kılavuzu"
+       ],
+       [
+        "https:\/\/apps.apple.com\/tr\/app\/epttavm-g%C3%BCvenli-al%C4%B1%C5%9Fveri%C5%9F\/id1435788518",
+        ""
+       ],
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.pttem.epttavm&amp;hl=tr",
+        ""
+       ],
+       [
+        "https:\/\/appgallery.huawei.com\/#\/app\/C101888929",
+        ""
+       ],
+       [
+        "https:\/\/itunes.apple.com\/app\/hgs\/id709602058?mt=8",
+        ""
+       ],
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=tr.com.ulkem.hgs",
+        ""
+       ],
+       [
+        "https:\/\/appgallery.huawei.com\/#\/app\/C101856765",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/pttavm",
+        ""
+       ],
+       [
+        "https:\/\/www.facebook.com\/epttavm",
+        ""
+       ],
+       [
+        "https:\/\/www.twitter.com\/epttavm",
+        ""
+       ],
+       [
+        "https:\/\/www.youtube.com\/user\/epttavm",
+        ""
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/epttavm",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/firmadetay.php?Guid=3138ccf2-9413-11e9-a50f-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/etbis.eticaret.gov.tr\/sitedogrulama\/66afe711a8e348158535255678b15006",
+        ""
+       ],
+       [
+        "https:\/\/www.upu.int\/en\/home",
+        ""
+       ],
+       [
+        "https:\/\/www.pttem.com\/",
+        "PtteM Teknoloji ve Elektronik Hizmetleri A.Ş."
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "b42fefa43f": {
+   "url": "https:\/\/www.hepsiburada.com\/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR",
+   "ts": "2026-12-20T05:25:05+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı Fiyatı",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"WebPage\",\"name\":\"Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974\",\"description\":\"Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı en iyi fiyatla Hepsiburada'dan satın alın! Şimdi indirimli fiyatla sipariş verin, ayağınıza gelsin!\",\"url\":\"https:\/\/www.hepsiburada.com\/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR\",\"inLanguage\":\"tr-tr\",\"isFamilyFriendly\":true,\"relatedLink\":[\"https:\/\/www.hepsiburada.com\/beyaz-esya-mutfak-urunleri-c-2147483637\",\"https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aletleri-c-22001\",\"https:\/\/www.hepsiburada.com\/blenderlar-c-22003\",\"https:\/\/www.hepsiburada.com\/bosch-blenderlar-xc-22003-b8952\"],\"breadcrumb\":{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"BreadcrumbList\",\"numberOfItems\":5,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Anasayfa\",\"item\":\"https:\/\/www.hepsiburada.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Beyaz Eşya Mutfak Ürünleri\",\"item\":\"https:\/\/www.hepsiburada.com\/beyaz-esya-mutfak-urunleri-c-2147483637\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Elektrikli Mutfak Aletleri\",\"item\":\"https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aletleri-c-22001\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Blenderlar\",\"item\":\"https:\/\/www.hepsiburada.com\/blenderlar-c-22003\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Bosch Blenderlar\",\"item\":\"https:\/\/www.hepsiburada.com\/bosch-blenderlar-xc-22003-b8952\"}]},\"@graph\":[{\"@type\":\"Product\",\"name\":\"Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak\",\"description\":\"Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı en iyi fiyatla Hepsiburada'dan satın alın! Şimdi indirimli fiyatla sipariş verin, ayağınıza gelsin!\",\"category\":\"Beyaz Eşya \/ Mutfak \\u003E Elektrikli Mutfak Aletleri \\u003E Blender\",\"sku\":\"HBCV0000UA5HQX\",\"color\":\"Inox\",\"gtin\":\"Blacktech-4242005561582-P261209\",\"brand\":{\"@additionalType\":\"Organization\",\"name\":\"Bosch\"},\"image\":[\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487283449.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284600.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284601.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284602.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284603.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284604.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284605.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284606.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284607.jpg\/format:webp\",\"https:\/\/productimages.hepsiburada.net\/s\/777\/375\/110003487284608.jpg\/format:webp\"],\"offers\":{\"@type\":\"Offer\",\"url\":\"https:\/\/www.hepsiburada.com\/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR\",\"availability\":\"https:\/\/schema.org\/InStock\",\"price\":\"14815.41\",\"priceCurrency\":\"TRY\",\"itemCondition\":\"https:\/\/schema.org\/NewCondition\",\"shippingDetails\":{\"@context\":\"https:\/\/schema.org\",\"@type\":\"OfferShippingDetails\",\"shippingRate\":{\"@type\":\"MonetaryAmount\",\"value\":\"44.90\",\"currency\":\"TRY\"},\"shippingDestination\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"TR\"},\"deliveryTime\":{\"@type\":\"ShippingDeliveryTime\",\"businessDays\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"https:\/\/schema.org\/Monday\",\"https:\/\/schema.org\/Tuesday\",\"https:\/\/schema.org\/Wednesday\",\"https:\/\/schema.org\/Thursday\",\"https:\/\/schema.org\/Friday\",\"https:\/\/schema.org\/Saturday\"]},\"handlingTime\":{\"@type\":\"QuantitativeValue\",\"unitCode\":\"Day\",\"minValue\":\"0\",\"maxValue\":\"2\"},\"cutoffTime\":\"18:00-09:00\",\"transitTime\":{\"@type\":\"QuantitativeValue\",\"unitCode\":\"Day\",\"minValue\":\"0\",\"maxValue\":\"10\"}}},\"seller\":{\"@type\":\"Organization\",\"name\":\"Bosch\"}},\"hasMerchantReturnPolicy\":{\"@type\":\"https:\/\/schema.org\/MerchantReturnPolicy\",\"merchantReturnLink\":\"https:\/\/www.hepsiburada.com\/kolay-iade\",\"merchantReturnDays\":\"14\"}}]}"
+      ],
+      "mn": [
+       "Blacktech"
+      ],
+      "mp": [],
+      "text": "Uygulamayı indir 200 TL kupon kazan\n\nUygulamaya git\npremium'u keşfet\nBeyaz Eşya Mutfak Ürünleri\nElektrikli Mutfak Aletleri\nBlenderlar\nBosch Blenderlar\nBosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974\nİlk sen değerlendir\nPeşin fiyatına 9 x 1.646 TL\nTahmini 21 Aralık Pazartesi günü kargoda\nRenk: Inox\nInox\nEk hizmet ister misin?\nBlacktech\n9,5\nKuponlar\nUygulamaya özel\n500\nTL\nAlt limit: 10000 TL\nKazandın\nGeçerlilik 07.01.2027 11:53\nDetaylar\n200\nTL\nAlt limit: 5000 TL\nTakip et, kazan\nGeçerlilik 27.12.2026 20:23\nDetaylar\nUygulamaya özel\n1000\nTL\nAlt limit: 20000 TL\nKazandın\nGeçerlilik 07.01.2027 11:51\nDetaylar\nİlk sen değerlendir\nSiz de değerlendirmenizle milyonlarca Hepsiburada müşterisinin karar vermesine yardımcı olmaya ne dersiniz?\nDeğerlendir\nÜrün açıklaması\nGöster\nSon gezdiğin ürünler\nBosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974\nÜrün puanı 4.1, 45 değerlendirme\n4,1\n(45)\n10.150 TL\nKuponlu ürün\nKuponlu ürün\nPhilips 55OLED810 55\" 127 Ekran Uydu Alıcılı 4K Ultra HD Google Smart OLED TV\n138.475 TL\nLogitech Mx Master 4 Şarj Edilebilir Mouse Siyah - 910-007562\n8.483,79 TL\nLogitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri\nÜrün puanı 4.8, 92 değerlendirme\n4,8\n(92)\n6.579,06 TL\nCasio Casıo A700W-1ADF Unisex Kol Saati\nÜrün puanı 4.9, 21 değerlendirme\n4,9\n(21)\n3.919 TL\n%16\n3.295 TL\nMondaine Mondaıne Doppıo Solar MLE.41910.LBV Erkek Kol Saati\nÜrün puanı 5, 1 değerlendirme\n5\n(1)\n23.550 TL\nKuponlu ürün\nKuponlu ürün\nBosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974\nSepete özel\n18.551,43 TL\n%5\n17.623,86 TL\nBosch MSM6M974-BOSCH Uzun Mikser\n14.892 TL\nBosch MSM6M974 El Blenderı Seti Ergomaster 1600 W\nÜrün puanı 5, 1 değerlendirme\n5\n(1)\n11.500 TL\nKuponlu ürün\nKuponlu ürün\nLogitech 910-007562 Mx Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse\n10.264,93 TL\nPopüler Aramalar\nbraun multiquick 9\nbraun doğrayıcı\narzum shake\nvestel mix go\nbraun rondo\nbraun multiquick 5\nbraun mutfak robotu\narzum çubuk blender\narnica diva\nvestel yemek pişirici\nsinbo doğrayıcılar\nfakir dynamic\nkorkmaz blender seti pembe\narçelik telve\narzum okka\nkaraca hatır\nkaraca mastermaid\nkaraca çaysever\nkaraca multichef\ndelonghi rivelia\nTümünü Gör\nEn Çok Karşılaştırılan Ürünler\nSon güncelleme: 2026-12-14, 14:05\n\t\nBosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974\n\t\nPhilips 5000 Serisi HR2695\/01 1200 W Blender Seti\n\t\nFakir Mr Chef Quadro Blender Set Siyah\n\t\nHeifer Çoklu Set Mutfak Robotu 1500 W 1,5 lt Kapasiteli Blender Fonksiyonlarıyla\n\nFiyat\t14.815,41 TL\t4.299,00 TL\t3.515,00 TL\t1.899,00 TL\nDeğerlendirmeler\t-\t\n4,2\n\t\n4,4\n\t\n4,5\n\nMarka\tBosch\tPhilips\tFakir\tHeifer\nBlender Tipi\tÇoklu Set\tÇoklu Set\tEl Tipi Blender\tÇoklu Set\nHız Kademe Sayısı\tÇoklu\t1\t1\t2\nGüç (W)\t1600 W\t1200 W\t10 W\t1500 W\nBıçak Özelliği\tÇelik\tÇelik\tPlastik\tÇelik\nGövde Malzemesi\tÇelik\tPlastik\tAhşap\tPlastik\nÖlçü Kabı Kapasitesi\t600 ml\t1,7 lt\t1 lt\t800 ml\nTurbo Fonksiyonu\tYok\tVar\tVar\tVar\nDoğrayıcı Hazne Kapasitesi\t1,25 lt\t1,7 lt\t1 lt\t1,5 lt\nFonksiyonlar\tBlender\tBlender\tBlender\tBlender\nSessiz Çalışma\tYok\tYok\tVar\tYok\nRenk\t-\tSiyah\tSiyah\tSarı\nCE Uygunluk Sembolu\t-\tÜrün görselinde bulunuyor\t-\t-\nMenşei\t-\tTR - (Türkiye)\t-\tTR - (Türkiye)\nÜretici Bilgisi\t-\tTicaret ünvanı: Türk Philips Ticaret A.Ş Ticaret adresi: Ünalan mah. Libadiye Cad. Emaar Square Sitesi F blok no : 82\/F İç kapı no : 92 Üsküdar\/İstanbul E-posta : tuketici.danisma@philips.com\t-\t-\nPaket Görseli (ön)\t-\thttps:\/\/images.hepsiburada.net\/catalog\/image-1\/6808e9c33cab2b000ac559cc.jpg\t-\t-\nPaket Görseli (arka)\t-\thttps:\/\/images.hepsiburada.net\/catalog\/image-1\/6808e9d15d5915000a058344.jpg\t-\t-\nVoltaj\t-\t-\t-\t220 - 240 V\nGaranti Tipi\t-\t-\t-\tResmi Distribütör Garantili\nÇırpıcı\t-\t-\t-\tVar\nPriz Tipi\t-\t-\t-\tC \/ F\nFrekans\t-\t-\t-\t50 Hz \/ 60 Hz\nHacim\t-\t-\t-\t800 ml\nDoğrayıcı\t-\t-\t-\tVar\nRendeleme ve Dilimleme Diski\t-\t-\t-\tVar\nKablo Uzunluğu\t-\t-\t-\t1,1 m\nBıçak Sayısı\t-\t-\t-\t4\nBlender Ayağı Materyali\t-\t-\t-\tMetal\nMateryal\t-\t-\t-\tPlastik - Paslanmaz Çelik\nGüç\t-\t-\t-\t1500 Watt\nDaha fazla özellik göster\n%9\n16.191,71 TL\n14.815,41 TL\nSepete ekle\nYarın Kapında\n\nTüm illerde ihtiyaçlarına Yarın Kapında ile ertesi gün sahip ol.\n\nTek Tıkla Güvenli Alışveriş\n\nÖdeme ve adres bilgilerini kaydet, güvenli alışveriş yap.\n\nMobil Cebinde\n\nDilediğin her yerden güvenli alışverişin keyifini çıkar.\n\nKapında İade\n\nAldığınız ürünü iade etmek hiç bu kadar kolay olmamıştı.\n\nPopüler Beyaz Eşya \/ Mutfak Kategorileri\nÇamaşır Makineleri\nBuzdolapları\nKurutma Makineleri\nAnkastre Setler\nElektrikli Çay Makineleri\nBlenderlar\nBulaşık Makineleri\nTost Makineleri\nAirfryer & Fritözler\nOcaklar\nTümünü gör\nBeyaz Eşya \/ Mutfak İçin Popüler Markalar\nBosch Çamaşır Makineleri\nUğur Derin Dondurucular\nBosch Bulaşık Makineleri\nSiemens Kurutma Makineleri\nAltus Çamaşır Makineleri\nAltus Kurutma Makineleri\nHoover Kurutma Makineleri\nBosch Buzdolapları\nSiemens Çamaşır Makineleri\nPhilips Kahve Makineleri\nTümünü gör\nBeyaz Eşya \/ Mutfak Kategorisinde Popüler Aramalar\nTezgah Üstü Bulaşık Makineleri\nElektrikli Ocaklar\nKapak Tencere Yedek Parça\nBlender Elektrikli Mutfak Aleti Yedek Parça & Aksesuarları\n10 kg Çamaşır Makineleri\nKulp Tencere Yedek Parça\nCam Ocaklar\nTost Makinesi Elektrikli Mutfak Aleti Yedek Parça & Aksesuarları\n9 kg Çamaşır Makineleri\nÇay Makinesi Elektrikli Mutfak Aleti Yedek Parça & Aksesuarları\nTümünü gör\nBeyaz Eşya \/ Mutfak Kategorisindeki Trend Ürünler\nAspiratörler\nTürk Kahvesi Makineleri\nKahve Makineleri\nWaffle Makineleri\nYemek Takımları\nFırınlar\nMutfak Şefi\nFiltre Kahve Makineleri\nSu Isıtıcı & Kettle\nÇaydanlıklar\nTümünü gör\nÖzel Sayfalar\nTüm Yazarlar ve Kitapları\nPopüler Aramalar\nPopüler Markalar\nEfsane Kasım İndirimi\nYılbaşı Hediyesi\nXiaomi 18 Pro\nApple AirPods 5\nMacbook Neo\nOyun Konsolları\nPlaystation 5\nTümünü gör\nKurumsal\nHakkımızda\nİş Ortaklarımız\nYatırımcı ilişkileri\nMüşteri Hizmetleri\nKariyer\nKişisel Verilerin Korunması\nBilgi Güvenliği Politikası\nGüvenli Alışveriş Kılavuzu\nİş Sağlığı ve Güvenliği Çevre Politikamız\nİletişim\nHepsiburada\nHayatburada Blog\nSatıcı Olmak İstiyorum\nHepsipay İşyeri Olmak İstiyorum\nTedarikçi Davranış Kuralları\nGirişimci Kadınlara Teknoloji Gücü\nTeslimat Noktası Olmak İstiyorum\nÖdeme Seçenekleri\nBanka Kampanyaları\nİşlem Rehberi\n\nAPP STORE'dan\nİNDİREBİLİRSİNİZ\n\nGOOGLE PLAY'dan\nİNDİREBİLİRSİNİZ\n\nAPP GALLERY'den\nİNDİREBİLİRSİNİZ\n\nAklınıza takılan bir soru mu var?\nÇözüm Merkezine bağlanın\nveya\n\nÇağrı Merkezimizi arayın\n\n0850 252 40 00\nveya\n\nHepsiburada Etik İhbar Hattı\n\n© Copyright 1998 - 2026 D-MARKET Elektronik Hizmetler Tic. A.Ş. Her Hakkı Saklıdır.\n\nHepsiburada.com",
+      "url": "https:\/\/www.hepsiburada.com\/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR",
+      "links": [
+       [
+        "https:\/\/www.hepsiburada.com\/",
+        "Hepsiburada"
+       ],
+       [
+        "https:\/\/hepsiburada.com\/premium",
+        "premium'u"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/beyaz-esya-mutfak-urunleri-c-2147483637",
+        "Beyaz Eşya Mutfak Ürünleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aletleri-c-22001",
+        "Elektrikli Mutfak Aletleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/blenderlar-c-22003",
+        "Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-blenderlar-xc-22003-b8952",
+        "Bosch Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch",
+        "Bosch"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/magaza\/blacktech",
+        "Blacktech"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
+        "Bosch Serie 6 El Blenderı ErgoMaster 1600 W Paslanmaz çelik MSM6M974"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
+        "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı 4K Ultra HD Google Smart OLED TV"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-HBCV0000JYAPD3",
+        "Logitech Mx Master 4 Şarj Edilebilir Mouse Siyah - 910-007562"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
+        "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+        "Casıo A700W-1ADF Unisex Kol Saati"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
+        "Mondaine Mondaıne Doppıo Solar MLE.41910.LBV Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A",
+        "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
+        "MSM6M974-BOSCH Uzun Mikser"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS",
+        "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600 W"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-HBCV0000GMZO8P",
+        "Logitech 910-007562 Mx Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/braun-multiquick-9-x-s47929",
+        "braun multiquick 9"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/braun-dograyici-x-s35754",
+        "braun doğrayıcı"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arzum-shake-x-s62172",
+        "arzum shake"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/vestel-mix-go-x-s62778",
+        "vestel mix go"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/braun-rondo-x-s51269",
+        "braun rondo"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/braun-multiquick-5-x-s53232",
+        "braun multiquick 5"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/braun-mutfak-robotu-x-s29025",
+        "braun mutfak robotu"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arzum-cubuk-blender-x-s43867",
+        "arzum çubuk blender"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arnica-diva-x-s63156",
+        "arnica diva"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/vestel-yemek-pisirici-x-s38407",
+        "vestel yemek pişirici"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/sinbo-dograyicilar-x-s39533",
+        "sinbo doğrayıcılar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/fakir-dynamic-x-s63153",
+        "fakir dynamic"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/korkmaz-blender-seti-pembe-x-s46323",
+        "korkmaz blender seti pembe"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arcelik-telve-x-s394",
+        "arçelik telve"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arzum-okka-x-s63140",
+        "arzum okka"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/karaca-hatir-x-s63138",
+        "karaca hatır"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/karaca-mastermaid-x-s46364",
+        "karaca mastermaid"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/karaca-caysever-x-s63150",
+        "karaca çaysever"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/karaca-multichef-x-s46225",
+        "karaca multichef"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/delonghi-rivelia-x-s38448",
+        "delonghi rivelia"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-pm-HBC0000UA5HQR",
+        "Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/philips-5000-serisi-hr2695-01-1200-w-blender-seti-p-HBCV00006LBSN2",
+        "Philips 5000 Serisi HR2695\/01 1200 W Blender Seti"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/fakir-mr-chef-quadro-blender-set-siyah-pm-HBC00005HG26N",
+        "Fakir Mr Chef Quadro Blender Set Siyah"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/heifer-coklu-set-mutfak-robotu-1500-w-1-5-lt-kapasiteli-blender-fonksiyonlariyla-pm-HBC00005BWFPW",
+        "Heifer Çoklu Set Mutfak Robotu 1500 W 1,5 lt Kapasiteli Blender Fonksiyonlarıyla"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/philips",
+        "Philips"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/fakir",
+        "Fakir"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/heifer",
+        "Heifer"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/blenderlar-c-22003?filtreler=renktipi:Siyah",
+        "Siyah"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/blenderlar-c-22003?filtreler=renktipi:Rose%E2%82%AC20Gold",
+        "Sarı"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arcelik-blenderlar-xc-22003-b10647",
+        "Arçelik Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arzum-blenderlar-xc-22003-b6277",
+        "Arzum Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/tefal-blenderlar-xc-22003-b24928",
+        "Tefal Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/fakir-blenderlar-xc-22003-b8999",
+        "Fakir Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/heifer-blenderlar-xc-22003-b26078",
+        "Heifer Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/beko-blenderlar-xc-22003-b24940",
+        "Beko Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ninja-blenderlar-xc-22003-b46087",
+        "Ninja Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/sinbo-blenderlar-xc-22003-b5920",
+        "Sinbo Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/grundig-blenderlar-xc-22003-b23858",
+        "Grundig Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/braun-blenderlar-xc-22003-b3477",
+        "Braun Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/korkmaz-blenderlar-xc-22003-b31537",
+        "Korkmaz Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/schafer-blenderlar-xc-22003-b11019",
+        "Schafer Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/philips-blenderlar-xc-22003-b8058",
+        "Philips Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/arnica-blenderlar-xc-22003-b2425",
+        "Arnica Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/vestel-blenderlar-xc-22003-b8866",
+        "Vestel Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/karaca-blenderlar-xc-22003-b5532",
+        "Karaca Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kiwi-blenderlar-xc-22003-b7417",
+        "Kiwi Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kumtel-blenderlar-xc-22003-b25527",
+        "Kumtel Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/pierre-cardin-blenderlar-xc-22003-b35",
+        "Pierre Cardin Blenderlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/teslimat",
+        "Yarın Kapında Tüm illerde ihtiyaçlarına Yarın Kapında ile ertesi gün sahip ol."
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/tek-tikla-guvenli-alisveris",
+        "Tek Tıkla Güvenli Alışveriş Ödeme ve adres bilgilerini kaydet, güvenli alışveriş yap."
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/mobil-uygulamalar",
+        "Mobil Cebinde Dilediğin her yerden güvenli alışverişin keyifini çıkar."
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kapinda-iade",
+        "Kapında İade Aldığınız ürünü iade etmek hiç bu kadar kolay olmamıştı."
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/camasir-makineleri-c-155121",
+        "Çamaşır Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/buzdolaplari-c-22154",
+        "Buzdolapları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kurutma-makineleri-c-153223",
+        "Kurutma Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ankastre-setler-c-234329",
+        "Ankastre Setler"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-cay-makineleri-c-60006400",
+        "Elektrikli Çay Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bulasik-makineleri-c-22156",
+        "Bulaşık Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/tost-makineleri-c-22014",
+        "Tost Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/fritozler-c-22017",
+        "Airfryer & Fritözler"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ocaklar-c-22026",
+        "Ocaklar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/duduklu-tencereler-c-17006471",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/derin-dondurucular-c-22266",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/saklama-kaplari-c-60003720",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/fincanlar-c-22350",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/mikrodalga-firinlar-c-22021",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/espresso-cappuccino-makineleri-c-60003707",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/su-sebilleri-c-236214",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/servis-tabaklari-c-60001309",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/meyve-sikacaklari-c-22020",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/mutfak-ekipmanlari-c-237529",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-camasir-makineleri-xc-155121-b8952",
+        "Bosch Çamaşır Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ugur-derin-dondurucular-xc-22266-b33216",
+        "Uğur Derin Dondurucular"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-bulasik-makineleri-xc-22156-b8952",
+        "Bosch Bulaşık Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/siemens-kurutma-makineleri-xc-153223-b9436",
+        "Siemens Kurutma Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/altus-camasir-makineleri-xc-155121-b24888",
+        "Altus Çamaşır Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/altus-kurutma-makineleri-xc-153223-b24888",
+        "Altus Kurutma Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/hoover-kurutma-makineleri-xc-153223-b9761",
+        "Hoover Kurutma Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-buzdolaplari-xc-22154-b8952",
+        "Bosch Buzdolapları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/siemens-camasir-makineleri-xc-155121-b9436",
+        "Siemens Çamaşır Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/philips-kahve-makineleri-xc-22348-b8058",
+        "Philips Kahve Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/profilo-camasir-makineleri-xc-155121-b26769",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-ankastre-setler-xc-234329-b8952",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bosch-mutfak-sefi-xc-232495-b8952",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/profilo-kurutma-makineleri-xc-153223-b26769",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/siemens-bulasik-makineleri-xc-22156-b9436",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/altus-buzdolaplari-xc-22154-b24888",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/beko-camasir-makineleri-xc-155121-b24940",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/samsung-camasir-makineleri-xc-155121-b8848",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/siemens-buzdolaplari-xc-22154-b9436",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/profilo-buzdolaplari-xc-22154-b26769",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/bulasik-makineleri-c-22156?filtreler=kullanimsekli%3aTezgah%e2%82%ac20%e2%82%acC3%e2%82%ac9Cst%e2%82%acC3%e2%82%acBC",
+        "Tezgah Üstü Bulaşık Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ocaklar-c-22026?filtreler=ocaktip%3aElektrikli",
+        "Elektrikli Ocaklar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/tencere-yedek-parcalari-aksesuarlari-c-80696037?filtreler=turu%3aKapak",
+        "Kapak Tencere Yedek Parça"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aleti-yedek-parca-aksesuarlari-c-80168015?filtreler=yedekparcaturu%3aBlender",
+        "Blender Elektrikli Mutfak Aleti Yedek Parça & Aksesuarları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/camasir-makineleri-c-155121?filtreler=yikamakapasitesi%3a10%e2%82%ac20kg",
+        "10 kg Çamaşır Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/tencere-yedek-parcalari-aksesuarlari-c-80696037?filtreler=turu%3aKulp",
+        "Kulp Tencere Yedek Parça"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ocaklar-c-22026?filtreler=ocakyuzeyi%3aCam",
+        "Cam Ocaklar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aleti-yedek-parca-aksesuarlari-c-80168015?filtreler=yedekparcaturu%3aTost%e2%82%ac20Makinesi",
+        "Tost Makinesi Elektrikli Mutfak Aleti Yedek Parça & Aksesuarları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/camasir-makineleri-c-155121?filtreler=yikamakapasitesi%3a9%e2%82%ac20kg",
+        "9 kg Çamaşır Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aleti-yedek-parca-aksesuarlari-c-80168015?filtreler=yedekparcaturu%3a%e2%82%acC3%e2%82%ac87ay%e2%82%ac20Makinesi",
+        "Çay Makinesi Elektrikli Mutfak Aleti Yedek Parça & Aksesuarları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ocaklar-c-22026?filtreler=ocaktip%3aGazl%e2%82%acC4%e2%82%acB1",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ocaklar-c-22026?filtreler=ocaktip%3aLPG",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/termoslar-c-236712?filtreler=turu%3aYiyecek%e2%82%ac20Termosu",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/ocaklar-c-22026?filtreler=ocaktip%3a%e2%82%acC4%e2%82%acB0nd%e2%82%acC3%e2%82%acBCksiyonlu",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/yemek-takimlari-c-60006075?filtreler=kisisayisi%3a12%e2%82%ac20Ki%e2%82%acC5%e2%82%ac9Filik",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/blenderlar-c-22003?filtreler=blendertipi%3aS%e2%82%acC3%e2%82%acBCrahili%e2%82%ac20%e2%82%ac2F%e2%82%ac20Smoothie%e2%82%ac20Blender",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/turk-kahvesi-makineleri-c-60006398?filtreler=cezvemalzemesi%3a%e2%82%acC3%e2%82%ac87elik",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/derin-dondurucular-c-22266?filtreler=dondurucutipi%3aSand%e2%82%acC4%e2%82%acB1k%e2%82%ac20Tipi",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-mutfak-aleti-yedek-parca-aksesuarlari-c-80168015?filtreler=yedekparcaturu%3aFrit%e2%82%acC3%e2%82%acB6z",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/elektrikli-cay-makineleri-c-60006400?filtreler=govdemalzemesi%3a%e2%82%acC3%e2%82%ac87elik",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/aspiratorler-c-22002",
+        "Aspiratörler"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/turk-kahvesi-makineleri-c-60006398",
+        "Türk Kahvesi Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kahve-makineleri-c-22348",
+        "Kahve Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/waffle-makineleri-c-231689",
+        "Waffle Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/yemek-takimlari-c-60006075",
+        "Yemek Takımları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/firinlar-c-22016",
+        "Fırınlar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/mutfak-sefi-c-232495",
+        "Mutfak Şefi"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/filtre-kahve-makineleri-c-60006399",
+        "Filtre Kahve Makineleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/su-isiticilar-c-22027",
+        "Su Isıtıcı & Kettle"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/caydanliklar-c-60003716",
+        "Çaydanlıklar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/endustriyel-mutfak-urunleri-c-60003096",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/baharat-setleri-c-231925",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/beyaz-esya-bakim-urunleri-c-60004956",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/mini-midi-firinlar-c-233088",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/termoslar-c-236712",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/dokum-tencereler-c-60000274",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/servis-tepsileri-c-231026",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/celik-tencereler-c-60000273",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kek-kalibi-c-80349335",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kahve-degirmeni-ogutuculeri-c-237199",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/yazarlar",
+        "Tüm Yazarlar ve Kitapları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/populer-aramalar",
+        "Popüler Aramalar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/markalar",
+        "Popüler Markalar"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/dv\/efsane-kasim",
+        "Efsane Kasım İndirimi"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/dv\/yilbasi-hediyeleri",
+        "Yılbaşı Hediyesi"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/xiaomi-18-pro-android-telefonlar-xc-60005201-b1123-t5271",
+        "Xiaomi 18 Pro"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/apple-airpods-5-bluetooth-kulakliklar-xc-16218-b8849-sr160",
+        "Apple AirPods 5"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/macbook-neo-x-s24987",
+        "Macbook Neo"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/oyunlar-oyun-konsollari-c-2147483602",
+        "Oyun Konsolları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/playstation-5-konsol-c-80757006",
+        "Playstation 5"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/led-tv-televizyonlar-c-163192",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/5g-tablet-x-s29877",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/5g-telefonu-x-s64995",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/xiaomi-18-pro-max-android-telefonlar-xc-60005201-b1123-t7852",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/honor-x9e-pro-android-telefonlar-xc-60005201-b8852-t7849",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/dv\/katlanabilir-telefonlari-kesfet",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/iphone-18-pro-iphone-ios-telefonlar-xc-60005202-t6897",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/iphone-18-pro-max-iphone-ios-telefonlar-xc-60005202-t6896",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/iphone-duo-iphone-ios-telefonlar-xc-60005202-t7844",
+        ""
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/dv\/apple-ogrenci-indirimi",
+        ""
+       ],
+       [
+        "https:\/\/kurumsal.hepsiburada.com\/",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/kurumsal.hepsiburada.com\/tr\/hepsiburada-dunyasi",
+        "İş Ortaklarımız"
+       ],
+       [
+        "https:\/\/investors.hepsiburada.com\/",
+        "Yatırımcı ilişkileri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/cozummerkezi",
+        "Müşteri Hizmetleri"
+       ],
+       [
+        "https:\/\/kurumsal.hepsiburada.com\/tr\/kariyer",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kisisel-verilerin-korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/staticpage\/662670399601409",
+        "Bilgi Güvenliği Politikası"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/guvenli-alisveris",
+        "Güvenli Alışveriş Kılavuzu"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/is-sagligi-ve-guvenligi-cevre-politikamiz",
+        "İş Sağlığı ve Güvenliği Çevre Politikamız"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/hayatburada\/",
+        "Hayatburada Blog"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/nasil-online-satis-yapilir",
+        "Satıcı Olmak İstiyorum"
+       ],
+       [
+        "https:\/\/www.hepsipay.com\/?utm_source=hepsiburada&utm_medium=affiliate&utm_campaign=footer_link",
+        "Hepsipay İşyeri Olmak İstiyorum"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/staticPage\/12027",
+        "Tedarikçi Davranış Kuralları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/kampanyalar\/girisimci-kadinlar",
+        "Girişimci Kadınlara Teknoloji Gücü"
+       ],
+       [
+        "https:\/\/hbmarketplace.secure.force.com\/HepsimatApplicationForm",
+        "Teslimat Noktası Olmak İstiyorum"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/odeme-secenekleri",
+        "Ödeme Seçenekleri"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/banka-kampanyalari",
+        "Banka Kampanyaları"
+       ],
+       [
+        "https:\/\/www.hepsiburada.com\/islem-rehberi",
+        "İşlem Rehberi"
+       ],
+       [
+        "http:\/\/instagram.com\/hepsiburada",
+        ""
+       ],
+       [
+        "https:\/\/www.youtube.com\/hepsiburada",
+        ""
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@hepsiburada?lang=en",
+        ""
+       ],
+       [
+        "https:\/\/www.facebook.com\/Hepsiburada",
+        ""
+       ],
+       [
+        "https:\/\/twitter.com\/hepsiburada",
+        ""
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/hepsiburada",
+        ""
+       ],
+       [
+        "http:\/\/www.pinterest.com\/hepsiburada",
+        ""
+       ],
+       [
+        "http:\/\/itunes.apple.com\/qa\/app\/hepsiburada\/id481035064?mt=8&_ga=1.233749270.943623564.1417507753",
+        "APP STORE'dan İNDİREBİLİRSİNİZ"
+       ],
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.pozitron.hepsiburada&feature=search_result#?t=W251bGwsMSwxLDEsImNvbS5wb3ppdHJvbi5oZXBzaWJ1cmFkYSJd",
+        "GOOGLE PLAY'dan İNDİREBİLİRSİNİZ"
+       ],
+       [
+        "https:\/\/hps.im\/1t9",
+        "APP GALLERY'den İNDİREBİLİRSİNİZ"
+       ],
+       [
+        "tel:0850-252-4000",
+        "0850 252 40 00"
+       ],
+       [
+        "https:\/\/hepsiburada.com\/etikhat",
+        "Hepsiburada Etik İhbar Hattı"
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/firmadetay.php?Guid=5456fc2e-7e4c-11ea-8718-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/etbis.eticaret.gov.tr\/sitedogrulama\/8196FDEF645148A88D019AF721915768",
+        ""
        ]
       ],
       "git": []
