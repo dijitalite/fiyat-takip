@@ -343,7 +343,7 @@ def test_marketplace_search_flow():
     assert "https://www.amazon.com.tr/Bosch-MSM6M974-ErgoMaster/dp/B0ABCDEF12" in urls
     assert not any("lbv" in u or "msm6m874" in u for u in urls)          # yanlış varyant/model alınmaz
     assert m.process_searches(st, products, readings) == 0               # aynı okuma iki kez işlenmez
-    assert [t for t in m.search_tasks(st, products) if not t["id"].startswith("web|")] == []                            # 48 saat yeniden arama yok
+    assert [t for t in m.search_tasks(st, products) if not t["id"].startswith(("web|", "bing|"))] == []                            # 48 saat yeniden arama yok
 
 
 def test_search_hb_pm_and_accessory():
