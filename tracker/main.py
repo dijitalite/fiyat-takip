@@ -436,7 +436,7 @@ def search_tasks(st, products):
 
 WEB_SKIP = ("duckduckgo.", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
             "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
-            "letgo.com", "dolap.com", "gittigidiyor.com", "tissotwatches.com", "eksisozluk.com", "reddit.com")
+            "letgo.com", "dolap.com", "gittigidiyor.com", "eksisozluk.com", "reddit.com")
 
 
 def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
