@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T16:15:50+03:00",
+ "ev_ajan_son": "2026-12-20T16:19:58+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -89,7 +89,7 @@
   "NF0A8D8XKX71": "2026-12-13T23:04+03:00",
   "T151.422.11.351.00": "2026-12-20T15:08+03:00",
   "T1514221135100": "2026-12-20T14:37+03:00",
-  "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:16+03:00"
+  "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:21+03:00"
  },
  "ev_arama_islenen": {
   "arak|T151.422.11.351.00|amazon": "2026-12-20T14:44:31+03:00",
@@ -251,7 +251,9 @@
   "ara|T1514221135100|trendyol": "2026-12-20T14:34:36+03:00",
   "ara|T1514221135100|vatan": "2026-12-20T14:36:29+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|amazon": "2026-12-20T16:15:02+03:00",
+  "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|beymen": "2026-12-20T16:16:09+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|hepsiburada": "2026-12-20T16:14:45+03:00",
+  "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|idefix": "2026-12-20T16:16:01+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|mediamarkt": "2026-12-20T16:15:42+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|n11": "2026-12-20T16:15:13+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|pttavm": "2026-12-20T16:15:20+03:00",
@@ -1665,6 +1667,8 @@
   "kara|T151.422.11.351.00|epey": "2026-12-20T14:45:47+03:00",
   "kara|T1514221135100|cimri": "2026-12-19T21:21:43+03:00",
   "kara|T1514221135100|epey": "2026-12-19T21:21:50+03:00",
+  "kara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|cimri": "2026-12-20T16:16:16+03:00",
+  "kara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|epey": "2026-12-20T16:16:24+03:00",
   "kaysf|55OLED810|epey": "2026-12-20T15:02:54+03:00",
   "kaysf|A700W-1ADF|cimri": "2026-12-19T22:40:22+03:00",
   "kaysf|A700W-1ADF|epey": "2026-12-20T01:56:10+03:00",
@@ -1794,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T16:16+03:00",
+ "last_check": "2026-12-20T16:21+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1812,11 +1816,11 @@
      "zaman": "2026-12-20T10:59+03:00"
     }
    },
-   "home_ts": "2026-12-20T14:53:08+03:00",
+   "home_ts": "2026-12-20T16:19:58+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T14:55+03:00",
+   "last_seen": "2026-12-20T16:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
