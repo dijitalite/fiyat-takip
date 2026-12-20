@@ -56,7 +56,7 @@
   },
   "T1514221135100": {
    "pages": [],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   }
  },
  "erisim_testi_bitti": true,
@@ -233,7 +233,7 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
     }
    ],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -410,7 +410,7 @@
      "url": ""
     }
    ],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -536,7 +536,7 @@
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T"
     }
    ],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -579,6 +579,15 @@
    },
    "ilanlar": [
     {
+     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
+     "fiyat": 23550.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
+     "magaza": "Hepsiburada",
+     "satici": "Günkut Saat",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+    },
+    {
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
@@ -597,15 +606,6 @@
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
     },
     {
-     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
-     "fiyat": 23550.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
-     "magaza": "Hepsiburada",
-     "satici": "Günkut Saat",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
-    },
-    {
      "baslik": "MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
@@ -615,7 +615,7 @@
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
     }
    ],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -716,7 +716,7 @@
      "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A"
     }
    ],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -888,7 +888,7 @@
   "T1514221135100": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2026-12-20T14:18+03:00"
+   "ts": "2026-12-20T14:20+03:00"
   }
  },
  "kaynak_ham": {
