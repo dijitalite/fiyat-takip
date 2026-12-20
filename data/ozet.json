@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T21:57+03:00",
+ "guncelleme": "2026-12-20T21:59+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -271,7 +271,7 @@
      "satici": "",
      "fiyat": 2975.0,
      "stokta": true,
-     "son": "2026-12-20T15:11+03:00",
+     "son": "2026-12-20T21:59+03:00",
      "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -502,7 +502,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 138475.0,
      "stokta": true,
-     "son": "2026-12-20T15:11+03:00",
+     "son": "2026-12-20T21:59+03:00",
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -554,24 +554,36 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": 6401.21,
-   "en_dusuk_magaza": "amazon.com.tr",
-   "resim": "https://www.ucuzbudur.com/include/resize.php?path=images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
+   "en_dusuk": 6281.0,
+   "en_dusuk_magaza": "bizdehesapli.com",
+   "resim": "http://www.bizdehesapli.com/urun/3209/910-007562_5.png",
    "durum": "var",
    "uyari": "",
    "gecmis": {
-    "ilk": 7421.57,
+    "ilk": 6258.0,
     "ilk_ts": "2026-12-13T22:02",
-    "simdi": 6401.21,
+    "simdi": 6281.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 7421.57,
+    "en_yuksek": 6268.0,
     "dun": 5950.0,
-    "degisim_sayisi": 3,
+    "degisim_sayisi": 6,
     "seri": [
      [
       "2026-12-13T22:02",
-      7421.57
+      6258.0
+     ],
+     [
+      "2026-12-14T09:54",
+      6261.0
+     ],
+     [
+      "2026-12-14T11:04",
+      6265.0
+     ],
+     [
+      "2026-12-15T09:16",
+      6268.0
      ],
      [
       "2026-12-15T11:27",
@@ -589,6 +601,21 @@
    },
    "magazalar": [
     {
+     "magaza": "bizdehesapli.com",
+     "satici": "",
+     "fiyat": 6281.0,
+     "stokta": true,
+     "son": "2026-12-20T21:59+03:00",
+     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": {
+      "fiyat": 6274.0,
+      "ts": "2026-12-17T10:10"
+     },
+     "fark": 0.0
+    },
+    {
      "magaza": "amazon.com.tr",
      "satici": "",
      "fiyat": 6401.21,
@@ -596,9 +623,9 @@
      "son": "2026-12-20T21:57+03:00",
      "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
      "durum": "izleniyor",
-     "en_ucuz": true,
+     "en_ucuz": false,
      "onceki": null,
-     "fark": 0.0
+     "fark": 1.9
     },
     {
      "magaza": "n11.com",
@@ -610,7 +637,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 0.2
+     "fark": 2.2
     },
     {
      "magaza": "trendyol.com",
@@ -625,7 +652,7 @@
       "fiyat": 6470.0,
       "ts": "2026-12-20T16:21"
      },
-     "fark": 0.8
+     "fark": 2.7
     },
     {
      "magaza": "hepsiburada.com",
@@ -640,7 +667,7 @@
       "fiyat": 6368.5,
       "ts": "2026-12-20T00:50"
      },
-     "fark": 2.8
+     "fark": 4.7
     },
     {
      "magaza": "724alsak.com",
@@ -655,7 +682,7 @@
       "fiyat": 6668.39,
       "ts": "2026-12-17T16:47"
      },
-     "fark": 4.2
+     "fark": 6.2
     },
     {
      "magaza": "xaser.com.tr",
@@ -667,7 +694,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 5.7
+     "fark": 7.8
     },
     {
      "magaza": "nevaelektronik.net",
@@ -679,7 +706,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 6.2
+     "fark": 8.3
     },
     {
      "magaza": "pazarama.com",
@@ -691,7 +718,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 6.7
+     "fark": 8.7
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -703,7 +730,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 8.5
+     "fark": 10.6
     },
     {
      "magaza": "pttavm.com",
@@ -715,7 +742,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.0
+     "fark": 12.1
     },
     {
      "magaza": "idefix.com",
@@ -727,7 +754,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 12.5
+     "fark": 14.6
     },
     {
      "magaza": "beymen.com",
@@ -739,7 +766,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 17.1
+     "fark": 19.4
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -751,7 +778,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 23.7
+     "fark": 26.1
     },
     {
      "magaza": "istshop.com.tr",
@@ -763,7 +790,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 25.1
+     "fark": 27.5
     },
     {
      "magaza": "ucuzbudur.com",
@@ -775,19 +802,7 @@
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -7.0
-    },
-    {
-     "magaza": "bizdehesapli.com",
-     "satici": "",
-     "fiyat": 6281.0,
-     "stokta": true,
-     "son": "2026-12-20T17:03+03:00",
-     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-     "durum": "okunamıyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": -1.9
+     "fark": -5.3
     },
     {
      "magaza": "gamemar.com",
@@ -799,7 +814,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 2.2
+     "fark": 4.2
     },
     {
      "magaza": "exbilisim.com",
