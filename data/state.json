@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T23:15:06+03:00",
+ "ev_ajan_son": "2026-12-20T23:16:24+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T23:15+03:00",
+ "last_check": "2026-12-20T23:17+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2915,11 +2915,11 @@
      "zaman": "2026-12-16T13:22+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:03:26+03:00",
+   "home_ts": "2026-12-20T23:15:18+03:00",
    "id": "20dc7ab2db",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -4181,15 +4181,15 @@
     "-": {
      "fiyat": 9699.0,
      "stokta": true,
-     "zaman": "2026-12-19T19:00+03:00"
+     "zaman": "2026-12-20T23:17+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:03:42+03:00",
+   "home_ts": "2026-12-20T23:15:33+03:00",
    "id": "4076ecca70",
    "image": "https://image03.idefix.com/resize/1000/0/product/36904774/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-6b17da0474a87.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5490,15 +5490,15 @@
     "-": {
      "fiyat": 2855.0,
      "stokta": true,
-     "zaman": "2026-12-19T19:11+03:00"
+     "zaman": "2026-12-20T23:17+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:04:11+03:00",
+   "home_ts": "2026-12-20T23:16:01+03:00",
    "id": "6b54cdfab5",
    "image": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6142,12 +6142,12 @@
      "zaman": "2026-12-20T17:05+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:04:26+03:00",
+   "home_ts": "2026-12-20T23:16:15+03:00",
    "id": "7c215481ce",
    "image": "https://image03.idefix.com/resize/900/0/product/19593867/casio-retro-a700w-1adf-unisex-kol-saati-698047ab272c2.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8959,15 +8959,15 @@
     "-": {
      "fiyat": 3280.0,
      "stokta": true,
-     "zaman": "2026-12-19T19:11+03:00"
+     "zaman": "2026-12-20T23:17+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:04:18+03:00",
+   "home_ts": "2026-12-20T23:16:08+03:00",
    "id": "c340afd2d0",
    "image": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9540,14 +9540,14 @@
     "öne çıkan satıcı": {
      "fiyat": 11500.0,
      "stokta": true,
-     "zaman": "2026-12-19T19:13+03:00"
+     "zaman": "2026-12-20T23:17+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:04:36+03:00",
+   "home_ts": "2026-12-20T23:16:24+03:00",
    "id": "d0362f39cf",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -9578,12 +9578,12 @@
      "zaman": "2026-12-20T17:05+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:03:34+03:00",
+   "home_ts": "2026-12-20T23:15:26+03:00",
    "id": "d20bae478a",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9649,15 +9649,15 @@
     "-": {
      "fiyat": 2849.0,
      "stokta": true,
-     "zaman": "2026-12-19T19:11+03:00"
+     "zaman": "2026-12-20T23:17+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:04:03+03:00",
+   "home_ts": "2026-12-20T23:15:54+03:00",
    "id": "d42e0160d5",
    "image": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9725,11 +9725,12 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:03:56+03:00",
+   "home_ts": "2026-12-20T23:15:48+03:00",
    "id": "d824de1092",
+   "image": "https://cdn-s3.pttavm.com/pimages/592/200/239/b55bbf4d-7c40-420d-99ce-8e51f1272267.webp",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -10367,15 +10368,15 @@
     "-": {
      "fiyat": 10902.02,
      "stokta": true,
-     "zaman": "2026-12-19T19:11+03:00"
+     "zaman": "2026-12-20T23:17+03:00"
     }
    },
-   "home_ts": "2026-12-20T17:03:49+03:00",
+   "home_ts": "2026-12-20T23:15:40+03:00",
    "id": "ed07976661",
-   "image": "https://image03.idefix.com/resize/400/0/product/33797217/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-6ae0905c8eda1.jpg",
+   "image": "https://image03.idefix.com/resize/170/0/product/33797217/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-6ae0905c8eda1.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T17:05+03:00",
+   "last_seen": "2026-12-20T23:17+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
