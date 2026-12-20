@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-20T13:22:20+03:00",
+  "ts": "2026-12-20T13:22:58+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 80
+  "okunan": 84
  },
  "okumalar": {
   "yon|5a43aa9eba": {
@@ -52420,6 +52420,3013 @@
         "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
        }
       ]
+     }
+    }
+   ]
+  },
+  "edf6f49b14": {
+   "url": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+   "ts": "2026-12-20T13:22:30+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - Fiyatı",
+      "ld": [
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"Product\",\n \"@id\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\",\n \"manufacturer\": \"MONDAINE\",\n \"image\": {\n  \"type\": \"ImageObject\",\n  \"contentUrl\": [\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/337e8d64-ad3a-330d-aa21-74cda12f4016\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/e3c3d077-0f8c-3ccb-98fa-0b932c321501\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/b986f802-4534-3ef0-9f38-029da4b08c54\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/d7a55c06-9cbf-3bd5-add9-c8ae97730394\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/bad90823-992d-31d6-9ad1-1fbb0159dab9\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/0d072d3c-e925-333e-ab6a-e7cee2879ad3\/1_org_zoom.jpg\",\n   \"https:\/\/cdn.dsmcdn.com\/ty1815\/prod\/QC_PREP\/20260123\/12\/4a610deb-d6aa-3a41-9d5f-055d3e4da096\/1_org_zoom.jpg\"\n  ],\n  \"embeddedTextCaption\": [\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 1\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 2\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 3\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 4\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 5\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 6\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 7\",\n   \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati - 8\"\n  ]\n },\n \"description\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"sku\": \"946566201\",\n \"color\": \"Silver\",\n \"pattern\": \"Saat\",\n \"audience\": {\n  \"@type\": \"PeopleAudience\",\n  \"suggestedGender\": \"male\"\n },\n \"brand\": {\n  \"@type\": \"Brand\",\n  \"name\": \"MONDAINE\"\n },\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"url\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n  \"priceCurrency\": \"TRY\",\n  \"price\": \"23550.00\",\n  \"itemCondition\": \"https:\/\/schema.org\/NewCondition\",\n  \"availability\": \"https:\/\/schema.org\/InStock\",\n  \"hasMerchantReturnPolicy\": {\n   \"@type\": \"MerchantReturnPolicy\",\n   \"applicableCountry\": \"TR\",\n   \"returnPolicyCategory\": \"https:\/\/schema.org\/MerchantReturnFiniteReturnWindow\",\n   \"merchantReturnDays\": 15,\n   \"returnFees\": \"https:\/\/schema.org\/FreeReturn\",\n   \"returnMethod\": [\n    \"https:\/\/schema.org\/ReturnAtKiosk\",\n    \"https:\/\/schema.org\/ReturnByMail\"\n   ],\n   \"inStoreReturnsOffered\": \"False\",\n   \"merchantReturnLink\": \"https:\/\/www.trendyol.com\/yardim\"\n  },\n  \"shippingDetails\": {\n   \"@context\": \"https:\/\/schema.org\/\",\n   \"@type\": \"OfferShippingDetails\",\n   \"shippingRate\": {\n    \"@type\": \"MonetaryAmount\",\n    \"value\": \"49.99\",\n    \"currency\": \"TRY\"\n   },\n   \"shippingDestination\": {\n    \"@type\": \"DefinedRegion\",\n    \"addressCountry\": \"TR\"\n   },\n   \"deliveryTime\": {\n    \"@type\": \"ShippingDeliveryTime\",\n    \"businessDays\": {\n     \"@type\": \"OpeningHoursSpecification\",\n     \"dayOfWeek\": [\n      \"https:\/\/schema.org\/Monday\",\n      \"https:\/\/schema.org\/Tuesday\",\n      \"https:\/\/schema.org\/Wednesday\",\n      \"https:\/\/schema.org\/Thursday\",\n      \"https:\/\/schema.org\/Friday\",\n      \"https:\/\/schema.org\/Saturday\",\n      \"https:\/\/schema.org\/Sunday\"\n     ]\n    },\n    \"handlingTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"0\",\n     \"maxValue\": \"1\"\n    },\n    \"cutoffTime\": \"16:30-08:30\",\n    \"transitTime\": {\n     \"@type\": \"QuantitativeValue\",\n     \"unitCode\": \"Day\",\n     \"minValue\": \"1\",\n     \"maxValue\": \"3\"\n    }\n   }\n  }\n },\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-mle-41210-lbv-erkek-kol-saati-p-946566397\",\n  \"https:\/\/www.trendyol.com\/kronen-sohne\/ks4010-frost-silver-luxury-tourbillon-mekanik-otomatik-erkek-kol-saati-p-1077975576\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-ldv-erkek-kol-saati-p-946565957\",\n  \"https:\/\/www.trendyol.com\/mondaine\/evo2-mse-40610-lbv-p-929578294\",\n  \"https:\/\/www.trendyol.com\/daniel-klein\/kadrani-yesil-kordonu-gumus-renk-ic-gostergeleri-aktif-erkek-kol-saati-p-1020746694\",\n  \"https:\/\/www.trendyol.com\/mondaine\/evo2-mse-40610-sm-otomatik-erkek-kol-saati-p-929578470\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41920-lbv-erkek-kol-saati-p-946566064\",\n  \"https:\/\/www.trendyol.com\/u-s-polo-assn\/uspa1161-03-erkek-kol-saati-p-1209638107\"\n ],\n \"additionalProperty\": [\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Çapı\",\n   \"unitText\": \"41 mm\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Renk\",\n   \"unitText\": \"Gümüş\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kasa Materyali\",\n   \"unitText\": \"Çelik\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kordon Renk\",\n   \"unitText\": \"Siyah\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kordon Materyali\",\n   \"unitText\": \"Deri\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Su Geçirmezlik\",\n   \"unitText\": \"5 ATM\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Cam Tipi\",\n   \"unitText\": \"Safir\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Mekanizma\",\n   \"unitText\": \"Solar\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Cam Şekli\",\n   \"unitText\": \"Düz\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Garanti Süresi\",\n   \"unitText\": \"2 Yıl\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Materyal Bileşeni\",\n   \"unitText\": \"Çelik\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Renk\",\n   \"unitText\": \"Gümüş\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Menşei\",\n   \"unitText\": \"CH\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Bakım Talimatları (Genel)\",\n   \"unitText\": \"Nemli bir bezle silin.\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Batarya Türü\",\n   \"unitText\": \"Alkalin\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Batarya Boyutu\",\n   \"unitText\": \"Uygulanabilir Değil\"\n  },\n  {\n   \"@type\": \"PropertyValue\",\n   \"name\": \"Kadran Renk\",\n   \"unitText\": \"Beyaz\"\n  }\n ]\n}",
+       "{\n \"@context\": \"https:\/\/schema.org\",\n \"@type\": \"WebPage\",\n \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\",\n \"description\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.\",\n \"url\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n \"inLanguage\": \"tr-TR\",\n \"primaryImageOfPage\": \"https:\/\/cdn.dsmcdn.com\/ty1816\/prod\/QC_PREP\/20260123\/12\/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3\/1_org_zoom.jpg\",\n \"isRelatedTo\": [\n  \"https:\/\/www.trendyol.com\/erkek-x-g2\",\n  \"https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27\",\n  \"https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34\",\n  \"https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34\",\n  \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\"\n ],\n \"breadcrumb\": {\n  \"@type\": \"BreadcrumbList\",\n  \"numberOfItems\": 6,\n  \"itemListElement\": [\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 1,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\",\n     \"name\": \"Trendyol\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-x-g2\",\n     \"name\": \"Erkek\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27\",\n     \"name\": \"Erkek Aksesuar\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34\",\n     \"name\": \"Erkek Saat\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34\",\n     \"name\": \"MONDAINE Erkek Saat\"\n    }\n   },\n   {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\": {\n     \"@id\": \"https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201\",\n     \"name\": \"MONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\"\n    }\n   }\n  ]\n }\n}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ürün, kategori veya marka ara\nSepetim\nKARGO\nBEDAVA\nSALI\nKAPINDA\nBAŞARILI\nSATICI\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\nPeşin Fiyatına 9 Taksit\n9x 2.616,67 TL\nSon 3 Ürün!\nKasa Çapı\n41 mm\nKasa Materyali\nÇelik\nKordon Materyali\nDeri\nSu Geçirmezlik\n5 ATM\nMekanizma\nSolar\nKordon Renk:\nSiyah\nSiyah\nKasa Çapı:\n41 Mm\n41 mm\nÜrünün Kampanyaları\n\n350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar)\n\nSepette Uygulanacak\n\nÜrün Özellikleri\nKasa Çapı: 41 mm, Kasa Materyali: Çelik, Kordon Materyali: Deri, Su Geçirmezlik: 5 ATM, Mekanizma: Solar, Kasa Renk: Gümüş, Kordon Renk: Siyah, Cam Tipi: Safir, Cam Şekli: Düz, Garanti Süresi: 2 Yıl, Renk: Gümüş, Menşei: CH, Bakım Talimatları (Genel): Nemli bir bezle silin., Batarya Türü: Alkalin, Batarya Boyutu: Uygulanabilir Değil, Kadran Renk: Beyaz, Materyal Bileşeni: Çelik\n+17\nGüvenlik Bilgileri\nDetayları Gör\nBu Ürünü Alanlar Bunları da Aldı\nTükeniyor\nMONDAINEGRAND CUSHION MSL.41460.LF.SET Erkek Kol Saati\n\n5.0\n\n(1)\n\n30.950 TL\n800 TL'ye 100 TL İndirim\nLiptonYellow Label Mini Dem Bardak Çay 20li x 3 Adet + Hediye Kupa\n\n5.0\n\n(1)\n\n509 TL\n2 Adet ve Üzeri 75 TL İndirim\nBeşiktaşBesiktas Logolu Hasır Desenli Paslanmaz Çelik Ayarlanabilir Zincir Unisex Bileklik\n\n4.5\n\n(60)\n\n1.499,90 TL\n2 Adet ve Üzeri 75 TL İndirim\nBeşiktaşBEŞİKTAŞ LOGO KOLYE\n\n4.6\n\n(123)\n\n699,90 TL\n800 TL'ye 100 TL İndirim\nLiptonYellow Label Mini Dem Bardak Çay 20li + Earl Grey Mini Dem Bardak Çay 20li+Hediye Kupa\n\n3.5\n\n(6)\n\n379,90 TL\n2 Adet ve Üzeri 75 TL İndirim\nBeşiktaşSİYAH-BEYAZ METAL TESPİH\n\n4.5\n\n(75)\n\n1.099,90 TL\nHızlı Teslimat\nQ&QMarka Spor Şık Yeni Sezon Erkek Kol Saati Bileklik\n\n3.8\n\n(4)\n\n2.458 TL\nHızlı Teslimat\nCAPE CODAltın, Gümüş, Çelik & Saat, Takı, Aksesuar Yüzeysel Çizik Giderici, Parlatma Ve Temizleme Bezi 2li\n\n4.3\n\n(20)\n\n1.450 TL\n(725 TL \/ adet)\nİlgini Çekebilecek Koleksiyonlar\nBeğenilen Benzer ürünler\n\n49 Ürün\n\n9\n\nKoleksiyona Git\nKadın Saat Koleksiyonu\n\n11 Ürün\n\n2.4B\n\nKoleksiyona Git\nAynı Renkli Benzer Ürünler\n\n7 Ürün\n\n4\n\nKoleksiyona Git\nZarif Saat Koleksiyonu\n\n20 Ürün\n\n120\n\nKoleksiyona Git\nYüksek Yıldızlı Benzer Ürünler\n\n17 Ürün\n\n5\n\nKoleksiyona Git\nBeğenebileceğin Diğer Ürünler\n\n9 Ürün\n\n21\n\nKoleksiyona Git\nBenzer Renkli Diğer Ürünleri Keşfet\n\n9 Ürün\n\n40\n\nKoleksiyona Git\nBunlara da bakabilirsin!\n\n8 Ürün\n\n180\n\nKoleksiyona Git\nBu Ürünleri Beğenebilirsin\nTükeniyor\nRewardSiyah Renk Otomatik Business Diplomat Kilit Orjinal Erkek Kol Saati + BİLEKLİK\n\nSon 14 Günün En Düşük Fiyatı!\n\n5.503,14 TL\n5.237,02 TL\nTükeniyor\nHugo BossHB1513955 Erkek Kol Saati\n\n5000 TL'ye 250 TL İndirim\n\nSepette\n\n5.852 TL\n\n6.102 TL\n\n1000 TL'ye 100 TL İndirim (Marka Kampanyası)\nQ&QKadın Erkek Sevgili Çift Kol Saati - Siyah Deri Kordon 3 ATM Su Geçirmez - Japon Mekanizma - Şık Hediyelik Kutulu QQT2002C5\n\n1000 TL'ye 100 TL İndirim (Marka Kampanyası)\n\nSepette\n\n3.140,88 TL\n\n3.240,88 TL\n\n1500 TL'ye 75 TL İndirim\nU.S. Polo Assn.USPA1143-04 Erkek Kol Saati\n\n4.9\n\n(28)\n\nTrendyol Plus'a Özel\nSepette\n2.414,56 TL\n2.489,24 TL\n2000 TL'ye 200 TL İndirim (Marka Kampanyası)\nDaniel KleinKadranı Siyah Kordonu Gümüş Renk Hediye Paketli Sevgili Çift Kol Saati\n\n4.8\n\n(4)\n\nTrendyol Plus'a Özel\nSepette\n6.440,05 TL\n6.779 TL\nEn çok ziyaret edilen 6.\nDorimo24.000Pa Şarjlı Araç Süpürgesi Güçlü Emiş Kablosuz El Süpürgesi Mini Vakum Temizleyici\n\n4.1\n\n(108)\n\nTrendyol Plus'a Özel\nSepette\n1.249 TL\n1.399 TL\nTükeniyor\nTHE NORTH FACEAfterburner Çift Taraflı Unisex Krem Bomber Mont\n9.999 TL\n60 TL Kupon\nauhmaAHV-02 Kablosuz Araç İçi Süpürge Mor | 21000PA Güçlü Vakum | Fırçasız Motor | Üfleme & Vakum Ö\n\n4.4\n\n(13189)\n\n1.179 TL\nDaha Fazla\nMONDAINE Saat\nDaha Fazla\nSaat\nDaha Fazla\nAkıllı Saat\nDaha Fazla\nGüneş Gözlüğü\nDaha Fazla\nTakı & Mücevher\nGeri Bildirim Ver\nTrendyol\nErkek\nErkek Aksesuar\nErkek Saat\nMONDAINE Erkek Saat\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\nBunlar da İlginizi Çekebilir\nSaatçi Mengenesi\nCitron Saat\nUlysse Nardin Saat\nRoseandroses Saat\nİsviçre Saatleri\nVıctorınox İnox Saat\nOlevs Saat\nVintage Saat\nFontenay Saat\nSwatch X Omega Bioceramic Moonswatch\nMONDAINE Erkek Saat\nMONDAINE Saat Seti\nMONDAINE Erkek Saat Seti\nMONDAINE Duvar Saati\nMONDAINE\nMerand Saat\nMerand\nClaude Bernard Saat\nGrand Romanson Saat\nWainer Kadın Saat\nRoche Montre Saat\nGrand Romanson Kadın Saat\nRoche Montre Kadın Saat\nValentino Orlandi Saat\nVICTORINOX Saat\nSaten Saat\nRose Gold Saat\nBordo Saat\nFüme Saat\nAltın Saat\nTrendyol\nAksesuar\nSaat\nMONDAINE Saat\nMONDAINE DOPPIO SOLAR MLE.41910.LBV Erkek Kol Saati\n\nDaha iyi bir deneyim için\n\nUygulamada Aç 📲\n23.550 TL\nKargo Bedava\n\nSepete Ekle\n\nSon 3 Ürün\nSepete Eklendi\nTrendyol\nBiz Kimiz\nKariyer\nİletişim\nTrendyol'da Güvenlik\nGeri Çağrılan Ürünler\nKampanyalar\nKampanyalar\nAlışveriş Kredisi\nHediye Fikirleri\nSatıcı\nTrendyol'da Satış Yap\nTemel Kavramlar\nTrendyol Akademi\nYardım\nSıkça Sorulan Sorular\nCanlı Yardım\nNasıl İade Edebilirim\nİşlem Rehberi\nÜlke Değiştir\nÜlke Seç\nGüvenli Alışveriş\nGüvenlik Sertifikası\n©2026 DSM Grup Danışmanlık İletişim ve Satış Tic. A.Ş. Her Hakkı Saklıdır.\nÇerez Tercihleri\nKullanım Koşulları\nDSM Grup\nKişisel Verilerin Korunması",
+      "url": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+      "links": [
+       [
+        "https:\/\/www.trendyol.com\/giris?cb=%2Fmondaine%2Fdoppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hesabim\/favoriler",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sepetim",
+        "Sepetim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-x-b187909",
+        "MONDAINE"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?prm=27454790",
+        "350 TL ve Üzeri Kargo Bedava (Satıcı Karşılar) Sepette Uygulanacak"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine\/grand-cushion-msl-41460-lf-set-erkek-kol-saati-p-894575349",
+        "Tükeniyor MONDAINEGRAND CUSHION MSL.41460.LF.SET Erkek Kol Saati 5.0 (1) 30.950 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/lipton\/yellow-label-mini-dem-bardak-cay-20li-x-3-adet-hediye-kupa-p-1219435527",
+        "800 TL'ye 100 TL İndirim LiptonYellow Label Mini Dem Bardak Çay 20li x 3 Adet + Hediye Kupa 5.0 (1) 509 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/besiktas\/besiktas-logolu-hasir-desenli-paslanmaz-celik-ayarlanabilir-zincir-unisex-bileklik-p-1092790093",
+        "2 Adet ve Üzeri 75 TL İndirim BeşiktaşBesiktas Logolu Hasır Desenli Paslanmaz Çelik Ayarlanabilir Zincir Unisex Bileklik 4.5 (60) 1.499,90 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/besiktas\/besiktas-logo-kolye-p-860574477",
+        "2 Adet ve Üzeri 75 TL İndirim BeşiktaşBEŞİKTAŞ LOGO KOLYE 4.6 (123) 699,90 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/lipton\/yellow-label-mini-dem-bardak-cay-20li-earl-grey-mini-dem-bardak-cay-20li-hediye-kupa-p-1219435707",
+        "800 TL'ye 100 TL İndirim LiptonYellow Label Mini Dem Bardak Çay 20li + Earl Grey Mini Dem Bardak Çay 20li+Hediye Kupa 3.5 (6) 379,90 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/besiktas\/siyah-beyaz-metal-tespih-p-1053714701",
+        "2 Adet ve Üzeri 75 TL İndirim BeşiktaşSİYAH-BEYAZ METAL TESPİH 4.5 (75) 1.099,90 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/q-q\/marka-spor-sik-yeni-sezon-erkek-kol-saati-bileklik-p-853938485",
+        "Hızlı Teslimat Q&QMarka Spor Şık Yeni Sezon Erkek Kol Saati Bileklik 3.8 (4) 2.458 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/cape-cod\/altin-gumus-celik-saat-taki-aksesuar-yuzeysel-cizik-giderici-parlatma-ve-temizleme-bezi-2li-p-781356700",
+        "Hızlı Teslimat CAPE CODAltın, Gümüş, Çelik & Saat, Takı, Aksesuar Yüzeysel Çizik Giderici, Parlatma Ve Temizleme Bezi 2li 4.3 (20) 1.450 TL (725 TL \/ adet)"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/begenilen-benzer-urunler-k-c217c908-c57d-4453-a995-946efd1e68fe?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/kadin-saat-koleksiyonu-k-b30b848b-8339-4eee-b5e1-53c8b054d260?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/ayni-renkli-benzer-urunler-k-5672b5b0-690f-4af1-b91e-a372fd81b67c?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/zarif-saat-koleksiyonu-k-48324e02-8b3e-4fc1-97db-99456ed811fa?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/yuksek-yildizli-benzer-urunler-k-bafe314e-efed-4126-b0a9-76648f77b751?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/begenebilecegin-diger-urunler-k-375fdca3-71cd-49ae-86eb-e0e3743d0d3a?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/benzer-renkli-diger-urunleri-kesfet-k-5429295e-1320-4c6b-a070-f9d43fc16cc6?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/koleksiyonlar\/bunlara-da-bakabilirsin-k-280777a6-a4dc-4ff3-bb58-f9a78764ca3f?referrer=productdetail",
+        "Koleksiyona Git"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/reward\/siyah-renk-otomatik-business-diplomat-kilit-orjinal-erkek-kol-saati-bileklik-p-1230356099",
+        "Tükeniyor RewardSiyah Renk Otomatik Business Diplomat Kilit Orjinal Erkek Kol Saati + BİLEKLİK Son 14 Günün En Düşük Fiyatı! 5.503,14 TL 5.237,02 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/hugo-boss\/hb1513955-erkek-kol-saati-p-1016742912",
+        "Tükeniyor Hugo BossHB1513955 Erkek Kol Saati 5000 TL'ye 250 TL İndirim Sepette 5.852 TL 6.102 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/q-q\/kadin-erkek-sevgili-cift-kol-saati-siyah-deri-kordon-3-atm-su-gecirmez-japon-mekanizma-sik-hediyelik-kutulu-qqt2002c5-p-1242993659",
+        "1000 TL'ye 100 TL İndirim (Marka Kampanyası) Q&QKadın Erkek Sevgili Çift Kol Saati - Siyah Deri Kordon 3 ATM Su Geçirmez - Japon Mekanizma - Şık Hediyelik Kutul"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/u-s-polo-assn\/uspa1143-04-erkek-kol-saati-p-1097852100",
+        "1500 TL'ye 75 TL İndirim U.S. Polo Assn.USPA1143-04 Erkek Kol Saati 4.9 (28) Trendyol Plus'a Özel Sepette 2.414,56 TL 2.489,24 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/daniel-klein\/kadrani-siyah-kordonu-gumus-renk-hediye-paketli-sevgili-cift-kol-saati-p-853414486",
+        "2000 TL'ye 200 TL İndirim (Marka Kampanyası) Daniel KleinKadranı Siyah Kordonu Gümüş Renk Hediye Paketli Sevgili Çift Kol Saati 4.8 (4) Trendyol Plus'a Özel Sep"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/dorimo\/24-000pa-sarjli-arac-supurgesi-guclu-emis-kablosuz-el-supurgesi-mini-vakum-temizleyici-p-1153659999",
+        "En çok ziyaret edilen 6. Dorimo24.000Pa Şarjlı Araç Süpürgesi Güçlü Emiş Kablosuz El Süpürgesi Mini Vakum Temizleyici 4.1 (108) Trendyol Plus'a Özel Sepette 1.2"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/the-north-face\/afterburner-cift-tarafli-unisex-krem-bomber-mont-p-1262440869",
+        "Tükeniyor THE NORTH FACEAfterburner Çift Taraflı Unisex Krem Bomber Mont 9.999 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/auhma\/ahv-02-kablosuz-arac-ici-supurge-mor-21000pa-guclu-vakum-fircasiz-motor-ufleme-vakum-o-p-955288272",
+        "60 TL Kupon auhmaAHV-02 Kablosuz Araç İçi Süpürge Mor | 21000PA Güçlü Vakum | Fırçasız Motor | Üfleme & Vakum Ö 4.4 (13189) 1.179 TL"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-saat-x-b187909-c34",
+        "Daha Fazla MONDAINE Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/saat-x-c34",
+        "Daha Fazla Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/akilli-saat-x-c1240",
+        "Daha Fazla Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/gunes-gozlugu-x-c105",
+        "Daha Fazla Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/taki-mucevher-x-c28",
+        "Daha Fazla Takı & Mücevher"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/",
+        "Trendyol"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/erkek-x-g2",
+        "Erkek"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/erkek-aksesuar-x-g2-c27",
+        "Erkek Aksesuar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/erkek-saat-x-g2-c34",
+        "Erkek Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-erkek-saat-x-b187909-g2-c34",
+        "MONDAINE Erkek Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/saatci-mengenesi-y-s286979",
+        "Saatçi Mengenesi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/citron-saat-y-s280597",
+        "Citron Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/ulysse-nardin-saat-y-s49894",
+        "Ulysse Nardin Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/roseandroses-saat-y-s277782",
+        "Roseandroses Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/isvicre-saatleri-y-s94539",
+        "İsviçre Saatleri"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/victorinox-inox-saat-y-s305441",
+        "Vıctorınox İnox Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/olevs-saat-y-s275191",
+        "Olevs Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/vintage-saat-y-s75188",
+        "Vintage Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/fontenay-saat-y-s289606",
+        "Fontenay Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/swatch-x-omega-bioceramic-moonswatch-y-s277790",
+        "Swatch X Omega Bioceramic Moonswatch"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-saat-seti-x-b187909-c146155",
+        "MONDAINE Saat Seti"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-erkek-saat-seti-x-b187909-g2-c146155",
+        "MONDAINE Erkek Saat Seti"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine-duvar-saati-x-b187909-c35",
+        "MONDAINE Duvar Saati"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/merand-saat-x-b165239-c34",
+        "Merand Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/merand-x-b165239",
+        "Merand"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/claude-bernard-saat-x-b144667-c34",
+        "Claude Bernard Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/grand-romanson-saat-x-b148434-c34",
+        "Grand Romanson Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/wainer-kadin-saat-x-b828-g1-c34",
+        "Wainer Kadın Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/roche-montre-saat-x-b175111-c34",
+        "Roche Montre Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/grand-romanson-kadin-saat-x-b148434-g1-c34",
+        "Grand Romanson Kadın Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/roche-montre-kadin-saat-x-b175111-g1-c34",
+        "Roche Montre Kadın Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/valentino-orlandi-saat-x-b144868-c34",
+        "Valentino Orlandi Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/victorinox-saat-x-b104783-c34",
+        "VICTORINOX Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/saten-saat-x-c34-a193-v1219989",
+        "Saten Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/rose-gold-saat-x-c34-a1311-v10646149",
+        "Rose Gold Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/bordo-saat-x-c34-a303-v3054",
+        "Bordo Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/fume-saat-x-c34-a1311-v10646152",
+        "Füme Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/altin-saat-x-c34-a1311-v10646151",
+        "Altın Saat"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/aksesuar-x-c27",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/meet-us#whoweare",
+        "Biz Kimiz"
+       ],
+       [
+        "https:\/\/careers.trendyol.com\/",
+        "Kariyer"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/guvenli_alisveris",
+        "Trendyol'da Güvenlik"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/urun-guvenligi-ve-geri-cagirmalar",
+        "Geri Çağrılan Ürünler"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/kampanyalar",
+        "Kampanyalar"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/trendyol-alisveris-kredisi",
+        "Alışveriş Kredisi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/s\/hediye-rehberi",
+        "Hediye Fikirleri"
+       ],
+       [
+        "https:\/\/partner.trendyol.com\/",
+        "Satıcı"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi",
+        "Trendyol'da Satış Yap"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/satici-bilgi-merkezi\/temel-kavramlar",
+        "Temel Kavramlar"
+       ],
+       [
+        "https:\/\/akademi.trendyol.com\/",
+        "Trendyol Akademi"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/yardim?openAssistant=true",
+        "Canlı Yardım"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/en",
+        "Ülke Değiştir"
+       ],
+       [
+        "https:\/\/etbis.ticaret.gov.tr\/tr\/SiteSorgulamaSonuc?siteId=79cb646a-f29a-4cad-bfe8-ecccea93dedb",
+        ""
+       ],
+       [
+        "https:\/\/www.guvendamgasi.org.tr\/view\/uye\/detay.php?Guid=de1c59c1-4d36-11ed-9a96-48df373f4850",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/trendyolcom",
+        "instagram-icon"
+       ],
+       [
+        "https:\/\/www.tiktok.com\/@trendyolcom",
+        "tiktok-icon"
+       ],
+       [
+        "https:\/\/www.youtube.com\/trendyol",
+        "youtube-icon"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Trendyol",
+        "facebook-icon"
+       ],
+       [
+        "https:\/\/x.com\/trendyol",
+        "x-icon"
+       ],
+       [
+        "https:\/\/ty.gl\/mweb_footer_app_redirection",
+        ""
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kullanim_kosullari",
+        "Kullanım Koşulları"
+       ],
+       [
+        "https:\/\/www.dsmgrup.com\/",
+        "DSM Grup"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/kisisel_verilerin_korunmasi",
+        "Kişisel Verilerin Korunması"
+       ],
+       [
+        "https:\/\/cookiepedia.co.uk\/giving-consent-to-cookies",
+        "Daha Fazla Bilgi"
+       ],
+       [
+        "https:\/\/www.onetrust.com\/products\/cookie-consent\/",
+        "Powered by OneTrust Yeni bir pencerede açılır"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/sr?mid=693301",
+        "KRONOS SAAT"
+       ],
+       [
+        "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true",
+        "Ürüne Git"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Ürüne Git",
+        "at": {
+         "data-testid": "other-merchant-product-button",
+         "class": "_button_65101ec _md_56119da _contained_7fc71b7 _contained-primary_df66b41 other-merchant-item-button",
+         "href": "\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true"
+        },
+        "a": "https:\/\/www.trendyol.com\/mondaine\/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201?boutiqueId=61&merchantId=693301&sav=true",
+        "kap": "KRONOS SAAT8.310 saat 37 dakika içinde sipariş verirsen en geç yarın kargoda!Kargo Bedava23.550 TLÜrüne Git",
+        "html": "<div data-testid=\"other-sellers-popup-wrapper\" class=\"other-sellers-popup-wrapper\"><div data-testid=\"box\" class=\"_box_09af503 other-merchant-item-box other-merchant-item-popup-box _leftAligned_bdd28f8\"><div class=\"merchant-header-header-wrapper\" data-testid=\"merchant-header\"><div class=\"merchant-header-header-container\"><div class=\"merchant-header-name-wrapper\"><a href=\"\/sr?mid=693301\"><div class=\"_body_03c70b5 _left_b388a23 _bold_a1d0f64 _truncate-1-letter_c17f917 _align-left_def5d71 merchant-header-name\">KRONOS SAAT<\/div><\/a><\/div><div class=\"merchant-header-seller-score\" data-testid=\"seller-score\" style=\"background-color: rgb(60, 205, 125);\">8.3<\/div><\/div><\/div><div class=\"other-merchant"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "fd53dfc64f": {
+   "url": "https:\/\/www.bizdehesapli.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+   "ts": "2026-12-20T13:22:38+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse - BizdeHesapli.Com",
+      "ld": [
+       "{\"@context\":\"http:\/\/www.schema.org\/\",\"@type\":\"Product\",\"brand\":\"Logitech\",\"name\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"sku\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"image\":[\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_1.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_2.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_3.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_4.png\",\"https:\/\/www.bizdehesapli.com\/urun\/5009\/910-007562_5.png\"],\"url\":\"logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562\",\"description\":\"LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\",\"gtin\":\"05099206133082\",\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":\"5\",\"reviewCount\":\"1\",\"bestRating\":\"5\",\"worstRating\":\"1\"},\"offers\":{\n  \"@type\":\"AggregateOffer\",\n  \"lowPrice\":\"6281.00\",\n  \"highPrice\":\"6281.00\",\n  \"priceCurrency\": \"TRY\",\n  \"offerCount\": 1,\n  \"offers\":[{\n    \"@type\":\"Offer\",\n    \"url\":\"logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562\",\n    \"availability\":\"https:\/\/schema.org\/InStock\",\n    \"price\":\"6281.00\",\n    \"priceCurrency\": \"TRY\"\n  }]\n}}",
+       "\n{\n  \"@context\":\"http:\/\/schema.org\",\n  \"@type\":\"WebSite\",\n  \"url\":\"http:\/\/www.bizdehesapli.com\/\",\n  \"potentialAction\":{\n  \"@type\":\"SearchAction\",\n  \"target\":\"http:\/\/www.bizdehesapli.com\/ara\/{search_term_string}\",\n  \"query-input\":\"required name=search_term_string\"}\n}\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Bizdehesapli.com\nArtık Google Play'de\nGoogle Play'den\nİNDİR !\n %100 Güvenli Alışveriş\n Üye girişi\n Kategoriler\nA4-Tech 10Everest 2Logitech 33Philips 13T-Dagger 9\nBilgisayarÇevre BirimleriMouselerLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edi\nLOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse\nÜrünün Fiyatı\t:\t6.281,00\nFiyatlarımıza KDV Dahildir.\nTek Çekim Fiyatı\t:\t6.409,00\n Sepete Ekle\nYorum yapılmamış.\nTürkiye'nin Her Yerine Kargo Sadece 185.22 TL\n Aynı gün kargoya verilir\n 17:30`a kadar verilen siparişler aynı gün kargoya verilir.\nÜrün Detayları\n \nÜrün Resimleri\n \nTaksit Seçenekleri\n \nBize Sorun\n \nYorumlar (0)\nLOGITECH MX MASTER 4\nBelirli eylemlerde özelleştirilebilir dokunsal geri bildirim ile hissedebileceğiniz sürükleyici kontrol ve hassasiyet sunan MX Master 4 ile tanışın. Actions Ring kısayolları ve MX Master 4 ile araçlara ve filtrelere imlecinizin ucunda erişim sağlayarak %33'e kadar zamandan tasarruf edin. Ek özellikler: İki kat daha iyi bağlantı, MagSpeed kaydırma tekerleği ile ultra hızlı kaydırma, cam dahil her yüzeyde 8k DPI izleme ve özelleştirme için Logi Options+.\nGüçlendirilmiş en gelişmiş kablosuz mouse’umuz\nMX Master 4, dokunsal geri bildirim özelliğine sahip, hissedebileceğiniz sürükleyici ve hassas bir iş akışı için tasarlanmış yüksek performanslı bir mouse'dur. Araçlara ve eylemlere doğrudan imlecinizin ucunda erişim sağlayarak Actions Ring kısayollarıyla %33’e kadar zamandan tasarruf edin*.\n*Logitech Ergo Lab çalışmasında (2025) 37 MX Master mouse kullanıcısı, 8 masaüstü eylemi boyunca test edilmiştir. Atanan kısayollara bağlı olarak sonuçlar değişiklik gösterebilir.\n\nDokunsal Sense Panel ile kendinizi akışa bırakın\nbelirli eylemler, kısayollar ve verimliliği artıran bildirimler hakkında özelleştirilebilir* dokunsal geri bildirim ile. Tablolara, bildirimlere, masaüstü geçişi, kaydırıcı ayarlamalarına ve daha fazlasına tam olarak uyan görüntülerin keyfini çıkarın. Daha kişiselleştirilmiş iş akışı için Logi Options+ ile geri bildirimi ve yoğunluğu özelleştirin ve Logi Options+ ile üçüncü taraf uygulamalar için eklentiler ekleyin. Daha fazla bilgi için logi.com\/haptics adresini ziyaret edin\n*Windows ve macOS’ta app.logi.com adresinden indirebilen Logi Options+ uygulaması gerekir\nActions Ring kısayolları ile %33’e kadar zamandan tasarruf edin.\nEn sevdiğiniz araçlar, kısayollar ve eylemleri doğrudan imlecinizin ucuna getiren Actions Ring ile iş akışınız kesintiye uğramadan devam edin. Tüm menü aramalarını atlayın ve mouse hareketlerinizi %63’e kadar* azaltın. Logi Options+ ile Actions Ring’in işinize yaraması için kısayolları kişiselleştirin ve üçüncü taraf uygulamalar için eklentiler indirin. Daha fazla bilgi için logi.com\/actionsring adresini ziyaret edin\n*Logitech Ergo Lab çalışmasında (2025) 37 MX Master mouse kullanıcısı, 8 masaüstü eylemi boyunca test edilmiştir. Atanan kısayollara bağlı olarak sonuçlar değişiklik gösterebilir.\nSaniyede 1.000 satır kaydırma\nLogitech’in en hızlı ve en hassas kaydırma deneyimi olan MagSpeed kaydırma tekerleği ile görevlerinize devam edin*. %87 daha hassas** dişli mod ve saniyede 1.000 satır kaydırarak %90 daha hızlı* olan yüksek hızlı mod arasında zahmetsizce geçiş yapın. İşlenmiş çelik tekerlek sorunsuz, sessiz ve mükemmel kayma kontrolüne uygun şekilde ağırlıklıdır.\n*Elektromanyetik kaydırma tekerleği olmayan normal bir Logitech mouse ile karşılaştırıldığında.,\n**Logitech Options yüklü ve Yumuşak kaydırma özelliği etkinleştirilmiş olan Logitech Master 2S mouse ile karşılaştırıldığında\n8K DPI sensör ile cam* dahil tüm yüzeylerde izleme özelliği\nCam yüzeyler de dahil* neredeyse her yüzeyde çalışan 8.000 DPI sensör kullanarak hassasiyetle takip edin. Logitech’in şu ana kadarki en hassas sensörü, sıradan bir mouse’dan 5 kat daha hassastır** ve büyük ekranlar ve odaklanmış iş akışları için duyarlı ve piksel düzeyinde mükemmel kontrol sunar.\n*minimum 4 mm cam kalınlığı.,\n**Varsayılan DPI ayarı bulunan normal bir Logitech mouse ile karşılaştırıldığında.\nİki kat daha güçlü bağlantı deneyimi yaşayın*\nGelişmiş radyo çipi, iyileştirilmiş anten yerleşimi ve yeni nesil USB-C donanım kilidiyle çalışan MX Master 4, daha hızlı, daha güçlü ve daha güvenilir bir şekilde bağlanmanızı sağlar. Kesintilere elveda, sorunsuz iş akışlarına merhaba deyin.\n*MX Master 3S’e kıyasla\nDaha fazla konfor. Daha yoğun odaklanma.\nMX Master 4, saatler boyunca rahat ve akışınıza odaklanmış bir şekilde çalışabilmeniz için tasarlanmıştır. Optimize edilmiş eğim açısı kollarınızı daha doğal bir pozisyonda tutmanızı sağlar; ideal şekilde konumlandırılmış tuşları ise hızlı ve kolay gezinmeye olanak sağlar. Kaydırma tekerleği bile, akıcı ve kolay yatay gezinme için başparmağın doğal hareketini izler.\n%90 daha az tıklama sesi ile daha derin akış*\nMX Master 4 üzerindeki Sessiz Tıklamalar, daha az gürültü ve daha az dikkat dağıtıcı unsur ile akışta kalmanızı sağlar. Oluşturan, kodlayan veya ortak çalışan kişiler için tasarlanan Sessiz Tıklamalı tuşlar, %90 daha az tıklama sesiyle tatmin edici bir his verir*. Aynı performans, hassasiyet ve güvenilirliği daha az tıklama sesiyle sunar.\n*MX Master 3 ile karşılaştırıldığında MX Master 4, sol ve sağ tıklamada %90 daha az Ses Gücü Seviyesi’ne sahiptir.\nLogi Options+ ile daha fazlasını yapın\nLogi Options+* ile MX Master 4'ünüzün kontrolünü elinize alın. Cihazlar ve işletim sistemleri arasında sorunsuzca dosya paylaşmak, kopyalayıp yapıştırmak için Flow özelliğini kullanın. Düzenleme, tasarlama veya kodlama için tuş kısayollarını, izleme hızını ve uygulamaya özel ön ayarları özelleştirin. Smart Actions ile görevleri otomatikleştirip eklentilerle işlevselliği artırın; böylece araçlarınızın sizin çalıştığınız şekilde çalışmasını sağlayın.\n*Windows ve macOS’ta app.logi.com adresinden indirebilen Logi Options+ uygulaması gerekir\nFarklı cihazlar ve işletim sistemlerinde sorunsuz şekilde çalışın\nMouse üzerindeki Actions Ring veya Easy-Switch tuşlarını kullanarak en fazla üç cihaza bağlanın ve bu cihazlar arasında geçiş yapın. Logi Options+* ile dosyalarınızı cihazlar arasında sorunsuz bir şekilde aktarın. Çok yönlülük için tasarlanan MX Master 4, kutudan çıkar çıkmaz Windows, macOS, Linux**, ChromeOS**, iPadOS** ve Android** gibi büyük işletim sistemlerinde sorunsuz bir şekilde çalışır. Uğraştırıcı kurulum yok, sadece anında uyumluluk.\n*Windows ve macOS için app.logi.com adresinden indirilebilen Logi Options+ uygulaması gerekir.,\n**Cihazın temel işlevleri, Windows ve macOS dışındaki sistemler için yazılım olmadan desteklenecektir\nUSB-C hızlı şarj, uzun ömür\nUSB-C hızlı şarj (şarj kablosu dahil değildir) sayesinde MX Master 4, tam şarjla 70 güne kadar ve bir dakikalık hızlı şarjla üç saatlik kullanım sunar*. Yeniden şarj etmeniz mi gerekiyor? Yalnızca takın ve çalışmaya devam edin; tuhaf duraklamalar olmadan kesintisiz üretkenlik sunar**.\n*Pil ömrü, kullanıcıya ve kullanım koşullarına bağlı olarak değişiklik gösterebilir.,\n**Şarj kablosu dahil değildir.\nBağlantı\tBLUETOOTH\nMouse Tipi\tLazer\nMouse Bağlantısı\tKablosuz\nGaming Özelliği\tYok\nSon incelediğiniz ürünler\nBu kategoride en çok satılan ürünler\nA4-Tech OP-620D 2X Click Usb Optik Mouse Siyah\n244,00\nKDV Dahil\nLOGITECH 910-001793, M90 Siyah, USB Kablolu, 1000dpi, Optik, 3 Tuşlu, Mouse\n238,00\nKDV Dahil\nLOGITECH 910-004642, M170 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse\n457,00\nKDV Dahil\nLOGITECH 910-002235, M185 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse\n555,00\nKDV Dahil\n\n\n\nBu kategorideki benzer ürünler\nEVEREST SM-601, Siyah, Optical, 800dpi, Usb, 1.2mt. Kablolu, MOUSE\n115,00\nKDV Dahil\nEVEREST SM-701, Siyah, Optical, 1000dpi, Usb, 1.8mt. Kablolu, MOUSE\n140,00\nKDV Dahil\nPHILIPS SPK7238B, Siyah, Usb Kablolu, 1200dpi, 3 Tuşlu Optic Mouse\n195,00\nKDV Dahil\nA4 TECH OP-330S, Siyah, Silent, V-Track, 1200dpi, 3 Buton, Usb Kablolu, Optik Mouse\n238,00\nKDV Dahil\nA4 TECH OP-760, Siyah, V-Track, 1000dpi, 3 Buton, Usb Kablolu, Optik Mouse\n238,00\nKDV Dahil",
+      "url": "https:\/\/www.bizdehesapli.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+      "links": [
+       [
+        "https:\/\/play.google.com\/store\/apps\/details?id=com.bizdehesapli.pc.bizdehesaplicom",
+        "Google Play'den İNDİR !"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/giris",
+        "Üye girişi"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/magaza-yorumlari",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/uyeol",
+        "Kayıt Ol"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/markalar",
+        "Markalar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yenigelenler",
+        "Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pctopla",
+        "PC Topla"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming",
+        "GAMING"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar",
+        "Bilgisayar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oem-paket",
+        "OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri",
+        "Barkod OT\/VT Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/beyaz-esya-mutfak-aletleri",
+        "Beyaz Eşya\/Mutfak Aletleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon",
+        "Telefon"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oto-aksesuar",
+        "Oto Aksesuar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/saglik-bakim-kozmetik",
+        "Sağlık\/Bakım\/Kozmetik"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kirtasiye-ofis",
+        "Kırtasiye\/Ofis"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri",
+        "Güvenlik Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-ev-urunleri",
+        "Akıllı Ev Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pet-shop",
+        "Pet Shop"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-gaming-bilgisayar-bilesenleri",
+        "GAMING Bilgisayar Bileşenleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-power-supply",
+        "GAMING Power Supply"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-ssd",
+        "GAMING SSD"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-islemci",
+        "GAMING İşlemci"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-anakart",
+        "GAMING Anakart"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-ekran-karti",
+        "GAMING Ekran Kartı"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-kasa",
+        "GAMING Kasa"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-sogutucu",
+        "GAMING Soğutucu"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-bilesenleri-gaming-ram",
+        "GAMING Ram"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-gaming-cevre-birimleri",
+        "GAMING Çevre Birimleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-kumandalari",
+        "GAMING Kumandaları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-klavye",
+        "GAMING Klavye"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-klavye-mouse",
+        "GAMING Klavye Mouse"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-mouse",
+        "GAMING Mouse"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-mouse-pad",
+        "GAMING Mouse Pad"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-monitor",
+        "GAMING Monitör"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-cevre-birimleri-gaming-kulaklik",
+        "GAMING Kulaklık"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-gaming-bilgisayar",
+        "GAMING Bilgisayar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-gaming-notebook",
+        "GAMING Notebook"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-bilgisayar-gaming-masaustu",
+        "GAMING Masaüstü"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilgisayarlar",
+        "Bilgisayarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-dizustu-bilgisayarlar",
+        "Dizüstü Bilgisayarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-masaustu-bilgisayarlar",
+        "Masaüstü Bilgisayarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-tablet-pcler",
+        "Tablet Pcler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-sunucular",
+        "Sunucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-is-istasyonlari",
+        "İş İstasyonları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-dizustu-bilgisayar-aksesuarlari",
+        "Dizüstü Bilgisayar Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-kabinet",
+        "Kabinet"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-all-in-one-pc",
+        "All In One Pc"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayarlar-mini-pc",
+        "Mini PC"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilgisayar-bilesenleri",
+        "Bilgisayar Bileşenleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-anakartlar",
+        "Anakartlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-islemciler",
+        "İşlemciler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-hard-diskler",
+        "Hard Diskler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ssd-solid-state-drive",
+        "SSD (Solid State Drive)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ekran-kartlari",
+        "Ekran Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-bilgisayar-kasalari",
+        "Bilgisayar Kasaları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ram-bellekler",
+        "Ram Bellekler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-ram-notebook",
+        "Ram Notebook"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-power-supply",
+        "Power Supply"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-optik-suruculer",
+        "Optik Sürücüler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-bilesenleri-sogutucular",
+        "Soğutucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-cevre-birimleri",
+        "Çevre Birimleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-monitorler",
+        "Monitörler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-klavyeler",
+        "Klavyeler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-klavye-mouse-takimlari",
+        "Klavye Mouse Takımları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-mouseler",
+        "Mouseler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-speakerlar",
+        "Speakerlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-kulakliklar",
+        "Kulaklıklar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-mikrofonlar",
+        "Mikrofonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cevre-birimleri-webcam",
+        "Webcam"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-veri-depolama",
+        "Veri Depolama"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-usb-bellekler",
+        "Usb Bellekler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-hafiza-kartlari",
+        "Hafıza Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-tasinabilir-hard-diskler",
+        "Taşınabilir Hard Diskler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/veri-depolama-depolama-uniteleri-nas",
+        "Depolama Üniteleri (NAS)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-yazici-tarayici-fax",
+        "Yazıcı\/Tarayıcı\/Fax"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-tek-fonksiyonlu-laser-yazicilar",
+        "Tek Fonksiyonlu Laser Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-cok-fonksiyonlu-laser-yazicilar",
+        "Çok Fonksiyonlu Laser Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-murekkep-puskurtmeli-yazicilar",
+        "Mürekkep Püskürtmeli Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazici-tarayici-fax-tarayicilar",
+        "Tarayıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-ag-network-urunleri",
+        "Ağ (Network) Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-switch-aksesuarlari",
+        "Switch Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-kablolu-ag-iletisim-kartlari",
+        "Kablolu Ağ İletişim Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-kablosuz-ag-iletisim-kartlari",
+        "Kablosuz Ağ İletişim Kartları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-hub-switch",
+        "Hub (Switch)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-modem",
+        "Modem"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-access-point-router",
+        "Access Point - Router"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ag-network-urunleri-baglanti-ekipmanlari",
+        "Bağlantı Ekipmanları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-guc-elektronigi",
+        "Güç Elektroniği"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-kesintisiz-guc-kaynaklari-ups",
+        "Kesintisiz Güç Kaynakları (Ups)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-akuler",
+        "Aküler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-akim-koruyucular-priz",
+        "Akım Koruyucular ( Priz )"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guc-elektronigi-jenerator",
+        "Jeneratör"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-yazilim-urunleri",
+        "Yazılım Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazilim-urunleri-isletim-sistemleri",
+        "İşletim Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yazilim-urunleri-office-yazilimlari",
+        "Office Yazılımları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-aksesuarlar",
+        "Aksesuarlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-mouse-pad",
+        "Mouse Pad"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-temizleme-yaglama",
+        "Temizleme-Yağlama"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-switch-box-ve-coklayicilar",
+        "Switch Box ve Çoklayıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-tasinabilir-ssd-kutulari",
+        "Taşınabilir SSD Kutuları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-pci-urunler",
+        "PCI Ürünler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-usb-urunler",
+        "Usb Ürünler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/aksesuarlar-ceviriciler",
+        "Çeviriciler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/bilgisayar-kablolar",
+        "Kablolar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-display-port-kablolari",
+        "Display Port Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-guvenlik-kablolari",
+        "Güvenlik Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-data-kablolari",
+        "Data Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-hdmi-kablolari",
+        "HDMI Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-ag-patch-kablolari",
+        "Ağ Patch Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-ag-kablolari",
+        "Ağ Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-monitor-kablolari",
+        "Monitör Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-power-kablolari",
+        "Power Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-usb-kablolari",
+        "USB Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kablolar-yazici-kablolari",
+        "Yazıcı Kabloları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oem-paket-gaming-oem-paket",
+        "Gaming OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-tavsiye-sistem-powered-by-amd",
+        "Powered By AMD"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/gaming-tavsiye-sistem-powered-by-intel",
+        "Powered By INTEL"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oem-paket-kurumsal-oem-paket",
+        "Kurumsal OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kurumsal-oem-paket-kurumsal-oem-paket",
+        "Kurumsal OEM Paket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-el-terminalleri",
+        "El Terminalleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/el-terminalleri-el-terminalleri",
+        "El Terminalleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-barkod-okuyucular",
+        "Barkod Okuyucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-okuyucular-tum-barkod-okuyucular",
+        "Tüm Barkod Okuyucular"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-pos-pc",
+        "POS PC"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pos-pc-tiwox",
+        "Tiwox"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-barkod-sarf-urunleri",
+        "Barkod Sarf Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-sarf-urunleri-etiket",
+        "Etiket"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-sarf-urunleri-ribon",
+        "Ribon"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-sarf-urunleri-termal-rulo-kagit",
+        "Termal Rulo Kağıt"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-yazicilar",
+        "Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-etiket-yazici",
+        "Etiket Yazıcı"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-barkod-yazicilar",
+        "Barkod Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-fis-yazicilar",
+        "Fiş Yazıcılar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-para-cekmecesi",
+        "Para Çekmecesi"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/para-cekmecesi-kodpos",
+        "KodPos"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/barkod-ot-vt-urunleri-kiosk",
+        "Kiosk"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kiosk-tiwox",
+        "Tiwox"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik-isitma-ve-sogutma-sistemleri",
+        "Isıtma ve Soğutma Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/isitma-ve-sogutma-sistemleri-klimalar",
+        "Klimalar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/isitma-ve-sogutma-sistemleri-vantilatorler",
+        "Vantilatörler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/isitma-ve-sogutma-sistemleri-isitma-sogutma",
+        "Isıtma Soğutma"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik-oyun-oyun-konsolu",
+        "Oyun - Oyun Konsolu"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oyun-oyun-konsolu-oyun-kumandalari",
+        "Oyun Kumandaları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/elektronik-ses-ve-goruntu-sistemleri",
+        "Ses ve Görüntü Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ses-ve-goruntu-sistemleri-projeksiyon-cihazlari",
+        "Projeksiyon Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ses-ve-goruntu-sistemleri-tv-aski-aparatlari",
+        "Tv Askı Aparatları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ses-ve-goruntu-sistemleri-projeksiyon-aksesuarlari",
+        "Projeksiyon Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/beyaz-esya-mutfak-aletleri-ev-aletleri",
+        "Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ev-aletleri-supurgeler",
+        "Süpürgeler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/beyaz-esya-mutfak-aletleri-mutfak-urunleri",
+        "Mutfak Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mutfak-urunleri-damacana-pompasi",
+        "Damacana Pompası"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon-telsiz-telefonlar",
+        "Telsiz Telefonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telsiz-telefonlar-dect-telefonlar",
+        "Dect Telefonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon-ip-telefonlar",
+        "IP Telefonlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/ip-telefonlar-yealink",
+        "Yealink"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/telefon-cep-telefonu-aksesuarlari",
+        "Cep Telefonu Aksesuarları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cep-telefonu-aksesuarlari-sarj-cihazlari",
+        "Şarj Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cep-telefonu-aksesuarlari-tasinabilir-sarj-powerbank",
+        "Taşınabilir Şarj (PowerBank)"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/cep-telefonu-aksesuarlari-akilli-takip-cihazlari",
+        "Akıllı Takip Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oto-aksesuar-oto-bakim-ve-temizlik",
+        "Oto Bakım ve Temizlik"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/oto-bakim-ve-temizlik-oto-supurgeler",
+        "Oto Süpürgeler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/saglik-bakim-kozmetik-saglik",
+        "Sağlık"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/saglik-sinek-oldurucu",
+        "Sinek Öldürücü"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kirtasiye-ofis-pil-ve-sarj-cihazlari",
+        "Pil ve Şarj Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pil-ve-sarj-cihazlari-asonic",
+        "Asonic"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-goruntuleme-urunleri",
+        "Görüntüleme Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/goruntuleme-urunleri-ip-guvenlik-kameralari",
+        "IP Güvenlik Kameraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/goruntuleme-urunleri-ahd-guvenlik-kameralari",
+        "AHD Güvenlik Kameraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/goruntuleme-urunleri-arac-kameralari",
+        "Araç Kameraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-kayit-ve-izleme-urunleri",
+        "Kayıt ve İzleme Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kayit-ve-izleme-urunleri-dvr-kayit-cihazlari",
+        "DVR Kayıt Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/kayit-ve-izleme-urunleri-nvr-kayit-cihazlari",
+        "NVR Kayıt Cihazları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-alarm-sistemleri",
+        "Alarm Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/alarm-sistemleri-hirsiz-alarm-sistemleri",
+        "Hırsız Alarm Sistemleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-guvenlik-ekipmanlari",
+        "Güvenlik Ekipmanları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-ekipmanlari-guvenlik-aparatlari",
+        "Güvenlik Aparatları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/guvenlik-sistemleri-video-interkom-urunleri",
+        "Video İnterkom Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-ev-urunleri-akilli-kamera",
+        "Akıllı Kamera"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-kamera-tp-link",
+        "Tp-Link"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/akilli-kamera-s-link",
+        "S-Link"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/pet-shop-otomatik-yem-kabi",
+        "Otomatik Yem Kabı"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/otomatik-yem-kabi-s-link",
+        "S-Link"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-a4-tech",
+        "A4-Tech 10"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-everest",
+        "Everest 2"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-logitech",
+        "Logitech 33"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-philips",
+        "Philips 13"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/mouseler-t-dagger",
+        "T-Dagger 9"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+        "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edi"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_1.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_2.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_3.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_4.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/urun\/10249\/910-007562_5.png",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/sepet?ekle=910-007562",
+        "Sepete Ekle"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#urundetay",
+        "Ürün Detayları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#urunresim",
+        "Ürün Resimleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#taksit",
+        "Taksit Seçenekleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#bizesorun",
+        "Bize Sorun"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/#yorum",
+        "Yorumlar (0)"
+       ],
+       [
+        "javascript:void(0)",
+        ""
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-620d-2x-click-usb-optik-mouse-siyah-urun-A-OP-620D-U-S",
+        "A4-Tech OP-620D 2X Click Usb Optik Mouse Siyah 244,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-001793-m90-siyah-usb-kablolu-1000dpi-optik-3-tuslu-mouse-urun-910-001793",
+        "LOGITECH 910-001793, M90 Siyah, USB Kablolu, 1000dpi, Optik, 3 Tuşlu, Mouse 238,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-004642-m170-siyah-usb-nano-2-4g-kablosuz-1000dpi-optik-3-tuslu-12ay-pil-omru-mouse-urun-910-004642",
+        "LOGITECH 910-004642, M170 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse 457,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-001949-m705-siyah-usb-nano-2-4g-kablosuz-1000dpi-lazer-6-tuslu-36ay-pil-omru-marathon-mouse-urun-910-001949",
+        "LOGITECH 910-001949, M705 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Lazer, 6 Tuşlu, 36ay Pil Ömrü, Marathon Mouse1.825,00KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-004424-m171-siyah-usb-nano-2-4g-kablosuz-1000dpi-optik-3-tuslu-12ay-pil-omru-mouse-urun-910-004424",
+        "LOGITECH 910-004424, M171 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse500,00KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/logitech-910-002235-m185-siyah-usb-nano-2-4g-kablosuz-1000dpi-optik-3-tuslu-12ay-pil-omru-mouse-urun-910-002235",
+        "LOGITECH 910-002235, M185 Siyah, USB Nano 2,4G Kablosuz, 1000dpi, Optik, 3 Tuşlu, 12ay Pil Ömrü, Mouse 555,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/everest-sm-601-siyah-optical-800dpi-usb-1-2mt-kablolu-mouse-urun-SM-601",
+        "EVEREST SM-601, Siyah, Optical, 800dpi, Usb, 1.2mt. Kablolu, MOUSE 115,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/everest-sm-701-siyah-optical-1000dpi-usb-1-8mt-kablolu-mouse-urun-SM-701",
+        "EVEREST SM-701, Siyah, Optical, 1000dpi, Usb, 1.8mt. Kablolu, MOUSE 140,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/philips-spk7238b-siyah-usb-kablolu-1200dpi-3-tuslu-optic-mouse-urun-SPK7238B",
+        "PHILIPS SPK7238B, Siyah, Usb Kablolu, 1200dpi, 3 Tuşlu Optic Mouse 195,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-750s-siyah-silent-v-track-1200dpi-3-buton-usb-kablolu-optik-mouse-urun-OP-750S",
+        "A4 TECH OP-750S, Siyah, SILENT, V-Track, 1200dpi, 3 Buton, Usb Kablolu, Optik Mouse225,00KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-330s-siyah-silent-v-track-1200dpi-3-buton-usb-kablolu-optik-mouse-urun-OP-330S",
+        "A4 TECH OP-330S, Siyah, Silent, V-Track, 1200dpi, 3 Buton, Usb Kablolu, Optik Mouse 238,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/a4-tech-op-760-siyah-v-track-1000dpi-3-buton-usb-kablolu-optik-mouse-urun-OP-760",
+        "A4 TECH OP-760, Siyah, V-Track, 1000dpi, 3 Buton, Usb Kablolu, Optik Mouse 238,00 KDV Dahil"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/hakkimizda",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/banka-hesap-numaralari",
+        "Banka Hesap Numaraları"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/iletisim",
+        "İletişim"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/firsat-urunleri",
+        "Fırsat Ürünleri"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/coksatanlar",
+        "Çok Satanlar"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/indirimdekiler",
+        "İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/feed",
+        "RSS"
+       ],
+       [
+        "https:\/\/www.bizdehesapli.com\/yardim",
+        "Yardım"
+       ],
+       [
+        "https:\/\/www.facebook.com\/Bizdehesapli",
+        ""
+       ],
+       [
+        "https:\/\/twitter.com\/Bizdehesapli",
+        ""
+       ],
+       [
+        "https:\/\/www.instagram.com\/bizdehesaplicom",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "kaysf|55OLED810|epey": {
+   "url": "https:\/\/www.epey.com\/televizyon\/philips-55oled810.html",
+   "ts": "2026-12-20T13:22:49+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Bir dakika lütfen...",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "www.epey.com\nGüvenlik doğrulaması yapılıyor\n\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\n\nRay ID: a6cded59ed975d92\nCloudflare ile Performans ve Güvenlik\nGizlilik",
+      "url": "https:\/\/www.epey.com\/televizyon\/philips-55oled810.html",
+      "links": [
+       [
+        "https:\/\/www.cloudflare.com\/?utm_source=challenge&utm_campaign=m",
+        "Cloudflare"
+       ],
+       [
+        "https:\/\/www.cloudflare.com\/privacypolicy\/",
+        "Gizlilik"
+       ]
+      ],
+      "git": [],
+      "hata": "HTTP 403"
+     }
+    }
+   ]
+  },
+  "e2a4b3aa34": {
+   "url": "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-37550880",
+   "ts": "2026-12-20T13:22:57+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":0,\"name\":\"Ana sayfa\",\"item\":\"https:\/\/www.idefix.com\/\"},{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Teknoloji\",\"item\":\"https:\/\/www.idefix.com\/teknoloji-c-23\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Bilgisayar ve Tablet\",\"item\":\"https:\/\/www.idefix.com\/bilgisayar-ve-tablet-c-2302\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Bilgisayar Çevre Birimleri\",\"item\":\"https:\/\/www.idefix.com\/bilgisayar-cevre-birimleri-c-2302119480\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Mouse & Mouse Pad\",\"item\":\"https:\/\/www.idefix.com\/mouse-mouse-pad-c-2302243540\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Mouselar\",\"item\":\"https:\/\/www.idefix.com\/mouselar-c-230232103\"}]}",
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"Product\",\"name\":\"LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562\",\"image\":\"https:\/\/image03.idefix.com\/resize\/800\/0\/product\/37550880\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-6b252a4074666.jpg\",\"description\":\"Logitech LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562 yorumlarını inceleyin, idefix’e özel indirimli fiyata satın alın.\",\"brand\":{\"@type\":\"Organization\",\"name\":\"Logitech\"},\"sku\":\"2995592201974\",\"gtin13\":\"2995592201974\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-37550880\",\"priceCurrency\":\"TRY\",\"price\":13602.39,\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"priceCurrency\":\"TRY\",\"price\":14470.63,\"priceType\":\"https:\/\/schema.org\/ListPrice\"},\"itemCondition\":\"https:\/\/schema.org\/NewCondition\",\"availability\":\"https:\/\/schema.org\/InStock\"},\"review\":[]}",
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"Organization\",\"name\":\"idefix\",\"url\":\"https:\/\/www.idefix.com\",\"logo\":\"https:\/\/www.idefix.com\/images\/app-icons\/logo.svg\",\"sameAs\":[\"https:\/\/tr-tr.facebook.com\/idefixcom\/\",\"https:\/\/www.instagram.com\/idefix\/\",\"https:\/\/twitter.com\/idefix\/\",\"https:\/\/www.youtube.com\/c\/idefix\"],\"contactPoint\":[{\"@type\":\"ContactPoint\",\"telephone\":\"0850-266-06-06\",\"contactType\":\"customer service\",\"areaServed\":\"TR\",\"availableLanguage\":\"TR\"},{\"@type\":\"ContactPoint\",\"telephone\":\"0850-266-06-06\",\"contactType\":\"customer service\",\"areaServed\":\"EN\",\"availableLanguage\":\"EN\"}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\nAna sayfa\n\/...\/\nMouselar\nLogitech LOGITECH MX MASTER 4 KABLOSUZ PERFORMANS MOUSE SİYAH 910-007562\nPeşin Fiyatına 3 Taksit - 3 x\n4.534,13 TL\n\n1.465,39 TL X 12 Ay Alışveriş Kredisi Fırsatı\n\nKargo Bilgileri\n\n• Standart Teslimat\n\n21 Aralık Pazartesi kargoda\nKuponlar\n500 TL\nAlt Limit: 5.000 TL\nKazan\nÜrünlere Git\nSon 11 gün\nÜrünün Kampanyaları\nTümü\nSepette İndirim\n350 TL ve Üzeri Kargo Bedava\nÜrün Koruma Ek Hizmetlerimiz\nKazaen Zarara Uğrama\nEkstra Güvence Paketi\n+1 Yıl\n723,07 TL\ntrendxhome\n8.4\nTakip Et\nSatıcıya Sor\nBu Ürünü Aldıysan Değerlendir !\nHer Yorumla idealPuan Biriktir!\nÜrünü Değerlendir\nİlgilenebileceğiniz Ürünler\nSteelSeries Qck+ Large Gaming Oyun Mouse Pad\n4\nSepette\n1.389,\n00 TL\n1.446,88 TL\nLogitech MK120 920-002560 Kablolu Klavye Mouse Seti\n6\n769,\n00 TL\n2\nCoverZone Retro Daktilo Klavye Bluetooth & 2.4G, Standlı, Yuvarlak Tuşlu, Ergonomik, Sessiz Ajazz Af84\n1\nSepette\n1.492,\n90 TL\n1.588,19 TL\nASUS Rog Strix Scope Rx Red Switch Ip57 Su Geçirmez Toza Dayanıklı Tr Optik Mekanik Gaming Klavye\n43\n4.289,\n00 TL\n4.429,00 TL\n%3\nASUS P507 ROG Gladius II Core Aura Sync RGB Oyuncu Mouse\n1\n979,\n00 TL\nGamebooster G23B Enigma TKL Rainbow Aydınlatmalı Red Switch Siyah Mekanik Gaming Klavye\n12\n969,\n00 TL\n1\nGamepower Calypso V2 Rgb Optik Su Ve Toza Dayanıklı Mekanik Blue Switch Usb Dıy Gaming Klavye\n18\n2.300,\n00 TL\nDELL Q TRK KB216 80-ADHQ Multimedia Klavye\n2\nSepette\n661,\n50 TL\n675,00 TL\nTargus TBB943GL Modern Klasik 15.6 inç Notebook Laptop Sırt Çantası - Siyah\n8\n1.736,\n90 TL\nAvantajlı Fiyat Haftasonu Özel\nAcer Aspire Lite AL15-32P Intel Celeron N4500 8GB 256GB 15.6\" FHD NX.J9SEY.001 Dizüstü Bilgisayar\n2\nSepette\n18.836,\n73 TL\n19.027,00 TL\nLogitech LOGITECH MK295 Silent Siyah Kablosuz Klavye Mouse Seti\n21\nSepette\n1.610,\n96 TL\n1.643,84 TL\nÇok Satan\nASUS TUF Gaming A16 FA607NUQ-RL048-Gaming AMD Ryzen 7 170 16GB 512GB SSD RTX 4050 6GB 16'' FHD+ Fdos\n7\nSepette\n62.054,\n01 TL\n62.999,00 TL\nRazer Basilisk V3 Pro 35K Beyaz Focus Pro 35K Gen 2 Sensör RGB Kablosuz Gaming Mouse (RZ01-05240200-R3G1)\n2\n5.099,\n00 TL\nA4Tech A4 Tech XL 750BH 3600DPI 7 Tuş Desenli Lazer Gaming Mouse\n98\n1.690,\n80 TL\nÇok Satan\nLogitech MK345 Kablosuz Klavye Mouse Set\n47\n1.599,\n00 TL\nLenovo IdeaPad Slim 3 Intel Core i5 13420H 8GB 512GB SSD Windows 11 Home 15.3\" Taşınabilir Bilgisayar 83K10016TR\n5\nSepette\n34.091,\n26 TL\n35.145,63 TL\nGamepower Lyra 60M RGB TKL Red Switch Kablolu Klavye - Beyaz\n224\n1.199,\n00 TL\nDELL 460-BDSS 16\" ECOLOOP NOTEBOOK SIRT ÇANTASI\n1\n749,\n00 TL\nHawk Gaming HM20 Superglass Cam Mousepad Beyaz\n1\n1.769,\n00 TL\nD'Vers Su Geçirmez Fermuar Detaylı 15.6-16.1-16.9 Inç Uyumlu Siyah Sırt Çantası\n5038\n545,\n91 TL\nPopüler Ürünler\nApple Magic Mouse - Black MultiTouch Surface (USB-C) MXK63ZE\/A\n2\nSepette\n4.605,\n06 TL\n4.899,00 TL\n2\nLogitech M240 Sessiz Kompakt Kablosuz Bluetooth Mouse - Siyah\n353\n799,\n00 TL\nLogitech M650 Signature 910-006253 Siyah Sessiz Küçük Boy Sağ El Kablosuz Mouse\n4\nSepette\n1.832,\n06 TL\n1.949,00 TL\nLogitech M720 Triathlon Multi-Device Mouse 910-004\n33\nSepette\n2.293,\n14 TL\n2.500,10 TL\n%4\n2\nLogitech MX Anywhere 3S Kompakt 8000 DPI Optik Sensörlü Sessiz Bluetooth Kablosuz Mouse - Pembe\nSepette\n4.229,\n06 TL\n4.499,00 TL\nLogitech 910-007459 M196 Siyah Bluetooth Mouse\n1\nSepette\n892,\n06 TL\n949,00 TL\nLogitech MX Master 4 Kablosuz Mouse- Grafit Gri\n2\nSepette\n6.861,\n06 TL\n7.299,00 TL\n2\nLogitech M330 Silent Plus 910-004909 Siyah Sessiz Optik Kablosuz Mouse\n259\nSepette\n916,\n50 TL\n975,00 TL\nLogitech MX Ergo S Gelişmiş Kablosuz Trackball Siyah Mouse 910-007260\n6\nSepette\n6.455,\n45 TL\n6.724,43 TL\nLogitech M185 910-002235 Gri Optik Kablosuz Mouse\n101\n649,\n00 TL\nKategori ve Markanın Ürünleri\nLogitech Mx Vertical 910-005448 Dikey Şarjlı Ergonomik Optik Kablosuz Mouse\n9\n6.499,\n10 TL\nLogitech M650 Signature 910-006253 Siyah Sessiz Küçük Boy Sağ El Kablosuz Mouse\n4\nSepette\n1.832,\n06 TL\n1.949,00 TL\nLogitech M185 910-002235 Gri Optik Kablosuz Mouse\n101\n649,\n00 TL\n2\nLogitech MX Anywhere 3S Kompakt 8000 DPI Optik Sensörlü Sessiz Bluetooth Kablosuz Mouse - Pembe\nSepette\n4.229,\n06 TL\n4.499,00 TL\n2\nLogitech M240 Sessiz Kompakt Kablosuz Bluetooth Mouse - Siyah\n353\n799,\n00 TL\nLogitech MX Ergo S Gelişmiş Kablosuz Trackball Siyah Mouse 910-007260\n6\nSepette\n6.455,\n45 TL\n6.724,43 TL\nLogitech M720 Triathlon Multi-Device Mouse 910-004\n33\nSepette\n2.293,\n14 TL\n2.500,10 TL\n%4\nLogitech 910-007459 M196 Siyah Bluetooth Mouse\n1\nSepette\n892,\n06 TL\n949,00 TL\n2\nLogitech M171 USB Alıcılı Kablosuz Kompakt Mouse - Siyah\n9\n599,\n00 TL\nLogitech MX Master 4 Kablosuz Mouse- Grafit Gri\n2\nSepette\n6.861,\n06 TL\n7.299,00 TL\nLogitech Lift 910-006478 Pembe Dikey Sessiz Ergonomik Optik Kablosuz Mouse\n25\n3.399,\n00 TL\nLogitech M325S Siyah Kablosuz Mouse (910-006813)\n2\n879,\n00 TL\nLogitech 910-007014 M350S Pebble 2 Pembe Bluetooth Optik Mouse\n113\n829,\n00 TL\n899,00 TL\n%8\n1\nLogitech M220 Sessiz Kompakt Kablosuz Mouse - Siyah\n19\nSepette\n412,\n66 TL\n439,00 TL\nLogitech M170 910-004642 Optik Kablosuz Mouse\n248\nSepette\n497,\n26 TL\n529,00 TL\nLogitech Mx Master 3S 910-006559 Siyah Şarjlı Sessiz Ergonomik Optik Kablosuz Mouse\n7\nSepette\n22.518,\n64 TL\n23.956,00 TL\nLogitech 910-006255 M650 Signature Beyaz Mouse\n1\n1.529,\n00 TL\nLogitech 910-007015 M350S Pebble 2 Siyah Bluetooth Optik Mouse\n85\n1.099,\n00 TL\nLogitech MX Master 3S Performans 8.000 DPI Optik Sensörlü Sessiz Kablosuz Mouse - Beyaz\n67\nSepette\n6.895,\n63 TL\n7.182,95 TL\n2\nLogitech M330 Silent Plus 910-004909 Siyah Sessiz Optik Kablosuz Mouse\n259\nSepette\n916,\n50 TL\n975,00 TL\nÜrün Açıklaması\nÜrünün Özellikleri\nKampanyalar\nİptal İade Koşulları\nTaksit Bilgileri\nAlışveriş Kredisi\n\nSoru ve Cevap (0)\n\nNeden idefix?\nKolay İade\n\nSiparişinizi teslim aldığınız tarihten itibaren 14 gün içinde iade edebilir, iade sürecinin tamamlanmasının ardındansa ödemenizi hızla geri alabilirsiniz.\n\nMüşteri Odaklı Deneyim\n\nKullanıcı dostu ara yüzümüz tüm ihtiyaçlarınıza eksiksiz yanıt verebilmek için tasarlandı. Deneyiminizi uçtan uca kusursuz kılmak adına çağrı merkezimiz ve canlı destek hattımızla ihtiyaç duyduğunuz her anda yanınızdayız!\n\nHızlı ve Sorunsuz Teslimat\n\nSiparişlerinizin bir an önce ulaşması için sabırsızlandığınızın farkındayız. Sunduğumuz farklı teslimat seçenekleri arasından size en uygununu belirlemeniz, siparişinizi olabildiğince çabuk veya dilediğiniz zaman aralığında sorunsuz bir biçimde teslim etmemiz için yeterli.\n\nBu üründen 30 puan kazanın.\nPremium'a geçin 150 puan kazanın!\n\nSepette İndirim\n13.602,39 TL\n14.470,63 TL\nSepete Ekle\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-37550880",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/giris",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/giris?returnUrl=\/hesabim\/hizmetler\/puanlarim",
+        "Puanlarım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/giris?returnUrl=\/hesabim\/listelerim",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/sepetim",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/teknoloji-b-23",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cep-telefonu-ve-aksesuarlari",
+        "Telefon"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bilgisayar-ve-tablet-c-2302",
+        "Bilgisayar, Tablet"
+       ],
+       [
+        "https:\/\/www.idefix.com\/teknoloji-aksesuarlari-l-107820",
+        "Teknoloji Aksesuarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gaming-oyuncu-c-2308",
+        "Gaming \/ Oyuncu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tv-goruntu-ses-c-2314",
+        "TV, Görüntü, Ses"
+       ],
+       [
+        "https:\/\/www.idefix.com\/foto-kamera-c-2307",
+        "Foto & Kamera"
+       ],
+       [
+        "https:\/\/www.idefix.com\/akilli-saatler-smartwatch-c-230993929",
+        "Akıllı Saatler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hizmetler-c-2303801000",
+        "Hizmetler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dijital-urunler-c-2303",
+        "Dijital Ürünler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yazilim-urunleri-c-2315",
+        "Yazılım Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamerfix",
+        "Gamerfix"
+       ],
+       [
+        "https:\/\/www.idefix.com\/outlet-bilgisayar-ve-tablet-c-2317130060",
+        "Outlet"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cep-telefonu-c-2313571270",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cep-telefonu-aksesuarlari-c-2313374140",
+        "Cep Telefonu Aksesuarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cep-telefonu-yedek-parcalari-c-2313712080",
+        "Cep Telefonu Yedek Parçaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gps-navigasyon-c-2313698390",
+        "GPS & Navigasyon"
+       ],
+       [
+        "https:\/\/www.idefix.com\/telsiz-masaustu-telefonlar-c-2313899920",
+        "Telsiz, Masaüstü Telefonlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/giyilebilir-teknoloji-c-2309",
+        "Giyilebilir Teknoloji"
+       ],
+       [
+        "https:\/\/www.idefix.com\/iphone-ios-telefonlar-c-231320403",
+        "iPhone IOS Telefonlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/android-telefonlar-c-231394552",
+        "Android Telefonlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yenilenmis-telefon-c-2313145950",
+        "Yenilenmiş Telefon"
+       ],
+       [
+        "https:\/\/www.idefix.com\/diger-telefonlar-c-231368069",
+        "Tuşlu Telefonlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/moda-b-55",
+        "Moda, Çanta, Saat, Ayakkabı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-giyim-c-5509291910",
+        "Kadın Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/erkek-giyim-c-5507240150",
+        "Erkek Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cocuk-giyim-c-5506",
+        "Çocuk Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/plaj-giyim-l-100792",
+        "Plaj Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ayakkabi-c-5503",
+        "Ayakkabı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ic-giyim-c-5514",
+        "Ev, İç Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cantalar-valizler-c-5511",
+        "Çanta, Valiz"
+       ],
+       [
+        "https:\/\/www.idefix.com\/taki-b-5512",
+        "Takı ve Aksesuarlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/saat-c-5501500910",
+        "Saat"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gozlukler-c-5508",
+        "Gözlükler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-dis-giyim-c-5509778080",
+        "Kadın Dış Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tesettur-giyim-c-5509895240",
+        "Tesettür Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-aksesuar-c-5509567090",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-sweatshirt-c-550952755",
+        "Sweatshirt"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-kazak-c-550947122",
+        "Kazak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-ceket-c-5509692200",
+        "Ceket"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-pantolon-c-550976511",
+        "Pantolon"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-t-shirt-c-550924394",
+        "T-shirt"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-hirka-c-550910384",
+        "Hırka"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-yelek-c-550914022",
+        "Yelek"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-gomlek-ve-bluzlar-l-13257",
+        "Gömlek, Bluz"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-alt-ust-takim-c-550987577",
+        "Alt-Üst Takım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-jean-c-550963769",
+        "Jean"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-tayt-c-550936698",
+        "Tayt"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-corap-c-5509698760",
+        "Çorap"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-ic-giyim-c-5509254250",
+        "İç Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-elbise-c-550916706",
+        "Elbise"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-tulum-c-5509803080",
+        "Tulum"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-etek-c-5509407140",
+        "Etek"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-tunik-c-550953256",
+        "Tunik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/elektrikli-ev-aletleri-b-2311",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kucuk-ev-aletleri-c-2311",
+        "Elektrikli Ev Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/elektrikli-kisisel-bakim-aletleri-c-2316",
+        "Elektrikli Kişisel Bakım Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/isitma-ve-sogutma-c-2310",
+        "Isıtma ve Soğutma"
+       ],
+       [
+        "https:\/\/www.idefix.com\/beyaz-esya-ankastre-c-2301",
+        "Beyaz Eşya & Ankastre"
+       ],
+       [
+        "https:\/\/www.idefix.com\/endustriyel-mutfak-grubu-c-2306",
+        "Endüstriyel Mutfak Grubu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/temizlik-tadilat-tamir-c-230334052",
+        "Hizmetler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sanayi-tipi-makineler-c-2312",
+        "Sanayi Tipi Makineler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gida-hazirlama-c-2311970490",
+        "Gıda Hazırlama"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gida-pisirme-c-2311348910",
+        "Gıda Pişirme"
+       ],
+       [
+        "https:\/\/www.idefix.com\/icecek-hazirlama-c-2311382370",
+        "İçecek Hazırlama"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kahve-makinesi-c-2311707397",
+        "Kahve Hazırlama"
+       ],
+       [
+        "https:\/\/www.idefix.com\/supurgeler-c-2311351740",
+        "Süpürgeler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/utuler-c-2311258000",
+        "Ütüler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dikis-makinesi-c-2311648150",
+        "Dikiş Makinesi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/elektronik-ceyiz-seti-c-231188962",
+        "Elektronik Çeyiz Seti"
+       ],
+       [
+        "https:\/\/www.idefix.com\/toz-torbali-supurgeler-c-231156218",
+        "Toz Torbalı Süpürge"
+       ],
+       [
+        "https:\/\/www.idefix.com\/toz-torbasiz-supurgeler-c-231137628",
+        "Toz Torbasız Süpürge"
+       ],
+       [
+        "https:\/\/www.idefix.com\/robot-supurge-c-2311110060",
+        "Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sarjli-supurgeler-c-2311462460",
+        "Şarjlı Süpürge"
+       ],
+       [
+        "https:\/\/www.idefix.com\/buharli-temizleyiciler-c-2311225940",
+        "Buharlı Temizleyici"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dikey-supurge-c-231175430",
+        "Dikey Süpürgeler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hali-yikama-makinesi-c-231179920",
+        "Halı Yıkama Makinesi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/islak-kuru-supurgeler-su-hazneli-c-231144676",
+        "Islak Kuru Süpürge (Su Hazneli)"
+       ],
+       [
+        "https:\/\/www.idefix.com\/supurge-aksesuarlari-c-2311565890",
+        "Süpürge Aksesuarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/altin-mucevher-b-45",
+        "Altın, Mücevher"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kulce-gram-ziynet-altin-c-4503",
+        "Külçe, Gram, Ziynet Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/altin-takilar-c-4501",
+        "Altın Takılar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hesaba-havale-altin-c-4503852980",
+        "Hesaba Havale Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mucevher-c-4502",
+        "Mücevher"
+       ],
+       [
+        "https:\/\/www.idefix.com\/1-gram-kulce-altin-c-450323917",
+        "Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/22-ayar-altin-takilar-c-4503397250",
+        "22 Ayar Altın Takılar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gram-kulce-gumus-c-4503871153",
+        "Gram Külçe Gümüş"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ziynet-altin-c-4503369136",
+        "Ziynet Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/1-ons3110-gram-kulce-altin-c-450385383",
+        "1 Ons(31.10 Gram) Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/10-gram-kulce-altin-c-450327762",
+        "10 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/2-gram-kulce-altin-c-450375386",
+        "2 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/25-gram-kulce-altin-c-450330508",
+        "2,5 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/20-gram-kulce-altin-c-450323140",
+        "20 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/3-gram-kulce-altin-c-450359466",
+        "3 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/5-gram-kulce-altin-c-450331414",
+        "5 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/50-gram-kulce-altin-c-450379095",
+        "50 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/500-gram-kulce-altin-c-450330397",
+        "500 Gram Külçe Altın"
+       ],
+       [
+        "https:\/\/www.idefix.com\/anne-bebek-cocuk-b-11",
+        "Anne, Bebek, Oyuncak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/oyuncak-c-1106",
+        "Oyuncak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-saglik-ve-bakim-urunleri-c-1101",
+        "Bebek Sağlık ve Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-giyimi-c-1108",
+        "Bebek Giyimi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-arabalari-c-1107122920",
+        "Bebek Arabaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ana-kucagi-c-110710079",
+        "Ana Kucağı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kanguru-portbebe-c-1107113920",
+        "Kanguru, Portbebe"
+       ],
+       [
+        "https:\/\/www.idefix.com\/oto-koltugu-aksesuari-c-1107456210",
+        "Oto Koltuğu & Aksesuarı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-beslenme-gereci-c-1102457100",
+        "Bebek Beslenme ve Gereçleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-oyuncaklari-c-1106118900",
+        "Bebek Oyuncakları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-odasi-mobilya-c-1105105550",
+        "Bebek Odası Mobilya"
+       ],
+       [
+        "https:\/\/www.idefix.com\/egitici-ve-ogretici-oyun-c-1106248900",
+        "Eğitici Oyuncaklar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/besik-park-yatak-oyun-parki-c-1105219900",
+        "Oyun Parkı & Park Yatak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/eglence-c-3301",
+        "Hobi, Eğlence"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-guvenlik-c-1103",
+        "Bebek Güvenlik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-bakim-cantasi-c-110778835",
+        "Bebek Bakım Çantası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-bezi-ve-islak-mendil-c-8801934480",
+        "Bebek Bezi ve Islak Mendil"
+       ],
+       [
+        "https:\/\/www.idefix.com\/parti-ve-kutlamalar-c-1106874510",
+        "Parti ve Kutlamalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ates-olcer-c-110110340",
+        "Ateş Ölçer"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-odasi-ve-tekstil-c-1105",
+        "Bebek Odası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mama-sandalyesi-ve-aksesuari-c-1102718880",
+        "Mama Sandalyesi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/elektrikli-binmeli-tasitlar-akulu-arac-c-110625425",
+        "Akülü Araba"
+       ],
+       [
+        "https:\/\/www.idefix.com\/lego-c-110638610",
+        "Lego"
+       ],
+       [
+        "https:\/\/www.idefix.com\/figur-karakter-c-1106118500",
+        "Karakter, Figür Oyuncakları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/chicco-1000384",
+        "Chicco"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/philips-avent-20047028",
+        "Philips Avent"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/lego-1001079",
+        "Lego"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/hot-wheels-1000860",
+        "Hot Wheels"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/barbie-1000197",
+        "Barbie"
+       ],
+       [
+        "https:\/\/www.idefix.com\/anne-bebek-cocuk-c-11?999999=20001248",
+        "Mustela"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/pilsan-1001527",
+        "Pilsan"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/fisher-price-1000679",
+        "Fisher-Price"
+       ],
+       [
+        "https:\/\/www.idefix.com\/anne-bebek-cocuk-c-11?999999=20006161",
+        "Bepanthol"
+       ],
+       [
+        "https:\/\/www.idefix.com\/anne-bebek-cocuk-c-11?999999=1000299",
+        "Braun"
+       ],
+       [
+        "https:\/\/www.idefix.com\/pet-shop-b-66",
+        "Pet Shop"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-c-6606",
+        "Kedi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kopek-c-6607",
+        "Köpek"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kus-urunleri-c-6608",
+        "Kuş"
+       ],
+       [
+        "https:\/\/www.idefix.com\/balik-c-6603",
+        "Balık"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hamster-c-6604517210",
+        "Hamster"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kaplumbaga-c-6605",
+        "Kaplumbağa"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tavsan-c-6604585120",
+        "Tavşan"
+       ],
+       [
+        "https:\/\/www.idefix.com\/evcil-hayvan-urunleri-c-6610",
+        "Evcil Hayvan Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/akilli-pet-urunleri-c-6601",
+        "Akıllı Pet Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-mamalari-c-6606753380",
+        "Kedi Mamaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-kumlari-c-660681837",
+        "Kedi Kumu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-oyuncaklari-c-660619321",
+        "Kedi Oyuncakları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-hijyen-bakim-urunleri-c-660666305",
+        "Kedi Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-tirmalamalari-c-660674075",
+        "Kedi Tırmalama Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-saglik-urunu-c-660610325",
+        "Kedi Sağlık Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-ve-kopek-mama-su-kabi-c-661011785",
+        "Kedi Mama ve Su Kapları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-odulleri-c-660669123",
+        "Kedi Ödülleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-tuvalet-kabi-aksesuarlari-c-6606263227",
+        "Kedi Tuvalet Kabı ve Aksesuarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-vitaminleri-c-660667242",
+        "Kedi Vitaminleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-tasmalari-c-660657015",
+        "Kedi Tasmaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-tasima-seyahat-urunleri-c-660643751",
+        "Kedi Taşıma ve Seyahat Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-ve-kopek-yatagi-c-661010064",
+        "Kedi Yatakları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-evleri-c-660652098",
+        "Kedi Evleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-guvenlik-urunleri-c-660618601",
+        "Kedi Güvenlik Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-giyim-c-660699671",
+        "Kedi Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yavru-kedi-bakimi-ve-malzemeleri-c-660638988",
+        "Yavru Kedi Bakımı ve Malzemeleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/konserve-yas-kedi-mamalari-c-660633985",
+        "Konserve ve Yaş Kedi Mamaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kuru-kedi-mamalari-c-660621919",
+        "Kuru Kedi Mamaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ev-yasam-b-22",
+        "Ev, Yaşam"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mobilya-c-2205",
+        "Mobilya"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sofra-mutfak-c-2206",
+        "Sofra, Mutfak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ev-dekorasyon-c-2202",
+        "Ev Dekorasyon"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ev-tekstili-c-2204",
+        "Ev Tekstili"
+       ],
+       [
+        "https:\/\/www.idefix.com\/aydinlatma-c-2201",
+        "Aydınlatma"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ev-gerecleri-c-2203",
+        "Ev Gereçleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yatak-c-2207",
+        "Yatak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yatak-odasi-c-2205584290",
+        "Yatak Odası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/salon-oturma-odasi-c-2205772080",
+        "Salon, Oturma Odası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ofis-mobilyasi-c-2205933040",
+        "Ofis Mobilyası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/antre-ve-hol-c-2205443270",
+        "Antre ve Hol"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mutfak-mobilyalari-c-2205721025",
+        "Mutfak Mobilyaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yemek-odasi-c-2205323140",
+        "Yemek Odası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kitaplik-raf-c-2205803970",
+        "Kitaplık, Raf"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cocuk-genc-odasi-mobilyalari-c-2205102110",
+        "Çocuk, Genç Odası Mobilyaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/banyo-mobilyalari-c-2205692605",
+        "Banyo Mobilyaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/calisma-odasi-c-2205146570",
+        "Çalışma Odası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/komodin-ve-sifonyerler-c-2205659300",
+        "Komodin ve Şifonyerler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/karyolalar-c-220594179",
+        "Karyolalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dolap-c-2205243481",
+        "Gardıroplar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yatak-basligi-c-220547944",
+        "Yatak Başlığı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/makyaj-masasi-c-220575053",
+        "Makyaj Masası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/baza-c-220514651",
+        "Baza"
+       ],
+       [
+        "https:\/\/www.idefix.com\/paravanlar-c-220597735",
+        "Paravanlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yatak-ucu-pufu-banki-c-220556579",
+        "Yatak Ucu Pufu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dilsiz-usak-c-220552606",
+        "Dilsiz Uşak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sandiklar-c-220584952",
+        "Sandıklar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/spor-outdoor-b-77",
+        "Spor, Outdoor"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bisiklet-c-7703",
+        "Bisiklet"
+       ],
+       [
+        "https:\/\/www.idefix.com\/scooter-paten-kaykay-c-7709",
+        "Scooter, Paten, Kaykay"
+       ],
+       [
+        "https:\/\/www.idefix.com\/outdoor-ayakkabi-botlar-c-7707745650",
+        "Spor, Outdoor Ayakkabılar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/outdoor-giyim-c-7707962490",
+        "Spor Giyim, Aksesuar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/plaj-deniz-havuz-c-7708",
+        "Plaj, Deniz, Havuz"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kamp-ve-kampcilik-malzemeleri-c-7705",
+        "Kamp ve Kampçılık Malzemeleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/spor-ekipman-aksesuar-c-7710",
+        "Spor Ekipman, Aksesuar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sporcu-besinleri-gida-takviyeleri-c-7711",
+        "Sporcu Supplement ve Besinleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/avcilik-ve-aticilik-c-7702",
+        "Avcılık ve Balıkçılık"
+       ],
+       [
+        "https:\/\/www.idefix.com\/outdoor-optik-c-7707690860",
+        "Outdoor Optik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tekne-c-7713",
+        "Tekne"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cadir-c-7705135360",
+        "Çadır"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kamp-sandalyesi-c-770573348",
+        "Kamp Sandalyesi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kamp-masasi-c-770596485",
+        "Kamp Masası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/termos-mataralar-c-770532183",
+        "Termos"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sisme-yataklar-c-7705913040",
+        "Şişme Yataklar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/pusulalar-c-770547418",
+        "Pusulalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/uyku-matlari-c-770520763",
+        "Uyku Matları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/outdoor-cantalar-c-7705531530",
+        "Outdoor Çantalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cakilar-bicaklar-c-7705287400",
+        "Çakılar, Bıçaklar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yuruyus-batonlari-ve-aksesuarlari-c-770525791",
+        "Yürüyüş Batonları ve Aksesuarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/uyku-tulumu-ve-astarlari-c-770534571",
+        "Uyku Tulumu ve Astarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kamp-mutfagi-c-7705346210",
+        "Kamp Mutfağı Aksesuarları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/buzluk-sogutucu-c-770547692",
+        "Kamp Buzluk, Soğutucular"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kamp-setleri-c-770563902",
+        "Kamp Setleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tasinabilir-tuvaletler-ve-duslar-c-7705789520",
+        "Taşınabilir Tuvaletler ve Duşlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ilk-yardim-hayatta-kalma-malzemeleri-c-770516360",
+        "İlk Yardım, Hayatta Kalma Malzemeleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yapi-market-bahce-b-53",
+        "Yapı Market, Bahçe, Oto"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-mobilyalari-c-5301112460",
+        "Bahçe Mobilyaları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tasitlar-c-99",
+        "Taşıtlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/oto-lastikler-c-990243104",
+        "Lastik Bulucu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/banyo-c-5302",
+        "Banyo"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yapi-market-c-5303",
+        "Yapı Market"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-c-5301",
+        "Bahçe"
+       ],
+       [
+        "https:\/\/www.idefix.com\/batarya-musluk-c-5302252000",
+        "Batarya, Musluk"
+       ],
+       [
+        "https:\/\/www.idefix.com\/elektrikli-el-aletleri-c-5303500630",
+        "Elektrikli El Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/enerji-sistemleri-c-5303400930",
+        "Enerji Sistemleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-makineleri-c-5301271180",
+        "Bahçe Makineleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/guvenlik-c-5303717190",
+        "Güvenlik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mangal-ve-barbekuler-c-5301334740",
+        "Mangal ve Barbeküler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dus-sistemleri-c-5302631990",
+        "Duş Sistemleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yapi-market-bahce-c-53?999999=20000266",
+        "Bosch"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yapi-market-bahce-c-53?999999=20000603",
+        "Einhell"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yapi-market-bahce-c-53?999999=20000522",
+        "Dewalt"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-aydinlatma-c-5301714910",
+        "Bahçe Aydınlatma"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-dekorasyon-c-5301252590",
+        "Bahçe Dekorasyon"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-el-aletleri-c-5301161950",
+        "Bahçe El Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-kovucular-c-5301694010",
+        "Bahçe Kovucular"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bahce-sulama-c-5301153320",
+        "Bahçe Sulama"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cicek-bitki-yetistirme-c-5301431920",
+        "Çiçek, Bitki Yetiştirme"
+       ],
+       [
+        "https:\/\/www.idefix.com\/havuz-urunleri-c-5301635530",
+        "Havuz Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kozmetik-kisisel-bakim-b-44",
+        "Kozmetik ve Kişisel Bakım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kozmetik-c-4403",
+        "Kozmetik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tiras-bicaklari-ve-yedekleri-c-440213328",
+        "Tıraş Bıçakları ve Yedekleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gida-takviyesi-ve-vitamin-c-4404244654",
+        "Gıda Takviyesi ve Vitamin"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sac-bakim-urunleri-c-4402967780",
+        "Saç Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kisisel-bakim-c-4402",
+        "Kişisel Bakım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/makyaj-c-4403543800",
+        "Makyaj"
+       ],
+       [
+        "https:\/\/www.idefix.com\/agiz-bakim-c-4402630750",
+        "Ağız Bakım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/medikal-ve-saglik-urunleri-c-4404",
+        "Medikal ve Sağlık Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/aile-planlamasi-cinsel-saglik-c-4402606060",
+        "Aile Planlaması, Cinsel Sağlık"
+       ],
+       [
+        "https:\/\/www.idefix.com\/roll-on-ve-stick-c-440322972",
+        "Roll on ve Stick"
+       ],
+       [
+        "https:\/\/www.idefix.com\/parfum-ve-deodorant-c-4403992550",
+        "Parfüm, Deodorant"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kozmetik-kisisel-bakim-c-44?999999=20018371%2C20046994%2C20000677%2C20026646%2C20026996%2C1001518%2C20031543%2C20043609",
+        "Favori Markalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gunes-urunleri-c-4403980570",
+        "Güneş Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kadin-pedleri-hijyen-urunleri-c-4402527000",
+        "Kadın Pedleri, Hijyen Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/cilt-bakim-c-4403999870",
+        "Cilt Bakım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kore-kozmetik-l-42012",
+        "Kore Cilt Bakım"
+       ],
+       [
+        "https:\/\/www.idefix.com\/masaj-aletleri-c-4402994529",
+        "Masaj Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/maskara-c-440319818",
+        "Maskara"
+       ],
+       [
+        "https:\/\/www.idefix.com\/rujlar-c-440344872",
+        "Rujlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/fondoten-c-440312986",
+        "Fondöten"
+       ],
+       [
+        "https:\/\/www.idefix.com\/pudra-c-440320912",
+        "Pudra"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kapatici-c-440344466",
+        "Kapatıcı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bb-kremler-c-440367703",
+        "BB Kremler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/aydinlaticilar-c-440372226",
+        "Aydınlatıcılar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/alliklar-c-440384643",
+        "Allıklar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/goz-fari-c-440367673",
+        "Göz Farı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/eyeliner-c-440320069",
+        "Eyeliner"
+       ],
+       [
+        "https:\/\/www.idefix.com\/goz-kalemi-c-440340827",
+        "Göz Kalemi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/goz-makyaj-temizleyiciler-c-440311551",
+        "Göz Makyaj Temizleyiciler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kas-kalemi-kas-fari-c-440324849",
+        "Kaş Kalemi, Kaş Farı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dudak-kalemleri-c-440368473",
+        "Dudak Kalemleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/makyaj-firca-ve-aplikatorleri-c-440388505",
+        "Makyaj Fırça ve Aksesuarlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/oje-c-440370554",
+        "Oje"
+       ],
+       [
+        "https:\/\/www.idefix.com\/supermarket-b-88",
+        "Süpermarket, Gıda, Temizlik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ev-temizlik-c-8802",
+        "Deterjan ve Temizlik Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-mamasi-c-8801891530",
+        "Bebek Beslenme"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gida-c-8803",
+        "Gıda"
+       ],
+       [
+        "https:\/\/www.idefix.com\/icecek-c-8804",
+        "İçecekler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/atistirmalik-c-8803813950",
+        "Atıştırmalık"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yag-ve-sos-c-8803833730",
+        "Yağ ve Sos"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sarkuteri-c-8803302880",
+        "Şarküteri Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kagit-urunleri-c-8802264090",
+        "Kağıt Ürünleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mutfak-sarf-malzemeleri-c-8802914890",
+        "Mutfak Sarf Malzemesi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-bezleri-c-880181288",
+        "Bebek Bezleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-islak-mendilleri-c-880155320",
+        "Bebek Islak Mendilleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mayo-bebek-bezi-c-880113515",
+        "Mayo Bebek Bezleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hobi-kultur-b-33",
+        "Hobi, Kitap, Müzik, Kırtasiye"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kitap-kultur-c-3307",
+        "Kitap"
+       ],
+       [
+        "https:\/\/www.idefix.com\/dergi-c-3307876202",
+        "Dergi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/muzik-aletleri-c-3311",
+        "Müzik Aletleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kirtasiye-c-3305",
+        "Kırtasiye"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ofis-ekipmanlari-ve-aksesuarlar-c-3305104670",
+        "Ofis"
+       ],
+       [
+        "https:\/\/www.idefix.com\/plak-c-3310876750",
+        "Plak"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sanatsal-boya-ve-malzeme-c-3304484990",
+        "Hobi ve Sanatsal Ürünler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/puzzle-yapboz-c-3301663760",
+        "Puzzle, Yapboz"
+       ],
+       [
+        "https:\/\/www.idefix.com\/muzik-c-3310",
+        "Müzik"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hediyelik-urunler-c-3303",
+        "Hediyelik Ürünler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/piyanolar-c-331134495",
+        "Piyano"
+       ],
+       [
+        "https:\/\/www.idefix.com\/gitarlar-c-3311810660",
+        "Gitarlar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kutu-oyunu-c-3301113130",
+        "Kutu Oyunu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/model-arac-c-330128163",
+        "Model Araç"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hobi-kultur-c-33?999999=1000360%2C1000132%2C20030081%2C20023940%2C1001665%2C1001294%2C11010045%2C1002142%2C1000862%2C20000682%2C1002407%2C1000093%2C1001877%2C1001716",
+        "Popüler Markalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/okul-canta-ve-kalem-kutu-c-3305446440",
+        "Okul Çanta ve Kalem Kutu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kalem-ve-yazi-c-3305528260",
+        "Kalem ve Yazı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/okul-aktivite-ve-boya-c-3305510680",
+        "Okul Aktivite ve Boya"
+       ],
+       [
+        "https:\/\/www.idefix.com\/defter-ve-ajanda-c-3305351950",
+        "Defter ve Ajanda"
+       ],
+       [
+        "https:\/\/www.idefix.com\/yazi-tahtasi-ve-pano-c-3305105340",
+        "Yazı Tahtası ve Pano"
+       ],
+       [
+        "https:\/\/www.idefix.com\/sinif-ve-laboratuvar-malzemesi-c-3305247810",
+        "Sınıf ve Laboratuvar Malzemesi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/okul-defteri-c-3305796810",
+        "Okul Defteri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/anaokulu-cantasi-c-330544315",
+        "Anaokulu Çantası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ilkogretim-cantasi-c-330530370",
+        "İlköğretim Çantası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kalem-kutusu-c-330510085",
+        "Kalem Kutusu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/beslenme-cantasi-c-330598500",
+        "Beslenme Çantası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/okul-suluk-matara-c-330564234",
+        "Okul Suluk, Matara"
+       ],
+       [
+        "https:\/\/www.idefix.com\/lise-ve-universite-cantasi-c-330510699",
+        "Lise ve Üniversite Çantası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/beslenme-kabi-kutusu-c-330595900",
+        "Beslenme Kabı, Kutusu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/proje-ve-resim-cantasi-c-330557189",
+        "Proje ve Resim Çantası"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ogrenci-klasoru-c-330580930",
+        "Öğrenci Klasörü"
+       ],
+       [
+        "https:\/\/www.idefix.com\/mouselar-c-230232103",
+        "Mouselar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/logitech-1001137",
+        "Logitech"
+       ],
+       [
+        "https:\/\/www.idefix.com\/grup-alisverisi-firsatlari-gl-130661",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/satici\/trendxhome-11212",
+        "trendxhome"
+       ],
+       [
+        "https:\/\/www.idefix.com\/steelseries-qck-large-gaming-oyun-mouse-pad-p-1433435#sortId=1433435",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/steelseries-qck-large-gaming-oyun-mouse-pad-p-1433435",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mk120-920-002560-kablolu-klavye-mouse-seti-p-411538#sortId=411538",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mk120-920-002560-kablolu-klavye-mouse-seti-p-411538",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/coverzone-retro-daktilo-klavye-bluetooth-24g-standli-yuvarlak-tuslu-ergonomik-sessiz-ajazz-af84-p-14822917#sortId=14822917",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/coverzone-retro-daktilo-klavye-bluetooth-24g-standli-yuvarlak-tuslu-ergonomik-sessiz-ajazz-af84-p-14822917",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/asus-rog-strix-scope-rx-red-switch-ip57-su-gecirmez-toza-dayanikli-tr-optik-mekanik-gaming-klavye-p-5291443#sortId=5291443",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/asus-rog-strix-scope-rx-red-switch-ip57-su-gecirmez-toza-dayanikli-tr-optik-mekanik-gaming-klavye-p-5291443",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/asus-p507-rog-gladius-ii-core-aura-sync-rgb-oyuncu-mouse-p-4500055#sortId=4500055",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/asus-p507-rog-gladius-ii-core-aura-sync-rgb-oyuncu-mouse-p-4500055",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamebooster-g23b-enigma-tkl-rainbow-aydinlatmali-red-switch-siyah-mekanik-gaming-klavye-p-12289432#sortId=12289432",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamebooster-g23b-enigma-tkl-rainbow-aydinlatmali-red-switch-siyah-mekanik-gaming-klavye-p-12289432",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamepower-calypso-v2-rgb-optik-su-ve-toza-dayanikli-mekanik-blue-switch-usb-diy-gaming-klavye-p-2096493#sortId=2096493",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamepower-calypso-v2-rgb-optik-su-ve-toza-dayanikli-mekanik-blue-switch-usb-diy-gaming-klavye-p-2096493",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dell-q-trk-kb216-80-adhq-multimedia-klavye-p-1357871#sortId=1357871",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dell-q-trk-kb216-80-adhq-multimedia-klavye-p-1357871",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/targus-tbb943gl-modern-klasik-156-inc-notebook-laptop-sirt-cantasi-siyah-p-3146477#sortId=3146477",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/targus-tbb943gl-modern-klasik-156-inc-notebook-laptop-sirt-cantasi-siyah-p-3146477",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/acer-aspire-lite-al15-32p-intel-celeron-n4500-8gb-256gb-156-fhd-nxj9sey001-dizustu-bilgisayar-p-20807417#sortId=20807417",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/acer-aspire-lite-al15-32p-intel-celeron-n4500-8gb-256gb-156-fhd-nxj9sey001-dizustu-bilgisayar-p-20807417",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mk295-silent-siyah-kablosuz-klavye-mouse-seti-p-503400#sortId=503400",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mk295-silent-siyah-kablosuz-klavye-mouse-seti-p-503400",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/asus-tuf-gaming-a16-fa607nuq-rl048-gaming-amd-ryzen-7-170-16gb-512gb-ssd-rtx-4050-6gb-16-fhd-fdos-p-28357989#sortId=28357989",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/asus-tuf-gaming-a16-fa607nuq-rl048-gaming-amd-ryzen-7-170-16gb-512gb-ssd-rtx-4050-6gb-16-fhd-fdos-p-28357989",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/razer-basilisk-v3-pro-35k-beyaz-focus-pro-35k-gen-2-sensor-rgb-kablosuz-gaming-mouse-rz01-05240200-r3g1-p-10248917#sortId=10248917",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/razer-basilisk-v3-pro-35k-beyaz-focus-pro-35k-gen-2-sensor-rgb-kablosuz-gaming-mouse-rz01-05240200-r3g1-p-10248917",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/a4-tech-xl-750bh-3600dpi-7-tus-desenli-lazer-gaming-mouse-p-6502998#sortId=6502998",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/a4-tech-xl-750bh-3600dpi-7-tus-desenli-lazer-gaming-mouse-p-6502998",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mk345-kablosuz-klavye-mouse-set-p-2723586#sortId=2723586",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mk345-kablosuz-klavye-mouse-set-p-2723586",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/lenovo-ideapad-slim-3-intel-core-i5-13420h-8gb-512gb-ssd-windows-11-home-153-tasinabilir-bilgisayar-83k10016tr-p-10847227#sortId=10847227",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/lenovo-ideapad-slim-3-intel-core-i5-13420h-8gb-512gb-ssd-windows-11-home-153-tasinabilir-bilgisayar-83k10016tr-p-10847227",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamepower-lyra-60m-rgb-tkl-red-switch-kablolu-klavye-beyaz-p-11541080#sortId=11541080",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/gamepower-lyra-60m-rgb-tkl-red-switch-kablolu-klavye-beyaz-p-11541080",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dell-460-bdss-16-ecoloop-notebook-sirt-cantasi-p-3359323#sortId=3359323",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dell-460-bdss-16-ecoloop-notebook-sirt-cantasi-p-3359323",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/hawk-gaming-hm20-superglass-cam-mousepad-beyaz-p-20716845#sortId=20716845",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/hawk-gaming-hm20-superglass-cam-mousepad-beyaz-p-20716845",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dvers-su-gecirmez-fermuar-detayli-156-161-169-inc-uyumlu-siyah-sirt-cantasi-p-18041777#sortId=18041777",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dvers-su-gecirmez-fermuar-detayli-156-161-169-inc-uyumlu-siyah-sirt-cantasi-p-18041777",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/apple-magic-mouse-black-multitouch-surface-usb-c-mxk63zea-p-12956720#sortId=12956720",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/apple-magic-mouse-black-multitouch-surface-usb-c-mxk63zea-p-12956720",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m240-sessiz-kompakt-kablosuz-bluetooth-mouse-siyah-p-800018#sortId=800018",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m240-sessiz-kompakt-kablosuz-bluetooth-mouse-siyah-p-800018",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m650-signature-910-006253-siyah-sessiz-kucuk-boy-sag-el-kablosuz-mouse-p-503336#sortId=503336",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m650-signature-910-006253-siyah-sessiz-kucuk-boy-sag-el-kablosuz-mouse-p-503336",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m720-triathlon-multi-device-mouse-910-004-p-14029126#sortId=14029126",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m720-triathlon-multi-device-mouse-910-004-p-14029126",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-anywhere-3s-kompakt-8000-dpi-optik-sensorlu-sessiz-bluetooth-kablosuz-mouse-pembe-p-800067#sortId=800067",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-anywhere-3s-kompakt-8000-dpi-optik-sensorlu-sessiz-bluetooth-kablosuz-mouse-pembe-p-800067",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007459-m196-siyah-bluetooth-mouse-p-6548221#sortId=6548221",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007459-m196-siyah-bluetooth-mouse-p-6548221",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mx-master-4-kablosuz-mouse-grafit-gri-p-23715547#sortId=23715547",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mx-master-4-kablosuz-mouse-grafit-gri-p-23715547",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m330-silent-plus-910-004909-siyah-sessiz-optik-kablosuz-mouse-p-381224#sortId=381224",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m330-silent-plus-910-004909-siyah-sessiz-optik-kablosuz-mouse-p-381224",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-ergo-s-gelismis-kablosuz-trackball-siyah-mouse-910-007260-p-6312760#sortId=6312760",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-ergo-s-gelismis-kablosuz-trackball-siyah-mouse-910-007260-p-6312760",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m185-910-002235-gri-optik-kablosuz-mouse-p-503251#sortId=503251",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m185-910-002235-gri-optik-kablosuz-mouse-p-503251",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-vertical-910-005448-dikey-sarjli-ergonomik-optik-kablosuz-mouse-p-600103#sortId=600103",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-mx-vertical-910-005448-dikey-sarjli-ergonomik-optik-kablosuz-mouse-p-600103",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m171-usb-alicili-kablosuz-kompakt-mouse-siyah-p-381272#sortId=381272",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m171-usb-alicili-kablosuz-kompakt-mouse-siyah-p-381272",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-lift-910-006478-pembe-dikey-sessiz-ergonomik-optik-kablosuz-mouse-p-503346#sortId=503346",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-lift-910-006478-pembe-dikey-sessiz-ergonomik-optik-kablosuz-mouse-p-503346",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m325s-siyah-kablosuz-mouse-910-006813-p-13346459#sortId=13346459",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m325s-siyah-kablosuz-mouse-910-006813-p-13346459",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007014-m350s-pebble-2-pembe-bluetooth-optik-mouse-p-1095085#sortId=1095085",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-910-007014-m350s-pebble-2-pembe-bluetooth-optik-mouse-p-1095085",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m220-sessiz-kompakt-kablosuz-mouse-siyah-p-381213#sortId=381213",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/logitech-m220-sessiz-kompakt-kablosuz-mouse-siyah-p-381213",
+        ""
+       ]
+      ],
+      "git": []
      }
     }
    ]
