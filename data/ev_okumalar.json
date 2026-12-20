@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-20T14:35:36+03:00",
+  "ts": "2026-12-20T14:37:11+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 10
+  "okunan": 20
  },
  "okumalar": {
   "ara|T1514221135100|hepsiburada": {
@@ -701,6 +701,1632 @@
        [
         "https:\/\/www.pttavm.com\/muzik-aletleri-c-4100",
         "Müzik Enstrümanları"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|T1514221135100|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100",
+   "ts": "2026-12-20T14:35:49+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T1514221135100 Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=T1514221135100\",\n        \"name\": \"T1514221135100\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hills Science Plan Prescription Diet Urinary Care C\/D Multicare Stress Tavuklu Kedi Kuru Maması 1.5 KG\" ,\n    \"brand\": \" Hills Science Plan\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413108\/784413108_0_MC\/7eec1feb02c4462592181a472de1fc89.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1750.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hills-science-plan-prescription-diet-urinary-care-cd-multicare-stress-tavuklu-kedi-kuru-mamasi-15-kg-p-784413108\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hills Science Plan Prescription Diet C\/D Multi Stress Urinary Care Okyanus Balıklı Kedi Maması 1.5 KG\" ,\n    \"brand\": \" Hills Science Plan\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413132\/784413132_0_MC\/f230972dbb5844e0a61b37cff42b6a79.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1750.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hills-science-plan-prescription-diet-cd-multi-stress-urinary-care-okyanus-balikli-kedi-mamasi-15-kg-p-784413132\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Markapet Hill'S Prescription Diet Gastrointestinal Biome Digestive\/Fibre Care Tavuklu Kedi Kuru Maması 3 KG\" ,\n    \"brand\": \"Markapet\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413134\/784413134_0_MC\/512439d721074d16a757b67efc2cc3c7.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 3950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/markapet-hills-prescription-diet-gastrointestinal-biome-digestivefibre-care-tavuklu-kedi-kuru-mamasi-3-kg-p-784413134\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Dell 4CP7W QLogic 2692 HBA BK3210407-91 QLE2692 Dual-Port 16 GB SFP + FH FC PCIe Host Bus Adapter\" ,\n    \"brand\": \"Dell\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/785232716\/785232716_0_MC\/1a593d1eff6e47fb843440c8cbdfe823.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 37821.6,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/dell-4cp7w-qlogic-2692-hba-bk3210407-91-qle2692-dual-port-16-gb-sfp-fh-fc-pcie-host-bus-adapter-p-785232716\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hills Science Plan Prescription Diet L\/D Liver Care Tavuklu Kedi Kuru Maması 1.5 KG\" ,\n    \"brand\": \" Hills Science Plan\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413111\/784413111_0_MC\/fcab2f40ed49475cb4350e220b9b837b.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1890.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hills-science-plan-prescription-diet-ld-liver-care-tavuklu-kedi-kuru-mamasi-15-kg-p-784413111\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hills Science Plan Prescription Diet Kidney Care K\/D Tavuklu Kedi Kuru Maması 3 KG\" ,\n    \"brand\": \" Hills Science Plan\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413126\/784413126_0_MC\/cccd01991b564d4f9146800381339991.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 3950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hills-science-plan-prescription-diet-kidney-care-kd-tavuklu-kedi-kuru-mamasi-3-kg-p-784413126\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"T&G TG518 FM Radyolu Bluetooth Hoparlör\" ,\n    \"brand\": \"T&G\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/781051671\/781051671_0_MC\/e993e85ac99d40ed8d97044761ef9d74.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1077.9,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/tg-tg518-fm-radyolu-bluetooth-hoparlor-p-781051671\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hills Science Plan Hill'S Prescription Diet Kidney Care K\/D Somon Balıklı Kedi Maması 1.5 KG\" ,\n    \"brand\": \" Hills Science Plan\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413148\/784413148_0_MC\/5a26df21a2ab4392a5726c57134f1d27.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hills-science-plan-hills-prescription-diet-kidney-care-kd-somon-balikli-kedi-mamasi-15-kg-p-784413148\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hills Science Plan Prescription Diet Metabolic Weight Loss & Maintenance Tavuklu Kedi Kuru Maması 3 KG\" ,\n    \"brand\": \" Hills Science Plan\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413125\/784413125_0_MC\/c3b27b69918a42bcbb8b064d730da315.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 3950.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hills-science-plan-prescription-diet-metabolic-weight-loss-maintenance-tavuklu-kedi-kuru-mamasi-3-kg-p-784413125\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"T2 GTA 5 Premium Edition Xbox One Oyun\" ,\n    \"brand\": \"T2\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/125088362\/125088362_0_MC\/44106923.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2699.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/t2-gta-5-premium-edition-xbox-one-oyun-p-125088362\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Skil Set-15 Skil XP 3080CA Akülü Matkap Vidalama-Skil 3136AA 2.0Ah LI - 2.4A Şarj Cihazı Promo\" ,\n    \"brand\": \"Skil\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784574689\/784574689_0_MC\/50cbf07cdd2c4891ae91ab3e00beda57.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13100.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/skil-set-15-skil-xp-3080ca-akulu-matkap-vidalama-skil-3136aa-20ah-li-24a-sarj-cihazi-promo-p-784574689\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Samsung T7 MU-PC2T0T\/WW 2 TB Taşınabilir SSD\" ,\n    \"brand\": \"Samsung\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784952269\/784952269_0_MC\/b115c2cd6611432eab842a7ff7292c6f.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"availability\": \"https:\/\/schema.org\/InStock\",\n    \n    \"price\": 26509.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/samsung-t7-mu-pc2t0tww-2-tb-tasinabilir-ssd-p-784952269\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Hp-E MSA 2070 S1H41AR 16 Gbps Fiber Channel 12x3.5 inç LFF Dual Controller SAN Storage Veri Depolama Ünitesi\" ,\n    \"brand\": \"Hp-E\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786121566\/786121566_0_MC\/d6039278198e4ebbbf7e80531698be48.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 631828.8,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/hp-e-msa-2070-s1h41ar-16-gbps-fiber-channel-12x35-lff-dual-controller-san-storage-veri-depolama-unitesi-p-786121566\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Makita DLX6068PT DHP453Z DTD152Z DSS611Z DJV180Z DHR202Z DML802Z Akülü Set\" ,\n    \"brand\": \"Makita\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784574195\/784574195_0_MC\/9ba48b6c470440ce99b8d7ca8c57dd5e.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 78200.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/makita-dlx6068pt-dhp453z-dtd152z-dss611z-djv180z-dhr202z-dml802z-akulu-set-p-784574195\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Skil Set-25 Skil Powertools 3551CA Akülü Daire Testere 165 MM - Skil 3136AA 2.0Ah Li - 2.4A Şarj Cihazı Promo\" ,\n    \"brand\": \"Skil\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784574648\/784574648_0_MC\/73a4602ab3db4b98810a2de7aa07ade6.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 11100.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/skil-set-25-skil-powertools-3551ca-akulu-daire-testere-165-mm-skil-3136aa-20ah-li-24a-sarj-cihazi-promo-p-784574648\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Cisco GBIC WS-G5486 1000Base-LX 1300nm LASER PN 30-0703-01 30-0703-02 Transceiver\" ,\n    \"brand\": \"Cisco\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/785233683\/785233683_0_MC\/a96e3bde0bd6483e8a540f1d622a5024.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2580.6,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/cisco-gbic-ws-g5486-1000base-lx-1300nm-laser-pn-30-0703-01-30-0703-02-transceiver-p-785233683\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Dell PowerEdge R660 2xİntel Xeon Gold 6548Y 128GB (2x64GB) 3x480GB SSD H755 10xSFF 4x1GbE 1x10\/25GbE SFP28 1x32G Fiber Channel\" ,\n    \"brand\": \"Dell\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/791340621\/791340621_0_MC\/b7110feaa1414c0ba3da2371171ffdd0.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1122561.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/dell-poweredge-r660-2xintel-xeon-gold-6548y-128gb-2x64gb-3x480gb-ssd-h755-10xsff-4x1gbe-1x1025gbe-sfp28-1x32g-fiber-channel-p-791340621\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Plaisir Care Urinary Balıklı İdrar Yolu Sağlığı Destekleyici Yetişkin Kedi Konservesi 85 GR\" ,\n    \"brand\": \"Plaisir\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784413167\/784413167_0_MC\/6040c64634864a549f6f93c00682a1ce.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 229.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/plaisir-care-urinary-balikli-idrar-yolu-sagligi-destekleyici-yetiskin-kedi-konservesi-85-gr-p-784413167\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Dell 0CNXPV V0TFD 0V0TFD 24HF9 024HF9 04N7V0 04N7V0 16 TB 7.2 K 12 G NL SAS 512e 3.5 inç Sunucu Harddisk\" ,\n    \"brand\": \"Dell\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784957493\/784957493_0_MC\/b0e0144c51cf4b4981184042267cff52.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 44925.9,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/dell-0cnxpv-v0tfd-0v0tfd-24hf9-024hf9-04n7v0-04n7v0-16-tb-72-k-12-g-nl-sas-512e-35-sunucu-harddisk-p-784957493\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Intel X520-SR2 Dual 2 Port 10GbE PCI-e X8 SFP + Ethernet Kartı E10G42BFSRG1P5 90E2BA8FE278 484CR E70854-008\" ,\n    \"brand\": \"Intel\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/785233716\/785233716_0_MC\/006d49f069544ea78b9acb114185f88c.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 12527.53,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/intel-x520-sr2-dual-2-port-10gbe-pci-e-x8-sfp-ethernet-karti-e10g42bfsrg1p5-90e2ba8fe278-484cr-e70854-008-p-785233716\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nAna Sayfa\nT1514221135100\n\"T1514221135100\"  için arama sonuçları\n514 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nTeknosa(4)\nBitmeyenKartuş(216)\nJOY TEKNOLOJİ(78)\nLe Balvo(77)\ninfostar(37)\nexbilisim(20)\nicatech(15)\nROBORGE(11)\nKaramelpet(10)\nDiyez Müzik Park(6)\nNetsipariş(6)\nPopüler Ev Aletleri(4)\nCG İTHALAT(4)\nonlinealisverisyap(4)\ncosmostech(2)\nKraft Online(2)\nelitstore(2)\nLowell Teknoloji(2)\nkuralay(2)\nBaşkenttekno(2)\nHepMobil(2)\nonlinekordon(2)\nTicimark(2)\nBOZDAN Teknoloji(1)\nTeknoraks(1)\nGamers Arena(1)\n10noo Digital(1)\nFujifilmtürkiye(1)\nmetroshop(1)\nEverest Outdoor(1)\nJAZZ MÜZİK(1)\nEnfito(1)\nMedyaMall(1)\nfotozeynep(1)\nKalite Toner Merkezi(1)\nTeknook(1)\nKaplantis(1)\nBatı Teknoloji(1)\nMELA MEDİKAL(1)\nKONSOL PLUS(1)\nSeycom(1)\nMakinam Avm Plus(1)\nkaraköyPazarı(1)\nGhostbastır Design(1)\nMaxnova Smart(1)\nAlt Kategoriler\nBilgisayar & Tablet  (354)\nTelefon  (86)\nEv ve Yaşam  (28)\nElektrikli Ev Aletleri  (14)\nHobi ve Eğlence  (10)\nBeyaz Eşya ve Ankastre  (5)\nKonsol, Oyun ve Oyuncu Ekipmanları  (5)\nTelevizyon, Ses ve Görüntü Sistemleri  (4)\nFotoğraf Makinesi ve Kamera  (4)\nKişisel Bakım  (3)\nSpor Outdoor  (1)\nMarka\nBK(85)\nJoyy(78)\nLe Balvo(77)\nİnfostar(37)\nPhotoink(29)\nEpson(18)\nSkil(14)\nRoborge(11)\nToshiba(10)\nDell(9)\nSharp(9)\nRicoh(8)\nHP(7)\nPluscopy(7)\nCanon(6)\nImation(6)\nHills Science Plan(6)\nPanasonic(5)\nStarfilm(4)\nPopüler(4)\nTayfun(4)\nT2(4)\nIBM(4)\nHp-E(4)\nMusedo(3)\nJBL(3)\nOKI(3)\nKyocera(3)\nXerox(2)\nT-Motor(2)\nSanta Barbara Polo Racquet Club(2)\nLexmark(2)\nSamsung(2)\nSony(2)\nBaşkenttekno(2)\nOnlinekordon(2)\nTicimark(2)\nLanikai(1)\nTherabody(1)\nWanbo(1)\nAyex(1)\nJYC(1)\nSmallRig(1)\nDevelop(1)\nKonica Minolta(1)\nInova(1)\nMicroids(1)\nIntel(1)\nCox(1)\nCrafter(1)\nElba(1)\nScheppach(1)\nMakita(1)\nPDX(1)\nKlpro(1)\nDanfoss(1)\nBrother(1)\nT&G(1)\nCisco(1)\nPosbank(1)\nOlivetti(1)\nSpira Guitars(1)\nFsp(1)\nGainward(1)\nGodex(1)\nGhostbastır Design(1)\nVGR(1)\nExergen(1)\nGestetner(1)\nMediarange(1)\nPlaisir(1)\nSuca(1)\nKaramel Pet(1)\nMarkapet(1)\nDecent(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(130)\n500 - 1000 TL arası(67)\n1.000 - 2.000 TL arası(79)\n2.000 - 5.000 TL arası(154)\n5.000 - 10.000 TL arası(26)\n10.000 – 25.000 TL arası(36)\n25.000 – 50.000 TL arası(15)\n50.000 – 75.000 TL arası(2)\n75.000 - 100.000 TL arası(1)\n100.000 TL üzeri(4)\nRenk\nSiyah (6)\nÇok Renkli (3)\nAçık Mavi (1)\nGri (1)\nKırmızı (1)\nSarı (1)\nGaranti Süresi\n2 Yıl(77)\nYok Yıl(6)\n1 Yıl(3)\nUyumlu Model\nXiaomi Mi 11 T-11 T Pro (13)\nOppo A6t (5)\nXiaomi Redmi 14C (5)\nSamsung Galaxy A53 (3)\nSamsung Galaxy A51 (2)\nSamsung Galaxy M51 (2)\nSamsung Galaxy M52 (2)\nCasio G-Shock G-8900 (1)\nCasio G-Shock G-8900 Ga-100 Ga-110 Ga-140 (1)\nOppo A38 (1)\nOppo A5 2020 (1)\nOppo A5S (1)\nOppo A6 PRO (1)\nOppo A74 (1)\nSamsung Galaxy A12 (1)\nSamsung Galaxy A13 (1)\nSamsung Galaxy A14 (1)\nSamsung Galaxy A15 (1)\nSamsung Galaxy A24 (1)\nSamsung Galaxy A25 (1)\nSamsung Galaxy A31 (1)\nSamsung Galaxy A32 (1)\nSamsung Galaxy A33 (1)\nSamsung Galaxy A34 (1)\nSamsung Galaxy A35 (1)\nSamsung Galaxy A36 (1)\nSamsung Galaxy A37 (1)\nSamsung Galaxy A50 (1)\nSamsung Galaxy A54 (1)\nSamsung Galaxy A55 (1)\nSamsung Galaxy A56 (1)\nSamsung Galaxy A57 (1)\nSamsung Galaxy A7 2018 (1)\nSamsung Galaxy M20 (1)\nSamsung Galaxy M31 (1)\nSamsung Galaxy M31s (1)\nSamsung Galaxy S23 (1)\nSamsung Galaxy S26 (1)\nVivo Y36 (1)\nXiaomi 14T-14T Pro (1)\nXiaomi 15T - 15T Pro (1)\nXiaomi 17T (1)\nXiaomi 17T Pro (1)\nXiaomi Mi 10 T (1)\nXiaomi Redmi 10 2022 (1)\nXiaomi Redmi 10C (1)\nXiaomi Redmi 12C (1)\nXiaomi Redmi 13C (1)\nXiaomi Redmi 15 (1)\nXiaomi Redmi 15C (1)\nXiaomi Redmi 8A (1)\nXiaomi Redmi 9 (1)\nXiaomi Redmi 9A (1)\nXiaomi Redmi 9C (1)\nXiaomi Redmi 9T (1)\nXiaomi Redmi Note 10 (1)\niPhone 15 Pro (1)\niPhone 15 Pro Max (1)\nModel Kodu\n407080C856 (1)\n86D647CCCD (1)\nGaranti Tipi\nİthalatçı Garantili (3)\nResmi Distribütör Garantili (1)\nDahili Sabit Disk Sürücüsü\n1.2 TB (1)\n16 TB (1)\n2.4 TB (1)\n600 GB (1)\nGaranti Tipi\nİthalatçı Garantili (294)\nResmi Distribütör Garantili (57)\nYok (1)\nUyumlu Marka\nXiaomi (35)\nSamsung (33)\nOppo (10)\nJBL (3)\nApple (2)\nBeats (2)\nVivo (1)\nSSD Kapasitesi\n2 TB (1)\n480 GB (1)\nGaranti Süresi\n2 Yıl (2)\n3 Yıl (1)\nGaranti Tipi\nResmi Distribütör Garantili (6)\nİthalatçı Garantili (3)\nRenk\nGrafit (2)\nSiyah  (2)\nŞeffaf (2)\nOyun Türü\nAksiyon, Macera (2)\nSpor (2)\nAksiyon (1)\nAnten Sayısı\nYok (2)\n1 (1)\nGaranti Süresi\n2 Yıl(5)\n1 Yıl(4)\nGaranti Tipi\nResmi Distribütör Garantili (2)\nİthalatçı Garantili (1)\nHills Science Plan Prescription Diet Urinary Care C\/D Multicare Stress Tavuklu Kedi Kuru Maması 1.5 KG\nPeşin fiyatına 2 x\n875,00 TL\n1.750 TL\nSepete Ekle\nHills Science Plan Prescription Diet C\/D Multi Stress Urinary Care Okyanus Balıklı Kedi Maması 1.5 KG\nPeşin fiyatına 2 x\n875,00 TL\n1.750 TL\nSepete Ekle\nMarkapet Hill'S Prescription Diet Gastrointestinal Biome Digestive\/Fibre Care Tavuklu Kedi Kuru Maması 3 KG\nPeşin fiyatına 2 x\n1.975,00 TL\n3.950 TL\nSepete Ekle\nDell 4CP7W QLogic 2692 HBA BK3210407-91 QLE2692 Dual-Port 16 GB SFP + FH FC PCIe Host Bus Adapter\nPeşin fiyatına 4 x\n9.455,40 TL\n37.821,60 TL\nSepete Ekle\nHills Science Plan Prescription Diet L\/D Liver Care Tavuklu Kedi Kuru Maması 1.5 KG\nPeşin fiyatına 2 x\n945,00 TL\n1.890 TL\nSepete Ekle\nHills Science Plan Prescription Diet Kidney Care K\/D Tavuklu Kedi Kuru Maması 3 KG\nPeşin fiyatına 2 x\n1.975,00 TL\n3.950 TL\nSepete Ekle\nT&G TG518 FM Radyolu Bluetooth Hoparlör\n1.077,90 TL\nSepete Ekle\nHills Science Plan Hill'S Prescription Diet Kidney Care K\/D Somon Balıklı Kedi Maması 1.5 KG\nPeşin fiyatına 2 x\n975,00 TL\n1.950 TL\nSepete Ekle\nHills Science Plan Prescription Diet Metabolic Weight Loss & Maintenance Tavuklu Kedi Kuru Maması 3 KG\nPeşin fiyatına 2 x\n1.975,00 TL\n3.950 TL\nSepete Ekle\nT2 GTA 5 Premium Edition Xbox One Oyun\n2.699 TL\nSepete Ekle\nSkil Set-15 Skil XP 3080CA Akülü Matkap Vidalama-Skil 3136AA 2.0Ah LI - 2.4A Şarj Cihazı Promo\nPeşin fiyatına 3 x\n4.366,67 TL\n13.100 TL\nSepete Ekle\nÇok Satanlar\nSamsung T7 MU-PC2T0T\/WW 2 TB Taşınabilir SSD\nPeşin fiyatına 4 x\n6.627,25 TL\n26.509 TL\nSepete Ekle\nHp-E MSA 2070 S1H41AR 16 Gbps Fiber Channel 12x3.5\" LFF Dual Controller SAN Storage Veri Depolama Ünitesi\nPeşin fiyatına 6 x\n105.304,80 TL\n631.828,80 TL\nSepete Ekle\nMakita DLX6068PT DHP453Z DTD152Z DSS611Z DJV180Z DHR202Z DML802Z Akülü Set\nPeşin fiyatına 6 x\n13.033,33 TL\n78.200 TL\nSepete Ekle\nSkil Set-25 Skil Powertools 3551CA Akülü Daire Testere 165 MM - Skil 3136AA 2.0Ah Li - 2.4A Şarj Cihazı Promo\nPeşin fiyatına 3 x\n3.700,00 TL\n11.100 TL\nSepete Ekle\nCisco GBIC WS-G5486 1000Base-LX 1300nm LASER PN 30-0703-01 30-0703-02 Transceiver\nPeşin fiyatına 2 x\n1.290,30 TL\n2.580,60 TL\nSepete Ekle\nDell PowerEdge R660 2xİntel Xeon Gold 6548Y 128GB (2x64GB) 3x480GB SSD H755 10xSFF 4x1GbE 1x10\/25GbE SFP28 1x32G Fiber Channel\nPeşin fiyatına 4 x\n280.640,25 TL\n1.122.561 TL\nSepete Ekle\nPlaisir Care Urinary Balıklı İdrar Yolu Sağlığı Destekleyici Yetişkin Kedi Konservesi 85 GR\n229 TL\nSepete Ekle\nDell 0CNXPV V0TFD 0V0TFD 24HF9 024HF9 04N7V0 04N7V0 16 TB 7.2 K 12 G NL SAS 512e 3.5\" Sunucu Harddisk\nPeşin fiyatına 6 x\n7.487,65 TL\n44.925,90 TL\nSepete Ekle\nIntel X520-SR2 Dual 2 Port 10GbE PCI-e X8 SFP + Ethernet Kartı E10G42BFSRG1P5 90E2BA8FE278 484CR E70854-008\nPeşin fiyatına 3 x\n4.175,84 TL\n12.527,53 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 26)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nWhatsApp Destek\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100",
+        "T1514221135100×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (354)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A100",
+        "Telefon (86)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (28)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (14)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (10)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A103",
+        "Beyaz Eşya ve Ankastre (5)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A119",
+        "Konsol, Oyun ve Oyuncu Ekipmanları (5)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (4)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A107",
+        "Fotoğraf Makinesi ve Kamera (4)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A118",
+        "Kişisel Bakım (3)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance%3Acategory%3A122",
+        "Spor Outdoor (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413108",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413108",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413132",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413132",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413134",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413134",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_785232716",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_785232716",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413111",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413111",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413126",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413126",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_781051671",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_781051671",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413148",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413148",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413125",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413125",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_125088362",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_125088362",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784574689",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784574689",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784952269",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784952269",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_786121566",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_786121566",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784574195",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784574195",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784574648",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784574648",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_785233683",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_785233683",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_791340621",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_791340621",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784413167",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784413167",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_784957493",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_784957493",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_1_785233716",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=T1514221135100#cmr_tab_2_785233716",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 26)"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|T1514221135100|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm",
+   "ts": "2026-12-20T14:35:59+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot prc 100 solar 39mm Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=tissot+prc+100+solar+39mm\",\n        \"name\": \"tissot prc 100 solar 39mm\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Philips Solar Bollard BGC010LED3\/730RL LED Solar Direkli Bahçe Aydınlatma\" ,\n    \"brand\": \"Philips\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784833584\/784833584_0_MC\/c9a0dd23fd2840029d87018d9b98ecff.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/philips-solar-bollard-bgc010led3730rl-led-solar-direkli-bahce-aydinlatma-p-784833584\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Philips Solar Bollard BGC010LED3\/730SL LED Solar Direkli Bahçe Aydınlatma\" ,\n    \"brand\": \"Philips\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784833585\/784833585_0_MC\/7cbdc2950ec64df3b611551fb4676ded.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/philips-solar-bollard-bgc010led3730sl-led-solar-direkli-bahce-aydinlatma-p-784833585\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Sabio Solar TriGuard 4G SIM Kartlı 10x Yakınlaştırma PTZ İnsan Algılama 4 Lensli Güneş Enerjili Güvenlik Kamerası\" ,\n    \"brand\": \"Sabio\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/781355294\/781355294_0_MC\/0de917a21f5e4c0099e19469023100a4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 8400.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/sabio-solar-triguard-4g-sim-kartli-10x-yakinlastirma-ptz-insan-algilama-4-lensli-gunes-enerjili-guvenlik-kamerasi-p-781355294\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Powermaster Sıkmalı F Konnektör Mavi Çizgili - 100 Adet\" ,\n    \"brand\": \"Powermaster\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790360270\/790360270_0_MC\/43a35e992e0841cca4a87244cb5819d4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 2519.47,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/powermaster-sikmali-f-konnektor-mavi-cizgili-100-adet-p-790360270\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Philips Solar Bollard BGC010LED2\/730SS LED Solar Bahçe Aydınlatma\" ,\n    \"brand\": \"Philips\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784833586\/784833586_0_MC\/394d15294fec4d9596502cea62fa7270.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1799.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/philips-solar-bollard-bgc010led2730ss-led-solar-bahce-aydinlatma-p-784833586\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Powermaster PM-PT30A 12V-24V 30Amper MPPT 4 USB'li Dijital Alüminyum Kasa Solar Şarj Regülatörü\" ,\n    \"brand\": \"Powermaster\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790991020\/790991020_0_MC\/8e577042b60c41aa86e798a5afc0b6aa.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 4667.25,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/powermaster-pm-pt30a-12v-24v-30amper-mppt-4-usbli-dijital-aluminyum-kasa-solar-sarj-regulatoru-p-790991020\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot P3ABR Saat\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780199121\/780199121_0_MC\/6d61d7358ad8470780da48e6d4f943db.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 11923.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-p3abr-saat-p-780199121\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot P1PDI Saat\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780199122\/780199122_0_MC\/bd25fe95601e43fda9f8d54724af28d1.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13866.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-p1pdi-saat-p-780199122\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey Tissot D10860BQYS Kadın Kol Saati\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780196533\/780196533_0_MC\/2d9f78911a0547ffaa63bc5eebba0942.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13866.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-d10860bqys-kadin-kol-saati-p-780196533\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot  Erkek Kol Saati H901aln\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780171916\/780171916_0_MC\/80e24272c230471cb43d326f12a06127.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 10732.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-erkek-kol-saati-h901aln-p-780171916\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot H455ABU Erkek Kol Saati\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780175975\/780175975_0_MC\/f627c08cfc394ff2904b3a973abb1a7a.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9979.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-h455abu-erkek-kol-saati-p-780175975\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot H198CHAN Erkek Kol Saati\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780175976\/780175976_0_MC\/07fe6c55de074df29abeee396f366ed3.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 19571.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-h198chan-erkek-kol-saati-p-780175976\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot H450AN Erkek Kol Saati  \" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780175983\/780175983_0_MC\/082fd658f1d14d8594478a2df8e08616.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 7284.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-h450an-erkek-kol-saati--p-780175983\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot H901CRBN Erkek Kol Saati\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780175992\/780175992_0_MC\/0f068f941d864a85bb0fa7d9b6c8cbe0.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 18819.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-h901crbn-erkek-kol-saati-p-780175992\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot H123CHAN Erkek Kol Saati\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780175995\/780175995_0_MC\/f6f3b46054e64f21b022631e10345eff.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 21515.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-h123chan-erkek-kol-saati-p-780175995\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot Erkek Kol Saati H1822CHAN\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780175998\/780175998_0_MC\/fc005284dad842fbaa88868bf6645c6d.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 19571.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-erkek-kol-saati-h1822chan-p-780175998\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot  Erkek Kol Saati H9010CHAN\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780176000\/780176000_0_MC\/3a7e8a5114f749e89678348627530347.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 19571.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-erkek-kol-saati-h9010chan-p-780176000\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot Erkek Kol Saati H411AS\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780176003\/780176003_0_MC\/060194ed47bb4c74960ca16651868d3a.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 6907.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-erkek-kol-saati-h411as-p-780176003\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot Erkek Kol Saati H908CHABU\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780176016\/780176016_0_MC\/4a170cbfc6584efe9755b77a0714c97f.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 19571.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-erkek-kol-saati-h908chabu-p-780176016\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Mathey-Tissot H198CHAV Erkek Kol Saati\" ,\n    \"brand\": \"Mathey-Tissot\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/780176019\/780176019_0_MC\/7ad08bf3846b44a0b7eecec8b55016c3.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 19571.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mathey-tissot-h198chav-erkek-kol-saati-p-780176019\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nAna Sayfa\ntissot prc 100 solar 39mm\n\"tissot prc 100 solar 39mm\"  için arama sonuçları\n513 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nYAKENS ENERJİ(151)\nonlitek(101)\nonlinekordon(55)\nLe Balvo(40)\nDOĞAN SAAT DÜNYASI(30)\nAntenci(17)\nGündoğdu Yapı Aydınlatma(9)\nexbilisim(9)\natesavm(8)\nUzman Teknoloji(7)\nElcobilmarket(6)\nBatı Teknoloji(6)\nBAYTEKİN(6)\nmyIPG(5)\nFOTO ÇARŞI(4)\nicatech(4)\nKaramelpet(4)\nOlympia Türkiye(3)\nPopüler Ev Aletleri(3)\nPazariçi(3)\nWERER ENERGY(3)\nNoire Coffee(3)\nTekniker Elektrik(3)\nmetroshop(2)\nRXR(2)\nFOTOKOLİK(2)\nThink24(2)\nHilal Elektrik(2)\nCG İTHALAT(2)\nkuralay(2)\nMediaCast(2)\nBideppo.com(2)\nTrai Market(2)\nSABIO(2)\nBitmeyenKartuş(1)\nTeknostore(1)\nFujifilmtürkiye(1)\nİntegra Bilgisayar(1)\nPozitif Spor(1)\nDiyez Müzik Park(1)\nMavilim Elektronik(1)\nMiniöde(1)\nNOVA FOTOĞRAF(1)\nBifoto Fotoğraf Ekipmanları(1)\ntripodfoto(1)\nLASTİKUCUZ(1)\nWoomino(1)\nNetworkTeknoloji(1)\nTonerKapında(1)\nVPBİLİSİM(1)\nAkıllıphone(1)\nLusi(1)\nGürçay Hırdavat(1)\nfotozeynep(1)\nValkyrie(1)\nRotamNet(1)\nTeknook(1)\nKampguru(1)\nonlinealisverisyap(1)\nBaşkenttekno(1)\nYEDİGÜN STORE(1)\nMakinam Avm Plus(1)\nPremier(1)\nEvocity(1)\nAlt Kategoriler\nTelefon  (237)\nEv ve Yaşam  (191)\nTelevizyon, Ses ve Görüntü Sistemleri  (26)\nBilgisayar & Tablet  (24)\nFotoğraf Makinesi ve Kamera  (10)\nBeyaz Eşya ve Ankastre  (6)\nOto & Motosiklet  (6)\nSpor Outdoor  (4)\nElektrikli Ev Aletleri  (3)\nOfis Malzeme ve Mobilyaları  (3)\nKonsol, Oyun ve Oyuncu Ekipmanları  (2)\nBrands  (2)\nHobi ve Eğlence  (1)\nMarka\nYakens Enerji(150)\nMathey-Tissot(121)\nAstakos(44)\nLe Balvo(40)\nOnlinekordon(11)\nGarmin(9)\nNoas(9)\nPowermaster(7)\nOrient(7)\nPantec(5)\nAlpsmart(5)\nIPG(5)\nElectroon(3)\nOnli(3)\nTelesin(3)\nPopüler(3)\nPhilips(3)\nWERER ENERGY(3)\nNoire(3)\nOlymkea(3)\nECA(3)\nDelibon(3)\nUgreen(2)\nAyex(2)\nDiğer(2)\nAlpsat (2)\nSwitchBot(2)\nHuawei(2)\nRXR(2)\nSGS(2)\nKeychron(2)\nO-Kam(2)\nObsbot(2)\nSabio(2)\nRuijie(1)\nZoom(1)\nAvenir(1)\nBix(1)\nHoya(1)\nCorelli(1)\nDell(1)\nDigitus(1)\nSunman(1)\nRose(1)\nK&F Concept(1)\nWellBox(1)\nH3C(1)\nInca(1)\nLenovo(1)\nPanther(1)\nKlpro(1)\nSkil(1)\nPremier(1)\nMonero(1)\nLexron(1)\nHaida(1)\nEvimdeyokyok(1)\nŞahnet(1)\nSony(1)\nPowprint(1)\nTP-Link(1)\nTayfun(1)\nPerkotek(1)\nZyxel(1)\nValkyrie(1)\nBosch(1)\nAlly(1)\nAudio(1)\nFortinet(1)\nTiandy(1)\nBaşkenttekno(1)\nTomking(1)\nBemis(1)\nHightek(1)\nImation(1)\nMhauw(1)\nEgebant(1)\nClassone(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(116)\n500 - 1000 TL arası(35)\n1.000 - 2.000 TL arası(54)\n2.000 - 5.000 TL arası(74)\n5.000 - 10.000 TL arası(84)\n10.000 – 25.000 TL arası(118)\n25.000 – 50.000 TL arası(18)\n50.000 – 75.000 TL arası(7)\n75.000 - 100.000 TL arası(2)\n100.000 TL üzeri(5)\nRenk\nSiyah (3)\nGri (1)\nGaranti Süresi\n2 Yıl(144)\nYok Yıl(55)\n3 Yıl(38)\nÇekim Mesafesi\n30 Metre (2)\n30mt (1)\nGaranti Tipi\nİthalatçı Garantili (3)\nYok (1)\nAlarm\nEvet (4)\nHayır (2)\nMikrofon\nHayır (3)\nEvet (2)\nGaranti Tipi\nÜretici Garantili (12)\nİthalatçı Garantili (12)\nResmi Distribütör Garantili (7)\nUyumlu Model\nOppo A6t (28)\nTecno Camon 50 Ultra (15)\nMichael Kors Lexington (5)\nCasio Master Of G Frogman G-Shock GWF-A1000-1A2 (4)\nMichael Kors Bradshaw (3)\nSeiko Prospex Automatic 777 (3)\nSeiko Prospex Samurai Srpb51K (3)\nSeiko Prospex Sla043J1 (3)\nHaylou Solar Neo Ls21 48 MM (2)\nHonor 100 (2)\nPatek Philippe Aquanaut 5267\/200A-001 Steel Case (2)\nPatek Philippe Nautilus 40mm Platinum Blue Dial 5711\/1P (2)\nSeiko Presage Srpb41J (2)\nTecno Spark 50 \/ 50 Pro (2)\nTissot Gentleman T127.410 (2)\nTissot Prx 35 MM (2)\nTissot Prx 40 MM (2)\nAudemars Piguet Royal Oak Offshore Chronograph 26238ST (1)\nAudemars Piguet Royal Oak Offshore Chronograph 26400SO (1)\nAudemars Piguet Royal Oak Offshore Chronograph 26420SO (1)\nCartier Santos Dumont WSSA0086 Quartz (1)\nCasio G-Shock G-8900 (1)\nCasio G-Shock G-8900 Ga-100 Ga-110 Ga-140 (1)\nCasio G-Shock Iconic DW-6900TR-1DR (1)\nFenix 7X Solar (1)\nGarmin Fore Runner 955 (1)\nGarmin Venu 2 45 MM (1)\nHonor 100 Pro (1)\nOrient Bambino Ra 40.5 MM (1)\nPatek Philippe 7010\/1G-013 Nautilus Quartz (1)\nRolex 126300 Oyster 41 Silver Stick Dial Datejust (1)\nRolex 279173 Datejust Lady Champagne Diamond Dial on Jubilee (1)\nEkran Türü\nAMOLED (2)\nIPS LCD (2)\nTFT LCD (2)\nOLED (1)\nPLS (1)\nGece Görüşü\nEvet (12)\nHayır (2)\nUyumluluk\nCanon (1)\nSony (1)\nTansiyon Ölçümü\nHayır (2)\nEvet (1)\nModel Kodu\n010-02906-21 (1)\n010-02907-21 (1)\n010-02935-00 (1)\nASTM000002X26 (1)\nASTM000003X26 (1)\nASTM000004X26 (1)\nASTM000053X26 (1)\nASTM000054X26 (1)\nASTM007156X26 (1)\nASTM007372X26 (1)\nASTM007933X26 (1)\nD10860BQYV (1)\nD411MBI (1)\nD411MBN (1)\nD709BQI (1)\nD810RA (1)\nH411AV (1)\nH452AN (1)\nH810PI (1)\nH906ANB (1)\nHB611251MAI (1)\nGaranti Tipi\nResmi Distribütör Garantili (8)\nİthalatçı Garantili (2)\nGaranti Tipi\nİthalatçı Garantili (5)\nResmi Distribütör Garantili (4)\nGaranti Süresi\n2 (2)\n1 (1)\nYok (1)\nUyumlu Marka\nBeats (44)\nOppo (28)\nTecno (17)\nGarmin (6)\nHonor (3)\nHaylou (2)\nEkran Boyutu (MM)\n50 MM (4)\n51 MM (2)\n45 MM (1)\n47 MM (1)\nGaranti Süresi (Yıl)\n2 (24)\n1 (6)\n5 (3)\nRenk\nSiyah  (9)\nŞeffaf (8)\nTuruncu (2)\nAltın  (1)\nBeyaz (1)\nGri  (1)\nLacivert  (1)\nSarı  (1)\nÇok Renkli  (1)\nArama Yapan\nHayır (7)\nEvet (1)\nGaranti Tipi\nResmi Distribütör Garantili (14)\nİthalatçı Garantili (11)\nPhilips Solar Bollard BGC010LED3\/730RL LED Solar Direkli Bahçe Aydınlatma\nPeşin fiyatına 2 x\n999,50 TL\n1.999 TL\nSepete Ekle\nPhilips Solar Bollard BGC010LED3\/730SL LED Solar Direkli Bahçe Aydınlatma\nPeşin fiyatına 2 x\n999,50 TL\n1.999 TL\nSepete Ekle\nSabio Solar TriGuard 4G SIM Kartlı 10x Yakınlaştırma PTZ İnsan Algılama 4 Lensli Güneş Enerjili Güvenlik Kamerası\nPeşin fiyatına 3 x\n2.800,00 TL\n%15\n9.900 TL\n8.400 TL\nSepete Ekle\nPowermaster Sıkmalı F Konnektör Mavi Çizgili - 100 Adet\nPeşin fiyatına 2 x\n1.259,73 TL\n2.519,47 TL\nSepete Ekle\nPhilips Solar Bollard BGC010LED2\/730SS LED Solar Bahçe Aydınlatma\nPeşin fiyatına 2 x\n899,50 TL\n1.799 TL\nSepete Ekle\nPowermaster PM-PT30A 12V-24V 30Amper MPPT 4 USB'li Dijital Alüminyum Kasa Solar Şarj Regülatörü\nPeşin fiyatına 2 x\n2.333,62 TL\n4.667,25 TL\nSepete Ekle\nMathey-Tissot P3ABR Saat\nPeşin fiyatına 3 x\n3.974,33 TL\n11.923 TL\nSepete Ekle\nMathey-Tissot P1PDI Saat\nPeşin fiyatına 3 x\n4.622,00 TL\n13.866 TL\nSepete Ekle\nMathey Tissot D10860BQYS Kadın Kol Saati\nPeşin fiyatına 3 x\n4.622,00 TL\n13.866 TL\nSepete Ekle\nMathey-Tissot Erkek Kol Saati H901aln\nPeşin fiyatına 3 x\n3.577,33 TL\n10.732 TL\nSepete Ekle\nMathey-Tissot H455ABU Erkek Kol Saati\nPeşin fiyatına 3 x\n3.326,33 TL\n9.979 TL\nSepete Ekle\nMathey-Tissot H198CHAN Erkek Kol Saati\nPeşin fiyatına 3 x\n6.523,67 TL\n19.571 TL\nSepete Ekle\nMathey-Tissot H450AN Erkek Kol Saati  \nPeşin fiyatına 3 x\n2.428,00 TL\n7.284 TL\nSepete Ekle\nMathey-Tissot H901CRBN Erkek Kol Saati\nPeşin fiyatına 3 x\n6.273,00 TL\n18.819 TL\nSepete Ekle\nMathey-Tissot H123CHAN Erkek Kol Saati\nPeşin fiyatına 4 x\n5.378,75 TL\n21.515 TL\nSepete Ekle\nMathey-Tissot Erkek Kol Saati H1822CHAN\nPeşin fiyatına 3 x\n6.523,67 TL\n19.571 TL\nSepete Ekle\nMathey-Tissot Erkek Kol Saati H9010CHAN\nPeşin fiyatına 3 x\n6.523,67 TL\n19.571 TL\nSepete Ekle\nMathey-Tissot Erkek Kol Saati H411AS\nPeşin fiyatına 3 x\n2.302,33 TL\n6.907 TL\nSepete Ekle\nMathey-Tissot Erkek Kol Saati H908CHABU\nPeşin fiyatına 3 x\n6.523,67 TL\n19.571 TL\nSepete Ekle\nMathey-Tissot H198CHAV Erkek Kol Saati\nPeşin fiyatına 3 x\n6.523,67 TL\n19.571 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 26)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nWhatsApp Destek\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm",
+        "tissot prc 100 solar…×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=T1514221135100",
+        "T1514221135100×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=910007562",
+        "910007562×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/telefon-c-100",
+        "Telefon & Aksesuar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A100",
+        "Telefon (237)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (191)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (26)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (24)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A107",
+        "Fotoğraf Makinesi ve Kamera (10)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A103",
+        "Beyaz Eşya ve Ankastre (6)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A125",
+        "Oto & Motosiklet (6)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A122",
+        "Spor Outdoor (4)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (3)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A121",
+        "Ofis Malzeme ve Mobilyaları (3)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A119",
+        "Konsol, Oyun ve Oyuncu Ekipmanları (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3ABrands",
+        "Brands (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-solar-bollard-bgc010led3730rl-led-solar-direkli-bahce-aydinlatma-p-784833584",
+        "Philips Solar Bollard BGC010LED3\/730RL LED Solar Direkli Bahçe Aydınlatma"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_784833584",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_784833584",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-solar-bollard-bgc010led3730sl-led-solar-direkli-bahce-aydinlatma-p-784833585",
+        "Philips Solar Bollard BGC010LED3\/730SL LED Solar Direkli Bahçe Aydınlatma"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_784833585",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_784833585",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/sabio-solar-triguard-4g-sim-kartli-10x-yakinlastirma-ptz-insan-algilama-4-lensli-gunes-enerjili-guvenlik-kamerasi-p-781355294",
+        "Sabio Solar TriGuard 4G SIM Kartlı 10x Yakınlaştırma PTZ İnsan Algılama 4 Lensli Güneş Enerjili Güvenlik Kamerası"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_781355294",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_781355294",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/powermaster-sikmali-f-konnektor-mavi-cizgili-100-adet-p-790360270",
+        "Powermaster Sıkmalı F Konnektör Mavi Çizgili - 100 Adet"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_790360270",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_790360270",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/philips-solar-bollard-bgc010led2730ss-led-solar-bahce-aydinlatma-p-784833586",
+        "Philips Solar Bollard BGC010LED2\/730SS LED Solar Bahçe Aydınlatma"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_784833586",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_784833586",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/powermaster-pm-pt30a-12v-24v-30amper-mppt-4-usbli-dijital-aluminyum-kasa-solar-sarj-regulatoru-p-790991020",
+        "Powermaster PM-PT30A 12V-24V 30Amper MPPT 4 USB'li Dijital Alüminyum Kasa Solar Şarj Regülatörü"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_790991020",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_790991020",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-p3abr-saat-p-780199121",
+        "Mathey-Tissot P3ABR Saat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780199121",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780199121",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-p1pdi-saat-p-780199122",
+        "Mathey-Tissot P1PDI Saat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780199122",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780199122",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-d10860bqys-kadin-kol-saati-p-780196533",
+        "Mathey Tissot D10860BQYS Kadın Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780196533",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780196533",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-erkek-kol-saati-h901aln-p-780171916",
+        "Mathey-Tissot Erkek Kol Saati H901aln"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780171916",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780171916",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-h455abu-erkek-kol-saati-p-780175975",
+        "Mathey-Tissot H455ABU Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780175975",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780175975",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-h198chan-erkek-kol-saati-p-780175976",
+        "Mathey-Tissot H198CHAN Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780175976",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780175976",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-h450an-erkek-kol-saati--p-780175983",
+        "Mathey-Tissot H450AN Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780175983",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780175983",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-h901crbn-erkek-kol-saati-p-780175992",
+        "Mathey-Tissot H901CRBN Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780175992",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780175992",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-h123chan-erkek-kol-saati-p-780175995",
+        "Mathey-Tissot H123CHAN Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780175995",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780175995",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-erkek-kol-saati-h1822chan-p-780175998",
+        "Mathey-Tissot Erkek Kol Saati H1822CHAN"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780175998",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780175998",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-erkek-kol-saati-h9010chan-p-780176000",
+        "Mathey-Tissot Erkek Kol Saati H9010CHAN"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780176000",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780176000",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-erkek-kol-saati-h411as-p-780176003",
+        "Mathey-Tissot Erkek Kol Saati H411AS"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780176003",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780176003",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-erkek-kol-saati-h908chabu-p-780176016",
+        "Mathey-Tissot Erkek Kol Saati H908CHABU"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780176016",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780176016",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/mathey-tissot-h198chav-erkek-kol-saati-p-780176019",
+        "Mathey-Tissot H198CHAV Erkek Kol Saati"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_1_780176019",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=tissot%20prc%20100%20solar%2039mm#cmr_tab_2_780176019",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=tissot%20prc%20100%20solar%2039mm%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 26)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-c-100001001041",
+        "iPhone 18 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-18-pro-max-c-100001001042",
+        "iPhone 18 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-c-100001001034",
+        "iPhone 17"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-c-100001001036",
+        "iPhone 17 Pro"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-pro-max-c-100001001037",
+        "iPhone 17 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-17-air-c-100001001035",
+        "iPhone Air"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-c-100001001029",
+        "iPhone 16"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-pro-max-c-100001001032",
+        "iPhone 16 Pro Max"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-16-plus-c-100001001030",
+        "iPhone 16 Plus"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-15-c-100001001025",
+        "iPhone 15"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/iphone-13-c-100001001017",
+        "iPhone 13"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/cep-telefonu-c-100001",
+        "Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ios-telefon-c-100001001",
+        "iPhone"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/yenilenmis-cep-telefonu-c-124001001",
+        "Yenilenmiş Telefon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/android-telefon-c-100001002",
+        "Android Telefonlar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-cep-telefonu-bc-100001",
+        "Samsung Cep Telefonu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyonlar-c-101001",
+        "Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/lg-televizyonlar-bc-101001",
+        "LG Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/samsung-televizyon-bc-101001",
+        "Samsung Televizyon"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/televizyon-c-101001?s=%3Arelevance%3Aekran_boyutu_101-CLS-2100%3A65%2Bin%25C3%25A7%2B%2B",
+        "65 inç TV"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/akilli-saat-c-100004001",
+        "Akıllı Saat"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/bluetooth-kulaklik-c-10000601",
+        "Bluetooth Kulaklık"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|T1514221135100|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100",
+   "ts": "2026-12-20T14:36:09+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"T1514221135100\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"EPSON C13T03P14A (T110) Kartuş M1100 M112 Mürekkep baskı Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_171563550\",\"offers\":{\"@type\":\"Offer\",\"price\":1221.7,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_epson-c13t03p14a-t110-kartus-m1100-m112-murekkep-baski-murekkep-siyah-158669480.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"EPSON C13T06C (112) 70 ml Mürekkep baskı Sarı\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_173580189\",\"offers\":{\"@type\":\"Offer\",\"price\":2000,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_epson-1224150-outlet-c13t06c-112-70ml-sari-murekkep-murekkep-baski-murekkep-sari-173580093.html\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"CELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_185403017\",\"offers\":{\"@type\":\"Offer\",\"price\":899,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_cellularline-flexy-100w-usb-c-to-usb-c-orgulu-hizli-sarj-kablosu-beyaz-1257459.html\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"CELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Mor\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_185402066\",\"offers\":{\"@type\":\"Offer\",\"price\":899,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_cellularline-flexy-100w-usb-c-to-usb-c-orgulu-hizli-sarj-kablosu-mor-1257460.html\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"CELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_185401771\",\"offers\":{\"@type\":\"Offer\",\"price\":899,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_cellularline-flexy-100w-usb-c-to-usb-c-orgulu-hizli-sarj-kablosu-siyah-1257461.html\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"CELLULARLINE Flexy 60 W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_185403296\",\"offers\":{\"@type\":\"Offer\",\"price\":799,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_cellularline-flexy-60-w-usb-c-to-usb-c-orgulu-hizli-sarj-kablosu-beyaz-1257456.html\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"CELLULARLINE Flexy 60 W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_185403674\",\"offers\":{\"@type\":\"Offer\",\"price\":799,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_cellularline-flexy-60-w-usb-c-to-usb-c-orgulu-hizli-sarj-kablosu-siyah-1257458.html\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"EPSON 103 EcoTank 65 ml C13T00S34A Lazer baskı Kırmızı\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_175611651\",\"offers\":{\"@type\":\"Offer\",\"price\":810,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_epson-103-ecotank-65-ml-c13t00s34a-lazer-baski-kirmizi-175611513.html\"}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"TTEC 2DK40B  USB-C - Lightning Hızlı Şarj Kablosu 150cm  Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_88773595\",\"offers\":{\"@type\":\"Offer\",\"price\":499,\"priceCurrency\":\"TRY\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":1,\"reviewCount\":1},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_ttec-type-c-lightning-hizli-sarj-kablosu-150cm-beyaz-1218382.html\"}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"PHILIPS DLC5531C\/00 USB-C to USB-C Örgülü 480 Mbps, 1 Metre Hızlı Şarj ve Data Kablosu Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_179676564\",\"offers\":{\"@type\":\"Offer\",\"price\":299,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_philips-dlc5531c00-usb-c-to-usb-c-orgulu-480-mbps-1-metre-hizli-sarj-ve-data-kablosu-siyah-179676381.html\"}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"VOLTME C2026 Moss 60W CTC 1.8 m 3A Şarj Kablosu Beyaz\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_149937758\",\"offers\":{\"@type\":\"Offer\",\"price\":277,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_voltme-c2026-moss-60w-ctc-18-m-3a-sarj-kablosu-beyaz-1243034.html\"}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"EPSON C13T06C24A (112) Kartuş 6.000 Sayfa Mürekkep baskı Mavi\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_171564483\",\"offers\":{\"@type\":\"Offer\",\"price\":1423.2,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_epson-c13t06c24a-112-kartus-6000-sayfa-murekkep-baski-murekkep-mavi-153906770.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nMediaMarkt’ta Randevulu Hizmetler\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\nT1514221135100 için 12 arama sonucu\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nEPSON C13T03P14A (T110) Kartuş M1100 M112 Mürekkep baskı Siyah\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺1.221,70\n₺1221,70\n\n(birim fiyat = ₺1.221,70)\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat netsiparis\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nEPSON C13T06C (112) 70 ml Mürekkep baskı Sarı\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺2.000,–\n₺2000,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺666,67\n\nSatış ve sevkiyat akkasofistuketim\n\ndeğerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nCELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺899,–\n₺899,00\n\nKDV dahil kargo hariç\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nCELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Mor\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺899,–\n₺899,00\n\nKDV dahil kargo hariç\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nCELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Siyah\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺899,–\n₺899,00\n\nKDV dahil kargo hariç\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nCELLULARLINE Flexy 60 W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺799,–\n₺799,00\n\nKDV dahil kargo hariç\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nCELLULARLINE Flexy 60 W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Siyah\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺799,–\n₺799,00\n\nKDV dahil kargo hariç\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nEPSON 103 EcoTank 65 ml C13T00S34A Lazer baskı Kırmızı\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺810,–\n₺810,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat akkasofistuketim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nTTEC 2DK40B USB-C - Lightning Hızlı Şarj Kablosu 150cm Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺499,–\n₺499,00\n\nKDV dahil kargo hariç\n\n1\n1 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nPHILIPS DLC5531C\/00 USB-C to USB-C Örgülü 480 Mbps, 1 Metre Hızlı Şarj ve Data Kablosu Siyah\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺299,–\n₺299,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Decide\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nVOLTME C2026 Moss 60W CTC 1.8 m 3A Şarj Kablosu Beyaz\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺277,–\n₺277,00\n\nKDV dahil kargo hariç\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nEPSON C13T06C24A (112) Kartuş 6.000 Sayfa Mürekkep baskı Mavi\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺1.423,20\n₺1423,20\n\n(litre başına fiyat = ₺20.331,43)\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat netsiparis\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=T1514221135100#mms-search-sort",
+        "Sıralamaya atla"
+       ]
+      ],
+      "git": [
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "CELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Beyaz Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺899,– ₺899,00 KDV dahil kargo hariç 0 0 değerle",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "CELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Mor Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺899,– ₺899,00 KDV dahil kargo hariç 0 0 değerlend",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "CELLULARLINE Flexy 100W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Siyah Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺899,– ₺899,00 KDV dahil kargo hariç 0 0 değerle",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "CELLULARLINE Flexy 60 W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Beyaz Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺799,– ₺799,00 KDV dahil kargo hariç 0 0 değerle",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "CELLULARLINE Flexy 60 W USB-C to USB-C Örgülü Hızlı Şarj Kablosu Siyah Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺799,– ₺799,00 KDV dahil kargo hariç 0 0 değerle",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "TTEC 2DK40B USB-C - Lightning Hızlı Şarj Kablosu 150cm Beyaz Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺499,– ₺499,00 KDV dahil kargo hariç 1 1 değerlendirmeye d",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "VOLTME C2026 Moss 60W CTC 1.8 m 3A Şarj Kablosu Beyaz Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺277,– ₺277,00 KDV dahil kargo hariç 0 0 değerlendirmeye dayalı K",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|T1514221135100|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm",
+   "ts": "2026-12-20T14:36:17+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"tissot prc 100 solar 38mm\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"UGREEN 15354 UT110 38'i 1 Arada S2 Çelik Evrensel Manyetik Hassas Tornavida Seti\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_188996057\",\"offers\":{\"@type\":\"Offer\",\"price\":1699,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_ugreen-15354-ut110-38i-1-arada-s2-celik-evrensel-manyetik-hassas-tornavida-seti-188996051.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"WORKPRO WP200507 100 Parça Duvar Askı Aparatlı Profesyonel CR-V Bits Uç Seti ve Manyetik Tornavida\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_177759556\",\"offers\":{\"@type\":\"Offer\",\"price\":4127,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp200507-100-parca-duvar-aski-aparatli-profesyonel-cr-v-bits-uc-seti-ve-manyetik-tornavida-177759392.html\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"WORKPRO WP221013 3x75 mm CR-V Profesyonel Düz Tornavida\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_177759561\",\"offers\":{\"@type\":\"Offer\",\"price\":244,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp221013-3x75-mm-cr-v-profesyonel-duz-tornavida-177759387.html\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"ENGO Nissan Juke 12.3 inç Uyumlu Dijital & Hayalet Gösterge 9h Kırılmaz Nano Cam Ekran Koruyucu\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_186805481\",\"offers\":{\"@type\":\"Offer\",\"price\":499.8,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_engo-nissan-juke-123-inc-uyumlu-dijital-and-hayalet-gosterge-9h-kirilmaz-nano-cam-ekran-koruyucu-186805264.html\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"ENGO Toyota Corolla Vision Plus 9 inç Uyumlu Multimedya & Navigasyon 9H Kırılmaz Nano Cam Ekran Koruyucu\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_186743908\",\"offers\":{\"@type\":\"Offer\",\"price\":599.7,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_engo-toyota-corolla-vision-plus-9-inc-uyumlu-multimedya-and-navigasyon-9h-kirilmaz-nano-cam-ekran-koruyucu-186743667.html\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"WORKPRO WP200501 6 Parça CR-V Manyetik Profesyonel Tornavida Seti\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_176586237\",\"offers\":{\"@type\":\"Offer\",\"price\":685,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp200501-6-parca-cr-v-manyetik-profesyonel-tornavida-seti-176586096.html\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"WORKPRO WP200503 2 Parça Profesyonel CR-V Manyetik Tornavida Seti\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_176586077\",\"offers\":{\"@type\":\"Offer\",\"price\":429,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp200503-2-parca-profesyonel-cr-v-manyetik-tornavida-seti-176586036.html\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"WORX WX252 4Volt\/1.5Ah. Li-ion 10 adet Bits Uç Şarjlı Tornavida\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_155132694\",\"offers\":{\"@type\":\"Offer\",\"price\":2315,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_worx-wx252-4volt15ah-li-ion-10-adet-bits-uc-sarjli-tornavida-152815537.html\"}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"WORKPRO WP221036 PZ1x100 mm CR-V Manyetik Profesyonel Yıldız Tornavida\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_177759433\",\"offers\":{\"@type\":\"Offer\",\"price\":266,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp221036-pz1x100-mm-cr-v-manyetik-profesyonel-yildiz-tornavida-177759391.html\"}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"UF-TOOLS UF-840075 25 Parça Tornavida Seti\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_168036863\",\"offers\":{\"@type\":\"Offer\",\"price\":699,\"priceCurrency\":\"TRY\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":1},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_uf-tools-uf-840075-25-parca-tornavida-seti-1251614.html\"}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"ENGO Nissan Qashqai 12.3 inç Dijital & Hayalet Gösterge Uyumlu 9H Kırılmaz Nano Cam Ekran Koruyucu\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_186805370\",\"offers\":{\"@type\":\"Offer\",\"price\":499.8,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_engo-nissan-qashqai-123-inc-dijital-and-hayalet-gosterge-uyumlu-9h-kirilmaz-nano-cam-ekran-koruyucu-186805312.html\"}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"WORKPRO WP200511 22 Parça Profesyonel Manyetik Saatçi Tornavida Seti\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_177759483\",\"offers\":{\"@type\":\"Offer\",\"price\":920,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp200511-22-parca-profesyonel-manyetik-saatci-tornavida-seti-177759389.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nMediaMarkt’ta Randevulu Hizmetler\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\ntissot prc 100 solar 38mm için 12 arama sonucu\ntissot prc 100 solar 39mm araması için sonuç bulunamadı\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nUGREEN 15354 UT110 38'i 1 Arada S2 Çelik Evrensel Manyetik Hassas Tornavida Seti\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺1.699,–\n₺1699,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺566,33\n\nSatış ve sevkiyat exbilisim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORKPRO WP200507 100 Parça Duvar Askı Aparatlı Profesyonel CR-V Bits Uç Seti ve Manyetik Tornavida\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺4.127,–\n₺4127,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.375,67\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORKPRO WP221013 3x75 mm CR-V Profesyonel Düz Tornavida\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺244,–\n₺244,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nENGO Nissan Juke 12.3 inç Uyumlu Dijital & Hayalet Gösterge 9h Kırılmaz Nano Cam Ekran Koruyucu\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺499,80\n₺499,80\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Engo\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nENGO Toyota Corolla Vision Plus 9 inç Uyumlu Multimedya & Navigasyon 9H Kırılmaz Nano Cam Ekran Koruyucu\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺599,70\n₺599,70\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Engo\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORKPRO WP200501 6 Parça CR-V Manyetik Profesyonel Tornavida Seti\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺685,–\n₺685,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORKPRO WP200503 2 Parça Profesyonel CR-V Manyetik Tornavida Seti\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺429,–\n₺429,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORX WX252 4Volt\/1.5Ah. Li-ion 10 adet Bits Uç Şarjlı Tornavida\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺2.315,–\n₺2315,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺771,67\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORKPRO WP221036 PZ1x100 mm CR-V Manyetik Profesyonel Yıldız Tornavida\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺266,–\n₺266,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nSH Sepet indirim 07122026\nUF-TOOLS UF-840075 25 Parça Tornavida Seti\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 30.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺699,–\n₺699,00\n\nKDV dahil kargo hariç\n\n-349,\n50\n ₺\n\nsepette indirim\n\n1\n1 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nENGO Nissan Qashqai 12.3 inç Dijital & Hayalet Gösterge Uyumlu 9H Kırılmaz Nano Cam Ekran Koruyucu\nAdrese teslimata uygun.\nTahmini teslimat 23.12.2026 - 25.12.2026\n₺499,80\n₺499,80\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Engo\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nWORKPRO WP200511 22 Parça Profesyonel Manyetik Saatçi Tornavida Seti\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺920,–\n₺920,00\n\nKDV dahil ücretsiz kargo\n\nSatış ve sevkiyat Hirmanya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/category\/imac-791008.html",
+        "iMac"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/category\/tcl-tv-810024.html",
+        "TCL"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=tissot%20prc%20100%20solar%2039mm#mms-search-sort",
+        "Sıralamaya atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp200507-100-parca-duvar-aski-aparatli-profesyonel-cr-v-bits-uc-seti-ve-manyetik-tornavida-177759392.html",
+        "WORKPRO WP200507 100 Parça Duvar Askı Aparatlı Profesyonel CR-V Bits Uç Seti ve Manyetik Tornavida"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_workpro-wp221036-pz1x100-mm-cr-v-manyetik-profesyonel-yildiz-tornavida-177759391.html",
+        "WORKPRO WP221036 PZ1x100 mm CR-V Manyetik Profesyonel Yıldız Tornavida"
+       ]
+      ],
+      "git": [
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "SH Sepet indirim 07122026 UF-TOOLS UF-840075 25 Parça Tornavida Seti Adrese teslimata uygun. Tahmini teslimat 23.12.2026 - 30.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺699,– ₺699,00 KDV dahil kargo hariç -349, 50 ₺ se",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><div class=\"mms-ui-gnlqYH\"><div class=\"mms-ui-jciMSz mms-ui-fPSBzf mms-ui-ZWNVL mms-ui-cMGtQw\"><div class=\"mms-ui-coifPd mms-ui-hUDQIC mms-ui-fHfqut mms-ui-hVpAQY\"><ul class=\"mms-ui-diDVAZ mm"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|T1514221135100|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/",
+   "ts": "2026-12-20T14:36:29+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T1514221135100 Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\nT1514221135100 aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FT1514221135100%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FT1514221135100%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/T1514221135100\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|T1514221135100|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20prc%20100%20solar%2039mm\/",
+   "ts": "2026-12-20T14:36:37+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot prc 100 solar 39mm Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\ntissot prc 100 solar 39mm aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20prc%20100%20solar%2039mm\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2Ftissot%2520prc%2520100%2520solar%252039mm%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2Ftissot%2520prc%2520100%2520solar%252039mm%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20prc%20100%20solar%2039mm\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20prc%20100%20solar%2039mm\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20prc%20100%20solar%2039mm\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/tissot%20prc%20100%20solar%2039mm\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|T1514221135100|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=T1514221135100",
+   "ts": "2026-12-20T14:36:45+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "T1514221135100",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=T1514221135100\",\"query-input\":\"required name=T1514221135100\"}}",
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"Organization\",\"name\":\"idefix\",\"url\":\"https:\/\/www.idefix.com\",\"logo\":\"https:\/\/www.idefix.com\/images\/app-icons\/logo.svg\",\"sameAs\":[\"https:\/\/tr-tr.facebook.com\/idefixcom\/\",\"https:\/\/www.instagram.com\/idefix\/\",\"https:\/\/twitter.com\/idefix\/\",\"https:\/\/www.youtube.com\/c\/idefix\"],\"contactPoint\":[{\"@type\":\"ContactPoint\",\"telephone\":\"0850-266-06-06\",\"contactType\":\"customer service\",\"areaServed\":\"TR\",\"availableLanguage\":\"TR\"},{\"@type\":\"ContactPoint\",\"telephone\":\"0850-266-06-06\",\"contactType\":\"customer service\",\"areaServed\":\"EN\",\"availableLanguage\":\"EN\"}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\n“T1514221135100” için arama sonuçları\nAradığınız kriterlere uygun ürün bulunamadı. Yeniden arayabilir ya da ana menüyü kullanarak istediğiniz ürünü ya da kategoriyi bulabilirsiniz.\nAna Sayfaya Dön\nNeden idefix?\nKolay İade\n\nSiparişinizi teslim aldığınız tarihten itibaren 14 gün içinde iade edebilir, iade sürecinin tamamlanmasının ardındansa ödemenizi hızla geri alabilirsiniz.\n\nMüşteri Odaklı Deneyim\n\nKullanıcı dostu ara yüzümüz tüm ihtiyaçlarınıza eksiksiz yanıt verebilmek için tasarlandı. Deneyiminizi uçtan uca kusursuz kılmak adına çağrı merkezimiz ve canlı destek hattımızla ihtiyaç duyduğunuz her anda yanınızdayız!\n\nHızlı ve Sorunsuz Teslimat\n\nSiparişlerinizin bir an önce ulaşması için sabırsızlandığınızın farkındayız. Sunduğumuz farklı teslimat seçenekleri arasından size en uygununu belirlemeniz, siparişinizi olabildiğince çabuk veya dilediğiniz zaman aralığında sorunsuz bir biçimde teslim etmemiz için yeterli.\n\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=T1514221135100",
+      "links": [],
+      "git": []
+     }
+    }
+   ]
+  },
+  "aran|T1514221135100|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=tissot%20prc%20100%20solar%2039mm",
+   "ts": "2026-12-20T14:36:54+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot prc 100 solar 39mm",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=tissot%20prc%20100%20solar%2039mm\",\"query-input\":\"required name=tissot prc 100 solar 39mm\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\ntissot prc 100 solar 39mm arama sonuçları\n10.000+ sonuç listeleniyor\nİyi Fiyatlı Ürünler\nFlaş Ürünler\nAvantajlı Ürünler\nSepette İndirim\nSon 30 Günün En Düşük Fiyatlı Ürünleri\nTissot Prc 100 Solar Erkek Kol Saati T151.422.11.091.00\n43.632,\n63 TL\nTissot T1144171105700 Tissot Prc 200 Erkek Kol Saati T114.417.11.057.00\n46.212,\n63 TL\nTissot T1144171104700 Tissot Prc 200 Erkek Kol Saati T114.417.11.047.00\n46.212,\n63 TL\nTissot Prc100 Solar Bayan Kol Saati T151.822.11.351.00\n43.632,\n63 TL\nTissot Pr 100 Cycling Erkek Kol Saati T150.410.17.037.00\n25.557,\n63 TL\nTissot Pr 100 Bayan Kol Saati T150.217.22.111.00\n40.017,\n63 TL\nTissot T1504101104100 Tissot PR 100 Erkek Kol Saati T150.410.11.041.00\n27.627,\n63 TL\nTissot Pr 100 Erkek Kol Saati T150.417.22.091.00\n38.472,\n63 TL\nTissot Pr 100 Erkek Kol Saati T150.410.36.391.00\n29.697,\n63 TL\nTissot Pr 100 T150.410.11.091.00 Erkek Kol Saati\n27.627,\n63 TL\nTeknovasyon Arge Pantec 100 Amper Solar Jel Akü Derin Döngü\nSepette\n9.701,\n48 TL\n10.431,70 TL\nSponsorlu\nVictron SmartSolar 100\/50 Mppt Solar Şarj Cihazı (Bluetooth) SCC110050210\n9\nSepette\n13.428,\n55 TL\n14.285,69 TL\nSponsorlu\nAvantajlı Fiyat Haftasonu Özel\nAdm Store 2 Adet Güneş Enerjili Bahçe Aydınlatması Sokak Dış Ortam Solar LED Lamba Su Geçirmez Sensörlü 100 Le\nSepette\n830,\n30 TL\n1.432,50 TL\n%31\ncanrodi MG 714 MADAGASCAR PUZZLE 100 PRÇ\nSepette\n670,\n49 TL\n744,99 TL\nIBRAS DIRSEK HORTUM 30MM X 39MM 10CM X 10CM - .\nSepette\n377,\n60 TL\n472,00 TL\nBezos VINTESSY Mg 714 Madagascar Puzzle 100 Prç\nSepette\n899,\n91 TL\n999,90 TL\nUrla Solar Prismacell 51.2 102A 102 Amper LiFePo4 Akü Rack Tipi (48V 100 Amper Lityum Batarya) Solar Akü\n55.157,\n65 TL\nTissot PRX 35MM T1372101133100 Kadın Kol Saati T137.210.11.331.00\n33.252,\n63 TL\nBezos Mg 714 Madagascar Puzzle 100 Prç PRM004\nSepette\n778,\n46 TL\n850,90 TL\nSponsorlu\nMaskay 10m 100 Led Solar Led Işık RGB\nSepette\n781,\n14 TL\n858,40 TL\nAvantajlı Fiyat Haftasonu Özel\nOriflame So Fever Ecstatic Her Edp Kadın Parfümü(%100 Orjinal,Barkodlu)\n1\nSepette\n2.069,\n01 TL\n2.133,00 TL\nTissot PRX Powermatic 80 35mm T1372071111100 Kol Saati T137.207.11.111.00\n68.412,\n63 TL\nUrla Solar Prismacell 25.6 105AH 105A 105 Amper LiFePo4 Akü ABS Kasa (24V 100 Amper Lityum Batarya) Solar Akü\n29.111,\n11 TL\nTissot PRX Powermatic 80 35mm T1372073302100\n75.642,\n63 TL\n10.000+ üründen 24 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=tissot%20prc%20100%20solar%2039mm",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/hizmetler-c-2303801000",
+        "Hizmetler"
+       ],
+       [
+        "https:\/\/www.idefix.com\/plaj-giyim-l-100792",
+        "Plaj Giyim"
+       ],
+       [
+        "https:\/\/www.idefix.com\/robot-supurge-c-2311110060",
+        "Robot Süpürge"
+       ],
+       [
+        "https:\/\/www.idefix.com\/ana-kucagi-c-110710079",
+        "Ana Kucağı"
+       ],
+       [
+        "https:\/\/www.idefix.com\/bebek-beslenme-gereci-c-1102457100",
+        "Bebek Beslenme ve Gereçleri"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/chicco-1000384",
+        "Chicco"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/lego-1001079",
+        "Lego"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/hot-wheels-1000860",
+        "Hot Wheels"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/barbie-1000197",
+        "Barbie"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/pilsan-1001527",
+        "Pilsan"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/fisher-price-1000679",
+        "Fisher-Price"
+       ],
+       [
+        "https:\/\/www.idefix.com\/anne-bebek-cocuk-c-11?999999=1000299",
+        "Braun"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kedi-ve-kopek-yatagi-c-661010064",
+        "Kedi Yatakları"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kozmetik-kisisel-bakim-c-44?999999=20018371%2C20046994%2C20000677%2C20026646%2C20026996%2C1001518%2C20031543%2C20043609",
+        "Favori Markalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hobi-kultur-c-33?999999=1000360%2C1000132%2C20030081%2C20023940%2C1001665%2C1001294%2C11010045%2C1002142%2C1000862%2C20000682%2C1002407%2C1000093%2C1001877%2C1001716",
+        "Popüler Markalar"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kalem-kutusu-c-330510085",
+        "Kalem Kutusu"
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186#sortId=34588186",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-t1144171105700-tissot-prc-200-erkek-kol-saati-t1144171105700-p-14854633#sortId=14854633",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-t1144171105700-tissot-prc-200-erkek-kol-saati-t1144171105700-p-14854633",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-t1144171104700-tissot-prc-200-erkek-kol-saati-t1144171104700-p-14854401#sortId=14854401",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-t1144171104700-tissot-prc-200-erkek-kol-saati-t1144171104700-p-14854401",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091#sortId=34588091",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-cycling-erkek-kol-saati-t1504101703700-p-37467456#sortId=37467456",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-cycling-erkek-kol-saati-t1504101703700-p-37467456",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-bayan-kol-saati-t1502172211100-p-34588165#sortId=34588165",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-bayan-kol-saati-t1502172211100-p-34588165",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-t1504101104100-tissot-pr-100-erkek-kol-saati-t1504101104100-p-14854337#sortId=14854337",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-t1504101104100-tissot-pr-100-erkek-kol-saati-t1504101104100-p-14854337",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-erkek-kol-saati-t1504172209100-p-34588149#sortId=34588149",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-erkek-kol-saati-t1504172209100-p-34588149",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-erkek-kol-saati-t1504103639100-p-34588142#sortId=34588142",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-erkek-kol-saati-t1504103639100-p-34588142",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-t1504101109100-erkek-kol-saati-p-14320508#sortId=14320508",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-pr-100-t1504101109100-erkek-kol-saati-p-14320508",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/pantec-100-amper-solar-jel-aku-derin-dongu-p-8288619#sortId=8288619",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/pantec-100-amper-solar-jel-aku-derin-dongu-p-8288619",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/victron-smartsolar-10050-mppt-solar-sarj-cihazi-bluetooth-scc110050210-p-3867588#sortId=3867588",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/victron-smartsolar-10050-mppt-solar-sarj-cihazi-bluetooth-scc110050210-p-3867588",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/2-adet-gunes-enerjili-bahce-aydinlatmasi-sokak-dis-ortam-solar-led-lamba-su-gecirmez-sensorlu-100-le-p-5818172#sortId=5818172",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/2-adet-gunes-enerjili-bahce-aydinlatmasi-sokak-dis-ortam-solar-led-lamba-su-gecirmez-sensorlu-100-le-p-5818172",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mg-714-madagascar-puzzle-100-prc-p-37151994#sortId=37151994",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mg-714-madagascar-puzzle-100-prc-p-37151994",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dirsek-hortum-30mm-x-39mm-10cm-x-10cm-p-35066352#sortId=35066352",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/dirsek-hortum-30mm-x-39mm-10cm-x-10cm-p-35066352",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/vintessy-mg-714-madagascar-puzzle-100-prc-p-37184483#sortId=37184483",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/vintessy-mg-714-madagascar-puzzle-100-prc-p-37184483",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/prismacell-512-102a-102-amper-lifepo4-aku-rack-tipi-48v-100-amper-lityum-batarya-solar-aku-p-7017822#sortId=7017822",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/prismacell-512-102a-102-amper-lifepo4-aku-rack-tipi-48v-100-amper-lityum-batarya-solar-aku-p-7017822",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prx-35mm-t1372101133100-kadin-kol-saati-t1372101133100-p-15689267#sortId=15689267",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prx-35mm-t1372101133100-kadin-kol-saati-t1372101133100-p-15689267",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mg-714-madagascar-puzzle-100-prc-prm004-p-35812662#sortId=35812662",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mg-714-madagascar-puzzle-100-prc-prm004-p-35812662",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/maskay-10m-100-led-solar-led-isik-rgb-p-31514787#sortId=31514787",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/maskay-10m-100-led-solar-led-isik-rgb-p-31514787",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oriflame-so-fever-ecstatic-her-edp-kadin-parfumu100-orjinalbarkodlu-p-27424991#sortId=27424991",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oriflame-so-fever-ecstatic-her-edp-kadin-parfumu100-orjinalbarkodlu-p-27424991",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prx-powermatic-80-35mm-t1372071111100-kol-saati-t1372071111100-p-14854335#sortId=14854335",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prx-powermatic-80-35mm-t1372071111100-kol-saati-t1372071111100-p-14854335",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/urla-solar-prismacell-256-105ah-105a-105-amper-lifepo4-aku-abs-kasa-24v-100-amper-lityum-batarya-solar-aku-p-29889463#sortId=29889463",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/urla-solar-prismacell-256-105ah-105a-105-amper-lifepo4-aku-abs-kasa-24v-100-amper-lityum-batarya-solar-aku-p-29889463",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prx-powermatic-80-35mm-t1372073302100-p-14121583#sortId=14121583",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/tissot-prx-powermatic-80-35mm-t1372073302100-p-14121583",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/xiaomi-1003579",
+        "Xiaomi"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/philips-1001518",
+        "Philips"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/arzum-1000144",
+        "Arzum"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/grundig-1000791",
+        "Grundig"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/samsung-1001692",
+        "Samsung"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/huawei-1000865",
+        "Huawei"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/jbl-1000953",
+        "JBL"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/apple-1000108",
+        "Apple"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/fakir-1000665",
+        "Fakir"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/sony-1001804",
+        "Sony"
+       ],
+       [
+        "https:\/\/www.idefix.com\/marka\/stanley-1002277",
+        "Stanley"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|T1514221135100|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=T1514221135100",
+   "ts": "2026-12-20T14:37:02+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "t1514221135100 | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"t1514221135100\"\nAradığınız kelimeyle herhangi bir ürün bulunamadı.\nYazdığınız kelimeyi kontrol ederek tekrar arayabilirsiniz veya sizlere uygun kategorileri ziyaret edebilirsiniz\nPopüler Kategoriler\nKadın Sneakers\nKadın Omuz Çantası\nErkek Sneakers\nKadın Elbise\nPopüler Aramalar\nÇanta\nAksesuar\nAyakkabı\nKADIN\nERKEK\nÇOCUK\nKOZMETİK\nEV\nYAŞAM\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=T1514221135100",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3DT1514221135100&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "aran|T1514221135100|beymen": {
+   "url": "https:\/\/www.beymen.com\/tr\/search?q=tissot%20prc%20100%20solar%2039mm",
+   "ts": "2026-12-20T14:37:11+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "tissot prc 100 solar 39mm | Beymen",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\n\"tissot prc 100 solar 39mm\"\nAradığınız kelimeyle herhangi bir ürün bulunamadı.\nYazdığınız kelimeyi kontrol ederek tekrar arayabilirsiniz veya sizlere uygun kategorileri ziyaret edebilirsiniz\nPopüler Kategoriler\nKadın Sneakers\nKadın Omuz Çantası\nErkek Sneakers\nKadın Elbise\nPopüler Aramalar\nÇanta\nAksesuar\nAyakkabı\nKADIN\nERKEK\nÇOCUK\nKOZMETİK\nEV\nYAŞAM\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/search?q=tissot%20prc%20100%20solar%2039mm",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fsearch%3Fq%3Dtissot%2520prc%2520100%2520solar%252039mm&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-10006",
+        "Kadın"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-10006?yenigelenler=evet",
+        "Kadın Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-10020",
+        "Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-10020?yenigelenler=evet",
+        "Giyim Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-takim-100529",
+        "Takım"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-elbise-10037",
+        "Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-10036",
+        "Dış Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-ceket-10033",
+        "Ceket"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-gomlek--bluz-10040",
+        "Gömlek & Bluz"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-triko-kazak-10048",
+        "Triko & Kazak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-pantolon-sort-10043",
+        "Pantolon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-10020?indirimliurunler=evet",
+        "Giyim İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-10018",
+        "Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-10018?yenigelenler=evet",
+        "Ayakkabı Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-10018?indirimliurunler=evet",
+        "Ayakkabı İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-10019",
+        "Çanta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-10019?yenigelenler=evet",
+        "Çanta Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-10019?indirimliurunler=evet",
+        "Çanta İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-10017",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-10017?yenigelenler=evet",
+        "Aksesuar Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-gozluk-10057",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-cuzdan-10053",
+        "Cüzdan"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-kemer-10059",
+        "Kemer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-sapka-10063",
+        "Şapka"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-kol-saati-10060",
+        "Kol saati"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-esarp-fular-sal-10055",
+        "Eşarp \/ Fular \/ Şal"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-atki--bere--eldiven-10050",
+        "Atkı \/ Bere \/ Eldiven"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-giyim-disi-aksesuar-10056",
+        "Anahtarlık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-10017?indirimliurunler=evet",
+        "Aksesuar İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-10004",
+        "Erkek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-10004?yenigelenler=evet",
+        "Erkek Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-10013",
+        "Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-10013?yenigelenler=evet",
+        "Giyim Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-10013?indirimliurunler=evet",
+        "Giyim İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-10011",
+        "Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-10011?yenigelenler=evet",
+        "Ayakkabı Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-bot-10097",
+        "Bot"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-driver-10099",
+        "Driver"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-klasik-ayakkabi-10095",
+        "Klasik Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-espadril-10100",
+        "Espadril"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-10011?indirimliurunler=evet",
+        "Ayakkabı İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-10012",
+        "Çanta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-10012?yenigelenler=evet",
+        "Çanta Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-10012?indirimliurunler=evet",
+        "Çanta İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-10010",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-10010?yenigelenler=evet",
+        "Aksesuar Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kol-saati-10086",
+        "Kol Saati"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-gozluk-10082",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-sapka-10090",
+        "Şapka"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kemer-10084",
+        "Kemer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kartlik-kartvizitlik-10083",
+        "Kartlık\/Kartvizitlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-atki-bere-eldiven-10077",
+        "Atkı & Bere & Eldiven"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-corap-10078",
+        "Çorap"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-taki-10093",
+        "Takı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kol-dugmesi-10085",
+        "Kol Düğmesi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kravat-poset-mendil-10087",
+        "Kravat & Poşet Mendil"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-10010?indirimliurunler=evet",
+        "Aksesuar İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-aydinlatmasi-96100",
+        "Bahçe Aydınlatması"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/home-markalar-ralph-lauren-home-100048?menu=evet",
+        "Ralph Lauren Home"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bebek-cocuk-ev-dekorasyon-cocuk-minderi-100077",
+        "Çocuk Minderi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/yasam-stil-onerisi-kategoriye-gore--dekorasyon-112100",
+        "Dekorasyon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/outlet-hediye-seckisi-110091",
+        "Hediye"
+       ],
+       [
+        "https:\/\/www.beymen.com\/kadin-giyim-elbise-10037",
+        "Kadın Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/Kad%C4%B1n-10006",
+        "KADIN"
        ]
       ],
       "git": []
