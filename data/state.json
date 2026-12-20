@@ -60,7 +60,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T07:33:09+03:00",
+ "ev_ajan_son": "2026-12-20T07:34:29+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
   "910-007562": "2026-12-19T22:42+03:00",
@@ -1287,7 +1287,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T07:33+03:00",
+ "last_check": "2026-12-20T07:35+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2516,11 +2516,11 @@
      "zaman": "2026-12-19T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:26:42+03:00",
+   "home_ts": "2026-12-20T07:33:27+03:00",
    "id": "2dd64b97e7",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2624,12 +2624,12 @@
      "zaman": "2026-12-17T13:23+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:26:50+03:00",
+   "home_ts": "2026-12-20T07:33:36+03:00",
    "id": "325390d69c",
    "in_stock": false,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -2656,11 +2656,11 @@
      "zaman": "2026-12-19T17:32+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:26:59+03:00",
+   "home_ts": "2026-12-20T07:33:43+03:00",
    "id": "3453b68a72",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2729,11 +2729,11 @@
      "zaman": "2026-12-19T20:16+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:27:07+03:00",
+   "home_ts": "2026-12-20T07:33:51+03:00",
    "id": "35b39ec4eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3025,12 +3025,12 @@
      "zaman": "2026-12-18T18:38+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:27:15+03:00",
+   "home_ts": "2026-12-20T07:33:59+03:00",
    "id": "3b2292c5b7",
    "in_stock": true,
    "last_alert_price": 769.75,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3142,7 +3142,7 @@
    "confirmed_price": 7919.0,
    "confirmed_seller": "Vatan Bilgisayar",
    "ev": true,
-   "fail_count": 5,
+   "fail_count": 6,
    "hist_last": {
     "Vatan Bilgisayar": {
      "fiyat": 7919.0,
@@ -3155,7 +3155,7 @@
      "zaman": "2026-12-19T02:39+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:27:23+03:00",
+   "home_ts": "2026-12-20T07:34:06+03:00",
    "id": "3fefe99039",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -3253,7 +3253,7 @@
    "cand_price": null,
    "confirmed_price": 6524.99,
    "confirmed_seller": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-   "fail_count": 12,
+   "fail_count": 13,
    "hist_last": {
     "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası": {
      "fiyat": 6544.98,
@@ -3261,7 +3261,7 @@
      "zaman": "2026-12-19T11:26+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:27:33+03:00",
+   "home_ts": "2026-12-20T07:34:15+03:00",
    "id": "40ce036388",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -3331,11 +3331,11 @@
      "zaman": "2026-12-19T21:27+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:27:41+03:00",
+   "home_ts": "2026-12-20T07:34:22+03:00",
    "id": "4160679e1e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4209,11 +4209,11 @@
      "zaman": "2026-12-19T21:27+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:27:49+03:00",
+   "home_ts": "2026-12-20T07:34:29+03:00",
    "id": "6debbfd46e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5274,11 +5274,11 @@
      "zaman": "2026-12-20T00:51+03:00"
     }
    },
-   "home_ts": "2026-12-20T06:26:35+03:00",
+   "home_ts": "2026-12-20T07:33:20+03:00",
    "id": "93cff73fb2",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T06:28+03:00",
+   "last_seen": "2026-12-20T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
