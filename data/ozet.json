@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T19:16+03:00",
+ "guncelleme": "2026-12-20T19:19+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -118,7 +118,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -250,7 +250,7 @@
      "satici": "",
      "fiyat": 2756.95,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -275,17 +275,17 @@
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
-     "fiyat": 3294.0,
+     "fiyat": 3449.0,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": {
-      "fiyat": 3295.0,
-      "ts": "2026-12-19T22:32"
+      "fiyat": 3294.0,
+      "ts": "2026-12-20T18:07"
      },
-     "fark": 19.6
+     "fark": 25.2
     },
     {
      "magaza": "ersasaat.com.tr",
@@ -328,7 +328,7 @@
      "satici": "",
      "fiyat": 7119.0,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -581,7 +581,7 @@
      "satici": "",
      "fiyat": 6146.0,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -608,7 +608,7 @@
      "satici": "",
      "fiyat": 6470.0,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -677,7 +677,7 @@
      "satici": "",
      "fiyat": 6827.83,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -858,7 +858,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T18:07+03:00",
+     "son": "2026-12-20T19:19+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
