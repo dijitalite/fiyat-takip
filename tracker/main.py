@@ -459,6 +459,9 @@ def looks_turkish_shop(url: str, text: str) -> bool:
     fiyatı dövizle ve KDV'siz olur; onlar alınmaz."""
     from urllib.parse import urlsplit, unquote
     host = urlsplit(url).netloc.lower()
+    known = {d for _, (tpl, _) in PAZARYERLERI.items() for d in [urlsplit(tpl).netloc.replace("www.", "")]}
+    if any(host.endswith(k) for k in known):
+        return True
     if host.endswith(".tr") or re.search(r"/tr(?:-tr)?(?:/|$)|[?&](?:lang|language)=tr", url.lower()):
         return True
     hay = (text + " " + unquote(url)).lower()
