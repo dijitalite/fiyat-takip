@@ -556,3 +556,16 @@ def test_name_search_rejects_other_colors():
     assert m.links_by_name(raw, "n11", p["T151.422.11.351.00"]) == ["https://www.n11.com/urun/tissot-prc-100-solar-t1514221135100-151135999"]
     tasks = m.search_tasks({"listings": {}}, p)
     assert any(t["id"].startswith("arak|") and "T1514221135100" in t["url"] for t in tasks)
+
+
+def test_web_search_finds_own_site_shops():
+    import tracker.main as m
+    p = {"T151.422.11.351.00": {"ad": "tissot prc 100 solar", "model_kodu": "T151.422.11.351.00"}}
+    raw = {"links": [
+        ["https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.gunduzsaat.com.tr%2Ftissot-t151-422-11-351-00&rut=x", "Tissot T151.422.11.351.00 - Gündüz Saat"],
+        ["https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.akakce.com%2Farama%2F%3Fq%3DT1514221135100", "T1514221135100 Fiyatları"],
+        ["https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.saatci.com%2Ftissot-t151-422-11-091-00", "Tissot T151.422.11.091.00"],
+    ]}
+    assert m.links_from_web(raw, p["T151.422.11.351.00"]) == ["https://www.gunduzsaat.com.tr/tissot-t151-422-11-351-00"]
+    ts = m.now_tr().isoformat(timespec="seconds"); st = {"listings": {}}
+    assert m.process_searches(st, p, {"web|T151.422.11.351.00": {"ts": ts, "passes": [{"raw": raw}]}}) == 1

@@ -428,7 +428,41 @@ def search_tasks(st, products):
             if ad:
                 tasks.append({"id": f"aran|{code}|{name}", "url": tpl.format(q=quote(ad)), "urun": code,
                               "magaza": name, "aranan": name_tokens(ad)})
+        # Web araması (DuckDuckGo): pazaryeri dışındaki, kendi sitesinden satan mağazaları bulur
+        tasks.append({"id": f"web|{code}", "url": "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat'),
+                      "urun": code, "magaza": "web", "aranan": search_tokens(code)})
     return tasks
+
+
+WEB_SKIP = ("duckduckgo.", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
+            "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
+            "letgo.com", "dolap.com", "gittigidiyor.com", "tissotwatches.com", "eksisozluk.com", "reddit.com")
+
+
+def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
+    """Web aramasından, adresinde ya da başlığında model kodu geçen mağaza sayfaları."""
+    import re as _re
+    from urllib.parse import urlsplit, parse_qs, unquote
+    from .prices import code_regex
+    rx = code_regex(p["model_kodu"])
+    out = []
+    for a in raw.get("links") or []:
+        href, text = (a[0], a[1]) if isinstance(a, list) else (a.get("h", ""), a.get("t", ""))
+        q = parse_qs(urlsplit(href).query)
+        if "uddg" in q:
+            href = unquote(q["uddg"][0])
+        if not href.startswith("http") or any(d in href for d in WEB_SKIP):
+            continue
+        hay = (text + " " + unquote(href).replace("-", " ").replace("_", " ")).upper().replace("İ", "I")
+        if not rx.search(hay) or is_accessory(text, p.get("ad", "")):
+            continue
+        url = clean_url(href)
+        if urlsplit(url).path in ("", "/") or url in out:
+            continue
+        out.append(url)
+        if len(out) >= limit:
+            break
+    return out
 
 
 GENERIC_WORDS = {"erkek", "kadın", "kadin", "unisex", "kol", "saati", "saat", "siyah", "beyaz", "gri", "mavi",
@@ -706,18 +740,25 @@ def process_searches(st, products, readings: dict) -> int:
     added = 0
     finished = set()
     for rid, r in readings.items():
-        if not rid.startswith(("ara|", "aran|", "arak|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
+        if not rid.startswith(("ara|", "aran|", "arak|", "web|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
             continue
         st["ev_arama_islenen"][rid] = r["ts"]
-        _, code, store = rid.split("|", 2)
-        if code not in products or store not in PAZARYERLERI:
+        if rid.startswith("web|"):
+            code, store = rid.split("|", 1)[1], "web"
+        else:
+            _, code, store = rid.split("|", 2)
+        if code not in products or (store not in PAZARYERLERI and store != "web"):
             continue
         raw = (r.get("passes") or [{}])[0].get("raw") or {}
         if raw.get("hata") or "links" not in raw:
             continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
         finished.add(code)
-        found = (links_from_search(raw, store, code) if rid.startswith(("ara|", "arak|"))
-                 else links_by_name(raw, store, products[code]))
+        if rid.startswith("web|"):
+            found = links_from_web(raw, products[code])
+        elif rid.startswith(("ara|", "arak|")):
+            found = links_from_search(raw, store, code)
+        else:
+            found = links_by_name(raw, store, products[code])
         for url in found:
             if is_excluded(products[code], url):
                 continue
@@ -726,7 +767,7 @@ def process_searches(st, products, readings: dict) -> int:
                 continue
             st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
                                    "status": "approved", "ev": True,
-                                   "source": "ad ile arama" if rid.startswith("aran|") else "pazaryeri arama",
+                                   "source": {"aran": "ad ile arama", "web": "web araması"}.get(rid.split("|")[0], "pazaryeri arama"),
                                    "added": now_tr().isoformat(timespec="minutes")}
             added += 1
     for code in finished:
