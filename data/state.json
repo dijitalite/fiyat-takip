@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T00:27:03+03:00",
+ "ev_ajan_son": "2026-12-21T00:27:31+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -4256,7 +4256,7 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-19T23:48:09+03:00",
+   "home_ts": "2026-12-21T00:27:22+03:00",
    "id": "40fb2758bc",
    "in_stock": true,
    "last_error": "",
@@ -6271,7 +6271,7 @@
      "zaman": "2026-12-13T19:30+03:00"
     }
    },
-   "home_ts": "2026-12-19T23:48:19+03:00",
+   "home_ts": "2026-12-21T00:27:29+03:00",
    "id": "7d348ac9b7",
    "in_stock": true,
    "last_error": "",
@@ -11105,7 +11105,7 @@
    "cand_price": null,
    "confirmed_price": 6268.0,
    "confirmed_seller": "",
-   "fail_count": 1,
+   "fail_count": 0,
    "hist_last": {
     "-": {
      "fiyat": 6281.0,
@@ -11113,13 +11113,13 @@
      "zaman": "2026-12-20T11:08+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:13:52+03:00",
+   "home_ts": "2026-12-21T00:27:15+03:00",
    "id": "fd53dfc64f",
    "image": "http://www.bizdehesapli.com/urun/3209/910-007562_5.png",
    "in_stock": true,
    "last_alert_price": 6268.0,
-   "last_error": "fiyat bulunamadı",
-   "last_seen": "2026-12-20T21:59+03:00",
+   "last_error": "",
+   "last_seen": "2026-12-21T00:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
