@@ -250,7 +250,7 @@
      "satici": "",
      "fiyat": 2756.95,
      "stokta": true,
-     "son": "2026-12-20T16:53+03:00",
+     "son": "2026-12-20T18:07+03:00",
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -275,13 +275,16 @@
     {
      "magaza": "hepsiburada.com",
      "satici": "öne çıkan satıcı",
-     "fiyat": 3295.0,
+     "fiyat": 3294.0,
      "stokta": true,
-     "son": "2026-12-20T16:53+03:00",
+     "son": "2026-12-20T18:07+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": null,
+     "onceki": {
+      "fiyat": 3295.0,
+      "ts": "2026-12-19T22:32"
+     },
      "fark": 19.6
     },
     {
@@ -325,7 +328,7 @@
      "satici": "",
      "fiyat": 7119.0,
      "stokta": true,
-     "son": "2026-12-20T16:53+03:00",
+     "son": "2026-12-20T18:07+03:00",
      "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -870,7 +873,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T16:53+03:00",
+     "son": "2026-12-20T18:07+03:00",
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
