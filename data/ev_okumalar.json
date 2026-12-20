@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-20T15:51:10+03:00",
+  "ts": "2026-12-20T15:52:35+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 10
+  "okunan": 20
  },
  "okumalar": {
   "web|CHROME": {
@@ -1467,6 +1467,1688 @@
        [
         "https:\/\/www.n11.com\/urun\/stanley-the-transit-fliptop-mug-047l-klasik-termos-10-13062-0054-yesil-133909982",
         "ÜCRETSİZ KARGO 7 Stanley The Transit Fliptop Mug 0.47l Klasik Termos 10-13062-0054 Yeşil 2.599 TL SEPETTE 1.699 TL"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|CHROME|pttavm": {
+   "url": "https:\/\/www.pttavm.com\/arama?q=CHROME",
+   "ts": "2026-12-20T15:51:21+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "CHROME - PttAVM.com",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Fiat Doblo Krom Ayna Kapağı 2000-2012 2 Parça Abs Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/263\/d320afd7-a32c-492e-8e34-d9e8279d89e5.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-fiat-doblo-krom-ayna-kapagi-2000-2012-2-parca-abs-krom-p-975263844\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1134.32\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Ford Connect Cam Çıtası Nikelajı 2002-2014 2 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/298\/fc10088e-c082-46d1-9165-190ff0d3284a.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-ford-connect-cam-citasi-nikelaji-2002-2014-2-parca-p-celik-p-975298578\",\"offers\":{\"@type\":\"Offer\",\"price\":\"634.54\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"Woc Chrome Dacia Duster Krom Cam Çıtası 2010-2017 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/260\/6635e9b7-8e7b-44a7-86a1-0f6eaee34fe2.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-dacia-duster-krom-cam-citasi-2010-2017-4-parca-paslanmaz-celik-p-975260799\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Doblo Sürgülü Kapı Çıta Nikelajı 2010-2023 2 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/298\/ad946579-8c6f-4379-b018-e9955d2220dd.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-doblo-surgulu-kapi-cita-nikelaji-2010-2023-2-parca-p-celik-p-975298158\",\"offers\":{\"@type\":\"Offer\",\"price\":\"624.43\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Dacia Duster Cam Çıtası Nikelajı 2010-2017 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/304\/e94aa091-37c2-47ef-9704-00f2dc6b4228.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-dacia-duster-cam-citasi-nikelaji-2010-2017-4-parca-paslanmaz-celik-p-975304227\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Fiorino Krom Ayna Kapağı 2008 Sonrası 2 Parça ABS Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/304\/98bc7315-fae0-4119-83f0-978b465e8b7d.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-fiorino-krom-ayna-kapagi-2008-sonrasi-2-parca-abs-krom-p-975304290\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1191.63\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Fiat Doblo Krom Sürgülü Kapı Çıtası 2010-2023 2 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/253\/d25a17e2-e040-4acc-845a-90e7bf5b97c6.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-fiat-doblo-krom-surgulu-kapi-citasi-2010-2023-2-parca-paslanmaz-celik-p-975253197\",\"offers\":{\"@type\":\"Offer\",\"price\":\"624.43\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome VW Caddy Krom Cam Çıtası 2004-2014 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/320\/4866b6ba-abb5-4ef4-b3ab-c92f18cfe8ca.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-vw-caddy-krom-cam-citasi-2004-2014-4-parca-paslanmaz-celik-p-975320208\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Dacia Lodgy Krom Ön Panjur 2012-2016 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/114\/411\/c5868d53-0519-4d38-91dc-4016a5580cd6.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-dacia-lodgy-krom-on-panjur-2012-2016-4-parca-paslanmaz-celik-p-1144115390\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"Woc Chrome Mercedes Sprinter W907 Krom Ön Panjur 2018 Sonrası Paslanmaz Çelik 5 Parça\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/327\/c46cd7af-e8a9-454c-8d32-92cdd80f7332.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-mercedes-sprinter-w907-krom-on-panjur-2018-sonrasi-paslanmaz-celik-5-parca-p-975327264\",\"offers\":{\"@type\":\"Offer\",\"price\":\"643.81\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome VW Golf 7 Krom Cam Çıtası 2012-2020 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/261\/af8a71cf-66cb-4231-aa78-b2d7b22fb891.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-vw-golf-7-krom-cam-citasi-2012-2020-4-parca-paslanmaz-celik-p-975261135\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Dacia Duster Arka Tampon Üstü Nikelaj 2010-2017 P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/327\/27ab643c-e9bb-461f-abed-b9eb80ff0771.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-dacia-duster-arka-tampon-ustu-nikelaj-2010-2017-p-celik-p-975327810\",\"offers\":{\"@type\":\"Offer\",\"price\":\"739.89\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":13,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Renault Kangoo Cam Çıtası Nikelajı 2008-2020 4 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/304\/e69907ed-510e-4daf-99a3-508a97b63aa8.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-renault-kangoo-cam-citasi-nikelaji-2008-2020-4-parca-p-celik-p-975304668\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":14,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Dacia Sandero Krom Cam Çıtası 2012-2020 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/306\/9a8bf9ba-fa6c-42ee-91df-4c0bd2175015.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-dacia-sandero-krom-cam-citasi-2012-2020-4-parca-paslanmaz-celik-p-975306558\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":15,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Renault Scenic 3 Krom Cam Çıtası 2009-2016 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/311\/36d0e0d2-ad8b-4bd2-8946-7a874db8cc2a.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-renault-scenic-3-krom-cam-citasi-2009-2016-4-parca-paslanmaz-celik-p-975311178\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":16,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Mercedes C W203 Krom Cam Çıtası 2001-2007 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/259\/f1c8e397-cc42-4db5-a0a3-0d048012fa4d.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-mercedes-c-w203-krom-cam-citasi-2001-2007-4-parca-paslanmaz-celik-p-975259875\",\"offers\":{\"@type\":\"Offer\",\"price\":\"624.43\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":17,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome VW T5 Transporter Ön Panjur Nikelajı 2010-2014 2 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/312\/474ab39f-7ee2-4c46-a6e7-6aa49d6ab33d.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-vw-t5-transporter-on-panjur-nikelaji-2010-2014-2-parca-p-celik-p-975312522\",\"offers\":{\"@type\":\"Offer\",\"price\":\"759.28\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":18,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Dacia Duster Kapı Kolu Nikelajı 2010-2017 4 Kapı Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/304\/a075f092-e59d-4bf9-97d2-7809a9363416.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-dacia-duster-kapi-kolu-nikelaji-2010-2017-4-kapi-paslanmaz-celik-p-975304206\",\"offers\":{\"@type\":\"Offer\",\"price\":\"605.89\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":19,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Mercedes Viano Krom Cam Çıtası 2004-2014 2 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/261\/e79bb39c-d811-4cfe-a309-b7ce6d4fe66a.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-mercedes-viano-krom-cam-citasi-2004-2014-2-parca-paslanmaz-celik-p-975261030\",\"offers\":{\"@type\":\"Offer\",\"price\":\"480.31\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":20,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Ford Tourneo Courier Krom Ayna Kapağı 2014-2017 2 Parça ABS Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/257\/c4d13461-ddc1-4658-9611-476a19764850.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-ford-tourneo-courier-krom-ayna-kapagi-2014-2017-2-parca-abs-krom-p-975257943\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1162.98\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":21,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Ford Tourneo Courier Krom Yan Kapı Çıtası 2014-2023 4 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/256\/b9c74ad8-f058-445a-aac3-8553b0647961.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-ford-tourneo-courier-krom-yan-kapi-citasi-2014-2023-4-parca-p-celik-p-975256851\",\"offers\":{\"@type\":\"Offer\",\"price\":\"960.71\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":22,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Dodge Nitro Cam Çıtası Nikelajı 2007-2012 6 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/308\/ffb8face-f387-47cb-9f5c-535b794df51c.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-dodge-nitro-cam-citasi-nikelaji-2007-2012-6-parca-paslanmaz-celik-p-975308994\",\"offers\":{\"@type\":\"Offer\",\"price\":\"624.43\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":23,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Mercedes ML Klasse W164 Krom Cam Çıtası 2006-2011 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/259\/e236fadf-95c2-4531-a71a-b5bb98bf78a1.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-mercedes-ml-klasse-w164-krom-cam-citasi-2006-2011-4-parca-paslanmaz-celik-p-975259938\",\"offers\":{\"@type\":\"Offer\",\"price\":\"624.43\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":24,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Egea Ön Panjur Nikelajı 2021 Sonrası P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/326\/de1e6c70-9c80-4745-9032-4e656729a56f.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-egea-on-panjur-nikelaji-2021-sonrasi-p-celik-p-975326991\",\"offers\":{\"@type\":\"Offer\",\"price\":\"898.34\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":25,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Dacia Lodgy Krom Cam Çıtası 2012-2022 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/268\/99216a37-fe4a-4d90-b81f-3fbe321b7820.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-dacia-lodgy-krom-cam-citasi-2012-2022-4-parca-paslanmaz-celik-p-975268128\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":26,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome VW T5 Transporter Uzun Şasi Tek Sürgülü Krom Yan Kapı Çıtası 2003-2014 6 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/303\/a4bc526f-1a6b-452c-b9d3-61ccfec48662.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-vw-t5-transporter-uzun-sasi-tek-surgulu-krom-yan-kapi-citasi-2003-2014-6-parca-paslanmaz-celik-p-975303933\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1248.95\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":27,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Dacia Lodgy Cam Çıtası Nikelajı 2012-2022 4 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/306\/2845d04c-1e57-4c1d-992c-fcb61f7ef99b.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-dacia-lodgy-cam-citasi-nikelaji-2012-2022-4-parca-p-celik-p-975306516\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":28,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Renault Megane 2 Sedan Cam Çıtası Nikelajı 2004-2010 4 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/301\/47a4299c-937e-4221-ad97-d657a9b0c18e.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-renault-megane-2-sedan-cam-citasi-nikelaji-2004-2010-4-parca-p-celik-p-975301560\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":29,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Doblo Kapı Kolu Nikelajı 2000-2012 4 Kapı Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/114\/410\/bae707ff-2594-41e7-bc5e-a41d1f4580af.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-doblo-kapi-kolu-nikelaji-2000-2012-4-kapi-paslanmaz-celik-p-1144109069\",\"offers\":{\"@type\":\"Offer\",\"price\":\"605.89\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":30,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome VW T4 Caravelle Cam Çıtası Nikelajı 1995-2003 2 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/302\/3e952164-6429-449f-bc53-8e4bc10c05e2.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-vw-t4-caravelle-cam-citasi-nikelaji-1995-2003-2-parca-p-celik-p-975302967\",\"offers\":{\"@type\":\"Offer\",\"price\":\"480.31\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":31,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Dacia Sandero Krom Cam Çıtası 2006-2012 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/268\/f0e5c58f-558e-432b-b685-47bab8a8b5ea.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-dacia-sandero-krom-cam-citasi-2006-2012-4-parca-paslanmaz-celik-p-975268989\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":32,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Hyundai Accent Era Krom Cam Çıtası 2005-2011 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/259\/a80de66c-1189-4eae-87dd-cb6bd55262de.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-hyundai-accent-era-krom-cam-citasi-2005-2011-4-parca-paslanmaz-celik-p-975259833\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":33,\"item\":{\"@type\":\"Product\",\"name\":\"Woc Chrome Fiat Doblo Krom Yan Kapı Çıtası 2010-2023 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/114\/411\/dbed474d-1a4b-44f1-883a-fdbbad5d5010.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-fiat-doblo-krom-yan-kapi-citasi-2010-2023-4-parca-paslanmaz-celik-p-1144114991\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1028.13\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":34,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Mercedes Viano W639 Uzun Şasi Cam Çıtası Nikelajı 2004-2014 8 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/328\/e873bfaa-6d18-42ef-a600-985d99a97e64.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-mercedes-viano-w639-uzun-sasi-cam-citasi-nikelaji-2004-2014-8-parca-paslanmaz-celik-p-975328167\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1345.02\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":35,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Ford Tourneo Courier Sis Farı Çerçeve Nikelajı 2014-2017 2 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/257\/6fb24469-b988-46ff-8c63-212d61e42f85.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-ford-tourneo-courier-sis-fari-cerceve-nikelaji-2014-2017-2-parca-paslanmaz-celik-p-975257439\",\"offers\":{\"@type\":\"Offer\",\"price\":\"442.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":36,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Kia Sorento Krom Cam Çıtası 2002-2009 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/260\/d156ed81-1412-44d3-806b-655101ba410b.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-kia-sorento-krom-cam-citasi-2002-2009-4-parca-paslanmaz-celik-p-975260820\",\"offers\":{\"@type\":\"Offer\",\"price\":\"624.43\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":37,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome VW T4 Transporter Krom Ayna Kapağı 1995-2003 2 Parça ABS Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/303\/7d6e7d26-3ed6-4863-b161-b1f597d205ae.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-vw-t4-transporter-krom-ayna-kapagi-1995-2003-2-parca-abs-krom-p-975303009\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1239.67\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":38,\"item\":{\"@type\":\"Product\",\"name\":\"Woc Chrome Renault Symbol Krom Kapı Kolu 2013-2021 Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/257\/1d895a83-a566-4819-b989-13e8ec03c5b1.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-renault-symbol-krom-kapi-kolu-2013-2021-paslanmaz-celik-p-975257082\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":39,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Ducato Stop Çerçevesi 2014 Sonrası 2 Parça ABS Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/308\/436dde72-c155-46d1-874c-9594d8beae16.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-ducato-stop-cercevesi-2014-sonrasi-2-parca-abs-krom-p-975308679\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1969.54\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":40,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Toyota Yaris Krom Bagaj Alt Çıta 2012-2017 P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/269\/747f524e-8f2e-40aa-ac54-904d82ac7fba.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-toyota-yaris-krom-bagaj-alt-cita-2012-2017-p-celik-p-975269052\",\"offers\":{\"@type\":\"Offer\",\"price\":\"480.31\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":41,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Ford Connect Krom Ayna Kapağı 2009-2014 2 Parça Abs Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/298\/03f8858b-704b-42be-a597-294a4caf87de.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-ford-connect-krom-ayna-kapagi-2009-2014-2-parca-abs-krom-p-975298452\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1182.36\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":42,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Renault Clio Symbol Kapı Kolu Nikelajı 2009-2012 4 Kapı P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/301\/2c4c6d29-aade-43f4-bc52-358441bef484.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-renault-clio-symbol-kapi-kolu-nikelaji-2009-2012-4-kapi-p-celik-p-975301119\",\"offers\":{\"@type\":\"Offer\",\"price\":\"605.89\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":43,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Hyundai Accent Era Cam Çıtası Nikelajı 2005-2011 4 Parça P.Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/299\/99f73b17-3143-4189-99b5-42e40fe08168.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-hyundai-accent-era-cam-citasi-nikelaji-2005-2011-4-parca-p-celik-p-975299313\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":44,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Fiorino Kapı Kolu Nikelajı 2008 Sonrası 4 Kapı 8 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/298\/c5919533-588d-4d05-a0b5-959b049118af.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-fiorino-kapi-kolu-nikelaji-2008-sonrasi-4-kapi-8-parca-paslanmaz-celik-p-975298242\",\"offers\":{\"@type\":\"Offer\",\"price\":\"768.55\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":45,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Fiat Doblo Kapı Kolu Nikelajı 2010-2023 4 Kapı 8 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/298\/f769c352-4c21-4132-b1d9-5afaabfcadab.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-fiat-doblo-kapi-kolu-nikelaji-2010-2023-4-kapi-8-parca-paslanmaz-celik-p-975298095\",\"offers\":{\"@type\":\"Offer\",\"price\":\"768.55\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":46,\"item\":{\"@type\":\"Product\",\"name\":\"WOC Chrome Renault Kangoo Krom Cam Çıtası 2008-2020 4 Parça Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/260\/e01d79bf-dd06-4085-a754-a61742e721bf.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-renault-kangoo-krom-cam-citasi-2008-2020-4-parca-paslanmaz-celik-p-975260883\",\"offers\":{\"@type\":\"Offer\",\"price\":\"576.39\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":47,\"item\":{\"@type\":\"Product\",\"name\":\"DB Chrome Hyundai Accent Era Krom Ayna Kapağı 2005-2011 2 Parça ABS Krom\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/299\/85b4458a-934f-4458-a7e6-4f31b93c3842.webp\",\"url\":\"https:\/\/www.pttavm.com\/db-chrome-hyundai-accent-era-krom-ayna-kapagi-2005-2011-2-parca-abs-krom-p-975299250\",\"offers\":{\"@type\":\"Offer\",\"price\":\"1182.36\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}},{\"@type\":\"ListItem\",\"position\":48,\"item\":{\"@type\":\"Product\",\"name\":\"Woc Chrome Mercedes Sprinter Krom Kapı Kolu 2006-2018 4 Kapı Paslanmaz Çelik\",\"image\":\"https:\/\/cdn-s3.pttavm.com\/pimages\/592\/975\/255\/482d58c9-ee40-4e58-b0cd-4c021c0b70b5.webp\",\"url\":\"https:\/\/www.pttavm.com\/woc-chrome-mercedes-sprinter-krom-kapi-kolu-2006-2018-4-kapi-paslanmaz-celik-p-975255381\",\"offers\":{\"@type\":\"Offer\",\"price\":\"605.89\",\"priceCurrency\":\"TRY\",\"availability\":\"https:\/\/schema.org\/InStock\"}}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "CHROME(2814 ürün)\nFiltrele\nSırala\nWOC Chrome Fiat Doblo Krom Ayna Kapağı 2000-2012 2 Parça Abs Krom\nSepete\nÖzel\n1.345,90 TL\n1.134,32 TL\nDB Chrome Ford Connect Cam Çıtası Nikelajı 2002-2014 2 Parça P.Çelik\nSepete\nÖzel\n752,90 TL\n634,54 TL\nWoc Chrome Dacia Duster Krom Cam Çıtası 2010-2017 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Fiat Doblo Sürgülü Kapı Çıta Nikelajı 2010-2023 2 Parça P.Çelik\nSepete\nÖzel\n740,90 TL\n624,43 TL\nDB Chrome Dacia Duster Cam Çıtası Nikelajı 2010-2017 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Fiat Fiorino Krom Ayna Kapağı 2008 Sonrası 2 Parça ABS Krom\nSepete\nÖzel\n1.413,90 TL\n1.191,63 TL\nWOC Chrome Fiat Doblo Krom Sürgülü Kapı Çıtası 2010-2023 2 Parça Paslanmaz Çelik\nSepete\nÖzel\n740,90 TL\n624,43 TL\nWOC Chrome VW Caddy Krom Cam Çıtası 2004-2014 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWOC Chrome Dacia Lodgy Krom Ön Panjur 2012-2016 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWoc Chrome Mercedes Sprinter W907 Krom Ön Panjur 2018 Sonrası Paslanmaz Çelik 5 Parça\nSepete\nÖzel\n763,90 TL\n643,81 TL\nWOC Chrome VW Golf 7 Krom Cam Çıtası 2012-2020 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Dacia Duster Arka Tampon Üstü Nikelaj 2010-2017 P.Çelik\nSepete\nÖzel\n877,90 TL\n739,89 TL\nDB Chrome Renault Kangoo Cam Çıtası Nikelajı 2008-2020 4 Parça P.Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWOC Chrome Dacia Sandero Krom Cam Çıtası 2012-2020 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWOC Chrome Renault Scenic 3 Krom Cam Çıtası 2009-2016 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWOC Chrome Mercedes C W203 Krom Cam Çıtası 2001-2007 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n740,90 TL\n624,43 TL\nDB Chrome VW T5 Transporter Ön Panjur Nikelajı 2010-2014 2 Parça P.Çelik\nSepete\nÖzel\n900,90 TL\n759,28 TL\nDB Chrome Dacia Duster Kapı Kolu Nikelajı 2010-2017 4 Kapı Paslanmaz Çelik\nSepete\nÖzel\n718,90 TL\n605,89 TL\nWOC Chrome Mercedes Viano Krom Cam Çıtası 2004-2014 2 Parça Paslanmaz Çelik\nSepete\nÖzel\n569,90 TL\n480,31 TL\nDB Chrome Ford Tourneo Courier Krom Ayna Kapağı 2014-2017 2 Parça ABS Krom\nSepete\nÖzel\n1.379,90 TL\n1.162,98 TL\nDB Chrome Ford Tourneo Courier Krom Yan Kapı Çıtası 2014-2023 4 Parça P.Çelik\nSepete\nÖzel\n1.139,90 TL\n960,71 TL\nDB Chrome Dodge Nitro Cam Çıtası Nikelajı 2007-2012 6 Parça Paslanmaz Çelik\nSepete\nÖzel\n740,90 TL\n624,43 TL\nWOC Chrome Mercedes ML Klasse W164 Krom Cam Çıtası 2006-2011 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n740,90 TL\n624,43 TL\nDB Chrome Fiat Egea Ön Panjur Nikelajı 2021 Sonrası P.Çelik\nSepete\nÖzel\n1.065,90 TL\n898,34 TL\nWOC Chrome Dacia Lodgy Krom Cam Çıtası 2012-2022 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome VW T5 Transporter Uzun Şasi Tek Sürgülü Krom Yan Kapı Çıtası 2003-2014 6 Parça Paslanmaz Çelik\nSepete\nÖzel\n1.481,90 TL\n1.248,95 TL\nDB Chrome Dacia Lodgy Cam Çıtası Nikelajı 2012-2022 4 Parça P.Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Renault Megane 2 Sedan Cam Çıtası Nikelajı 2004-2010 4 Parça P.Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Fiat Doblo Kapı Kolu Nikelajı 2000-2012 4 Kapı Paslanmaz Çelik\nSepete\nÖzel\n718,90 TL\n605,89 TL\nDB Chrome VW T4 Caravelle Cam Çıtası Nikelajı 1995-2003 2 Parça P.Çelik\nSepete\nÖzel\n569,90 TL\n480,31 TL\nWOC Chrome Dacia Sandero Krom Cam Çıtası 2006-2012 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWOC Chrome Hyundai Accent Era Krom Cam Çıtası 2005-2011 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nWoc Chrome Fiat Doblo Krom Yan Kapı Çıtası 2010-2023 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n1.219,90 TL\n1.028,13 TL\nDB Chrome Mercedes Viano W639 Uzun Şasi Cam Çıtası Nikelajı 2004-2014 8 Parça Paslanmaz Çelik\nSepete\nÖzel\n1.595,90 TL\n1.345,02 TL\nDB Chrome Ford Tourneo Courier Sis Farı Çerçeve Nikelajı 2014-2017 2 Parça Paslanmaz Çelik\nSepete\nÖzel\n524,90 TL\n442,39 TL\nWOC Chrome Kia Sorento Krom Cam Çıtası 2002-2009 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n740,90 TL\n624,43 TL\nDB Chrome VW T4 Transporter Krom Ayna Kapağı 1995-2003 2 Parça ABS Krom\nSepete\nÖzel\n1.470,90 TL\n1.239,67 TL\nWoc Chrome Renault Symbol Krom Kapı Kolu 2013-2021 Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Fiat Ducato Stop Çerçevesi 2014 Sonrası 2 Parça ABS Krom\nSepete\nÖzel\n2.336,90 TL\n1.969,54 TL\nDB Chrome Toyota Yaris Krom Bagaj Alt Çıta 2012-2017 P.Çelik\nSepete\nÖzel\n569,90 TL\n480,31 TL\nDB Chrome Ford Connect Krom Ayna Kapağı 2009-2014 2 Parça Abs Krom\nSepete\nÖzel\n1.402,90 TL\n1.182,36 TL\nDB Chrome Renault Clio Symbol Kapı Kolu Nikelajı 2009-2012 4 Kapı P.Çelik\nSepete\nÖzel\n718,90 TL\n605,89 TL\nDB Chrome Hyundai Accent Era Cam Çıtası Nikelajı 2005-2011 4 Parça P.Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Fiat Fiorino Kapı Kolu Nikelajı 2008 Sonrası 4 Kapı 8 Parça Paslanmaz Çelik\nSepete\nÖzel\n911,90 TL\n768,55 TL\nDB Chrome Fiat Doblo Kapı Kolu Nikelajı 2010-2023 4 Kapı 8 Parça Paslanmaz Çelik\nSepete\nÖzel\n911,90 TL\n768,55 TL\nWOC Chrome Renault Kangoo Krom Cam Çıtası 2008-2020 4 Parça Paslanmaz Çelik\nSepete\nÖzel\n683,90 TL\n576,39 TL\nDB Chrome Hyundai Accent Era Krom Ayna Kapağı 2005-2011 2 Parça ABS Krom\nSepete\nÖzel\n1.402,90 TL\n1.182,36 TL\nWoc Chrome Mercedes Sprinter Krom Kapı Kolu 2006-2018 4 Kapı Paslanmaz Çelik\nSepete\nÖzel\n718,90 TL\n605,89 TL\n1\n2\n3\n4\n5\n50\npttavm.com\nBlog Sayfamız\nHakkımızda\nSite Haritası\nGüvenli E-Ticaret\nKVKK Politikamız\nÜyelik Sözleşmesi\nSatıcı Ol\nTelevizyon Kurulum Rehberi\nAraç KM Sorgulama\nMağazalar\nMTV Ödeme\nHasar Sorgula\nKargomat'a Teslimat\nYatırımcı İlişkileri\nPopüler Sayfalar\nKozmetik & Sağlık\nSüpermarket\nKampanyalar\nCep Telefonu\nBebek Bezi\nKuruyemiş\nTelevizyon\nModa\nKadın Giyim ve Aksesuar\nErkek Giyim ve Aksesuar\nBavul ve Valiz\nTakı ve Mücevher\nZiynet ve Külçe Altın\nGözlük\nKol Saatleri\nOtomobil & Motosiklet\nOto Lastik ve Jant\nOto Bakım Ürünleri\nOto Ses ve Görüntü Sistemleri\nModifiye ve Tuning\nOto Aksesuar\n4x4 Off Road\nMotosiklet, Utv ve Atv\nYenilenmiş Ürünler\nYenilenmiş İkinci El Bilgisayar\nYenilenmiş İkinci El Tablet\nTeknoloji\nCep Telefonu\nMasaüstü Bilgisayar\nLaptop\nAkıllı Saat\nTablet\nBeyaz Eşya\nAnkastre Set\nOcak\nBuzdolabı\nFırın\nDavlumbaz\nÇamaşır Makinesi\nBulaşık Makinesi\nKurutma Makineleri\nDerin Dondurucu\nMikrodalga Fırın\nDestek Hattı\nİletişim\nSıkça Sorulan Sorular\nÜrün İade\nÇerez Politikası\nİşlem Rehberi\nHediye Çeki Kullanım Kılavuzu\npttavm Mobil Uygulamalar\nHGS Mobil Uygulamalar\nBizi Takip Edin\n© 2026 Ptt A.Ş. Genel Müdürlüğü - Tüm hakları saklıdır. PtteM Teknoloji ve Elektronik Hizmetleri A.Ş. tarafından geliştirilmiştir.\nAna sayfam\nFavorilerim\nSepetim\nKampanyalar\nGiriş yap\nPttAVM.com'da bulunan çerezler (cookies); alışveriş deneyiminizi iyileştirmek için yasal mevzuata uygun olarak düzenlenmiştir. Detaylı bilgiye ulaşmak için Çerez Politikası sayfasını ziyaret edebilirsiniz.\nANLADIM",
+      "url": "https:\/\/www.pttavm.com\/arama?q=CHROME",
+      "links": [
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=otomobil-ve-motosiklet-c-12",
+        "Otomobil & Motosiklet"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=spor-ve-outdoor-c-9",
+        "Spor & Outdoor"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=elektronik-c-1",
+        "Elektronik"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=yapi-market-ve-bahce-c-11",
+        "Yapı Market & Bahçe"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=kozmetik-ve-kisisel-bakim-c-4",
+        "Kozmetik & Kişisel Bakım"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=ofis-ve-kirtasiye-c-14",
+        "Ofis & Kırtasiye"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=hobi-ve-oyuncak-c-6",
+        "Hobi & Oyuncak"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=film-muzik-ve-oyun-c-16",
+        "Film & Müzik & Oyun"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=pet-shop-c-13",
+        "Pet Shop"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=ev-dekorasyon-c-8",
+        "Ev Dekorasyon"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=giyim-ve-aksesuar-c-2",
+        "Giyim & Aksesuar"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=anne-bebek-ve-oyuncak-c-5",
+        "Anne & Bebek & Oyuncak"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&category=taki-gozluk-ve-saat-c-3",
+        "Takı & Gözlük & Saat"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-fiat-doblo-krom-ayna-kapagi-2000-2012-2-parca-abs-krom-p-975263844",
+        "WOC Chrome Fiat Doblo Krom Ayna Kapağı 2000-2012 2 Parça Abs Krom Sepete Özel 1.345,90 TL 1.134,32 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-ford-connect-cam-citasi-nikelaji-2002-2014-2-parca-p-celik-p-975298578",
+        "DB Chrome Ford Connect Cam Çıtası Nikelajı 2002-2014 2 Parça P.Çelik Sepete Özel 752,90 TL 634,54 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-dacia-duster-krom-cam-citasi-2010-2017-4-parca-paslanmaz-celik-p-975260799",
+        "Woc Chrome Dacia Duster Krom Cam Çıtası 2010-2017 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-doblo-surgulu-kapi-cita-nikelaji-2010-2023-2-parca-p-celik-p-975298158",
+        "DB Chrome Fiat Doblo Sürgülü Kapı Çıta Nikelajı 2010-2023 2 Parça P.Çelik Sepete Özel 740,90 TL 624,43 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-dacia-duster-cam-citasi-nikelaji-2010-2017-4-parca-paslanmaz-celik-p-975304227",
+        "DB Chrome Dacia Duster Cam Çıtası Nikelajı 2010-2017 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-fiorino-krom-ayna-kapagi-2008-sonrasi-2-parca-abs-krom-p-975304290",
+        "DB Chrome Fiat Fiorino Krom Ayna Kapağı 2008 Sonrası 2 Parça ABS Krom Sepete Özel 1.413,90 TL 1.191,63 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-fiat-doblo-krom-surgulu-kapi-citasi-2010-2023-2-parca-paslanmaz-celik-p-975253197",
+        "WOC Chrome Fiat Doblo Krom Sürgülü Kapı Çıtası 2010-2023 2 Parça Paslanmaz Çelik Sepete Özel 740,90 TL 624,43 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-vw-caddy-krom-cam-citasi-2004-2014-4-parca-paslanmaz-celik-p-975320208",
+        "WOC Chrome VW Caddy Krom Cam Çıtası 2004-2014 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-dacia-lodgy-krom-on-panjur-2012-2016-4-parca-paslanmaz-celik-p-1144115390",
+        "WOC Chrome Dacia Lodgy Krom Ön Panjur 2012-2016 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-mercedes-sprinter-w907-krom-on-panjur-2018-sonrasi-paslanmaz-celik-5-parca-p-975327264",
+        "Woc Chrome Mercedes Sprinter W907 Krom Ön Panjur 2018 Sonrası Paslanmaz Çelik 5 Parça Sepete Özel 763,90 TL 643,81 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-vw-golf-7-krom-cam-citasi-2012-2020-4-parca-paslanmaz-celik-p-975261135",
+        "WOC Chrome VW Golf 7 Krom Cam Çıtası 2012-2020 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-dacia-duster-arka-tampon-ustu-nikelaj-2010-2017-p-celik-p-975327810",
+        "DB Chrome Dacia Duster Arka Tampon Üstü Nikelaj 2010-2017 P.Çelik Sepete Özel 877,90 TL 739,89 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-renault-kangoo-cam-citasi-nikelaji-2008-2020-4-parca-p-celik-p-975304668",
+        "DB Chrome Renault Kangoo Cam Çıtası Nikelajı 2008-2020 4 Parça P.Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-dacia-sandero-krom-cam-citasi-2012-2020-4-parca-paslanmaz-celik-p-975306558",
+        "WOC Chrome Dacia Sandero Krom Cam Çıtası 2012-2020 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-renault-scenic-3-krom-cam-citasi-2009-2016-4-parca-paslanmaz-celik-p-975311178",
+        "WOC Chrome Renault Scenic 3 Krom Cam Çıtası 2009-2016 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-mercedes-c-w203-krom-cam-citasi-2001-2007-4-parca-paslanmaz-celik-p-975259875",
+        "WOC Chrome Mercedes C W203 Krom Cam Çıtası 2001-2007 4 Parça Paslanmaz Çelik Sepete Özel 740,90 TL 624,43 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-vw-t5-transporter-on-panjur-nikelaji-2010-2014-2-parca-p-celik-p-975312522",
+        "DB Chrome VW T5 Transporter Ön Panjur Nikelajı 2010-2014 2 Parça P.Çelik Sepete Özel 900,90 TL 759,28 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-dacia-duster-kapi-kolu-nikelaji-2010-2017-4-kapi-paslanmaz-celik-p-975304206",
+        "DB Chrome Dacia Duster Kapı Kolu Nikelajı 2010-2017 4 Kapı Paslanmaz Çelik Sepete Özel 718,90 TL 605,89 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-mercedes-viano-krom-cam-citasi-2004-2014-2-parca-paslanmaz-celik-p-975261030",
+        "WOC Chrome Mercedes Viano Krom Cam Çıtası 2004-2014 2 Parça Paslanmaz Çelik Sepete Özel 569,90 TL 480,31 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-ford-tourneo-courier-krom-ayna-kapagi-2014-2017-2-parca-abs-krom-p-975257943",
+        "DB Chrome Ford Tourneo Courier Krom Ayna Kapağı 2014-2017 2 Parça ABS Krom Sepete Özel 1.379,90 TL 1.162,98 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-ford-tourneo-courier-krom-yan-kapi-citasi-2014-2023-4-parca-p-celik-p-975256851",
+        "DB Chrome Ford Tourneo Courier Krom Yan Kapı Çıtası 2014-2023 4 Parça P.Çelik Sepete Özel 1.139,90 TL 960,71 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-dodge-nitro-cam-citasi-nikelaji-2007-2012-6-parca-paslanmaz-celik-p-975308994",
+        "DB Chrome Dodge Nitro Cam Çıtası Nikelajı 2007-2012 6 Parça Paslanmaz Çelik Sepete Özel 740,90 TL 624,43 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-mercedes-ml-klasse-w164-krom-cam-citasi-2006-2011-4-parca-paslanmaz-celik-p-975259938",
+        "WOC Chrome Mercedes ML Klasse W164 Krom Cam Çıtası 2006-2011 4 Parça Paslanmaz Çelik Sepete Özel 740,90 TL 624,43 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-egea-on-panjur-nikelaji-2021-sonrasi-p-celik-p-975326991",
+        "DB Chrome Fiat Egea Ön Panjur Nikelajı 2021 Sonrası P.Çelik Sepete Özel 1.065,90 TL 898,34 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-dacia-lodgy-krom-cam-citasi-2012-2022-4-parca-paslanmaz-celik-p-975268128",
+        "WOC Chrome Dacia Lodgy Krom Cam Çıtası 2012-2022 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-vw-t5-transporter-uzun-sasi-tek-surgulu-krom-yan-kapi-citasi-2003-2014-6-parca-paslanmaz-celik-p-975303933",
+        "DB Chrome VW T5 Transporter Uzun Şasi Tek Sürgülü Krom Yan Kapı Çıtası 2003-2014 6 Parça Paslanmaz Çelik Sepete Özel 1.481,90 TL 1.248,95 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-dacia-lodgy-cam-citasi-nikelaji-2012-2022-4-parca-p-celik-p-975306516",
+        "DB Chrome Dacia Lodgy Cam Çıtası Nikelajı 2012-2022 4 Parça P.Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-renault-megane-2-sedan-cam-citasi-nikelaji-2004-2010-4-parca-p-celik-p-975301560",
+        "DB Chrome Renault Megane 2 Sedan Cam Çıtası Nikelajı 2004-2010 4 Parça P.Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-doblo-kapi-kolu-nikelaji-2000-2012-4-kapi-paslanmaz-celik-p-1144109069",
+        "DB Chrome Fiat Doblo Kapı Kolu Nikelajı 2000-2012 4 Kapı Paslanmaz Çelik Sepete Özel 718,90 TL 605,89 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-vw-t4-caravelle-cam-citasi-nikelaji-1995-2003-2-parca-p-celik-p-975302967",
+        "DB Chrome VW T4 Caravelle Cam Çıtası Nikelajı 1995-2003 2 Parça P.Çelik Sepete Özel 569,90 TL 480,31 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-dacia-sandero-krom-cam-citasi-2006-2012-4-parca-paslanmaz-celik-p-975268989",
+        "WOC Chrome Dacia Sandero Krom Cam Çıtası 2006-2012 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-hyundai-accent-era-krom-cam-citasi-2005-2011-4-parca-paslanmaz-celik-p-975259833",
+        "WOC Chrome Hyundai Accent Era Krom Cam Çıtası 2005-2011 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-fiat-doblo-krom-yan-kapi-citasi-2010-2023-4-parca-paslanmaz-celik-p-1144114991",
+        "Woc Chrome Fiat Doblo Krom Yan Kapı Çıtası 2010-2023 4 Parça Paslanmaz Çelik Sepete Özel 1.219,90 TL 1.028,13 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-mercedes-viano-w639-uzun-sasi-cam-citasi-nikelaji-2004-2014-8-parca-paslanmaz-celik-p-975328167",
+        "DB Chrome Mercedes Viano W639 Uzun Şasi Cam Çıtası Nikelajı 2004-2014 8 Parça Paslanmaz Çelik Sepete Özel 1.595,90 TL 1.345,02 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-ford-tourneo-courier-sis-fari-cerceve-nikelaji-2014-2017-2-parca-paslanmaz-celik-p-975257439",
+        "DB Chrome Ford Tourneo Courier Sis Farı Çerçeve Nikelajı 2014-2017 2 Parça Paslanmaz Çelik Sepete Özel 524,90 TL 442,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-kia-sorento-krom-cam-citasi-2002-2009-4-parca-paslanmaz-celik-p-975260820",
+        "WOC Chrome Kia Sorento Krom Cam Çıtası 2002-2009 4 Parça Paslanmaz Çelik Sepete Özel 740,90 TL 624,43 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-vw-t4-transporter-krom-ayna-kapagi-1995-2003-2-parca-abs-krom-p-975303009",
+        "DB Chrome VW T4 Transporter Krom Ayna Kapağı 1995-2003 2 Parça ABS Krom Sepete Özel 1.470,90 TL 1.239,67 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-renault-symbol-krom-kapi-kolu-2013-2021-paslanmaz-celik-p-975257082",
+        "Woc Chrome Renault Symbol Krom Kapı Kolu 2013-2021 Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-ducato-stop-cercevesi-2014-sonrasi-2-parca-abs-krom-p-975308679",
+        "DB Chrome Fiat Ducato Stop Çerçevesi 2014 Sonrası 2 Parça ABS Krom Sepete Özel 2.336,90 TL 1.969,54 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-toyota-yaris-krom-bagaj-alt-cita-2012-2017-p-celik-p-975269052",
+        "DB Chrome Toyota Yaris Krom Bagaj Alt Çıta 2012-2017 P.Çelik Sepete Özel 569,90 TL 480,31 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-ford-connect-krom-ayna-kapagi-2009-2014-2-parca-abs-krom-p-975298452",
+        "DB Chrome Ford Connect Krom Ayna Kapağı 2009-2014 2 Parça Abs Krom Sepete Özel 1.402,90 TL 1.182,36 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-renault-clio-symbol-kapi-kolu-nikelaji-2009-2012-4-kapi-p-celik-p-975301119",
+        "DB Chrome Renault Clio Symbol Kapı Kolu Nikelajı 2009-2012 4 Kapı P.Çelik Sepete Özel 718,90 TL 605,89 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-hyundai-accent-era-cam-citasi-nikelaji-2005-2011-4-parca-p-celik-p-975299313",
+        "DB Chrome Hyundai Accent Era Cam Çıtası Nikelajı 2005-2011 4 Parça P.Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-fiorino-kapi-kolu-nikelaji-2008-sonrasi-4-kapi-8-parca-paslanmaz-celik-p-975298242",
+        "DB Chrome Fiat Fiorino Kapı Kolu Nikelajı 2008 Sonrası 4 Kapı 8 Parça Paslanmaz Çelik Sepete Özel 911,90 TL 768,55 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-fiat-doblo-kapi-kolu-nikelaji-2010-2023-4-kapi-8-parca-paslanmaz-celik-p-975298095",
+        "DB Chrome Fiat Doblo Kapı Kolu Nikelajı 2010-2023 4 Kapı 8 Parça Paslanmaz Çelik Sepete Özel 911,90 TL 768,55 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-renault-kangoo-krom-cam-citasi-2008-2020-4-parca-paslanmaz-celik-p-975260883",
+        "WOC Chrome Renault Kangoo Krom Cam Çıtası 2008-2020 4 Parça Paslanmaz Çelik Sepete Özel 683,90 TL 576,39 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/db-chrome-hyundai-accent-era-krom-ayna-kapagi-2005-2011-2-parca-abs-krom-p-975299250",
+        "DB Chrome Hyundai Accent Era Krom Ayna Kapağı 2005-2011 2 Parça ABS Krom Sepete Özel 1.402,90 TL 1.182,36 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/woc-chrome-mercedes-sprinter-krom-kapi-kolu-2006-2018-4-kapi-paslanmaz-celik-p-975255381",
+        "Woc Chrome Mercedes Sprinter Krom Kapı Kolu 2006-2018 4 Kapı Paslanmaz Çelik Sepete Özel 718,90 TL 605,89 TL"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME",
+        "1"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&page=2",
+        "2"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&page=3",
+        "3"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&page=4",
+        "4"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&page=5",
+        "5"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/arama?q=CHROME&page=50",
+        "50"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "aran|CHROME|pttavm": {
+   "url": "https:\/\/www.pttavm.com\/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "ts": "2026-12-20T15:51:27+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome - PttAVM.com",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome(0 ürün)\nSırala\nArama sonucuna uygun ürün bulunamadı.\npttavm.com\nBlog Sayfamız\nHakkımızda\nSite Haritası\nGüvenli E-Ticaret\nKVKK Politikamız\nÜyelik Sözleşmesi\nSatıcı Ol\nTelevizyon Kurulum Rehberi\nAraç KM Sorgulama\nMağazalar\nMTV Ödeme\nHasar Sorgula\nKargomat'a Teslimat\nYatırımcı İlişkileri\nPopüler Sayfalar\nKozmetik & Sağlık\nSüpermarket\nKampanyalar\nCep Telefonu\nBebek Bezi\nKuruyemiş\nTelevizyon\nModa\nKadın Giyim ve Aksesuar\nErkek Giyim ve Aksesuar\nBavul ve Valiz\nTakı ve Mücevher\nZiynet ve Külçe Altın\nGözlük\nKol Saatleri\nOtomobil & Motosiklet\nOto Lastik ve Jant\nOto Bakım Ürünleri\nOto Ses ve Görüntü Sistemleri\nModifiye ve Tuning\nOto Aksesuar\n4x4 Off Road\nMotosiklet, Utv ve Atv\nYenilenmiş Ürünler\nYenilenmiş İkinci El Bilgisayar\nYenilenmiş İkinci El Tablet\nTeknoloji\nCep Telefonu\nMasaüstü Bilgisayar\nLaptop\nAkıllı Saat\nTablet\nBeyaz Eşya\nAnkastre Set\nOcak\nBuzdolabı\nFırın\nDavlumbaz\nÇamaşır Makinesi\nBulaşık Makinesi\nKurutma Makineleri\nDerin Dondurucu\nMikrodalga Fırın\nDestek Hattı\nİletişim\nSıkça Sorulan Sorular\nÜrün İade\nÇerez Politikası\nİşlem Rehberi\nHediye Çeki Kullanım Kılavuzu\npttavm Mobil Uygulamalar\nHGS Mobil Uygulamalar\nBizi Takip Edin\n© 2026 Ptt A.Ş. Genel Müdürlüğü - Tüm hakları saklıdır. PtteM Teknoloji ve Elektronik Hizmetleri A.Ş. tarafından geliştirilmiştir.\nAna sayfam\nFavorilerim\nSepetim\nKampanyalar\nGiriş yap\nPttAVM.com'da bulunan çerezler (cookies); alışveriş deneyiminizi iyileştirmek için yasal mevzuata uygun olarak düzenlenmiştir. Detaylı bilgiye ulaşmak için Çerez Politikası sayfasını ziyaret edebilirsiniz.\nANLADIM",
+      "url": "https:\/\/www.pttavm.com\/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+      "links": [
+       [
+        "https:\/\/www.pttavm.com\/film-muzik-ve-oyun-c-16",
+        "Kitap, Film, Müzik, Hobi"
+       ],
+       [
+        "https:\/\/www.pttavm.com\/kitap-c-15",
+        "Kitap"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|CHROME|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=CHROME",
+   "ts": "2026-12-20T15:51:37+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "CHROME Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=CHROME\",\n        \"name\": \"CHROME\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Refika'dan XL Chrome 2200 W Cam Çay Makinesi\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786921449\/786921449_0_MC\/832e82627d764bcdb7d702e02a807915.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 8500.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Fakir Lyric Poem 25mm Saç Maşası Beyaz Rose Chrome\" ,\n    \"brand\": \"Fakir\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/120202124\/120202124_0_MC\/47072452.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1799.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/fakir-lyric-poem-25mm-sac-masasi-beyaz-rose-chrome-p-120202124\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Gastro Grill Glass Premium 2400 W Black Chrome Tost Makinesi\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786692230\/786692230_0_MC\/d7e71204e6614287aa7a39871211b2df.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/karaca-gastro-grill-glass-premium-2400-w-black-chrome-tost-makinesi-p-786692230\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Robotea Pro 4 In 1 Black Chrome Konuşan Cam Çay Makinesi\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786920883\/786920883_0_MC\/5fa9b8b5b4c244c59e9ec1a8b7e928a8.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 14400.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/karaca-robotea-pro-4-in-1-black-chrome-konusan-cam-cay-makinesi-p-786920883\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Power Up Pro 25 W Dik Süpürge Black Chrome\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/787127376\/787127376_0_MC\/01c961ddcb674c76a3ea57cd1d55b408.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 13999.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n        \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": 5.0,\n        \"reviewCount\": 1\n        },\n    \n    \"url\": \"\/karaca-power-up-pro-25-w-dik-supurge-black-chrome-p-787127376\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Hatır Hüps Aroma Steel Sütlü Türk Kahve Makinesi Chrome\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786921230\/786921230_0_MC\/6a5f0bf74273460892bdadcf68ca724a.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 12074.39,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/karaca-hatir-hups-aroma-steel-sutlu-turk-kahve-makinesi-chrome-p-786921230\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Air Pro Cook XL 2 in 1 4 L Konuşan Black Chrome Airfryer\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786691278\/786691278_0_MC\/e6f4e581a03f447097a63090fc10aef5.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 7499.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/karaca-air-pro-cook-xl-2-in-1-4-l-konusan-black-chrome-airfryer-p-786691278\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Meinl STB625-CH Realplayer Meinl Chrome 6.25 inç Cowbell (Krom)\" ,\n    \"brand\": \"Meinl\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789523898\/789523898_0_MC\/b790dfa7b191499a9b20727a32416e57.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 3624.39,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/meinl-stb625-ch-realplayer-meinl-chrome-625-cowbell-krom-p-789523898\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Planet Waves Pwcbs-ss Chrome Brass Slide Yüzüğü Small\" ,\n    \"brand\": \"Planet Waves\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789515333\/789515333_0_MC\/66b3baf62677482f8644154ca2c7b982.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1086.65,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/planet-waves-pwcbs-ss-chrome-brass-slide-yuzugu-small-p-789515333\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Planet Waves PWCBS-SM Chrome Brass Slide Yüzüğü Medium\" ,\n    \"brand\": \"Planet Waves\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789515312\/789515312_0_MC\/66b3baf62677482f8644154ca2c7b982.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1389.99,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/planet-waves-pwcbs-sm-chrome-brass-slide-yuzugu-medium-p-789515312\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Gibraltar SC-1408MW Ahşap\/Chrome Trampet Kasnağı\" ,\n    \"brand\": \"Gibraltar\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789511644\/789511644_0_MC\/1d48c43884fc40679f0809709ee98eda.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 12148.88,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/gibraltar-sc-1408mw-ahsapchrome-trampet-kasnagi-p-789511644\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Gibraltar SC-1410MW Chrome\/Wood Ahşap Davul Kasnağı\" ,\n    \"brand\": \"Gibraltar\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789510776\/789510776_0_MC\/a4e27210d9dc483cae3a23f6d46eadf3.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 9689.2,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/gibraltar-sc-1410mw-chromewood-ahsap-davul-kasnagi-p-789510776\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Artec LPDC200-CR-N Chrome Gitar için Manyetik Ceramic Bar\" ,\n    \"brand\": \"Artec\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789525659\/789525659_0_MC\/631477c522494f48bbb6bf38869390ba.png\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 1071.72,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/artec-lpdc200-cr-n-chrome-gitar-icin-manyetik-ceramic-bar-p-789525659\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Godin Session R-HT Pro Carbon White Elektro Gitar\" ,\n    \"brand\": \"Godin\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789513709\/789513709_0_MC\/ee939fefaf57452f93af2b6a16f1fb03.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 142516.6,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/godin-session-r-ht-pro-carbon-white-elektro-gitar-p-789513709\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Jim Dunlop JH1D Jimi Hendrix Signature Wah Pedalı\" ,\n    \"brand\": \"Jim Dunlop\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789721916\/789721916_0_MC\/d2879812779d41f295a0675325c6a27a.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 18751.13,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/jim-dunlop-jh1d-jimi-hendrix-signature-wah-pedali-p-789721916\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Wow! Stuff Disney Angel Real FX Elektronik Kukla 46 CM DIS-1030\" ,\n    \"brand\": \"Wow! Stuff\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789841031\/789841031_0_MC\/6a895c13b6744f39aa98cec49883faed.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 10300.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/wow-stuff-disney-angel-real-fx-elektronik-kukla-46-cm-dis-1030-p-789841031\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Karaca Robotea Pro Connect 4 In 1 Konuşan Cam Rose Gold Çay Makinesi\" ,\n    \"brand\": \"Karaca\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/786920899\/786920899_0_MC\/3d6dba66c83b40b7979d1dc2d532fea2.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 14271.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/karaca-robotea-pro-connect-4-in-1-konusan-cam-rose-gold-cay-makinesi-p-786920899\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Total THT91462 6 Parça İnce Eğe Seti\" ,\n    \"brand\": \"Total\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/784574510\/784574510_0_MC\/3b8d8e4108cf47c58d03bba32fe737ca.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/total-tht91462-6-parca-ince-ege-seti-p-784574510\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design La Casa De Papel Kupa Bardak - 1 Adet K0296\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706877\/790706877_0_MC\/23375a43588f4b318a4968fa5bb35ecf.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-la-casa-de-papel-kupa-bardak-1-adet-k0296-p-790706877\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"MXR M303G1 Clone Looper Pedalı\" ,\n    \"brand\": \"MXR\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/789722914\/789722914_0_MC\/f8481f659dd8460db692f8ebad74c369.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 16667.46,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/mxr-m303g1-clone-looper-pedali-p-789722914\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nReklam\nAna Sayfa\nCHROME\n\"CHROME\"  için arama sonuçları\n54 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nTeknosa(3)\nDiyez Müzik Park(16)\nBlacktech(10)\nNethouse(6)\nDesibela(3)\nGhostbastır Design(3)\nBerkeGrup(2)\nRast Enterprise(2)\nEnSonu(2)\nToysima(2)\nBetaplus(1)\nTAŞARAVM(1)\nkuralay(1)\ndeppo market(1)\nTeknook(1)\nCeta Elektronik(1)\ninfostar(1)\nonlinealisverisyap(1)\nTURGUT İLETİŞİM(1)\nJOY TEKNOLOJİ(1)\nicatech(1)\nAlt Kategoriler\nHobi ve Eğlence  (23)\nElektrikli Ev Aletleri  (14)\nBilgisayar & Tablet  (7)\nEv ve Yaşam  (4)\nKonsol, Oyun ve Oyuncu Ekipmanları  (4)\nTelevizyon, Ses ve Görüntü Sistemleri  (1)\nKişisel Bakım  (1)\nMarka\nKaraca(14)\nYuMe(5)\nPlanet Waves(3)\nGravaStar(3)\nGhostbastır Design(3)\nGibraltar(2)\nWow! Stuff(2)\nFender(2)\nGodin(1)\nJim Dunlop(1)\nMartinez(1)\nMeinl(1)\nMXR(1)\nFakir(1)\nFox(1)\nArtec(1)\nProlink(1)\nCudy(1)\nEsp Ltd(1)\nKaspersky(1)\nPanda(1)\nDonner(1)\nSteelseries(1)\nMchose(1)\nBloody(1)\nTotal(1)\nJoyy(1)\nİnfostar(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(1)\n500 - 1000 TL arası(10)\n1.000 - 2.000 TL arası(10)\n2.000 - 5.000 TL arası(5)\n5.000 - 10.000 TL arası(9)\n10.000 – 25.000 TL arası(16)\n25.000 – 50.000 TL arası(1)\n100.000 TL üzeri(2)\nMüşteri Değerlendirmesi\n4 ve 4+ puanlı ürünler(1)\n3- 3,9 puanlı ürünler(1)\n2- 2,9 puanlı ürünler(1)\nRenk\nSiyah (2)\nGri (1)\nGüç\n1550 W (3)\n2400 W (3)\n2500 W (2)\n2000 W (1)\n2200 W (1)\n25 W (1)\nNone (1)\nMinimum Yaş\n5+ (5)\n6+ (2)\nPişirme Yüzeyi Malzemesi\nYanmaz Yapışmaz Kaplama (3)\nDöküm (1)\nGranit (1)\nGaranti Tipi\nResmi Distribütör Garantili (3)\nİthalatçı Garantili (1)\nRenk\nSiyah (4)\nGümüş (1)\nPembe Altın (1)\nÇok Renkli (1)\nGaranti Tipi\nResmi Distribütör Garantili (8)\nİthalatçı Garantili (6)\nGaranti Tipi\nResmi Distribütör Garantili (15)\nİthalatçı Garantili (1)\nDemlik Kapasitesi\n0.8 L(3)\n1 L(1)\nSu Seviye Göstergesi\nHayır (3)\nEvet (1)\nGaranti Süresi\n1 Yıl(9)\n2 Yıl(7)\nÇıkartılabilir Plaka\nEvet (3)\nHayır (1)\nKaraca Refika'dan XL Chrome 2200 W Cam Çay Makinesi\nPeşin fiyatına 3 x\n2.833,33 TL\n8.500 TL\nSepete Ekle\nFakir Lyric Poem 25mm Saç Maşası Beyaz Rose Chrome\nPeşin fiyatına 2 x\n899,50 TL\n1.799 TL\nSepete Ekle\nKaraca Gastro Grill Glass Premium 2400 W Black Chrome Tost Makinesi\nPeşin fiyatına 3 x\n3.333,00 TL\n9.999 TL\nSepete Ekle\nKaraca Robotea Pro 4 In 1 Black Chrome Konuşan Cam Çay Makinesi\nPeşin fiyatına 3 x\n4.800,00 TL\n14.400 TL\nSepete Ekle\n5.0\n(1 Değerlendirme)\nKaraca Power Up Pro 25 W Dik Süpürge Black Chrome\nPeşin fiyatına 3 x\n4.666,33 TL\n13.999 TL\nSepete Ekle\nKaraca Hatır Hüps Aroma Steel Sütlü Türk Kahve Makinesi Chrome\nPeşin fiyatına 3 x\n4.024,80 TL\n%3\n12.511,83 TL\n12.074,39 TL\nSepete Ekle\nKaraca Air Pro Cook XL 2 in 1 4 L Konuşan Black Chrome Airfryer\nPeşin fiyatına 3 x\n2.499,67 TL\n7.499 TL\nSepete Ekle\nMeinl STB625-CH Realplayer Meinl Chrome 6.25\" Cowbell (Krom)\nPeşin fiyatına 2 x\n1.812,19 TL\n3.624,39 TL\nSepete Ekle\nPlanet Waves Pwcbs-ss Chrome Brass Slide Yüzüğü Small\n1.086,65 TL\nSepete Ekle\nPlanet Waves PWCBS-SM Chrome Brass Slide Yüzüğü Medium\n1.389,99 TL\nSepete Ekle\nGibraltar SC-1408MW Ahşap\/Chrome Trampet Kasnağı\nPeşin fiyatına 3 x\n4.049,63 TL\n12.148,88 TL\nSepete Ekle\nGibraltar SC-1410MW Chrome\/Wood Ahşap Davul Kasnağı\nPeşin fiyatına 3 x\n3.229,73 TL\n9.689,20 TL\nSepete Ekle\nArtec LPDC200-CR-N Chrome Gitar için Manyetik Ceramic Bar\n1.071,72 TL\nSepete Ekle\nGodin Session R-HT Pro Carbon White Elektro Gitar\nPeşin fiyatına 4 x\n35.629,15 TL\n142.516,60 TL\nSepete Ekle\nJim Dunlop JH1D Jimi Hendrix Signature Wah Pedalı\nPeşin fiyatına 3 x\n6.250,38 TL\n18.751,13 TL\nSepete Ekle\nWow! Stuff Disney Angel Real FX Elektronik Kukla 46 CM DIS-1030\nPeşin fiyatına 3 x\n3.433,33 TL\n10.300 TL\nSepete Ekle\nKaraca Robotea Pro Connect 4 In 1 Konuşan Cam Rose Gold Çay Makinesi\nPeşin fiyatına 3 x\n4.757,00 TL\n14.271 TL\nSepete Ekle\nTotal THT91462 6 Parça İnce Eğe Seti\n549 TL\nSepete Ekle\nGhostbastır Design La Casa De Papel Kupa Bardak - 1 Adet K0296\n549 TL\nSepete Ekle\nMXR M303G1 Clone Looper Pedalı\nPeşin fiyatına 3 x\n5.555,82 TL\n16.667,46 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 3)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nWhatsApp Destek\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=CHROME",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME",
+        "CHROME×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (23)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (14)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (7)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (4)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A119",
+        "Konsol, Oyun ve Oyuncu Ekipmanları (4)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance%3Acategory%3A118",
+        "Kişisel Bakım (1)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449",
+        "Karaca Refika'dan XL Chrome 2200 W Cam Çay Makinesi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_786921449",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_786921449",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/fakir-lyric-poem-25mm-sac-masasi-beyaz-rose-chrome-p-120202124",
+        "Fakir Lyric Poem 25mm Saç Maşası Beyaz Rose Chrome"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_120202124",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_120202124",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karaca-gastro-grill-glass-premium-2400-w-black-chrome-tost-makinesi-p-786692230",
+        "Karaca Gastro Grill Glass Premium 2400 W Black Chrome Tost Makinesi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_786692230",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_786692230",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karaca-robotea-pro-4-in-1-black-chrome-konusan-cam-cay-makinesi-p-786920883",
+        "Karaca Robotea Pro 4 In 1 Black Chrome Konuşan Cam Çay Makinesi"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_786920883",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_786920883",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karaca-power-up-pro-25-w-dik-supurge-black-chrome-p-787127376",
+        "Karaca Power Up Pro 25 W Dik Süpürge Black Chrome"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_787127376",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_787127376",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karaca-hatir-hups-aroma-steel-sutlu-turk-kahve-makinesi-chrome-p-786921230",
+        "Karaca Hatır Hüps Aroma Steel Sütlü Türk Kahve Makinesi Chrome"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_786921230",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_786921230",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/karaca-air-pro-cook-xl-2-in-1-4-l-konusan-black-chrome-airfryer-p-786691278",
+        "Karaca Air Pro Cook XL 2 in 1 4 L Konuşan Black Chrome Airfryer"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_786691278",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_786691278",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/meinl-stb625-ch-realplayer-meinl-chrome-625-cowbell-krom-p-789523898",
+        "Meinl STB625-CH Realplayer Meinl Chrome 6.25\" Cowbell (Krom)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789523898",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789523898",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/planet-waves-pwcbs-ss-chrome-brass-slide-yuzugu-small-p-789515333",
+        "Planet Waves Pwcbs-ss Chrome Brass Slide Yüzüğü Small"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789515333",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789515333",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/planet-waves-pwcbs-sm-chrome-brass-slide-yuzugu-medium-p-789515312",
+        "Planet Waves PWCBS-SM Chrome Brass Slide Yüzüğü Medium"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789515312",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789515312",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/gibraltar-sc-1408mw-ahsapchrome-trampet-kasnagi-p-789511644",
+        "Gibraltar SC-1408MW Ahşap\/Chrome Trampet Kasnağı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789511644",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789511644",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/gibraltar-sc-1410mw-chromewood-ahsap-davul-kasnagi-p-789510776",
+        "Gibraltar SC-1410MW Chrome\/Wood Ahşap Davul Kasnağı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789510776",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789510776",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/artec-lpdc200-cr-n-chrome-gitar-icin-manyetik-ceramic-bar-p-789525659",
+        "Artec LPDC200-CR-N Chrome Gitar için Manyetik Ceramic Bar"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789525659",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789525659",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789513709",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789513709",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789721916",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789721916",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789841031",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789841031",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_786920899",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_786920899",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_784574510",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_784574510",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_790706877",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_790706877",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_1_789722914",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=CHROME#cmr_tab_2_789722914",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 3)"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|CHROME|teknosa": {
+   "url": "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "ts": "2026-12-20T15:51:47+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome Fiyatları ve Modelleri - Teknosa",
+      "ld": [
+       "\n        {\n            \"@context\": \"https:\/\/schema.org\",\n\"@type\": \"ItemList\",\n\"name\": \"  Fiyatları ve Modelleri - Teknosa\",\n\"breadcrumb\":{\n\"@type\":\"BreadcrumbList\",\n\"numberOfItems\":\"2\",\n\"itemListElement\":[\n{\n\"@type\": \"ListItem\",\n\"position\": 1,\n\"item\": {\n\"@id\": \"https:\/\/www.teknosa.com\",\n\"name\": \"Anasayfa\"\n}\n},\n\n        {\n        \"@type\": \"ListItem\",\n        \"position\": 2,\n        \"item\": {\n        \"@id\": \"https:\/\/www.teknosa.com\/search?text=Leaf+%7C+The+Leaf+Two+Double+Blade+Pivoting+Razor+Kit+-+Chrome\",\n        \"name\": \"Leaf | The Leaf Two Double Blade Pivoting Razor Kit   Chrome\"\n        }\n        }\n]\n},\n\"itemListElement\": [\n\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 2,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design The Last Of Us Kupa Bardak - 1 Adet K0433\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707400\/790707400_0_MC\/17a0471b371642d0b42d7359b0480276.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-the-last-of-us-kupa-bardak-1-adet-k0433-p-790707400\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 3,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0869\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706824\/790706824_0_MC\/a9c3d9d7037f4e979847d42c9bf6a472.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0869-p-790706824\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 4,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design The God Of War Kupa Bardak - 1 Adet 0507\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707766\/790707766_0_MC\/3180498eaf4c4d4c9348ddc8f4e54c9a.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-the-god-of-war-kupa-bardak-1-adet-0507-p-790707766\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 5,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0888\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706752\/790706752_0_MC\/32e0cced66b94b07b8771ee043e1b3d7.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0888-p-790706752\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 6,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design God Of War Kupa Bardak - 1 Adet 0932\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706739\/790706739_0_MC\/aa19904339af4eff8854d2cab11a4365.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-god-of-war-kupa-bardak-1-adet-0932-p-790706739\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 7,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0613\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707125\/790707125_0_MC\/6f4b9d852749406eb714c8e615989b50.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0613-p-790707125\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 8,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0871\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706909\/790706909_0_MC\/ad3a93a3d2bb4e5d9e74987fe4ca3c86.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0871-p-790706909\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 9,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0548\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707504\/790707504_0_MC\/0b4fd68f62054bd4bb61e89ec38e7e00.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0548-p-790707504\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 10,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design K-Pop Demon Hunters Kupa Bardak - 1 Adet 0885\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706600\/790706600_0_MC\/5f509c737a4c4fdcbfaaab0b8b1e567d.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-k-pop-demon-hunters-kupa-bardak-1-adet-0885-p-790706600\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 11,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0544\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707779\/790707779_0_MC\/b416ada0e492406a9dbf2c8b219a26e4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0544-p-790707779\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 12,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Kişiye Özel Zootropolis Judy ve Nick Kupa Bardak - 1 Adet 0927\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706590\/790706590_0_MC\/195eb08caa064a7ebed5cfe8546cf7e4.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-kisiye-ozel-zootropolis-judy-nick-kupa-bardak-1-adet-0927-p-790706590\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 13,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0549\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707973\/790707973_0_MC\/a73b0c126f7a4457902139db0ff729ea.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0549-p-790707973\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 14,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design K-Pop Demon Hunters Kupa Bardak - 1 Adet K0271\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706792\/790706792_0_MC\/02c0ae8794894e12833cdb090a4739f6.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-k-pop-demon-hunters-kupa-bardak-1-adet-k0271-p-790706792\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 15,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design K-Pop Demon Hunters Kupa Bardak - 1 Adet 0922\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706768\/790706768_0_MC\/acecb70976a245ad850f4b8d6edd7c25.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-k-pop-demon-hunters-kupa-bardak-1-adet-0922-p-790706768\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 16,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0876\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707026\/790707026_0_MC\/f10f5cffc1e042b2bff8bd16da30d019.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0876-p-790707026\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 17,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design The Walking Dead Kupa Bardak - 1 Adet K0473\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706704\/790706704_0_MC\/8412d8e734a34445aced9045f54685a1.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-the-walking-dead-kupa-bardak-1-adet-k0473-p-790706704\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 18,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0612\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707386\/790707386_0_MC\/3dc5a6f604b049c7af2770cb3efbf7fc.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0612-p-790707386\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 19,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Zootropolis Judy ve Nick Kupa Bardak - 1 Adet 0891\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706761\/790706761_0_MC\/231affa6b035415c987f5f23778b85f7.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-zootropolis-judy-nick-kupa-bardak-1-adet-0891-p-790706761\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 20,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Zootropolis Judy ve Nick Kupa Bardak - 1 Adet 0906\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790706635\/790706635_0_MC\/60412a674df447cf97d738bd19bf9552.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-zootropolis-judy-nick-kupa-bardak-1-adet-0906-p-790706635\"\n    }\n    },\n    {\n    \"@type\": \"ListItem\",\n    \"position\": 21,\n    \"item\":\n    \n    {\n    \"@type\": \"Product\",\n    \"name\": \"Ghostbastır Design Winnie The Pooh Takvim Kupa Bardak - 1 Adet K0137\" ,\n    \"brand\": \"Ghostbastır Design\",\n    \"image\": \"https:\/\/reimg-teknosa-cloud-prod.mncdn.com\/mnresize\/300\/300\/productimage\/790707565\/790707565_0_MC\/05606cc846474d32ad3a480e2cdb6788.jpg\",\n    \"offers\": {\n    \"@type\": \"Offer\",\n    \n    \"price\": 549.0,\n    \"priceCurrency\": \"TRY\"\n    },\n    \n    \"url\": \"\/ghostbastir-design-winnie-the-pooh-takvim-kupa-bardak-1-adet-k0137-p-790707565\"\n    }\n    }\n]\n        }\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "0\n\nKategoriler\nGiriş Yap \/ Üye Ol\nTeknoClub üyeliği ile kazanmak çok kolay!\nTeknoClub üyeliğini keşfet\nKampanyalar\nSipariş Takibi\nAlışveriş Kredisi\nKurumsal Satış\nMağazalarımız\nPazaryeri Satıcı Ol \/ Satıcı Girişi\nTekno Hizmet\nBizi Takip Edin\nAna Sayfa\nLeaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome\n\"Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome\"  için arama sonuçları\n2131 Sonuç\nSıralama\nÖnerilenler\nYeni\nEn Çok Satanlar\nEn Favoriler\nAzalan Fiyat\nArtan Fiyat\nKarşılaştır\nFiltrele\nSırala\nFiltreler\nSatıcı\nTeknosa(13)\nGhostbastır Design(1.418)\ncosmostech(65)\nFOTO ÇARŞI(53)\nPremium Sepet(48)\nRSBrick(47)\nDiyez Müzik Park(34)\nTechnoMore(33)\nErc-Shop1(30)\nELEKTROHAN(29)\ntripodfoto(28)\nBag The Joy(27)\nbricksatis(26)\nMacera Cumhuriyeti(24)\nFujifilmtürkiye(23)\nmakara(23)\nSchitec Türkiye(22)\nNOVA FOTOĞRAF(17)\nMURATAZAKLI FOTOĞRAF MALZEMELERİ(17)\nerka(16)\nfotozeynep(15)\nBlackbox(13)\nPopüler Ev Aletleri(13)\nKomtechstore(10)\nonlitek(9)\nEXVEGA(9)\nKONSOL PLUS(9)\nBitmeyenKartuş(8)\nDigithome(8)\nBetaplus(8)\nWEBDENCEBE(8)\nBlacktech(8)\nonlinealisverisyap(8)\nMakroreyon(7)\nFotofix(7)\nPRESTİJ TİCARET(7)\nDEY ELEKTRONİK(6)\nDerka Shop(6)\nEmc Bilişim Ve Tekn.(6)\nLüks Hobi(6)\nNethouse(5)\nDesibela(5)\nAntenci(5)\nEverest Outdoor(5)\nNetsipariş(5)\nFotoaksesuar(5)\nKraft Online(5)\ndeppo market(5)\nicatech(5)\nİnti Bilişim(4)\nAnd Outdoor(4)\nFOTOKOLİK(4)\nMedyaMall(4)\nToysima(4)\nMobiloom(3)\ngizala(3)\nHerigo(3)\nigneiplikburada(3)\natesavm(3)\nCan Foto(3)\nLowell Teknoloji(3)\nRast Enterprise(3)\nEnSonu(3)\nkuralay(3)\nRotamNet(3)\nemre züccaciye(3)\ninfostar(3)\nMOS STORE(3)\nWEBMARKETİM(3)\nTECHBURADA(2)\nTORİMA(2)\nDEVEYÜKÜ(2)\nOutdoor Dünyası(2)\nAptekTeknoloji(2)\nOxy Outdoor(2)\nZitek bilişim(2)\nHausport(2)\nTedarik Türkiye(2)\nBUBAGO(2)\nPrime Foto(2)\nLindada(2)\nHayyamfototeknik(2)\nFotoMatik Fotoğrafçılık(2)\nKrmtek(2)\nTeknook(2)\nElektrotoptan(2)\nAnatoptan(1)\nDecide(1)\neschırdavatbahce(1)\nExtremeOutdoor(1)\nmobifon(1)\nİDEAL SANAL(1)\nFastBüro(1)\n70mai Türkiye(1)\nBUEVİN(1)\nDijital Ankastre(1)\nHAKKI AKYÜZ MUTFAK EŞYALARI 1948(1)\nMiniöde(1)\nTAŞARAVM(1)\nDualpazar(1)\nBifoto Fotoğraf Ekipmanları(1)\nsepetegelsin(1)\nKodak Türkiye(1)\nDeneysel Ev Aletleri - Beşiktaş(1)\nDSLR DÜNYASI FOTOĞRAFÇILIK(1)\nWoomino(1)\nKAZANÇLIAVM(1)\nBilerekAL(1)\nERKAN ELEKTRONİK(1)\nBerkeGrup(1)\nTEİF(1)\nTechPrime(1)\nValkyrie(1)\nDaliTeknoloji(1)\nProfessor(1)\nGöksu Teknoloji(1)\nMeriç Mağazacılık(1)\nORFO(1)\nCeta Elektronik(1)\nebom store fotoğrafçılık(1)\nmubigor(1)\nTURGUT İLETİŞİM(1)\nFLY TECHNOLOGY(1)\nJOY TEKNOLOJİ(1)\nSeycom(1)\nMarmara Store TR(1)\nLe Balvo(1)\nACARGAMİNG(1)\nHarcabitmez(1)\nTeknoEvde(1)\nKaramelpet(1)\nTicimark(1)\nAlt Kategoriler\nEv ve Yaşam  (1.316)\nHobi ve Eğlence  (234)\nSpor Outdoor  (192)\nFotoğraf Makinesi ve Kamera  (122)\nKonsol, Oyun ve Oyuncu Ekipmanları  (111)\nBilgisayar & Tablet  (71)\nTelefon  (33)\nElektrikli Ev Aletleri  (22)\nBeyaz Eşya ve Ankastre  (11)\nKişisel Bakım  (8)\nOto & Motosiklet  (5)\nTelevizyon, Ses ve Görüntü Sistemleri  (4)\nOfis Malzeme ve Mobilyaları  (2)\nMarka\nGhostbastır Design(1.418)\nStanley(120)\nLEGO(74)\nBag The Joy(27)\nThe North Face(25)\nGodox(22)\nNintendo(22)\nSony(22)\nScHitec(21)\nInsta360(15)\nHoya(13)\nPopüler(13)\nExvega(9)\nUbisoft(9)\nCanon(9)\nStevig(8)\nMicroids(7)\nNikon(7)\nLaiza(7)\nKaraca(6)\nPlanet Waves(5)\nTelesin(5)\nDJI(5)\nSquare Enix(4)\nMeinl(4)\nEinhell(4)\nAnimals Of The World(4)\nBoya(4)\nUlanzi(4)\nYuMe(4)\nSmallRig(4)\nJoby(4)\nFakir(4)\nFender(4)\nThe Mia(4)\nInca(4)\nEsp Ltd(4)\nFreewell(4)\nHohem(4)\nZhiyun(4)\nLeofoto(4)\nRockstar Games(3)\nThq Nordic(3)\nGibraltar(3)\nFunko(3)\nKing Camp(3)\nGravaStar(3)\nHP(3)\nPhilips(3)\nSandisk(3)\nPerkotek(3)\nWarner Bros(3)\nDareu(3)\nElectronic Arts(3)\nGameBooster(3)\nVeritas(3)\nİnfostar(3)\nThermaltake(2)\nTorima(2)\nTrigger Point(2)\nElectroon(2)\n5.11(2)\nSIRUI(2)\nXPG(2)\nErnie Ball(2)\nProskit(2)\n2K Games(2)\nAral(2)\nManfrotto(2)\nAjax(2)\nPgytech(2)\nGameraider(2)\nAohi(2)\nCd Projekt(2)\nDouble Power(2)\nSNK(2)\nAkko(2)\nBandai Namco(2)\nOcypus(2)\nThe California Beach(2)\nEA(2)\nHenex(2)\nKyocera(2)\nNacon(2)\nPolyphony(1)\n505 Games(1)\nStarfilm(1)\nBaseus(1)\nXerox(1)\nDadi(1)\nDW Drums(1)\nOrange(1)\nRemo(1)\nSonor(1)\nTechno by The Tool(1)\nYamaha(1)\nHyundai(1)\nMattel(1)\nYui(1)\nFisher Price(1)\nPrimus(1)\nFreecamp(1)\nUgreen(1)\nUNIT(1)\nAryıldız(1)\nBenro(1)\nJJC(1)\nCosmostech(1)\nDisney(1)\nPeak Design(1)\nElectrolux(1)\nWinex(1)\nTrax(1)\nK&F Concept(1)\nFrisby(1)\nGruv Gear(1)\nArtec(1)\nVic Firth(1)\nVelbon(1)\nGoPro(1)\nUnleash(1)\nProlink(1)\nFortinge(1)\nViltrox(1)\nKodak(1)\nLG(1)\nArnica(1)\nJupiter(1)\nPDX(1)\nPolaroid(1)\nSkil(1)\nRampage(1)\nSulook(1)\nPolarPro(1)\nInsua(1)\nSquanch Games(1)\nTP-Link(1)\nKTC(1)\nAtari(1)\nVanguard(1)\nValkyrie(1)\nSage(1)\nCokin(1)\nPolti(1)\nBosch(1)\nMoza Racing(1)\nCapcom(1)\nOsram(1)\nMieco(1)\n70Mai(1)\nNeewer(1)\nBK(1)\nMy Arcade(1)\nShimbol(1)\nDahua(1)\nNaughty Dog(1)\nGame Mill Entertainment(1)\nWooting(1)\nLe Balvo(1)\nBig Green Egg(1)\nEssentials(1)\nJoyy(1)\nImation(1)\nPitaka(1)\nInsomniac(1)\nDelibon(1)\nSubtec(1)\nTicimark(1)\nNumskull(1)\nOutright Games(1)\nPegi(1)\nPhotoink(1)\nFiyat Aralığı\nTL\nTL\n0 - 500 TL arası(50)\n500 - 1000 TL arası(1.458)\n1.000 - 2.000 TL arası(90)\n2.000 - 5.000 TL arası(304)\n5.000 - 10.000 TL arası(82)\n10.000 – 25.000 TL arası(81)\n25.000 – 50.000 TL arası(32)\n50.000 – 75.000 TL arası(17)\n75.000 - 100.000 TL arası(9)\n100.000 TL üzeri(8)\nMüşteri Değerlendirmesi\n4 ve 4+ puanlı ürünler(21)\n3- 3,9 puanlı ürünler(2)\n2- 2,9 puanlı ürünler(2)\n1- 1,9 puanlı ürünler(6)\nKullanım Yeri\nKasa Fanı (2)\nSıvı Soğutma (2)\nİşlemci (CPU) (1)\nRenk\nÇok Renkli (27)\nSiyah (6)\nBeyaz (3)\nSiyah, Kırmızı (2)\nVideo Çözünürlüğü\n2160 Piksel(10)\n4320 Piksel(2)\n3384 Piksel(1)\n640 x 480,1280 x 720,1920 x 1080 Piksel(1)\nBağlantı Teknolojisi\nKablolu (9)\nKablosuz (1)\nGaranti Süresi\n1 Yıl(21)\n2 Yıl(10)\nGüç\n1200 W (1)\n1300 (1)\n1500-1800 W (1)\n1550 W (1)\n2200 (1)\n2200 W (1)\n2400 W (1)\n25 W (1)\n2500 W (1)\nNone (1)\nSoğutma Türü\nSıvı (3)\nFan (2)\nPasif (2)\nEkran Boyutu (inç)\n1.5 ''(8)\n2.7 ''(8)\n3 ''(8)\n2.25 ''(4)\n2 ''(1)\n2.3 ''(1)\n4 ''(1)\nGaranti Tipi\nResmi Distribütör Garantili (166)\nÜretici Garantili (24)\nİthalatçı Garantili (2)\nSu Tankı Kapasitesi\n0,2 - 0,49 L(3)\n0,01 - 0,19 L(1)\nMinimum Yaş\n3+ (104)\n6+ (27)\n18+ (12)\n10+ (10)\n5+ (8)\n9+ (8)\n8+ (7)\n4+ (5)\n12+ (3)\n7+ (3)\n13+ (1)\nSoğuk Tutma Süresi\n20 Saat(5)\n30 Saat(3)\n8 Saat(3)\n37 Saat(2)\n48 Saat(2)\n18 Saat(1)\nUyumlu Hafıza Kartları\nSD (18)\nMicro SD (1)\nSD,SDHC,SDXC (1)\nÜrün Tipi\nKupalar (1.291)\nFincanlar (3)\nKapasite\n16 GB(1)\n32 GB(1)\n64 GB(1)\nGaranti Tipi\nİthalatçı Garantili (69)\nResmi Distribütör Garantili (27)\nKapasite\n0 - 0,49 L(65)\n0,50 - 0,99 L(43)\n1 - 1,49 L(12)\n1,5 - 1,99 L(6)\n2 - 2,49 L(1)\n2,5 - 2,99 L(1)\nGaranti Tipi\nResmi Distribütör Garantili (5)\nİthalatçı Garantili (3)\nYok (2)\nUyumlu Model\nZTE Blade 11 Prime (2)\nZTE Blade A510 (2)\nZTE Blade A522 (2)\nZTE Blade A7 Vita (2)\nZTE Blade V8 (2)\nOppo A6t (1)\nZTE BLADE L5 (1)\nZTE Blade A3 Joy (1)\nZTE Blade A3 Prime (1)\nZTE Blade A506 (1)\nZTE Blade L3 (1)\nZTE Blade V50s (1)\nZTE Blade V7 (1)\nZTE Blade V80 Pro (1)\nZTE Blade V8Q (1)\nZTE Blade Vantage 2 (1)\nZTE Blade x7 (1)\nSıcak Tutma Süresi\n6 Saat(6)\n4 Saat(5)\n35 Saat(2)\n48 Saat(2)\n10 Saat(1)\nBağlantı Teknolojisi\nKablolu (3)\nKablosuz (2)\nÇalışma Süresi\n240 Dakika (1)\n50 DK (1)\nYok (1)\nGaranti Tipi\nResmi Distribütör Garantili (112)\nİthalatçı Garantili (8)\nGaranti Tipi\nResmi Distribütör Garantili (29)\nYok (29)\nİthalatçı Garantili (9)\nGaranti Süresi\nÖmür Boyu Garanti (105)\n2 (67)\n1 (18)\n10 (1)\nYok (1)\nHafıza Frekans Hızı\n5600 MHz(1)\n6000 MHz(1)\nUyumlu Marka\nZTE (21)\nApple (2)\nOppo (1)\nGaranti Süresi\n1 Yıl(52)\n2 Yıl(44)\nMegapiksel\n10 - 15 MP(9)\n31 - 35 MP(9)\n21 - 25 MP(6)\n61+ MP(3)\n16 - 20 MP(1)\n24,2 MP(1)\n36 - 40 MP(1)\n41 - 45 MP(1)\nRenk\nSiyah (3)\nBeyaz (1)\nInox (1)\nÇok Renkli (1)\nGaranti Tipi\nResmi Distribütör Garantili (13)\nİthalatçı Garantili (2)\nGaranti Süresi\n2 Yıl (6)\n1 Yıl (1)\n2 Yıl Yıl(1)\nGaranti Süresi\n2 Yıl(117)\n1 Yıl(1)\n10 Yıl(1)\n3 Yıl(1)\nGaranti Süresi (Yıl)\n2 (12)\nYok (2)\nDemlik Kapasitesi\n0.8 L(2)\n1.2 L(1)\nOyun Türü\nAksiyon (40)\nMacera (17)\nAksiyon, Macera (9)\nEğlence (9)\nSimülasyon (5)\nSürüş (4)\nYarış (4)\nAksiyon, Yarış (1)\nArcade (1)\nBağımsız Yapımcı (1)\nKorku (1)\nStrateji (1)\nMalzeme\nPorselen (1.294)\nSeramik (2)\nBambu (1)\nÇelik (1)\nRam Kapasitesi\n16 GB(1)\n32 GB(1)\nGaranti Süresi\n1 Yıl(26)\n2 Yıl(20)\nGaranti Tipi\nResmi Distribütör Garantili (7)\nİthalatçı Garantili (1)\nGaranti Tipi\nİthalatçı Garantili (3)\nResmi Distribütör Garantili (1)\nEk Başlık Sayısı\n2 (2)\n11 ve üzeri (1)\n6 (1)\nMinimum Yaş\n12+ (23)\n10+ (14)\n7+ (13)\n16+ (10)\n18+ (10)\n3+ (8)\n13+ (2)\n6+ (2)\nGhostbastır Design The Last Of Us Kupa Bardak - 1 Adet K0433\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0869\n549 TL\nSepete Ekle\nGhostbastır Design The God Of War Kupa Bardak - 1 Adet 0507\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0888\n549 TL\nSepete Ekle\nGhostbastır Design God Of War Kupa Bardak - 1 Adet 0932\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0613\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0871\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0548\n549 TL\nSepete Ekle\nGhostbastır Design K-Pop Demon Hunters Kupa Bardak - 1 Adet 0885\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0544\n549 TL\nSepete Ekle\nGhostbastır Design Kişiye Özel Zootropolis Judy ve Nick Kupa Bardak - 1 Adet 0927\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0549\n549 TL\nSepete Ekle\nGhostbastır Design K-Pop Demon Hunters Kupa Bardak - 1 Adet K0271\n549 TL\nSepete Ekle\nGhostbastır Design K-Pop Demon Hunters Kupa Bardak - 1 Adet 0922\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0876\n549 TL\nSepete Ekle\nGhostbastır Design The Walking Dead Kupa Bardak - 1 Adet K0473\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0612\n549 TL\nSepete Ekle\nGhostbastır Design Zootropolis Judy ve Nick Kupa Bardak - 1 Adet 0891\n549 TL\nSepete Ekle\nGhostbastır Design Zootropolis Judy ve Nick Kupa Bardak - 1 Adet 0906\n549 TL\nSepete Ekle\nGhostbastır Design Winnie The Pooh Takvim Kupa Bardak - 1 Adet K0137\n549 TL\nSepete Ekle\nDaha Fazla Ürün Gör (1 \/ 107)\nEk Garanti ve Koruma\nEk Garanti ile yasal garanti sona erdikten sonra ürününüzü güvence altına alabilirsiniz.\nHızlı Teslimat\nİstanbul için Aynı Gün Teslimat, İstanbul dahil 23 il için Ertesi Gün Teslimat Teknosa'da\nÜcretsiz Kargo\n2.500 TL üzeri alışverişlerde ücretsiz kargo fırsatından yararlanabilirsiniz.\nKolay İade\nÜrünlerinizi teslim aldığınız veya siparişi verdiğiniz tarihten itibaren 14 gün içinde iade edebilirsiniz.\nKredi \/ Banka Kartı ile Ödeme\nTeknosa’dan vereceğiniz siparişlerde kredi kartı ya da banka kartınızı kullanarak peşin veya 12 aya varan taksitli alışveriş yapabilirsiniz.\n12'ye Varan\n12'ye Varan\n3'e Varan\n2'e Varan\n3'e Varan\n3'e Varan\n3'e Varan\n2'ye Varan\nAlışveriş Kredisi İle Ödeme\nTeknosa.com’dan vereceğiniz siparişlerde 500 - 150.000 TL arası siparişlerinizde ING Alışverişçi, 500 - 250.000 TL arası siparişlerinizde Akbank Direkt Öde, 500 - 500.000 TL arası siparişlerinizde World Pay Alışveriş Kredisi kullanarak 36 aya varan vade seçenekleriyle alışveriş kredisinden yararlanabilirsiniz.\nDetaylı Bilgi\nMağaza ve Online Alışveriş Kredisi\nMağaza ve Online Alışveriş Kredisi\nOnline Alışveriş Kredisi\n\nAracılığı ile\n\nOnline Alışveriş Kredisi\nBizi Takip Edin\nPopüler Ürünler\nPopüler Kategoriler\nÖzel Sayfalar\nKurumsal\nYardım\n \nÇağrı Merkezi \/ Sipariş Hattı\n0850 222 55 99\nPazartesi - Pazar | 09:00 - 22:00\nWhatsApp Destek\nSipariş Takibi\nKişisel Verilerin Korunması  Çerez Ayarları\n© 2026 Teknosa.com, Her hakkı saklıdır.\nSipariş Takibi\nTeknolojik Eller\nHafta içi 09:00-19:00\nDestek Merkezi",
+      "url": "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+      "links": [
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#",
+        "Temizle"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20%20Chrome",
+        "Leaf The Leaf Two D…×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=CHROME",
+        "CHROME×"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A115",
+        "Ev ve Yaşam (1.316)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A123",
+        "Hobi ve Eğlence (234)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A122",
+        "Spor Outdoor (192)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A107",
+        "Fotoğraf Makinesi ve Kamera (122)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A119",
+        "Konsol, Oyun ve Oyuncu Ekipmanları (111)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A116",
+        "Bilgisayar & Tablet (71)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A100",
+        "Telefon (33)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A117",
+        "Elektrikli Ev Aletleri (22)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A103",
+        "Beyaz Eşya ve Ankastre (11)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A118",
+        "Kişisel Bakım (8)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A125",
+        "Oto & Motosiklet (5)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A101",
+        "Televizyon, Ses ve Görüntü Sistemleri (4)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance%3Acategory%3A121",
+        "Ofis Malzeme ve Mobilyaları (2)"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-the-last-of-us-kupa-bardak-1-adet-k0433-p-790707400",
+        "Ghostbastır Design The Last Of Us Kupa Bardak - 1 Adet K0433"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707400",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707400",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0869-p-790706824",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0869"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706824",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706824",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-the-god-of-war-kupa-bardak-1-adet-0507-p-790707766",
+        "Ghostbastır Design The God Of War Kupa Bardak - 1 Adet 0507"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707766",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707766",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0888-p-790706752",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0888"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706752",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706752",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706739",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706739",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0613-p-790707125",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0613"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707125",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707125",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0871-p-790706909",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0871"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706909",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706909",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0548-p-790707504",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0548"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707504",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707504",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706600",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706600",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0544-p-790707779",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0544"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707779",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707779",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706590",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706590",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0549-p-790707973",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0549"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707973",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707973",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706792",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706792",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706768",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706768",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0876-p-790707026",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0876"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707026",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707026",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-the-walking-dead-kupa-bardak-1-adet-k0473-p-790706704",
+        "Ghostbastır Design The Walking Dead Kupa Bardak - 1 Adet K0473"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706704",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706704",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-kupa-bardak-1-adet-0612-p-790707386",
+        "Ghostbastır Design Winnie The Pooh Kupa Bardak - 1 Adet 0612"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707386",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707386",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706761",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706761",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790706635",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790706635",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/ghostbastir-design-winnie-the-pooh-takvim-kupa-bardak-1-adet-k0137-p-790707565",
+        "Ghostbastır Design Winnie The Pooh Takvim Kupa Bardak - 1 Adet K0137"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_1_790707565",
+        "Enerji Sınıfı"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama\/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#cmr_tab_2_790707565",
+        "Bilgi Formu"
+       ],
+       [
+        "https:\/\/www.teknosa.com\/arama?s=Leaf%20|%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome%3Arelevance&page=1",
+        "Daha Fazla Ürün Gör (1 \/ 107)"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Satın Alma Rehberi",
+        "at": {
+         "class": "fmi-menu-link link",
+         "href": "\/satin-alma-rehberi",
+         "onclick": "Teknosa.EventTracking({\"category\": \"Footer\", \"action\": \"Özel Sayfalar\", \"label\": \"Satın Alma Rehberi\"})",
+         "title": "Satın Alma Rehberi"
+        },
+        "a": "https:\/\/www.teknosa.com\/satin-alma-rehberi",
+        "kap": "Satın Alma Rehberi",
+        "html": "<li class=\"fmi-menu-item\"><a class=\"fmi-menu-link link\" href=\"\/satin-alma-rehberi\" onclick=\"Teknosa.EventTracking({&quot;category&quot;: &quot;Footer&quot;, &quot;action&quot;: &quot;Özel Sayfalar&quot;, &quot;label&quot;: &quot;Satın Alma Rehberi&quot;})\" title=\"Satın Alma Rehberi\">Satın Alma Rehberi<\/a><\/li>"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|CHROME|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME",
+   "ts": "2026-12-20T15:51:57+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"CHROME\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"SE ELECTRONICS V7 Chrome Mikrofon\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_190657532\",\"offers\":{\"@type\":\"Offer\",\"price\":7133.21,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_se-electronics-v7-chrome-mikrofon-190656723.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"ACER ChromeBook Spin 512 Dokunmatik Ekran Chrome Os Intel Celeron N4500 8 GB RAM 64 GB eMMC 12 inç Google ChromeOS Laptop Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_189384310\",\"offers\":{\"@type\":\"Offer\",\"price\":17199,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_acer-chromebook-spin-512-dokunmatik-ekran-chrome-os-intel-celeron-n4500-8-gb-ram-64-gb-emmc-12-inc-google-chromeos-laptop-siyah-189384303.html\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"ORAIMO OSW-823 46.1 mm Akıllı Saat Chrome\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_185581088\",\"offers\":{\"@type\":\"Offer\",\"price\":2399,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-823-461-mm-akilli-saat-chrome-185580933.html\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"ORAIMO OSW-834 46.4 mm Akıllı Saat Dark Chrome\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_185580991\",\"offers\":{\"@type\":\"Offer\",\"price\":3899,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-834-464-mm-akilli-saat-dark-chrome-185580931.html\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"ORAIMO OSW-807 48.9 mm Akıllı Saat Chrome\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_185581273\",\"offers\":{\"@type\":\"Offer\",\"price\":2499,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-807-489-mm-akilli-saat-chrome-185580939.html\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"KARACA Hatır Hüps Aroma Steel Sütlü Türk Kahve Makinesi Chrome\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_162144375\",\"offers\":{\"@type\":\"Offer\",\"price\":12532.84,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_karaca-hatir-hups-aroma-steel-sutlu-turk-kahve-makinesi-chrome-162144374.html\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"ORAIMO OSW-815N 37.3 mm Akıllı Saat Chrome\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_185581121\",\"offers\":{\"@type\":\"Offer\",\"price\":3199,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-815n-373-mm-akilli-saat-chrome-185580944.html\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"KINGSTON SXS2000 4 TB Taşınabilir SSD Gümüş\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_190097328\",\"offers\":{\"@type\":\"Offer\",\"price\":63534.09,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_kingston-sxs2000-4-tb-tasinabilir-ssd-gumus-190097124.html\"}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"GRAVASTAR V60 Pro Manyetik Kablolu Gaming Klavye, XPro Optik Mouse ve Mousepad Kablolu Kablolu Chrome Silver\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_180910639\",\"offers\":{\"@type\":\"Offer\",\"price\":22599,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_gravastar-v60-pro-manyetik-kablolu-gaming-klavye-xpro-optik-mouse-ve-mousepad-kablosuz-oyuncu-seti-chrome-silver-180910611.html\"}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH M190 Büyük Boy USB Alıcılı 1000 DPI Kablosuz Mouse - Gri\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_166540358\",\"offers\":{\"@type\":\"Offer\",\"price\":799,\"priceCurrency\":\"TRY\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":2},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_logitech-m190-buyuk-boy-usb-alicili-1000-dpi-kablosuz-mouse-gri-1212276.html\"}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"HP 6E6F2AA 710 Şarj Edilebilir Kablosuz Mouse Siyah\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_165954465\",\"offers\":{\"@type\":\"Offer\",\"price\":2797,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_hp-6e6f2aa-710-sarj-edilebilir-kablosuz-mouse-siyah-1250462.html\"}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"LOGITECH G309 Lightspeed Bluetooth Gaming Mouse Beyaz 910-007208\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MMS_146096362\",\"offers\":{\"@type\":\"Offer\",\"price\":5199,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_logitech-g309-lightspeed-bluetooth-gaming-mouse-beyaz-910-007208-1238921.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nMediaMarkt’ta Randevulu Hizmetler\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\nCHROME için 82 arama sonucu\n​\nMediaMarkt'ın Kendi Markalarını Keşfet!\nPEAQ, KOENIC, ISY ile erişilebilir kalite, güvenilir teknoloji bir arada.\nHemen Keşfedin!\nÜrünler\nMağaza seçin\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nSE ELECTRONICS V7 Chrome Mikrofon\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺7.133,21\n₺7133,21\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.377,74\n\nSatış ve sevkiyat Dore Müzik\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nACER ChromeBook Spin 512 Dokunmatik Ekran Chrome Os Intel Celeron N4500 8 GB RAM 64 GB eMMC 12 inç Google ChromeOS Laptop Siyah\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺17.199,–\n₺17199,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺5.733,–\n\nSatış ve sevkiyat Teknorya\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nORAIMO OSW-823 46.1 mm Akıllı Saat Chrome\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺2.399,–\n₺2399,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺799,67\n\nSatış ve sevkiyat oraimo Türkiye\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nORAIMO OSW-834 46.4 mm Akıllı Saat Dark Chrome\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺3.899,–\n₺3899,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.299,67\n\nSatış ve sevkiyat oraimo Türkiye\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nORAIMO OSW-807 48.9 mm Akıllı Saat Chrome\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺2.499,–\n₺2499,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺833,–\n\nSatış ve sevkiyat oraimo Türkiye\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nKARACA Hatır Hüps Aroma Steel Sütlü Türk Kahve Makinesi Chrome\nAdrese teslimata uygun.\nTahmini teslimat 29.12.2026 - 31.12.2026\n₺12.532,84\n₺12532,84\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺4.177,61\n\nSatış ve sevkiyat BiTechnology\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nORAIMO OSW-815N 37.3 mm Akıllı Saat Chrome\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺3.199,–\n₺3199,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.066,33\n\nSatış ve sevkiyat Koycebine\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nKINGSTON SXS2000 4 TB Taşınabilir SSD Gümüş\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺63.534,09\n₺63534,09\n\nKDV dahil ücretsiz kargo\n\n4 taksitle ödeme ₺15.883,52\n\nSatış ve sevkiyat Yedigün Bilişim\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nGRAVASTAR V60 Pro Manyetik Kablolu Gaming Klavye, XPro Optik Mouse ve Mousepad Kablolu Kablolu Chrome Silver\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n-%5,04\nEn düşük fiyat (10 gün): ₺23.799,–\n₺23799,00\n₺22.599,–\n₺22599,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺7.533,–\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nLOGITECH M190 Büyük Boy USB Alıcılı 1000 DPI Kablosuz Mouse - Gri\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺799,–\n₺799,00\n\nKDV dahil kargo hariç\n\n2\n2 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHP 6E6F2AA 710 Şarj Edilebilir Kablosuz Mouse Siyah\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺2.797,–\n₺2797,00\n\nKDV dahil ücretsiz kargo\n\n2 taksitle ödeme ₺1.398,50\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nLOGITECH G309 Lightspeed Bluetooth Gaming Mouse Beyaz 910-007208\nAdrese teslimata uygun.\nTahmini teslimat 22.12.2026 - 23.12.2026\nMağazadan teslim al\nLütfen bir mağaza seçinMağaza seçin\n₺5.199,–\n₺5199,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.733,–\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\n12 ürün daha göster\n12 \/ 82\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.\n\nSitemizin içeriğinin sağlanması ve belli fonksiyonların çalışması için zorunlu çerezler kullanmaktayız. Açık rızanızla deneyiminizin iyileştirilmesi, size özel pazarlama faaliyetlerinin gerçekleştirilmesi, sitenin işlevsel kılınması ve performansın analizi amacıyla isteğe bağlı çerezler kullanılabilir. Zorunlu olmayan çerezler onay vermediğinizde kullanılmayacaktır.\nTercihlerinizi yönetmek için ayarlar seçeneğine tıklayabilir, detaylı bilgi içi çerez aydınlatma metni' ni inceleyebilirsiniz.\n\nReddet\nAyarlar\nKabul et",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=CHROME#mms-search-sort",
+        "Sıralamaya atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_se-electronics-v7-chrome-mikrofon-190656723.html",
+        "SE ELECTRONICS V7 Chrome Mikrofon"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_acer-chromebook-spin-512-dokunmatik-ekran-chrome-os-intel-celeron-n4500-8-gb-ram-64-gb-emmc-12-inc-google-chromeos-laptop-siyah-189384303.html",
+        "ACER ChromeBook Spin 512 Dokunmatik Ekran Chrome Os Intel Celeron N4500 8 GB RAM 64 GB eMMC 12 inç Google ChromeOS Laptop Siyah"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-823-461-mm-akilli-saat-chrome-185580933.html",
+        "ORAIMO OSW-823 46.1 mm Akıllı Saat Chrome"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-834-464-mm-akilli-saat-dark-chrome-185580931.html",
+        "ORAIMO OSW-834 46.4 mm Akıllı Saat Dark Chrome"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-807-489-mm-akilli-saat-chrome-185580939.html",
+        "ORAIMO OSW-807 48.9 mm Akıllı Saat Chrome"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_karaca-hatir-hups-aroma-steel-sutlu-turk-kahve-makinesi-chrome-162144374.html",
+        "KARACA Hatır Hüps Aroma Steel Sütlü Türk Kahve Makinesi Chrome"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_oraimo-osw-815n-373-mm-akilli-saat-chrome-185580944.html",
+        "ORAIMO OSW-815N 37.3 mm Akıllı Saat Chrome"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_gravastar-v60-pro-manyetik-kablolu-gaming-klavye-xpro-optik-mouse-ve-mousepad-kablosuz-oyuncu-seti-chrome-silver-180910611.html",
+        "GRAVASTAR V60 Pro Manyetik Kablolu Gaming Klavye, XPro Optik Mouse ve Mousepad Kablolu Kablolu Chrome Silver"
+       ]
+      ],
+      "git": [
+       {
+        "m": "KDV dahil kargo hariç",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "LOGITECH M190 Büyük Boy USB Alıcılı 1000 DPI Kablosuz Mouse - Gri Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺799,– ₺799,00 KDV dahil kargo hariç 2 2 değerlendirm",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil ücretsiz kargo",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "HP 6E6F2AA 710 Şarj Edilebilir Kablosuz Mouse Siyah Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺2.797,– ₺2797,00 KDV dahil ücretsiz kargo 2 taksitle ödeme ₺1.398,",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       },
+       {
+        "m": "KDV dahil ücretsiz kargo",
+        "at": {
+         "class": "mms-ui-fPSBzf mms-ui-bYPztT mms-ui-bYPznK mms-ui-giGRiL mms-ui-jTWvec mms-ui-hGHvhs mms-ui-jdmPnc mms-ui-bZRhvx mms-ui-haSGNB mms-ui-guMOJv mms-ui-kFYoXn mms-ui-AMuyK mms-ui-AMuOv mms-ui-zdmNk",
+         "type": "button",
+         "data-href": "#cofr-price-legal-info"
+        },
+        "a": "",
+        "kap": "LOGITECH G309 Lightspeed Bluetooth Gaming Mouse Beyaz 910-007208 Adrese teslimata uygun. Tahmini teslimat 22.12.2026 - 23.12.2026 Mağazadan teslim al Lütfen bir mağaza seçinMağaza seçin ₺5.199,– ₺5199,00 KDV dahil ücretsiz kargo 3 taksitle ",
+        "html": "<article class=\"mms-ui-haSGNB mms-ui-jTWvec mms-ui-cGFOJB mms-ui-dMMuNs mms-ui-dRrGMp mms-ui-jeFXOJ mms-ui-fRqpoc mms-ui-kdBGUD mms-ui-iWGlrc mms-ui-jNKhxS mms-ui-ibdqdH mms-ui-cShnou mms-ui-iAJHoS mms-ui-dMMuMP mms-ui-fzzxGt mms-ui-dJhuAD\" data-test=\"mms-cofr-product-card\"><div class=\"mms-ui-cYdhWw mms-ui-fUkCNZ mms-ui-fUkCNu mms-ui-fIXqzZ mms-ui-dodxlk mms-ui-PQBFF mms-ui-ojqPI mms-ui-ijCRlz mms-ui-fcZDyE mms-ui-jpozMs mms-ui-irlYqK mms-ui-fnxyqo mms-ui-gKlNZZ\"><div class=\"mms-ui-dGTiiJ mms-ui-gnlqYH\"><\/div><div class=\"mms-ui-kcdrJu mms-ui-bvMRPe mms-ui-brpLgr mms-ui-cJTWii\"><\/div><div class=\"mms-ui-kTJwPH\"><div><a class=\"mms-ui-cJiGkM mms-ui-eTbxZq mms-ui-bYPztT mms-ui-haSGNB mms-ui-jtwrI"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|CHROME|mediamarkt": {
+   "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "ts": "2026-12-20T15:52:05+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "\"leaf | the leaf two double blade pivoting razer kit - chrome\" için arama sonucu | MediaMarkt",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF RGB Işıklı Stand, 2xUSB-C ve 1xUSB-A Girişli Akıllı Masa Lambası Çok Renkli\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_181129251\",\"offers\":{\"@type\":\"Offer\",\"price\":6499,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-rgb-isikli-stand-2xusb-c-ve-1xusb-a-girisli-akilli-masa-lambasi-155173522.html\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Altıgen RGBW Panel Genişletme Paketi App Kontrollü, 3 Parça Siyah Bluetooth Akıllı Duvar Aydınlatması\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_146019830\",\"offers\":{\"@type\":\"Offer\",\"price\":4999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-panel-genisletme-paketi-app-kontrollu-3-parca-siyah-bluetooth-akilli-duvar-aydinlatma-146019829.html\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Product\",\"name\":\"RAZER Aether 2m Rgb Uzatma Bluetooth Akıllı Led Şerit\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_152520089\",\"offers\":{\"@type\":\"Offer\",\"price\":1699,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_razer-aether-2m-rgb-uzatma-bluetooth-akilli-led-serit-152520087.html\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF 9 Parça Bluetooth Led Şerit Kapağı\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_143263395\",\"offers\":{\"@type\":\"Offer\",\"price\":1499,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-9-parca-bluetooth-led-serit-kapagi-143263388.html\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF RGB Matter App Kontrollü Google Home Alexa Apple Home Destekli Bluetooth Akıllı Led Şerit\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_146433422\",\"offers\":{\"@type\":\"Offer\",\"price\":6499,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-rgb-matter-app-kontrollu-google-home-alexa-apple-home-destekli-bluetooth-akilli-led-serit-146433421.html\"}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Altıgen RGBW Duvar Genişletme Paketi App Kontrollü 3 Parça Akıllı Led Panel\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_146008731\",\"offers\":{\"@type\":\"Offer\",\"price\":4999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-duvar-genisletme-paketi-app-kontrollu-3-parca-akilli-led-panel-146008730.html\"}},{\"@type\":\"ListItem\",\"position\":7,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Üçgen RGBW Duvar Paneli Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Panel\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_138456179\",\"offers\":{\"@type\":\"Offer\",\"price\":17999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-ucgen-rgbw-duvar-paneli-baslangic-paketi-app-kontrollu-9-parca-apple-home-akilli-led-panel-95688245.html\"}},{\"@type\":\"ListItem\",\"position\":8,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Üçgen RGBW Genişletme Paketi App Kontrollü 3 Parça Siyah Apple Home Akıllı Led Panel\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_181803449\",\"offers\":{\"@type\":\"Offer\",\"price\":4999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-ucgen-rgbw-genisletme-paketi-app-kontrollu-3-parca-siyah-apple-home-akilli-led-panel-152351248.html\"}},{\"@type\":\"ListItem\",\"position\":9,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Altıgen RGBW Duvar Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Panel\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_146008455\",\"offers\":{\"@type\":\"Offer\",\"price\":17999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-duvar-baslangic-paketi-app-kontrollu-9-parca-apple-home-akilli-led-panel-146008453.html\"}},{\"@type\":\"ListItem\",\"position\":10,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Akıllı RGBW Işık Genişletme Paketi App Kontrollü 3 Parça Bluetooth Led Şerit\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_107793146\",\"offers\":{\"@type\":\"Offer\",\"price\":4999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-akilli-rgbw-isik-genisletme-paketi-app-kontrollu-3-parca-bluetooth-led-serit-107793144.html\"}},{\"@type\":\"ListItem\",\"position\":11,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF RGBW Işık Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Işık\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_107793447\",\"offers\":{\"@type\":\"Offer\",\"price\":17999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-rgbw-isik-baslangic-paketi-app-kontrollu-9-parca-apple-home-akilli-led-isik-107793445.html\"}},{\"@type\":\"ListItem\",\"position\":12,\"item\":{\"@type\":\"Product\",\"name\":\"NANOLEAF Altıgen RGBW Duvar Başlangıç Paketi App Kontrollü 9 Parça Aple Home Akıllı Led Panel\",\"image\":\"https:\/\/assets.mmsrg.com\/isr\/166325\/c1\/-\/ASSET_MP_145826925\",\"offers\":{\"@type\":\"Offer\",\"price\":17999,\"priceCurrency\":\"TRY\"},\"url\":\"https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-duvar-baslangic-paketi-app-kontrollu-9-parca-aple-home-bluetooth-akilli-led-panel-145826914.html\"}}]}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Ana içeriğe git\nNe arıyorsunuz?\n9 Aya Varan Taksit Fırsatı\nAPP Özel Çekiliş\nMediaMarkt’ta Randevulu Hizmetler\n\nHemen MediaMarkt Uygulamasını İndirin!\n\nÜrünlere geç\nFiltrelere atla\nSıralamaya atla\nleaf | the leaf two double blade pivoting razer kit - chrome için 12 arama sonucu\nleaf | the leaf two double blade pivoting razor kit - chrome araması için sonuç bulunamadı\nÜrünler\nMağaza seçin\nFiltrele\nSırala\nEn iyi sonuçlar\nEn düşük fiyat\nEn yüksek fiyat\nEn çok değerlendirilenler\nEn çok satanlar\nYeni eklenenler\nÖnerilen ürünler\nNANOLEAF RGB Işıklı Stand, 2xUSB-C ve 1xUSB-A Girişli Akıllı Masa Lambası Çok Renkli\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺6.499,–\n₺6499,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.166,33\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Altıgen RGBW Panel Genişletme Paketi App Kontrollü, 3 Parça Siyah Bluetooth Akıllı Duvar Aydınlatması\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺4.999,–\n₺4999,00\n\n(birim fiyat = ₺1.666,33)\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.666,33\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nRAZER Aether 2m Rgb Uzatma Bluetooth Akıllı Led Şerit\nAdrese teslimata uygun.\nTahmini teslimat 24.12.2026 - 28.12.2026\n₺1.699,–\n₺1699,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺566,33\n\nSatış ve sevkiyat Nethouse\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF 9 Parça Bluetooth Led Şerit Kapağı\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺1.499,–\n₺1499,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺499,67\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF RGB Matter App Kontrollü Google Home Alexa Apple Home Destekli Bluetooth Akıllı Led Şerit\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺6.499,–\n₺6499,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺2.166,33\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Altıgen RGBW Duvar Genişletme Paketi App Kontrollü 3 Parça Akıllı Led Panel\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺4.999,–\n₺4999,00\n\n(birim fiyat = ₺1.666,33)\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.666,33\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Üçgen RGBW Duvar Paneli Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Panel\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺17.999,–\n₺17999,00\n\n(birim fiyat = ₺1.999,89)\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺5.999,67\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Üçgen RGBW Genişletme Paketi App Kontrollü 3 Parça Siyah Apple Home Akıllı Led Panel\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺4.999,–\n₺4999,00\n\n(birim fiyat = ₺1.666,33)\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.666,33\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Altıgen RGBW Duvar Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Panel\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺17.999,–\n₺17999,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺5.999,67\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Akıllı RGBW Işık Genişletme Paketi App Kontrollü 3 Parça Bluetooth Led Şerit\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺4.999,–\n₺4999,00\n\n(birim fiyat = ₺4.999,–)\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺1.666,33\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF RGBW Işık Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Işık\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺17.999,–\n₺17999,00\n\n(birim fiyat = ₺17.999,–)\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺5.999,67\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nNANOLEAF Altıgen RGBW Duvar Başlangıç Paketi App Kontrollü 9 Parça Aple Home Akıllı Led Panel\nAdrese teslimata uygun.\nTahmini teslimat 25.12.2026 - 29.12.2026\n₺17.999,–\n₺17999,00\n\nKDV dahil ücretsiz kargo\n\n3 taksitle ödeme ₺5.999,67\n\nSatış ve sevkiyat Desibela\n\n0\n0 değerlendirmeye dayalı\nKarşılaştır\nSepete Ekle\nHizmet ve bilgi\nBlindlook\nDaha iyiye\nİletişim\n\nMüşteri Hizmetleri\n\n0850 222 1 500\n\nBize Yazın\n\nmusterihizmetleri@mediamarkt.com.tr\n\nİletişim Formu\n\nİletişim Formu\nFacebook\nInstagram\nTwitter\nYouTube\nGüvenli Alışveriş\nBilgi Toplumu Hizmetleri\ne-Arşiv Fatura Sorgulama\nYardım\nKurumsal Satış\nÜyeliksiz Alışveriş Takibi\nKolay İade\nKişisel Verilerin Korunması ve Gizliliği\nKişisel Verilere Dair Aydınlatma\nÇerez Aydınlatma Metni\nKVK İşleme Politikası\nVeri Sahibi Başvuru Formu\nGüvenlik Açığı Bildirim Programı\nGizlilik Politikası\nKurumsal\nHakkımızda\nYönetim Kurulu\nSürdürülebilirlik\nİnsan Kaynakları\nGenel Müdürlük\nMüşteri Hizmetleri\nBülten Aboneliği\nStartup Challenge\nMediatrend\nMağazalarımız\nPopüler Kategoriler\nCep Telefonları\nAkıllı Saatler\nTabletler\nLaptop\nTelevizyon\nRobot Süpürgeler\nBeyaz Eşyalar\nÇamaşır Makineleri\nBulaşık Makineleri\nBuzdolabı\nDikey Süpürgeler\nYenilenmiş Telefon\nGaming Laptop\nDondurma Makineleri\nKlimalar\nKulaklıklar\nBluetooth Kulaklıklar\nScooter\nTelefon Kılıfları\nDyson Süpürge\nPhilips Süpürge\nSamsung Televizyon\nPopüler Ürünler\nApple iPhone 18 Pro\nApple iPhone 18 Pro Max\nApple iPhone 17\nApple iPhone 17 Pro\nApple iPhone 17 Pro Max\nApple iPhone 16\nApple iPhone 16 Plus\nApple iPhone 15\nMacbook\niPad\nApple Watch\nApple Kulaklık\nSamsung Tablet\nApple Airpods\nSamsung Cep Telefonları\nLenovo LOQ\nHuawei Akıllı Saatler\nHP Laptop\nLenovo ThinkPad\nXiaomi Cep Telefonu\nDyson v15\nAsus Laptop\nLenovo Legion\nPopüler Markalar\nApple\nSamsung\nDyson\nHP\nBosch\nPhilips\nTefal\nVestel\nRoborock\nKarcher\nLenovo\nXiaomi\nNespresso\nTüm Markalar\nÖzel Sayfalar\nBlack Friday\n11 Kasım İndirimleri\nStokları Eritiyoruz\nYılbaşı Hediyeleri\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nKarne Günü Hediyeleri\nOkul Alışverişi\nDüğün Paketleri\nCihaz Kiralama Hizmeti\nEskiyi Getir Yeniyi Götür\nYenilenmiş Cep Telefonu\nBarista CLUB\nTeknoloji Konsept\nFoto Konsept\nGamezone\nTemizlik Dünyası\nMutfak Sepeti\nTV Alırken Dikkat Edilmesi Gerekenler\nMarkalarımız\nGencimm\nMüşteri Memnuniyet Anketi Hakkında\nMediaMarkt AI Makers\nMediaMarkt Pazaryeri\nKünye\nAydınlatma Metni\nŞartlar ve Koşullar\nGizlilik Politikası\nMediaMarkt Pazaryeri Hakkında\nPazaryeri İletişim\nVeri Sahibi Başvuru Formu\nTeslimat Çözüm Ortaklarımız\nCeva Lojistik\nKartur\nEkol Lojistik\nÖdeme Çözümlerimiz\nVisa\nMaster\nAmerican Express\nTroy\nMediaMarkt uygulamasını indirin\nApple\nGoogle\nHuawei\nGizlilik Ayarları\n\nMediaMarkt – Lider Elektronik Market Zinciri\n\n50 yılı aşkın birikimiyle, 11 ülkede, 1000’den fazla mağazası ve 50 bini aşan çalışanı ile yıllık ortalama 2,5 milyar ziyaretçisine hizmet veren MediaMarkt-Saturn Retail Group’a bağlı MediaMarkt, dünya markalarını Alman uzmanlığı ve uygun fiyatlarla müşterilerine sunuyor. Kaliteli satış öncesi ve sonrası hizmet anlayışıyla müşterilerini ağırlayan Avrupa’nın 1 numaralı elektronik perakendecisi MediaMarkt, Türkiye’de ilk mağazasını 2007 Eylül ayında İstanbul Ümraniye’de açtı. 2013 yılında da online satış kanalı mediamarkt.com.tr’yi hayata geçirdi. Uluslararası bütünleşik kanallı stratejisi ile mağazacılık ve online perakendeciliğin sayısız avantajlarını müşterilerine entegre olarak sunan MediaMarkt’ın 27’si İstanbul’da olmak üzere Adana, Ankara, Antalya, Aydın, Balıkesir, Bursa, Çanakkale, Çorum, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, Hatay, Isparta, İzmir, İzmit, Kahramanmaraş, Kayseri, Konya, Malatya, Mersin, Muğla, Sakarya, Samsun, Şanlıurfa, Tekirdağ, Trabzon Van, Kuşadası ve Denizli toplam 102 mağazası bulunuyor.",
+      "url": "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+      "links": [
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#main-content",
+        "Ana içeriğe git"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/category\/network-urunleri-798016.html",
+        "Network Ürünleri"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#mms-search-productlist",
+        "Ürünlere geç"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#mms-search-filter",
+        "Filtrelere atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome#mms-search-sort",
+        "Sıralamaya atla"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-rgb-isikli-stand-2xusb-c-ve-1xusb-a-girisli-akilli-masa-lambasi-155173522.html",
+        "NANOLEAF RGB Işıklı Stand, 2xUSB-C ve 1xUSB-A Girişli Akıllı Masa Lambası Çok Renkli"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-panel-genisletme-paketi-app-kontrollu-3-parca-siyah-bluetooth-akilli-duvar-aydinlatma-146019829.html",
+        "NANOLEAF Altıgen RGBW Panel Genişletme Paketi App Kontrollü, 3 Parça Siyah Bluetooth Akıllı Duvar Aydınlatması"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_razer-aether-2m-rgb-uzatma-bluetooth-akilli-led-serit-152520087.html",
+        "RAZER Aether 2m Rgb Uzatma Bluetooth Akıllı Led Şerit"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-9-parca-bluetooth-led-serit-kapagi-143263388.html",
+        "NANOLEAF 9 Parça Bluetooth Led Şerit Kapağı"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-rgb-matter-app-kontrollu-google-home-alexa-apple-home-destekli-bluetooth-akilli-led-serit-146433421.html",
+        "NANOLEAF RGB Matter App Kontrollü Google Home Alexa Apple Home Destekli Bluetooth Akıllı Led Şerit"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-duvar-genisletme-paketi-app-kontrollu-3-parca-akilli-led-panel-146008730.html",
+        "NANOLEAF Altıgen RGBW Duvar Genişletme Paketi App Kontrollü 3 Parça Akıllı Led Panel"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-ucgen-rgbw-duvar-paneli-baslangic-paketi-app-kontrollu-9-parca-apple-home-akilli-led-panel-95688245.html",
+        "NANOLEAF Üçgen RGBW Duvar Paneli Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Panel"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-ucgen-rgbw-genisletme-paketi-app-kontrollu-3-parca-siyah-apple-home-akilli-led-panel-152351248.html",
+        "NANOLEAF Üçgen RGBW Genişletme Paketi App Kontrollü 3 Parça Siyah Apple Home Akıllı Led Panel"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-duvar-baslangic-paketi-app-kontrollu-9-parca-apple-home-akilli-led-panel-146008453.html",
+        "NANOLEAF Altıgen RGBW Duvar Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Panel"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-akilli-rgbw-isik-genisletme-paketi-app-kontrollu-3-parca-bluetooth-led-serit-107793144.html",
+        "NANOLEAF Akıllı RGBW Işık Genişletme Paketi App Kontrollü 3 Parça Bluetooth Led Şerit"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-rgbw-isik-baslangic-paketi-app-kontrollu-9-parca-apple-home-akilli-led-isik-107793445.html",
+        "NANOLEAF RGBW Işık Başlangıç Paketi App Kontrollü 9 Parça Apple Home Akıllı Led Işık"
+       ],
+       [
+        "https:\/\/www.mediamarkt.com.tr\/tr\/product\/_nanoleaf-altigen-rgbw-duvar-baslangic-paketi-app-kontrollu-9-parca-aple-home-bluetooth-akilli-led-panel-145826914.html",
+        "NANOLEAF Altıgen RGBW Duvar Başlangıç Paketi App Kontrollü 9 Parça Aple Home Akıllı Led Panel"
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "ara|CHROME|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/CHROME\/",
+   "ts": "2026-12-20T15:52:13+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "CHROME Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\nCHROME aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/CHROME\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FCHROME%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FCHROME%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/CHROME\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/CHROME\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/CHROME\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/CHROME\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "aran|CHROME|vatan": {
+   "url": "https:\/\/www.vatanbilgisayar.com\/arama\/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\/",
+   "ts": "2026-12-20T15:52:20+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome Ürünleri Modelleri ve Fiyatları – Vatan Bilgisayar",
+      "ld": [],
+      "mn": [],
+      "mp": [],
+      "text": "Toggle navigation\n0\nLeaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome aramasıyla ilgili 0 adet ürün bulundu.\nFiltrele\nSırala\nARADIĞINIZ KRİTERLERE\nUYGUN ÜRÜN BULUNAMADI.\nALIŞVERİŞE BAŞLA\n  Mağaza Bul\n  0850 222 56 56\n\t\n\t\n\t\n\t\n\t\nVatan Bilgisayar\nMüşteri Hizmetleri\nKategoriler\nÖne Çıkan Ürünler\n\nCopyright © 2026 Vatan Bilgisayar San. ve Tic. A.Ş",
+      "url": "https:\/\/www.vatanbilgisayar.com\/arama\/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\/",
+      "links": [
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FLeaf%2520%257C%2520The%2520Leaf%2520Two%2520Double%2520Blade%2520Pivoting%2520Razor%2520Kit%2520-%2520Chrome%2F&logtab=signin",
+        "Giriş Yap"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/login?returnUrl=%2Farama%2FLeaf%2520%257C%2520The%2520Leaf%2520Two%2520Double%2520Blade%2520Pivoting%2520Razor%2520Kit%2520-%2520Chrome%2F&logtab=signup",
+        "Üye Ol"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/network-urunleri\/",
+        "Network Ürünleri"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/petkit\/akilli-pet-urunleri\/",
+        "Evcil Hayvan Ürünleri"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/program-kitaplari\/",
+        "Program Kitapları"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\/samsung-galaxy-a08-4-128-gb-akilli-telefon-lacivert.html",
+        "Samsung Galaxy A08"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-apricot.html",
+        "Dyson Airwrap i.d."
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\/#",
+        "DEVAMINI GÖR"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/brother\/yazici\/",
+        "Brother"
+       ],
+       [
+        "https:\/\/www.vatanbilgisayar.com\/arama\/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\/#similarProductsCollapse",
+        "Benzer ürünler –"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Tcl markaları tarafından üretilen televizyonları, ihtiyaçlar",
+        "at": {
+         "href": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/"
+        },
+        "a": "https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/",
+        "kap": "Eğlencenin Vazgeçilmez Adresi Haline Gelen Televizyon modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz. Grundig, LG, Onvo, Philips, Samsung, Segve Tcl markaları tarafından üretilen televizyonları, ihtiyaçlarını",
+        "html": "<p><strong>Eğlencenin Vazgeçilmez Adresi&nbsp;Haline&nbsp;Gelen&nbsp;Televizyon&nbsp;<\/strong>modellerini Vatan Bilgisayar aracılığıyla inceleyebilir ve satın alabilirsiniz.&nbsp; <a href=\"https:\/\/www.vatanbilgisayar.com\/grundig\/televizyon\/\">Grundig<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/lg\/televizyon\/\">LG<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/onvo\/televizyon\/\">Onvo<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/philips\/televizyon\/\">Philips<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/samsung\/televizyon\/\">Samsung<\/a>,&nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/seg\/televizyon\/\">Seg<\/a>ve &nbsp;<a href=\"https:\/\/www.vatanbilgisayar.com\/tcl\/televizyon\/\">Tcl&"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ara|CHROME|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=CHROME",
+   "ts": "2026-12-20T15:52:28+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "CHROME",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=CHROME\",\"query-input\":\"required name=CHROME\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\nCHROME arama sonuçları\n2.782 sonuç listeleniyor\nİyi Fiyatlı Ürünler\nAvantajlı Ürünler\nSepette İndirim\nSon 30 Günün En Düşük Fiyatlı Ürünleri\nAvantajlı Fiyat Haftasonu Özel\nVoit Chrome Yüzücü Gözlüğü Mavi\nSepette\n511,\n56 TL\n522,00 TL\nSponsorlu\nRasasi Hawas For Him Chrome EDP 100 ml Erkek Parfüm\nSepette\n2.514,\n16 TL\n2.857,00 TL\nMosso Chrome Edition 29 Jant 20K H.Disk 11 Vites Silver Chrome\nSepette\n34.265,\n00 TL\n38.500,00 TL\nTeka Batarya IN 934 Chrome Batarya\nSepette\n7.920,\n00 TL\n9.000,00 TL\nZippo 207 Regular Street Chrome Çakmak\nSepette\n2.519,\n16 TL\n2.999,00 TL\nOraimo Akıllı Saat Osw-807 Chrome\nSepette\n2.249,\n10 TL\n2.499,00 TL\nZippo 205-009786 Reg Satin Chrome Çakmak\n3\nSepette\n2.771,\n16 TL\n3.299,00 TL\nSponsorlu\nAzzaro Chrome Legend EDT 125 ml Erkek Parfümü\nSepette\n3.608,\n00 TL\n4.100,00 TL\nMosso Chrome Edition 27.5 Jant 18K H.Disk 11 Vites Dağ Bisikleti Silver Chrome\nSepette\n33.820,\n00 TL\n38.000,00 TL\nAzzaro Chrome EDT 200ML Erkek Parfümü\nSepette\n5.904,\n80 TL\n6.710,00 TL\nAzzaro Chrome EDT 100 ml Erkek Parfümü\n6\nSepette\n4.037,\n50 TL\n4.250,00 TL\nMosso Chrome Edition 27.5 Jant 18K H.Disk 10 Vites Dağ Bisiklet Silver Chrome\nSepette\n32.040,\n00 TL\n36.000,00 TL\nMosso Chrome Edition 29 Jant 20K H.Disk 10 Vites Dağ Bisikleti Silver Chrome\nSepette\n32.485,\n00 TL\n36.500,00 TL\nOraimo Akıllı Saat OSW-815N Chrome\nSepette\n2.699,\n10 TL\n2.999,00 TL\nKaraca Vantuz Power Up Pro Dikey Süpürge Black Chrome\n5\nSepette\n12.739,\n09 TL\n13.999,00 TL\nOraimo Akıllı Saat OSW-823 Chrome\nSepette\n1.979,\n10 TL\n2.299,00 TL\n%4\nMosso CHROME EDITION-27 CUES ERKEK DAĞ BİSİKLETİ 457H HD 27.5 JANT 11 VİTES SİLVER CHROME\nSepette\n32.736,\n52 TL\n33.748,99 TL\nAzzaro Chrome Legend Erkek Edt 125 Ml\nSepette\n3.863,\n20 TL\n4.390,00 TL\nMosso Chrome Edition 27.5 Jant 16K H.Disk 11 Vites Dağ Bisikleti Silver Chrome\nSepette\n33.820,\n00 TL\n38.000,00 TL\nMosso Chrome Edition 27.5 Jant 16K H.Disk 12 Vites Dağ Bisikleti Silver Chrome\nSepette\n34.710,\n00 TL\n39.000,00 TL\nKaraca x Refika Gönlübol Xl Cam Çay Makinesi Chrome\nSepette\n6.789,\n03 TL\n6.999,00 TL\nMosso Chrome Edition 29 Jant 18K H.Disk 10 Vites Dağ Bisikleti Silver\/Chrome\nSepette\n32.485,\n00 TL\n36.500,00 TL\nAlpinestars Hood Chrome Motosiklet Montu\n17.767,\n00 TL\nAzzaro Chrome EDT 200 ml Erkek Parfüm\n24\n8.950,\n00 TL\n2.782 üründen 24 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=CHROME",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/voit-chrome-yuzucu-gozlugu-mavi-p-6549775#sortId=6549775",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/voit-chrome-yuzucu-gozlugu-mavi-p-6549775",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/rasasi-hawas-for-him-chrome-edp-100-ml-erkek-parfum-p-27010836#sortId=27010836",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/rasasi-hawas-for-him-chrome-edp-100-ml-erkek-parfum-p-27010836",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-29-jant-20k-hdisk-11-vites-silver-chrome-p-28602113#sortId=28602113",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-29-jant-20k-hdisk-11-vites-silver-chrome-p-28602113",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/batarya-in-934-chrome-batarya-p-2840622#sortId=2840622",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/batarya-in-934-chrome-batarya-p-2840622",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/zippo-207-regular-street-chrome-cakmak-p-1330962#sortId=1330962",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/zippo-207-regular-street-chrome-cakmak-p-1330962",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oraimo-akilli-saat-osw-807-chrome-p-35261211#sortId=35261211",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oraimo-akilli-saat-osw-807-chrome-p-35261211",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/zippo-205-009786-reg-satin-chrome-cakmak-p-16454321#sortId=16454321",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/zippo-205-009786-reg-satin-chrome-cakmak-p-16454321",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-legend-edt-125-ml-erkek-parfumu-p-3179275#sortId=3179275",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-legend-edt-125-ml-erkek-parfumu-p-3179275",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-18k-hdisk-11-vites-dag-bisikleti-silver-chrome-p-29307415#sortId=29307415",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-18k-hdisk-11-vites-dag-bisikleti-silver-chrome-p-29307415",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-edt-200ml-erkek-parfumu-p-3051308#sortId=3051308",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-edt-200ml-erkek-parfumu-p-3051308",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-edt-100-ml-erkek-parfumu-p-8392801#sortId=8392801",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-edt-100-ml-erkek-parfumu-p-8392801",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-18k-hdisk-10-vites-dag-bisiklet-silver-chrome-p-29307417#sortId=29307417",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-18k-hdisk-10-vites-dag-bisiklet-silver-chrome-p-29307417",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-29-jant-20k-hdisk-10-vites-dag-bisikleti-silver-chrome-p-28601720#sortId=28601720",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-29-jant-20k-hdisk-10-vites-dag-bisikleti-silver-chrome-p-28601720",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oraimo-akilli-saat-osw-815n-chrome-p-31835619#sortId=31835619",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oraimo-akilli-saat-osw-815n-chrome-p-31835619",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/karaca-vantuz-power-up-pro-dikey-supurge-black-chrome-p-5342593#sortId=5342593",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/karaca-vantuz-power-up-pro-dikey-supurge-black-chrome-p-5342593",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oraimo-akilli-saat-osw-823-chrome-p-31835562#sortId=31835562",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/oraimo-akilli-saat-osw-823-chrome-p-31835562",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-27-cues-erkek-dag-bisikleti-457h-hd-275-jant-11-vites-silver-chrome-p-31211590#sortId=31211590",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-27-cues-erkek-dag-bisikleti-457h-hd-275-jant-11-vites-silver-chrome-p-31211590",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-legend-erkek-edt-125-ml-p-1932630#sortId=1932630",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/azzaro-chrome-legend-erkek-edt-125-ml-p-1932630",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-16k-hdisk-11-vites-dag-bisikleti-silver-chrome-p-29307416#sortId=29307416",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-16k-hdisk-11-vites-dag-bisikleti-silver-chrome-p-29307416",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-16k-hdisk-12-vites-dag-bisikleti-silver-chrome-p-29307420#sortId=29307420",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-275-jant-16k-hdisk-12-vites-dag-bisikleti-silver-chrome-p-29307420",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/karaca-x-refika-gonlubol-xl-cam-cay-makinesi-chrome-p-6070856#sortId=6070856",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/karaca-x-refika-gonlubol-xl-cam-cay-makinesi-chrome-p-6070856",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-29-jant-18k-hdisk-10-vites-dag-bisikleti-silverchrome-p-28601752#sortId=28601752",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/mosso-chrome-edition-29-jant-18k-hdisk-10-vites-dag-bisikleti-silverchrome-p-28601752",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/hood-chrome-motosiklet-montu-p-23780039#sortId=23780039",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/hood-chrome-motosiklet-montu-p-23780039",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/chrome-edt-200-ml-erkek-parfum-p-26699838#sortId=26699838",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/chrome-edt-200-ml-erkek-parfum-p-26699838",
+        ""
+       ]
+      ],
+      "git": []
+     }
+    }
+   ]
+  },
+  "aran|CHROME|idefix": {
+   "url": "https:\/\/www.idefix.com\/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "ts": "2026-12-20T15:52:35+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome",
+      "ld": [
+       "{\"@context\":\"https:\/\/schema.org\/\",\"@type\":\"WebSite\",\"name\":\"İdefix\",\"url\":\"https:\/\/www.idefix.com\/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https:\/\/www.idefix.com\/\/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome\",\"query-input\":\"required name=Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome\"}}"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "idefix\nidefix uygulamasında aç\nİndir\nÜrün, kategori veya marka ara\nLeaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome arama sonuçları\n10.000+ sonuç listeleniyor\nİyi Fiyatlı Ürünler\nFlaş Ürünler\nAvantajlı Ürünler\nSepette İndirim\nSon 30 Günün En Düşük Fiyatlı Ürünleri\nCapitol Books The Stray Leaf - Capitol Books\nSepette\n228,\n69 TL\n231,00 TL\nCapitol Books A Two Days' Debate, the Atonement - Capitol Books\nSepette\n1.864,\n17 TL\n1.883,00 TL\nCapitol Books The Relation of the Composition of the Leaf to the Burning Qualities of Tobacco - Capitol Books\nSepette\n228,\n69 TL\n231,00 TL\nCapitol Books The Last Leaf - Capitol Books\nSepette\n2.480,\n94 TL\n2.506,00 TL\nCapitol Books The 1939 Oak Leaf - Capitol Books\nSepette\n686,\n07 TL\n693,00 TL\nCapitol Books The Flower and the Leaf - Capitol Books\nSepette\n318,\n78 TL\n322,00 TL\nCapitol Books The Ravenâ's Leaf - Capitol Books\nSepette\n1.178,\n10 TL\n1.190,00 TL\nCapitol Books The Maple Leaf - Capitol Books\nSepette\n1.025,\n64 TL\n1.036,00 TL\nCapitol Books The Maple Leaf Souvenir - Capitol Books\nSepette\n498,\n96 TL\n504,00 TL\nCapitol Books The Oak Leaf, 1936 - Capitol Books\nSepette\n762,\n30 TL\n770,00 TL\nCapitol Books The Fall of the Leaf - Capitol Books\nSepette\n616,\n77 TL\n623,00 TL\nCapitol Books The 1940 Oak Leaf - Capitol Books\nSepette\n609,\n84 TL\n616,00 TL\nCapitol Books The Maple Leaf, 1916 - Capitol Books\nSepette\n1.233,\n54 TL\n1.246,00 TL\nCapitol Books The 1920 Maple Leaf - Capitol Books\nSepette\n1.413,\n72 TL\n1.428,00 TL\nCapitol Books The Maple Leaf Souvenir - Capitol Books\nSepette\n498,\n96 TL\n504,00 TL\nCapitol Books The Oak Leaf, 1935 - Capitol Books\nSepette\n887,\n04 TL\n896,00 TL\nCapitol Books The Flower and the Leaf - Capitol Books\nSepette\n318,\n78 TL\n322,00 TL\nCapitol Books The Last Leaf - Capitol Books\nSepette\n769,\n23 TL\n777,00 TL\nCapitol Books The Geranium Leaf - Capitol Books\nSepette\n464,\n31 TL\n469,00 TL\nCapitol Books The Fate of the Leaf - Capitol Books\nSepette\n339,\n57 TL\n343,00 TL\nCapitol Books The Oak Leaf, 1935 - Capitol Books\nSepette\n887,\n04 TL\n896,00 TL\nCapitol Books The Oak Leaf, 1943 - Capitol Books\nSepette\n845,\n46 TL\n854,00 TL\nCapitol Books The Oak Leaf, 1927 - Capitol Books\nSepette\n644,\n49 TL\n651,00 TL\nCapitol Books The 1939 Oak Leaf - Capitol Books\nSepette\n686,\n07 TL\n693,00 TL\n10.000+ üründen 24 ürün görüntülediniz\nÜcretsiz Mağaza Aç\nSatıcılar İçin Mağaza Girişi\n\nSatıcı Uygulamasını İndirin\n\nBizi Takip Edin\nidefix'te Satış Yapın\nPopüler Markalar\nFarmasi\nXiaomi\nFissler\nKawai\nHankook\nLavazza\nFashcolle\nPro Plan\nWorx\nTariş\nLEGO\nPhilips\nArzum\nGrundig\nSamsung\nHuawei\nJBL\nApple\nFakir\nSony\nStanley\nPopüler Sayfalar\nEvlilik Destek\nÇeyrek Altın\nElektrikli Bisiklet\nÇamaşır Makineleri\nElektrikli Scooter\nKurutma Makineleri\nBulaşık Makineleri\nRobot Süpürgeler\nAta Altın\nOyuncu Koltuğu\nAirfryer\nDireksiyon Seti\nDerin Dondurucular\nHalı Yıkama Makinesi\nZeytinyağı\nPowerbank\nDuşakabin\nKoşu Bandı\nYenilenmiş Telefon\nSu Sebili\nDikey Süpürge\nÇocuk Bisikleti\n3D Yazıcılar\nLastikler\nMasaüstü Bilgisayar\nTürk Kahvesi Makinesi\nSneaker\nGüneş Gözlüğü\nTansiyon Aleti\nSaç Kurutma Makinesi\nEkran Kartları\nBluetooth Kulaklıklar\nAkıllı Saat\nPlasystation 5 Konsollar\niPhone\nLaptop\nYılbaşı Hediyeleri\nKitap\nKahve Makinesi\nTıraş Makineleri\nLego\nKar Küresi\nCep Telefonu\nKurumsal\nYardım\nSipariş Takibi\nÇağrı Merkezi\n(0850) 266 0606\nPazartesi - Pazar | 09:00 - 21:00\nidefix App’i\nKeşfedin\n2026 idefix.com\nGizlilik ve Güvenlik\n•\nÇerez Politikası\n•\nSatış Sözleşmesi\n•\nBilgi Toplumu Hizmetleri\n•\nKişisel Verilerin Korunması Hakkında Aydınlatma Metni",
+      "url": "https:\/\/www.idefix.com\/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+      "links": [
+       [
+        "https:\/\/www.idefix.com\/kitaplik-raf-c-2205803970",
+        "Kitaplık, Raf"
+       ],
+       [
+        "https:\/\/www.idefix.com\/hobi-kultur-b-33",
+        "Hobi, Kitap, Müzik, Kırtasiye"
+       ],
+       [
+        "https:\/\/www.idefix.com\/kitap-kultur-c-3307",
+        "Kitap"
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-stray-leaf-p-27094230#sortId=27094230",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-stray-leaf-p-27094230",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/a-two-days-debate-the-atonement-p-25384016#sortId=25384016",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/a-two-days-debate-the-atonement-p-25384016",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-relation-of-the-composition-of-the-leaf-to-the-burning-qualities-of-tobacco-p-25269634#sortId=25269634",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-relation-of-the-composition-of-the-leaf-to-the-burning-qualities-of-tobacco-p-25269634",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-last-leaf-p-25338556#sortId=25338556",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-last-leaf-p-25338556",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1939-oak-leaf-p-27075025#sortId=27075025",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1939-oak-leaf-p-27075025",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-flower-and-the-leaf-p-27161806#sortId=27161806",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-flower-and-the-leaf-p-27161806",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-ravenas-leaf-p-25358617#sortId=25358617",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-ravenas-leaf-p-25358617",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-p-27096996#sortId=27096996",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-p-27096996",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-souvenir-p-27160510#sortId=27160510",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-souvenir-p-27160510",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1936-p-27073385#sortId=27073385",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1936-p-27073385",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-fall-of-the-leaf-p-25252033#sortId=25252033",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-fall-of-the-leaf-p-25252033",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1940-oak-leaf-p-27075087#sortId=27075087",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1940-oak-leaf-p-27075087",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-1916-p-25566117#sortId=25566117",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-1916-p-25566117",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1920-maple-leaf-p-27063702#sortId=27063702",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1920-maple-leaf-p-27063702",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-souvenir-p-27160463#sortId=27160463",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-maple-leaf-souvenir-p-27160463",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1935-p-27073315#sortId=27073315",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1935-p-27073315",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-flower-and-the-leaf-p-27161767#sortId=27161767",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-flower-and-the-leaf-p-27161767",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-last-leaf-p-25362080#sortId=25362080",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-last-leaf-p-25362080",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-geranium-leaf-p-27078370#sortId=27078370",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-geranium-leaf-p-27078370",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-fate-of-the-leaf-p-25252872#sortId=25252872",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-fate-of-the-leaf-p-25252872",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1935-p-27073347#sortId=27073347",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1935-p-27073347",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1943-p-27073495#sortId=27073495",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1943-p-27073495",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1927-p-27073176#sortId=27073176",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-oak-leaf-1927-p-27073176",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1939-oak-leaf-p-27075013#sortId=27075013",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/the-1939-oak-leaf-p-27075013",
+        ""
+       ],
+       [
+        "https:\/\/www.idefix.com\/kitap-c-3307",
+        "Kitap"
        ]
       ],
       "git": []
