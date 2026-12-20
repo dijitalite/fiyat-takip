@@ -159,7 +159,11 @@ def find_pages(model_code: str, session: requests.Session | None = None, name: s
         status, page = fetch(f"{BASE}/arama/?q={quote(q)}", session)
         if status != 200:
             continue
-        raw = re.findall(r'(?:https://www\.akakce\.com)?(/[a-z0-9\-]+/en-ucuz-[^"\'\s<>]*?fiyati,\d+\.html)', page)
+        # Sonuç bağlantıları normal <a> içinde ya da sayfanın gömülü verisinde (kaçışlı: &quot; ve \/) durabilir
+        flat_page = htmllib.unescape(page).replace("\\/", "/")
+        raw = re.findall(r'(?:https://www\.akakce\.com)?(/[a-z0-9\-]+/en-ucuz-[^"\'\s<>\\]*?fiyati,\d+\.html)', flat_page)
+        if not any(page_is_exact(BASE + l, model_code) for l in raw):
+            print(f"   akakçe arama: tam kodlu bağlantı yok; örnek: {raw[:3]}")
         links = list(dict.fromkeys(BASE + l for l in raw))
         print(f"akakçe arama '{q}': HTTP {status}, {len(links)} ürün bağlantısı")
         exact = [l for l in links if page_is_exact(l, model_code)]
