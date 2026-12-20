@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T13:58+03:00",
+ "guncelleme": "2026-12-20T14:36+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -808,7 +808,20 @@
    "en_dusuk": null,
    "en_dusuk_magaza": "",
    "gecmis": null,
-   "magazalar": []
+   "magazalar": [
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.n11.com/urun/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-gri-151135112",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    }
+   ]
   }
  ]
 }
