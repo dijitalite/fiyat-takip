@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T18:13+03:00",
+ "guncelleme": "2026-12-20T18:16+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -94,7 +94,7 @@
      "satici": "Blacktech",
      "fiyat": 13500.0,
      "stokta": true,
-     "son": "2026-12-20T17:00+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -106,7 +106,7 @@
      "satici": "BSH",
      "fiyat": 6990.0,
      "stokta": false,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -370,7 +370,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -382,7 +382,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -481,7 +481,7 @@
      "satici": "",
      "fiyat": 131461.0,
      "stokta": true,
-     "son": "2026-12-20T17:00+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -505,7 +505,7 @@
      "satici": "Blacktech",
      "fiyat": 152398.15,
      "stokta": true,
-     "son": "2026-12-20T17:00+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -555,7 +555,7 @@
     "en_dusuk_ts": "2026-12-16T00:19",
     "en_yuksek": 6268.0,
     "dun": 5950.0,
-    "degisim_sayisi": 6,
+    "degisim_sayisi": 7,
     "seri": [
      [
       "2026-12-13T22:02",
@@ -584,6 +584,10 @@
      [
       "2026-12-16T01:32",
       5950.0
+     ],
+     [
+      "2026-12-20T18:16",
+      6146.0
      ]
     ]
    },
@@ -621,14 +625,14 @@
     {
      "magaza": "amazon.com.tr",
      "satici": "",
-     "fiyat": 6368.5,
+     "fiyat": 6401.21,
      "stokta": true,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 3.6
+     "fark": 4.2
     },
     {
      "magaza": "trendyol.com",
@@ -665,7 +669,7 @@
      "satici": "",
      "fiyat": 6670.83,
      "stokta": true,
-     "son": "2026-12-20T17:00+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -788,7 +792,7 @@
      "satici": "Ucuzbudur.com",
      "fiyat": 5950.0,
      "stokta": false,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -909,7 +913,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T17:00+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -921,7 +925,7 @@
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T17:00+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -933,7 +937,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -957,7 +961,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -1018,7 +1022,7 @@
      "satici": "Sami Saat",
      "fiyat": 28920.0,
      "stokta": true,
-     "son": "2026-12-20T17:02+03:00",
+     "son": "2026-12-20T18:16+03:00",
      "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
      "durum": "izleniyor",
      "en_ucuz": true,
