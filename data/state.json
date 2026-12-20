@@ -60,7 +60,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T08:50:42+03:00",
+ "ev_ajan_son": "2026-12-20T08:51:11+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
   "910-007562": "2026-12-19T22:42+03:00",
@@ -4449,8 +4449,8 @@
   },
   "76bd679287": {
    "added": "2026-12-13T16:25+03:00",
-   "cand_count": 0,
-   "cand_price": null,
+   "cand_count": 1,
+   "cand_price": 14892.0,
    "confirmed_price": null,
    "confirmed_seller": "öne çıkan satıcı",
    "fail_count": 0,
@@ -4461,20 +4461,26 @@
      "zaman": "2026-12-19T12:44+03:00"
     }
    },
-   "home_ts": "2026-12-20T02:02:31+03:00",
+   "home_ts": "2026-12-20T08:51:09+03:00",
    "id": "76bd679287",
-   "in_stock": false,
+   "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T02:03+03:00",
-   "match": "ürün satışta değil (sayfa kaldırılmış)",
+   "last_seen": "2026-12-20T08:51+03:00",
+   "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
-   "offers": [],
+   "offers": [
+    {
+     "fiyat": 14892.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "MSM6M974",
    "satici_adi": "AUREN GLOBAL",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "hepsiburada.com",
-   "title": "404 Sayfa Bulunamadı! - Hepsiburada",
+   "title": "MSM6M974-BOSCH Uzun",
    "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY"
   },
   "78fe8fbef3": {
@@ -7509,11 +7515,11 @@
      "zaman": "2026-12-19T19:13+03:00"
     }
    },
-   "home_ts": "2026-12-20T02:02:18+03:00",
+   "home_ts": "2026-12-20T08:50:55+03:00",
    "id": "d0362f39cf",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T02:03+03:00",
+   "last_seen": "2026-12-20T08:51+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
@@ -8443,11 +8449,11 @@
      "zaman": "2026-12-19T12:44+03:00"
     }
    },
-   "home_ts": "2026-12-20T02:02:24+03:00",
+   "home_ts": "2026-12-20T08:51:02+03:00",
    "id": "f48c2881ee",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T02:03+03:00",
+   "last_seen": "2026-12-20T08:51+03:00",
    "match": "model kodu eşleşti (barkod farklı)",
    "mismatch": false,
    "offers": [
