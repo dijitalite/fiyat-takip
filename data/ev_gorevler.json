@@ -1,12 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "52ce125ab5",
-   "url": "https://www.nevaelektronik.net/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse",
-   "urun": "910-007562",
-   "magaza": "nevaelektronik.net"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -323,6 +317,12 @@
    "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
    "urun": "MSM6M974",
    "magaza": "memicioglu.com"
+  },
+  {
+   "id": "52ce125ab5",
+   "url": "https://www.nevaelektronik.net/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse",
+   "urun": "910-007562",
+   "magaza": "nevaelektronik.net"
   },
   {
    "id": "53b1cdfa43",

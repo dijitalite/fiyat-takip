@@ -60,7 +60,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T13:16:36+03:00",
+ "ev_ajan_son": "2026-12-20T13:17:57+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
   "910-007562": "2026-12-19T22:42+03:00",
@@ -1311,7 +1311,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T13:17+03:00",
+ "last_check": "2026-12-20T13:18+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2271,12 +2271,12 @@
      "zaman": "2026-12-19T17:48+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:08:40+03:00",
+   "home_ts": "2026-12-20T13:17:05+03:00",
    "id": "2799314dc3",
    "in_stock": true,
    "last_alert_price": 9107.08,
    "last_error": "",
-   "last_seen": "2026-12-20T12:09+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2541,11 +2541,11 @@
      "zaman": "2026-12-19T22:35+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:09:05+03:00",
+   "home_ts": "2026-12-20T13:17:27+03:00",
    "id": "2dd64b97e7",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T12:10+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2649,12 +2649,12 @@
      "zaman": "2026-12-17T13:23+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:09:13+03:00",
+   "home_ts": "2026-12-20T13:17:35+03:00",
    "id": "325390d69c",
    "in_stock": false,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-20T12:10+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -2681,11 +2681,11 @@
      "zaman": "2026-12-19T17:32+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:09:20+03:00",
+   "home_ts": "2026-12-20T13:17:42+03:00",
    "id": "3453b68a72",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T12:10+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2754,11 +2754,11 @@
      "zaman": "2026-12-19T20:16+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:09:27+03:00",
+   "home_ts": "2026-12-20T13:17:50+03:00",
    "id": "35b39ec4eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T12:10+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3050,12 +3050,12 @@
      "zaman": "2026-12-18T18:38+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:09:36+03:00",
+   "home_ts": "2026-12-20T13:17:57+03:00",
    "id": "3b2292c5b7",
    "in_stock": true,
    "last_alert_price": 769.75,
    "last_error": "",
-   "last_seen": "2026-12-20T12:10+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3718,12 +3718,46 @@
   },
   "52ce125ab5": {
    "added": "2026-12-20T13:14+03:00",
+   "cand_count": 1,
+   "cand_price": 6801.28,
+   "fail_count": 0,
+   "hist_last": {
+    "Neva Elektronik": {
+     "fiyat": 6801.28,
+     "stokta": true,
+     "zaman": "2026-12-20T13:18+03:00"
+    },
+    "Neva Elektronik ": {
+     "fiyat": 6801.28,
+     "stokta": true,
+     "zaman": "2026-12-20T13:18+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T13:16:47+03:00",
    "id": "52ce125ab5",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T13:18+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 6801.28,
+     "satici": "Neva Elektronik ",
+     "stokta": true
+    },
+    {
+     "fiyat": 6801.28,
+     "satici": "Neva Elektronik",
+     "stokta": true
+    }
+   ],
    "product": "910-007562",
    "satici_adi": "",
    "source": "kaynak sitesi",
    "status": "approved",
    "store": "nevaelektronik.net",
+   "title": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
    "url": "https://www.nevaelektronik.net/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse"
   },
   "53b1cdfa43": {
@@ -5172,11 +5206,11 @@
      "zaman": "2026-12-20T01:50+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:08:32+03:00",
+   "home_ts": "2026-12-20T13:16:58+03:00",
    "id": "8f69d591cc",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T12:09+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5315,11 +5349,11 @@
      "zaman": "2026-12-20T00:51+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:08:59+03:00",
+   "home_ts": "2026-12-20T13:17:20+03:00",
    "id": "93cff73fb2",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T12:10+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6827,11 +6861,11 @@
      "zaman": "2026-12-20T03:04+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:08:47+03:00",
+   "home_ts": "2026-12-20T13:17:12+03:00",
    "id": "b4db90a3a7",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T12:09+03:00",
+   "last_seen": "2026-12-20T13:18+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
