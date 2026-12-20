@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:05+03:00",
+ "guncelleme": "2026-12-20T15:06+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -102,6 +102,18 @@
      "fark": 55.9
     },
     {
+     "magaza": "pazarama.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
      "magaza": "gumuscudtm.com",
      "satici": "",
      "fiyat": null,
@@ -126,36 +138,24 @@
      "fark": null
     },
     {
-     "magaza": "bosch-home.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "pazarama.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "hepsify.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
      "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "bosch-home.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -354,18 +354,6 @@
      "fark": 35.2
     },
     {
-     "magaza": "teknosa.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "2026-12-20T15:04+03:00",
-     "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "ersasaat.com.tr",
      "satici": "",
      "fiyat": null,
@@ -384,6 +372,18 @@
      "stokta": null,
      "son": "",
      "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "teknosa.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-20T15:04+03:00",
+     "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -507,24 +507,24 @@
      "fark": 38.0
     },
     {
-     "magaza": "vatanbilgisayar.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "urunai.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
      "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "vatanbilgisayar.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -760,24 +760,24 @@
      "fark": -3.2
     },
     {
-     "magaza": "mediamarkt.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "istshop.com.tr",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
      "url": "https://www.istshop.com.tr/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "mediamarkt.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -905,24 +905,24 @@
      "fark": 0.0
     },
     {
-     "magaza": "teksaat.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "kronossaat.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
      "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "teksaat.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -963,48 +963,36 @@
    "gecmis": null,
    "magazalar": [
     {
-     "magaza": "sinansaat.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "marmarisgoldcenter.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "samiwatches.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "chrono24.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
      "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "thewatchconnection.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "sinansaat.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -1023,12 +1011,12 @@
      "fark": null
     },
     {
-     "magaza": "harveystore.com",
+     "magaza": "marmarisgoldcenter.com.tr",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
+     "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -1047,12 +1035,24 @@
      "fark": null
     },
     {
-     "magaza": "thewatchconnection.com",
+     "magaza": "harveystore.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
+     "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "samiwatches.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,

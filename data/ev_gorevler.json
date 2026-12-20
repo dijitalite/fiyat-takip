@@ -1,109 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "bing|T151.422.11.351.00",
-   "url": "https://www.bing.com/search?q=%22T151.422.11.351.00%22%20fiyat&setlang=tr&cc=TR&count=30",
-   "urun": "T151.422.11.351.00",
-   "magaza": "bing",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "21b3a3059f",
-   "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "sinansaat.com"
-  },
-  {
-   "id": "632ae8d654",
-   "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "marmarisgoldcenter.com.tr"
-  },
-  {
-   "id": "e6524a726d",
-   "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
-   "urun": "T151.422.11.351.00",
-   "magaza": "samiwatches.com"
-  },
-  {
-   "id": "18f49981e7",
-   "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
-   "urun": "T151.422.11.351.00",
-   "magaza": "chrono24.com"
-  },
-  {
-   "id": "6185136818",
-   "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview",
-   "urun": "T151.422.11.351.00",
-   "magaza": "watchcharts.com"
-  },
-  {
-   "id": "b3beeea688",
-   "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
-   "urun": "T151.422.11.351.00",
-   "magaza": "harveystore.com"
-  },
-  {
-   "id": "a1f10195b6",
-   "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
-   "urun": "T151.422.11.351.00",
-   "magaza": "laguardajoiers.com"
-  },
-  {
-   "id": "1f87f4fd03",
-   "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "thewatchconnection.com"
-  },
-  {
-   "id": "f32f464461",
-   "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
-   "urun": "MSM6M974",
-   "magaza": "bosch-home.com.tr"
-  },
-  {
    "id": "07cfa72280",
    "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
    "urun": "MSM6M974",
    "magaza": "pazarama.com"
-  },
-  {
-   "id": "da9b0a5886",
-   "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
-   "urun": "MSM6M974",
-   "magaza": "hepsify.com"
-  },
-  {
-   "id": "4a564f7423",
-   "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
-   "urun": "A700W-1ADF",
-   "magaza": "ersasaat.com.tr"
-  },
-  {
-   "id": "194ed7709f",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-casio-a700w-1adf-erkek-kol-saati-pm-HBC0000HF9YSO",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "84d82518bd",
-   "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
-   "urun": "A700W-1ADF",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "c9a3a05ba9",
-   "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
-   "urun": "A700W-1ADF",
-   "magaza": "edipsaat.com"
-  },
-  {
-   "id": "c864af3af8",
-   "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
-   "urun": "55OLED810",
-   "magaza": "vatanbilgisayar.com"
   },
   {
    "id": "08a4944b89",
@@ -112,22 +13,52 @@
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "ab9af9f83f",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-inch-4k-ultra-hd-uydu-alicili-google-smart-oled-tv-philips-turkiye-garantili-pm-HBC0000I36BZ6",
-   "urun": "55OLED810",
+   "id": "18f49981e7",
+   "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
+   "urun": "T151.422.11.351.00",
+   "magaza": "chrono24.com"
+  },
+  {
+   "id": "194ed7709f",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-casio-a700w-1adf-erkek-kol-saati-pm-HBC0000HF9YSO",
+   "urun": "A700W-1ADF",
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "8848816f45",
-   "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
-   "urun": "55OLED810",
-   "magaza": "urunai.com"
+   "id": "1f87f4fd03",
+   "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "thewatchconnection.com"
   },
   {
-   "id": "e01e6c13ac",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
-   "urun": "910-007562",
-   "magaza": "mediamarkt.com.tr"
+   "id": "21b3a3059f",
+   "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "sinansaat.com"
+  },
+  {
+   "id": "4a564f7423",
+   "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
+   "urun": "A700W-1ADF",
+   "magaza": "ersasaat.com.tr"
+  },
+  {
+   "id": "54bc1e5ebb",
+   "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
+   "urun": "MLE.41910.LBV",
+   "magaza": "kronossaat.com"
+  },
+  {
+   "id": "6185136818",
+   "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview",
+   "urun": "T151.422.11.351.00",
+   "magaza": "watchcharts.com"
+  },
+  {
+   "id": "632ae8d654",
+   "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "marmarisgoldcenter.com.tr"
   },
   {
    "id": "68ed987381",
@@ -142,16 +73,28 @@
    "magaza": "hepsiburada.com"
   },
   {
+   "id": "84d82518bd",
+   "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
+   "urun": "A700W-1ADF",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "8848816f45",
+   "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
+   "urun": "55OLED810",
+   "magaza": "urunai.com"
+  },
+  {
    "id": "91037ed5b8",
    "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
    "urun": "MLE.41910.LBV",
    "magaza": "teksaat.com"
   },
   {
-   "id": "54bc1e5ebb",
-   "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "kronossaat.com"
+   "id": "a1f10195b6",
+   "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
+   "urun": "T151.422.11.351.00",
+   "magaza": "laguardajoiers.com"
   },
   {
    "id": "a9b31694a5",
@@ -164,6 +107,54 @@
    "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
    "urun": "MLE.41910.LBV",
    "magaza": "beymen.com"
+  },
+  {
+   "id": "ab9af9f83f",
+   "url": "https://www.hepsiburada.com/philips-55oled810-55-inch-4k-ultra-hd-uydu-alicili-google-smart-oled-tv-philips-turkiye-garantili-pm-HBC0000I36BZ6",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "b3beeea688",
+   "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
+   "urun": "T151.422.11.351.00",
+   "magaza": "harveystore.com"
+  },
+  {
+   "id": "c864af3af8",
+   "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
+   "urun": "55OLED810",
+   "magaza": "vatanbilgisayar.com"
+  },
+  {
+   "id": "c9a3a05ba9",
+   "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
+   "urun": "A700W-1ADF",
+   "magaza": "edipsaat.com"
+  },
+  {
+   "id": "da9b0a5886",
+   "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
+   "urun": "MSM6M974",
+   "magaza": "hepsify.com"
+  },
+  {
+   "id": "e01e6c13ac",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
+   "urun": "910-007562",
+   "magaza": "mediamarkt.com.tr"
+  },
+  {
+   "id": "e6524a726d",
+   "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
+   "urun": "T151.422.11.351.00",
+   "magaza": "samiwatches.com"
+  },
+  {
+   "id": "f32f464461",
+   "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
+   "urun": "MSM6M974",
+   "magaza": "bosch-home.com.tr"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -646,44 +637,6 @@
    "magaza": "bizdehesapli.com"
   },
   {
-   "id": "bing|MSM6M974",
-   "url": "https://www.bing.com/search?q=%22MSM6M974%22%20fiyat&setlang=tr&cc=TR&count=30",
-   "urun": "MSM6M974",
-   "magaza": "bing",
-   "aranan": [
-    "msm6m974"
-   ]
-  },
-  {
-   "id": "bing|A700W-1ADF",
-   "url": "https://www.bing.com/search?q=%22A700W-1ADF%22%20fiyat&setlang=tr&cc=TR&count=30",
-   "urun": "A700W-1ADF",
-   "magaza": "bing",
-   "aranan": [
-    "a700w",
-    "a700w1adf"
-   ]
-  },
-  {
-   "id": "bing|55OLED810",
-   "url": "https://www.bing.com/search?q=%2255OLED810%22%20fiyat&setlang=tr&cc=TR&count=30",
-   "urun": "55OLED810",
-   "magaza": "bing",
-   "aranan": [
-    "55oled810"
-   ]
-  },
-  {
-   "id": "bing|910-007562",
-   "url": "https://www.bing.com/search?q=%22910-007562%22%20fiyat&setlang=tr&cc=TR&count=30",
-   "urun": "910-007562",
-   "magaza": "bing",
-   "aranan": [
-    "007562",
-    "910007562"
-   ]
-  },
-  {
    "id": "bing|MLE.41910.LBV",
    "url": "https://www.bing.com/search?q=%22MLE.41910.LBV%22%20fiyat&setlang=tr&cc=TR&count=30",
    "urun": "MLE.41910.LBV",
@@ -692,36 +645,6 @@
     "41910",
     "mle41910lbv"
    ]
-  },
-  {
-   "id": "c90874a6b6",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=azomik",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "f73d9f9c96",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "42ae402542",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mz-master-4-8-tuslu-8000dpi-bluetooth-kablosuz-performans-mouse-00301-138360945?magaza=parnet",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "1318feaa69",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-153057195?magaza=canticarett",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "35d14d2d91",
-   "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-001-156340128",
-   "urun": "910-007562",
-   "magaza": "n11.com"
   },
   {
    "id": "e4671a0ee0",
