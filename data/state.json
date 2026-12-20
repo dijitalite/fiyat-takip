@@ -53,10 +53,6 @@
     "https://www.akakce.com/bot/en-ucuz-the-north-face-clyffe-insulated-nf0a8d8xkx71-siyah-su-gecirmez-fiyati,1735139363.html"
    ],
    "ts": "2026-12-13T23:00+03:00"
-  },
-  "T1514221135100": {
-   "pages": [],
-   "ts": "2026-12-20T14:20+03:00"
   }
  },
  "erisim_testi_bitti": true,
@@ -888,7 +884,7 @@
   "T1514221135100": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2026-12-20T14:20+03:00"
+   "ts": null
   }
  },
  "kaynak_ham": {
