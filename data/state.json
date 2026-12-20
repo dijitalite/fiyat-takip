@@ -56,7 +56,7 @@
   },
   "T151.422.11.351.00": {
    "pages": [],
-   "ts": "2026-12-20T14:39+03:00"
+   "ts": "2026-12-20T14:40+03:00"
   },
   "T1514221135100": {
    "pages": [],
@@ -913,7 +913,7 @@
   "T151.422.11.351.00": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2026-12-20T14:39+03:00"
+   "ts": "2026-12-20T14:40+03:00"
   },
   "T1514221135100": {
    "cozulen": {},
@@ -3477,7 +3477,7 @@
    "id": "42bf418c0c",
    "product": "T1514221135100",
    "source": "ad ile arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-gri-151135112"
   },
@@ -3864,7 +3864,7 @@
    "id": "5491842949",
    "product": "T1514221135100",
    "source": "ad ile arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix.com",
    "url": "https://www.idefix.com/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186"
   },
@@ -5203,7 +5203,7 @@
    "id": "8c8835c020",
    "product": "T1514221135100",
    "source": "ad ile arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "n11.com",
    "url": "https://www.n11.com/urun/tissot-prc100-solar-bayan-kol-saati-t1518221135100-gri-151135017"
   },
@@ -8012,7 +8012,7 @@
    "id": "e057775589",
    "product": "T1514221135100",
    "source": "ad ile arama",
-   "status": "approved",
+   "status": "pasif",
    "store": "idefix.com",
    "url": "https://www.idefix.com/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091"
   },
