@@ -255,6 +255,9 @@ def apply_pass(st, products, cfg, l, ps, history, events, notify_fail=True):
         # Aksesuar ve başka model denetimleri yine de geçerlidir (onlar farklı gerekçe üretir).
         ps["match_ok"], ps["match_why"] = True, "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)"
     l["match"] = ps["match_why"]
+    if ps["match_ok"] and ps.get("image"):
+        l["image"] = ps["image"]
+        st.setdefault("resimler", {}).setdefault(l["product"], ps["image"])
     if not ps["match_ok"]:
         l["mismatch"] = True
         return
@@ -385,7 +388,31 @@ def raw_to_pass(raw: dict, l, products) -> dict:
         parts.append(f'<div data-test-id="merchant-name">{html.escape(n)}</div>'
                      f'<div data-test-id="price-current-price">{html.escape(pr)}</div>')
     parts.append(f"<body>{html.escape(raw.get('text') or '')}</body>")
-    return make_pass("".join(parts), l["url"], products[l["product"]])
+    ps = make_pass("".join(parts), l["url"], products[l["product"]])
+    ps["image"] = image_of(raw)
+    return ps
+
+
+def image_of(raw: dict) -> str:
+    """Sayfanın ürün fotoğrafı: og:image ya da yapısal verideki image."""
+    img = (raw or {}).get("img") or ""
+    if not img:
+        from .prices import loose_json
+        for block in (raw or {}).get("ld") or []:
+            d = loose_json(block)
+            for node in (d if isinstance(d, list) else [d]):
+                if isinstance(node, dict) and "Product" in str(node.get("@type", "")):
+                    im = node.get("image")
+                    if isinstance(im, list):
+                        im = im[0] if im else ""
+                    if isinstance(im, dict):
+                        im = im.get("url") or im.get("contentUrl") or ""
+                    if isinstance(im, str) and im.startswith("http"):
+                        img = im
+                        break
+            if img:
+                break
+    return img if img.startswith("http") else ""
 
 
 # Telefonun her ürünü aradığı pazaryerleri: arama sayfası ve ürün sayfası adres kalıbı.
@@ -488,7 +515,7 @@ def real_result_url(href: str) -> str:
     return href
 
 
-def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
+def links_from_web(raw: dict, p: dict, limit: int = 8, foreign_ok: bool = False) -> list[str]:
     """Web aramasından, adresinde ya da başlığında model kodu geçen mağaza sayfaları."""
     import re as _re
     from urllib.parse import urlsplit, parse_qs, unquote
@@ -501,7 +528,7 @@ def links_from_web(raw: dict, p: dict, limit: int = 8) -> list[str]:
         if not href.startswith("http") or any(d in href for d in WEB_SKIP):
             continue
         hay = (text + " " + unquote(href).replace("-", " ").replace("_", " ")).upper().replace("İ", "I")
-        if not rx.search(hay) or is_accessory(text, p.get("ad", "")) or not looks_turkish_shop(href, text):
+        if not rx.search(hay) or is_accessory(text, p.get("ad", "")) or (not foreign_ok and not looks_turkish_shop(href, text)):
             continue
         url = clean_url(href)
         if urlsplit(url).path in ("", "/") or url in out:
@@ -699,6 +726,10 @@ def source_tasks(st, products):
             if ts and (now - datetime.fromisoformat(ts)).total_seconds() < KAYNAK_SAYFA_EVERY_H * 3600:
                 continue
             tasks.append({"id": f"kaysf|{code}|{site}", "url": url, "urun": code, "magaza": site})
+    for code in products:
+        cand = (st.get("gorsel_aday") or {}).get(code)
+        if cand and not (st.get("resimler") or {}).get(code) and f"gorsel|{code}" not in (st.get("kaynak_islenen") or {}):
+            tasks.append({"id": f"gorsel|{code}", "url": cand, "urun": code, "magaza": "fotoğraf"})
     for tid, t in (st.get("yon_gorevleri") or {}).items():
         if t["urun"] in products:
             tasks.append({"id": tid, "url": t["link"], "urun": t["urun"], "magaza": t["magaza"]})
@@ -741,6 +772,13 @@ def process_sources(st, products, readings: dict) -> int:
     added = 0
     done = st.setdefault("kaynak_islenen", {})
     for rid, r in readings.items():
+        if rid.startswith("gorsel|"):
+            if r.get("ts", "") > done.get(rid, ""):
+                done[rid] = r["ts"]
+                img = image_of((r.get("passes") or [{}])[0].get("raw") or {})
+                if img:
+                    st.setdefault("resimler", {})[rid.split("|", 1)[1]] = img
+            continue
         if not rid.startswith(("kara|", "kaysf|", "yon|")) or r.get("ts", "") <= done.get(rid, ""):
             continue
         raw = (r.get("passes") or [{}])[0].get("raw") or {}
@@ -812,6 +850,10 @@ def process_searches(st, products, readings: dict) -> int:
         finished.add(code)
         if rid.startswith(("web|", "bing|")):
             found = links_from_web(raw, products[code])
+            if not (st.get("gorsel_aday") or {}).get(code):
+                fa = links_from_web(raw, products[code], limit=1, foreign_ok=True)
+                if fa:
+                    st.setdefault("gorsel_aday", {})[code] = fa[0]
         elif rid.startswith(("ara|", "arak|")):
             found = links_from_search(raw, store, code)
         else:
@@ -845,6 +887,51 @@ ERISIM_TESTI = {
     "test_idefix": "https://www.idefix.com/arama?q=MSM6M974",
     "test_hepsiburada_arama": "https://www.hepsiburada.com/ara?q=MSM6M974",
 }
+
+
+def product_image(st, p, best) -> str:
+    """Kartta gösterilecek ürün fotoğrafı: en ucuz ilanın, yoksa ürün için bulunan ilk fotoğraf."""
+    code = p["model_kodu"]
+    owners: dict[str, set] = {}
+    for x in st["listings"].values():
+        if x.get("image"):
+            owners.setdefault(x["image"], set()).add(x["product"])
+    good = lambda img: img and len(owners.get(img, {code})) <= 1    # birden çok ürüne çıkan görsel genel logodur
+    mine = [x for x in st["listings"].values() if x["product"] == code and x.get("image") and not x.get("mismatch")]
+    if best:
+        l = next((x for x in mine if x["url"] == best.url and good(x["image"])), None)
+        if l:
+            return l["image"]
+    mine.sort(key=lambda x: (x.get("confirmed_price") is None, x.get("confirmed_price") or 0))
+    for x in mine:
+        if good(x["image"]):
+            return x["image"]
+    img = (st.get("resimler") or {}).get(code, "")
+    return img if good(img) else ""
+
+
+def availability(st, p, best) -> tuple[str, str]:
+    """Ürünün Türkiye'de satılıp satılmadığı:
+      var           -> en az bir mağazada stokta, fiyatı okundu
+      araniyor      -> aramalar henüz bitmedi
+      stokta_yok    -> Türkiye'de satan mağaza bulundu ama hiçbirinde stok yok
+      turkiyede_yok -> pazaryerleri, karşılaştırma siteleri ve web araması bitti; Türkiye'de satan yok"""
+    if best:
+        return "var", ""
+    code = p["model_kodu"]
+    done = st.get("ev_arama_islenen") or {}
+    searched = code in (st.get("ev_arama") or {}) and f"web|{code}" in done and f"bing|{code}" in done
+    if not searched:
+        return "araniyor", "Mağazalar aranıyor"
+    mine = [l for l in st["listings"].values() if l["product"] == code and l["status"] == "approved"]
+    real = [l for l in mine if not l.get("mismatch") and (l.get("home_ts") or l.get("last_seen"))]
+    if real and any((l.get("match") or "").startswith(("model kodu", "barkod", "ürün adı", "karşılaştırma", "ürün satışta"))
+                    for l in real):
+        return "stokta_yok", "Türkiye'de şu an stokta yok"
+    pending = [l for l in mine if not l.get("mismatch") and not (l.get("home_ts") or l.get("last_seen"))]
+    if pending:
+        return "araniyor", "Bulunan sayfalar okunuyor"
+    return "turkiyede_yok", "Türkiye'de satışı bulunmuyor"
 
 
 def write_summary(st, products):
@@ -884,11 +971,14 @@ def write_summary(st, products):
             v = h["onceki"].get((r.url, r.seller))
             return {"fiyat": v[0], "ts": v[1][:16]} if v else None
 
+        durum, uyari = availability(st, p, best)
         out.append({
             "kod": p["model_kodu"], "ad": p["ad"],
             "hedef": float(p["hedef_fiyat"]) if p.get("hedef_fiyat") else None,
             "en_dusuk": best.price if best else None,
             "en_dusuk_magaza": best.store if best else "",
+            "resim": product_image(st, p, best),
+            "durum": durum, "uyari": uyari,
             "gecmis": gecmis,
             "magazalar": [{"magaza": r.store, "satici": r.seller, "fiyat": r.price, "stokta": r.in_stock,
                            "son": r.last_seen, "url": r.url, "durum": r.status, "en_ucuz": r.is_best,

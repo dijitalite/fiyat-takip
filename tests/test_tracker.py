@@ -604,3 +604,20 @@ def test_codeless_product_by_title_words():
     ids = {t["id"].split("|")[0] for t in tasks}
     assert "ara" in ids and "arak" not in ids and "aran" not in ids
     assert any("leaf%20two" in t["url"] for t in tasks if t["id"].startswith("ara|"))
+
+
+def test_availability_and_image():
+    import tracker.main as m
+    p = {"model_kodu": "X1", "ad": "x"}
+    st = {"listings": {}, "ev_arama": {}, "ev_arama_islenen": {}}
+    assert m.availability(st, p, None)[0] == "araniyor"
+    st["ev_arama"]["X1"] = "t"; st["ev_arama_islenen"].update({"web|X1": "t", "bing|X1": "t"})
+    assert m.availability(st, p, None) == ("turkiyede_yok", "Türkiye'de satışı bulunmuyor")
+    st["listings"]["a"] = {"product": "X1", "status": "approved", "home_ts": "t", "match": "ürün satışta değil ('tükendi')",
+                           "url": "u1", "image": "https://img/x1.jpg"}
+    assert m.availability(st, p, None)[0] == "stokta_yok"
+    # Birden çok ürüne çıkan görsel (site logosu) kullanılmaz
+    st["listings"]["b"] = {"product": "Y", "status": "approved", "url": "u2", "image": "https://img/logo.png"}
+    st["listings"]["c"] = {"product": "X1", "status": "approved", "url": "u3", "image": "https://img/logo.png"}
+    assert m.product_image(st, p, None) == "https://img/x1.jpg"
+    assert m.image_of({"ld": ['{"@type":"Product","image":["https://a/b.jpg"]}']}) == "https://a/b.jpg"

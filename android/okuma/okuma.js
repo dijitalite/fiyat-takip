@@ -29,5 +29,11 @@
     var kap=e.closest('li,article,tr,[class*="offer"],[class*="Offer"],[class*="seller"],[class*="row"]')||e.parentElement;
     git.push({m:m.slice(0,60), at:at, a:(e.closest('a')||{}).href||'', kap:kap?(kap.innerText||'').replace(/\s+/g,' ').trim().slice(0,240):'', html:kap?kap.outerHTML.slice(0,700):''});
   });
-  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git});
+  // Ürün fotoğrafı (kartlarda küçük resim için): og:image / twitter:image
+  var img='';
+  ['meta[property="og:image"]','meta[name="og:image"]','meta[name="twitter:image"]','meta[property="og:image:secure_url"]'].forEach(function(s){
+    if(img) return; var e=document.querySelector(s); if(e&&e.content) img=e.content;
+  });
+  if(img){ try{ img=new URL(img, location.href).href; }catch(e){} }
+  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img});
 })

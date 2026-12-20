@@ -82,11 +82,16 @@ class MainActivity : Activity() {
         addView(v, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { topMargin = dp(ust) })
     }
 
-    private lateinit var icerik: LinearLayout
-    private lateinit var sekmeFiyat: Button
-    private lateinit var sekmeAyar: Button
-    private var fiyatGorunumu: LinearLayout? = null
-    private var ayarGorunumu: LinearLayout? = null
+    private lateinit var kok: android.widget.FrameLayout
+    private lateinit var sayfaKap: android.widget.FrameLayout
+    private lateinit var baslikYazi: TextView
+    private lateinit var noktalar: TextView
+    private lateinit var ekleDugme: TextView
+    private var sayfa = 0                     // 0: Ürünler, 1: Ayarlar
+    private var detay: android.view.View? = null
+    private var fiyatGorunumu: android.view.View? = null
+    private var ayarGorunumu: android.view.View? = null
+    private lateinit var jest: android.view.GestureDetector
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -94,47 +99,99 @@ class MainActivity : Activity() {
         window.statusBarColor = BG
         window.navigationBarColor = BG
 
-        val dis = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setBackgroundColor(BG)
-            setPadding(dp(16), dp(20), dp(16), dp(16))
+        kok = android.widget.FrameLayout(this).apply { setBackgroundColor(BG) }
+        val sutun = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        val baslik = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(18), dp(18), dp(18), dp(6))
         }
-        val baslik = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        baslik.addView(etiket("● Fiyat Takip", 22f, TEXT, true), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        baslikYazi = etiket("Ürünler", 24f, TEXT, true)
+        baslik.addView(baslikYazi, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        noktalar = etiket("", 18f, ORANGE).apply {
+            setOnClickListener { sayfaGit(1 - sayfa) }
+            setPadding(dp(8), dp(4), dp(4), dp(4))
+        }
+        baslik.addView(noktalar)
+        sutun.addView(baslik)
         val surum = try { packageManager.getPackageInfo(packageName, 0).versionName } catch (e: Exception) { "?" }
-        baslik.addView(etiket("sürüm $surum", 12f))
-        dis.addView(baslik)
-        val sekmeler = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        sekmeFiyat = Button(this).apply { text = "Fiyatlar"; isAllCaps = false; setOnClickListener { sekmeSec(true) } }
-        sekmeAyar = Button(this).apply { text = "Ayarlar"; isAllCaps = false; setOnClickListener { sekmeSec(false) } }
-        sekmeler.addView(sekmeFiyat, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply { rightMargin = dp(6) })
-        sekmeler.addView(sekmeAyar, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply { leftMargin = dp(6) })
-        dis.ekle(sekmeler, 12)
-        icerik = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        dis.ekle(icerik, 12)
-        setContentView(ScrollView(this).apply { setBackgroundColor(BG); addView(dis) })
+        sutun.addView(etiket("sağa-sola kaydırarak Ürünler ↔ Ayarlar  ·  sürüm $surum", 11f).apply {
+            setPadding(dp(18), 0, dp(18), dp(8))
+        })
+        sayfaKap = android.widget.FrameLayout(this)
+        sutun.addView(sayfaKap, LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
+        kok.addView(sutun)
+
+        // Yeni ürün: sağ altta yuvarlak turuncu + düğmesi
+        ekleDugme = TextView(this).apply {
+            text = "+"; textSize = 30f; setTextColor(BG); gravity = Gravity.CENTER
+            typeface = Typeface.DEFAULT_BOLD
+            background = GradientDrawable().apply { shape = GradientDrawable.OVAL; setColor(ORANGE) }
+            elevation = dp(6).toFloat()
+            setOnClickListener { urunDuzenle(null) }
+        }
+        kok.addView(ekleDugme, android.widget.FrameLayout.LayoutParams(dp(60), dp(60),
+            Gravity.BOTTOM or Gravity.END).apply { setMargins(0, 0, dp(22), dp(26)) })
+        setContentView(kok)
+
+        jest = android.view.GestureDetector(this, object : android.view.GestureDetector.SimpleOnGestureListener() {
+            override fun onFling(e1: android.view.MotionEvent?, e2: android.view.MotionEvent, vx: Float, vy: Float): Boolean {
+                val dx = e2.x - (e1?.x ?: e2.x); val dy = e2.y - (e1?.y ?: e2.y)
+                if (Math.abs(dx) < dp(70) || Math.abs(dx) < Math.abs(dy) * 1.6f) return false
+                if (detay != null) { if (dx > 0) detayKapat(); return true }
+                if (dx < 0 && sayfa == 0) { sayfaGit(1); return true }
+                if (dx > 0 && sayfa == 1) { sayfaGit(0); return true }
+                return false
+            }
+        })
 
         if (Build.VERSION.SDK_INT >= 33) {
             requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
         }
-        sekmeSec(ayar.hazir)
+        sayfaGit(if (ayar.hazir) 0 else 1, animasyon = false)
     }
 
-    private fun sekmeSec(fiyat: Boolean) {
-        icerik.removeAllViews()
-        sekmeFiyat.background = yuvarlak(if (fiyat) ORANGE else CARD2, if (fiyat) null else LINE, 10)
-        sekmeFiyat.setTextColor(if (fiyat) BG else TEXT)
-        sekmeAyar.background = yuvarlak(if (!fiyat) ORANGE else CARD2, if (!fiyat) null else LINE, 10)
-        sekmeAyar.setTextColor(if (!fiyat) BG else TEXT)
-        if (fiyat) {
-            val v = fiyatGorunumu ?: fiyatlarKur().also { fiyatGorunumu = it }
-            icerik.addView(v)
-            fiyatlariYukle()
-        } else {
-            val v = ayarGorunumu ?: ayarlarKur().also { ayarGorunumu = it }
-            icerik.addView(v)
-            durumYaz()
+    override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean {
+        if (!pencereAcik) jest.onTouchEvent(ev)
+        return super.dispatchTouchEvent(ev)
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onBackPressed() {
+        when {
+            detay != null -> detayKapat()
+            sayfa == 1 -> sayfaGit(0)
+            else -> @Suppress("DEPRECATION") super.onBackPressed()
         }
+    }
+
+    private fun kaydirma(icerikV: android.view.View) = ScrollView(this).apply {
+        isFillViewport = true
+        addView(LinearLayout(this@MainActivity).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(14), dp(4), dp(14), dp(100))
+            addView(icerikV)
+        })
+    }
+
+    private fun sayfaGit(n: Int, animasyon: Boolean = true) {
+        val eski = sayfaKap.getChildAt(0)
+        val yeni = if (n == 0) (fiyatGorunumu ?: kaydirma(fiyatlarKur()).also { fiyatGorunumu = it })
+                   else (ayarGorunumu ?: kaydirma(ayarlarKur()).also { ayarGorunumu = it })
+        val yon = if (n > sayfa) 1 else -1
+        sayfa = n
+        baslikYazi.text = if (n == 0) "Ürünler" else "Ayarlar"
+        noktalar.text = if (n == 0) "●  ○" else "○  ●"
+        ekleDugme.visibility = if (n == 0 && detay == null) android.view.View.VISIBLE else android.view.View.GONE
+        if (eski === yeni) return
+        (yeni.parent as? android.view.ViewGroup)?.removeView(yeni)
+        sayfaKap.addView(yeni)
+        if (animasyon && eski != null) {
+            val w = sayfaKap.width.toFloat()
+            yeni.translationX = w * yon
+            yeni.animate().translationX(0f).setDuration(220).start()
+            eski.animate().translationX(-w * yon).setDuration(220).withEndAction { sayfaKap.removeView(eski); eski.translationX = 0f }.start()
+        } else if (eski != null) sayfaKap.removeView(eski)
+        if (n == 0) fiyatlariYukle() else durumYaz()
     }
 
     private fun ayarlarKur(): LinearLayout {
@@ -250,23 +307,16 @@ class MainActivity : Activity() {
 
     private fun fiyatlarKur(): LinearLayout {
         val kok = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        val ust = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        fiyatDurum = etiket("", 12f)
-        ust.addView(fiyatDurum, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
-        ust.addView(Button(this).apply {
-            text = "Yenile"; isAllCaps = false; setTextColor(TEXT)
-            background = yuvarlak(CARD2, LINE, 10)
-            setOnClickListener { fiyatlariYukle() }
-        })
-        kok.addView(ust)
+        fiyatDurum = etiket("", 12f).apply { setOnClickListener { fiyatlariYukle() } }
+        kok.addView(fiyatDurum)
         fiyatListe = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        kok.ekle(fiyatListe, 8)
+        kok.ekle(fiyatListe, 10)
         return kok
     }
 
     private fun fiyatlariYukle() {
         if (!ayar.hazir) {
-            fiyatDurum.text = "Önce Ayarlar'dan erişim anahtarını gir."
+            fiyatDurum.text = "Önce sola kaydırıp Ayarlar'dan erişim anahtarını gir."
             return
         }
         fiyatDurum.text = "Yükleniyor…"
@@ -278,97 +328,191 @@ class MainActivity : Activity() {
                 urunDoc = if (ur == null) JSONObject().put("urunler", JSONArray()) else JSONObject(ur)
                 runOnUiThread { fiyatlariCiz(if (metin == null) null else JSONObject(metin)) }
             } catch (e: Exception) {
-                runOnUiThread { fiyatDurum.text = "Yüklenemedi: ${e.message}" }
+                runOnUiThread { fiyatDurum.text = "Yüklenemedi: ${e.message}  (yenilemek için dokun)" }
             }
         }
     }
 
-    private val acik = HashSet<String>()   // ayrıntısı açık ürünler
     private var urunDoc: JSONObject = JSONObject().put("urunler", JSONArray())
+    private val ozet = HashMap<String, JSONObject>()
+    private val KIRMIZI2 = Color.parseColor("#E5695B")
+    private val YESIL2 = Color.parseColor("#7CC96B")
+
+    /** Ürün için özet satırı (henüz özet yoksa ürün listesinden kurulur). */
+    private fun ozetOf(p: JSONObject): JSONObject {
+        val kod = p.optString("model_kodu")
+        return ozet[kod] ?: JSONObject().put("ad", p.optString("ad")).put("kod", kod)
+            .put("hedef", if (p.isNull("hedef_fiyat") || !p.has("hedef_fiyat")) JSONObject.NULL else p.optDouble("hedef_fiyat"))
+            .put("en_dusuk", JSONObject.NULL).put("durum", "araniyor").put("uyari", "Mağazalar aranıyor")
+    }
 
     private fun fiyatlariCiz(o: JSONObject?) {
         fiyatListe.removeAllViews()
-        fiyatListe.ekle(Button(this).apply {
-            text = "+  Ürün ekle"; isAllCaps = false; textSize = 15f; typeface = Typeface.DEFAULT_BOLD
-            setTextColor(BG); background = yuvarlak(ORANGE, null, 10)
-            setOnClickListener { urunDuzenle(null) }
-        }, 4)
         fiyatDurum.text = if (o == null) "Henüz özet yok. İlk kontrolden sonra burada görünecek."
-                          else "Son güncelleme " + o.optString("guncelleme").replace("T", " ").take(16)
-        val ozet = HashMap<String, JSONObject>()
+                          else "Güncellendi " + o.optString("guncelleme").replace("T", " ").take(16).drop(5).replace("-", ".") + "  ·  yenilemek için dokun"
+        ozet.clear()
         o?.optJSONArray("urunler")?.let { a -> for (i in 0 until a.length()) a.getJSONObject(i).let { ozet[it.optString("kod")] = it } }
         val liste = urunDoc.optJSONArray("urunler") ?: JSONArray()
         if (liste.length() == 0) {
-            fiyatListe.ekle(etiket("Takip edilen ürün yok. Yukarıdan ürün ekle.", 13f), 12)
+            fiyatListe.ekle(etiket("Henüz ürün yok. Sağ alttaki + düğmesiyle ürün ekle.", 14f), 24)
+            return
         }
+        // İki sütunlu kare kutular
+        val ekranW = resources.displayMetrics.widthPixels
+        val bosluk = dp(12)
+        val kutuW = (ekranW - dp(28) - bosluk) / 2
+        var satir: LinearLayout? = null
         for (i in 0 until liste.length()) {
+            if (i % 2 == 0) {
+                satir = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                fiyatListe.addView(satir, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { if (i > 0) topMargin = bosluk })
+            }
             val p = liste.getJSONObject(i)
-            val kod = p.optString("model_kodu")
-            val u = ozet[kod] ?: JSONObject().put("ad", p.optString("ad")).put("kod", kod)
-                .put("hedef", if (p.isNull("hedef_fiyat") || !p.has("hedef_fiyat")) JSONObject.NULL else p.optDouble("hedef_fiyat"))
-                .put("en_dusuk", JSONObject.NULL)
-            val k = kart()
-            // Başlık: ad, en ucuz fiyat ve mağaza. Üzerine dokununca ayrıntı açılır/kapanır.
-            val hedef0 = if (u.isNull("hedef")) null else u.optDouble("hedef")
-            val enDusuk0 = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
-            val hit0 = enDusuk0 != null && hedef0 != null && enDusuk0 <= hedef0
-            val bas = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-            val basSol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-            basSol.addView(etiket(p.optString("ad").ifBlank { kod }, 16f, TEXT, true))
-            basSol.addView(etiket(if (enDusuk0 != null) u.optString("en_dusuk_magaza") else "mağazalar aranıyor", 12f))
-            val g = u.optJSONObject("gecmis")
-            if (g != null && enDusuk0 != null) basSol.addView(degisimEtiketi(g.optDouble("ilk"), enDusuk0, "eklendiğinde en düşük", 12f))
-            bas.addView(basSol, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
-            bas.addView(etiket(para(enDusuk0), 18f, if (hit0) Color.parseColor("#7CC96B") else ORANGE, true))
-            k.addView(bas)
-            val ayrinti = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                visibility = if (acik.contains(kod)) android.view.View.VISIBLE else android.view.View.GONE
-            }
-            k.setOnClickListener {
-                if (acik.remove(kod)) ayrinti.visibility = android.view.View.GONE
-                else { acik.add(kod); ayrinti.visibility = android.view.View.VISIBLE }
-            }
-            val ust = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-            ust.addView(android.view.View(this), LinearLayout.LayoutParams(0, 1, 1f))
-            ust.addView(kucukDugme("Düzenle") { urunDuzenle(i) })
-            ust.addView(kucukDugme("Kaldır") { urunKaldir(i) }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { leftMargin = dp(6) })
-            ayrinti.ekle(ust, 10)
-            val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
-            ayrinti.ekle(etiket((if (u.optString("kod").startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${u.optString("kod").drop(1).lowercase(Locale("tr"))}" else "Model ${u.optString("kod")}") + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
-            if (g != null) {
-                val seri = g.optJSONArray("seri") ?: JSONArray()
-                ayrinti.addView(FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi")),
-                    LinearLayout.LayoutParams(MATCH_PARENT, dp(110)).apply { topMargin = dp(12) })
-                val simdi = enDusuk0 ?: g.optDouble("simdi")
-                val bilgi = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-                bilgi.addView(etiket("EN DÜŞÜK FİYATIN SEYRİ", 11f, MUTED, true))
-                bilgi.addView(etiket("Eklendiğinde (${gun(g.optString("ilk_ts"))}): ${para(g.optDouble("ilk"))}", 13f, TEXT))
-                bilgi.addView(etiket("Şimdi: ${para(simdi)}", 13f, TEXT, true))
-                bilgi.addView(degisimEtiketi(g.optDouble("ilk"), simdi, "eklendiğine göre", 13f))
-                val n = seri.length()
-                if (n >= 2) {
-                    val a2 = seri.getJSONArray(n - 2); val b2 = seri.getJSONArray(n - 1)
-                    bilgi.addView(etiket("Son değişim ${gun(b2.getString(0))}: ${para(a2.getDouble(1))} → ${para(b2.getDouble(1))}", 12f))
-                    bilgi.addView(etiket("Takip boyunca en düşük fiyat ${n - 1} kez değişti; en az ${para(g.optDouble("en_dusuk"))}, en çok ${para(g.optDouble("en_yuksek"))}.", 12f))
-                } else {
-                    bilgi.addView(etiket("Eklendiğinden beri en düşük fiyat hiç değişmedi.", 12f))
-                }
-                ayrinti.ekle(bilgi, 8)
-            }
-            val mg = u.optJSONArray("magazalar")
-            if (mg == null || mg.length() == 0) {
-                ayrinti.ekle(etiket("Mağazalar aranıyor. Telefon her turda pazaryerlerinde ve karşılaştırma sitelerinde arar; " +
-                        "bulunan sayfaların fiyatı bir sonraki turda okunur.", 12f), 10)
-            } else {
-                for (j in 0 until mg.length()) {
-                    val m = mg.getJSONObject(j)
-                    ayrinti.ekle(magazaSatiri(m), if (j == 0) 12 else 6)
-                }
-            }
-            k.addView(ayrinti)
-            fiyatListe.ekle(k, 12)
+            satir!!.addView(urunKutusu(i, p, ozetOf(p), kutuW),
+                LinearLayout.LayoutParams(kutuW, WRAP_CONTENT).apply { if (i % 2 == 1) leftMargin = bosluk })
         }
+    }
+
+    /** Fotoğraf alanı: ürün fotoğrafı ya da (yoksa) adın ilk harfi. */
+    private fun fotograf(u: JSONObject, ad: String, yukseklik: Int, kose: Int): android.view.View {
+        val kap = android.widget.FrameLayout(this).apply {
+            background = yuvarlak(Color.WHITE, null, kose)
+            clipToOutline = true
+        }
+        val harf = etiket(ad.trim().take(1).uppercase(Locale("tr")), 40f, Color.parseColor("#B8BAC0"), true).apply { gravity = Gravity.CENTER }
+        kap.addView(harf, android.widget.FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+        val url = u.optString("resim")
+        if (url.startsWith("http")) {
+            val iv = android.widget.ImageView(this).apply {
+                scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
+                setPadding(dp(6), dp(6), dp(6), dp(6))
+            }
+            kap.addView(iv, android.widget.FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+            ResimYukleyici.yukle(this, url, iv) { tamam -> if (tamam) harf.visibility = android.view.View.GONE }
+        }
+        kap.layoutParams = LinearLayout.LayoutParams(MATCH_PARENT, yukseklik)
+        return kap
+    }
+
+    private fun durumEtiketi(u: JSONObject, boy: Float): TextView? {
+        val uyari = u.optString("uyari")
+        if (uyari.isEmpty() || !u.isNull("en_dusuk")) return null
+        val renk = when (u.optString("durum")) { "turkiyede_yok" -> KIRMIZI2; "stokta_yok" -> ORANGE; else -> MUTED }
+        return etiket(if (u.optString("durum") == "turkiyede_yok") "⚠ $uyari" else uyari, boy, renk, true)
+    }
+
+    private fun urunKutusu(i: Int, p: JSONObject, u: JSONObject, kutuW: Int): LinearLayout {
+        val k = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            background = yuvarlak(CARD, null, 16)
+            setPadding(dp(8), dp(8), dp(8), dp(12))
+            isClickable = true
+            setOnClickListener { detayAc(i) }
+        }
+        val ad = p.optString("ad").ifBlank { p.optString("model_kodu") }
+        k.addView(fotograf(u, ad, kutuW - dp(16), 12))
+        k.ekle(etiket(ad, 13f, TEXT, true).apply {
+            maxLines = 2; ellipsize = android.text.TextUtils.TruncateAt.END; setPadding(dp(4), 0, dp(4), 0)
+        }, 8)
+        val fiyat = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
+        val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
+        val alt = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(4), 0, dp(4), 0) }
+        if (fiyat != null) {
+            alt.addView(etiket(para(fiyat), 17f, if (hedef != null && fiyat <= hedef) YESIL2 else ORANGE, true))
+            alt.addView(etiket(u.optString("en_dusuk_magaza"), 11f).apply { maxLines = 1; ellipsize = android.text.TextUtils.TruncateAt.END })
+            val g = u.optJSONObject("gecmis")
+            if (g != null) alt.addView(degisimEtiketi(g.optDouble("ilk"), fiyat, "ilk", 11f, kisa = true).apply { maxLines = 1 })
+        } else {
+            durumEtiketi(u, 12f)?.let { alt.addView(it) }
+        }
+        k.ekle(alt, 4)
+        return k
+    }
+
+    // ------------------------------------------------------------------ Ürün ayrıntısı
+
+    private fun detayAc(i: Int) {
+        val liste = urunDoc.optJSONArray("urunler") ?: return
+        if (i >= liste.length()) return
+        val p = liste.getJSONObject(i)
+        val u = ozetOf(p)
+        val ad = p.optString("ad").ifBlank { p.optString("model_kodu") }
+        val ic = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(10), dp(16), dp(40))
+        }
+        val ust = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        ust.addView(etiket("‹  Geri", 16f, ORANGE, true).apply {
+            setPadding(dp(4), dp(10), dp(16), dp(10)); setOnClickListener { detayKapat() }
+        })
+        ust.addView(android.view.View(this), LinearLayout.LayoutParams(0, 1, 1f))
+        ust.addView(kucukDugme("Düzenle") { urunDuzenle(i) })
+        ust.addView(kucukDugme("Kaldır") { urunKaldir(i) }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { leftMargin = dp(6) })
+        ic.addView(ust)
+        ic.ekle(fotograf(u, ad, dp(230), 16), 8)
+        ic.ekle(etiket(ad, 20f, TEXT, true), 14)
+        val enDusuk0 = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
+        val hedef0 = if (u.isNull("hedef")) null else u.optDouble("hedef")
+        if (enDusuk0 != null) {
+            ic.ekle(etiket(para(enDusuk0), 30f, if (hedef0 != null && enDusuk0 <= hedef0) YESIL2 else ORANGE, true), 6)
+            ic.ekle(etiket("en ucuz: " + u.optString("en_dusuk_magaza"), 13f), 2)
+        } else {
+            durumEtiketi(u, 16f)?.let { ic.ekle(it, 8) }
+            if (u.optString("durum") == "turkiyede_yok") ic.ekle(etiket(
+                "Pazaryerlerinde, akakçe'de ve web aramasında Türkiye'ye TL ile satan bir mağaza bulunamadı. " +
+                "Arama 2 günde bir yenilenir; satışa çıkarsa burada görünür.", 12f), 6)
+        }
+        val ayrinti = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        val g = u.optJSONObject("gecmis")
+        val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
+        ayrinti.ekle(etiket((if (u.optString("kod").startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${u.optString("kod").drop(1).lowercase(Locale("tr"))}" else "Model ${u.optString("kod")}") + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
+        if (g != null) {
+            val seri = g.optJSONArray("seri") ?: JSONArray()
+            ayrinti.addView(FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi")),
+                LinearLayout.LayoutParams(MATCH_PARENT, dp(110)).apply { topMargin = dp(12) })
+            val simdi = enDusuk0 ?: g.optDouble("simdi")
+            val bilgi = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            bilgi.addView(etiket("EN DÜŞÜK FİYATIN SEYRİ", 11f, MUTED, true))
+            bilgi.addView(etiket("Eklendiğinde (${gun(g.optString("ilk_ts"))}): ${para(g.optDouble("ilk"))}", 13f, TEXT))
+            bilgi.addView(etiket("Şimdi: ${para(simdi)}", 13f, TEXT, true))
+            bilgi.addView(degisimEtiketi(g.optDouble("ilk"), simdi, "eklendiğine göre", 13f))
+            val n = seri.length()
+            if (n >= 2) {
+                val a2 = seri.getJSONArray(n - 2); val b2 = seri.getJSONArray(n - 1)
+                bilgi.addView(etiket("Son değişim ${gun(b2.getString(0))}: ${para(a2.getDouble(1))} → ${para(b2.getDouble(1))}", 12f))
+                bilgi.addView(etiket("Takip boyunca en düşük fiyat ${n - 1} kez değişti; en az ${para(g.optDouble("en_dusuk"))}, en çok ${para(g.optDouble("en_yuksek"))}.", 12f))
+            } else {
+                bilgi.addView(etiket("Eklendiğinden beri en düşük fiyat hiç değişmedi.", 12f))
+            }
+            ayrinti.ekle(bilgi, 8)
+        }
+        val mg = u.optJSONArray("magazalar")
+        if (mg == null || mg.length() == 0) {
+            ayrinti.ekle(etiket("Mağazalar aranıyor. Telefon her turda pazaryerlerinde ve karşılaştırma sitelerinde arar; " +
+                    "bulunan sayfaların fiyatı bir sonraki turda okunur.", 12f), 10)
+        } else {
+            for (j in 0 until mg.length()) {
+                val m = mg.getJSONObject(j)
+                ayrinti.ekle(magazaSatiri(m), if (j == 0) 12 else 6)
+            }
+        }
+        ic.ekle(ayrinti, 6)
+        val sv = ScrollView(this).apply { setBackgroundColor(BG); addView(ic); isClickable = true }
+        detayKapat(animasyon = false)
+        detay = sv
+        kok.addView(sv, android.widget.FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+        sv.translationX = resources.displayMetrics.widthPixels.toFloat()
+        sv.animate().translationX(0f).setDuration(200).start()
+        ekleDugme.visibility = android.view.View.GONE
+    }
+
+    private fun detayKapat(animasyon: Boolean = true) {
+        val d = detay ?: return
+        detay = null
+        if (animasyon) d.animate().translationX(resources.displayMetrics.widthPixels.toFloat()).setDuration(180)
+            .withEndAction { kok.removeView(d) }.start()
+        else kok.removeView(d)
+        if (sayfa == 0) ekleDugme.visibility = android.view.View.VISIBLE
     }
 
     private fun kucukDugme(t: String, f: () -> Unit) = Button(this).apply {
@@ -484,6 +628,7 @@ class MainActivity : Activity() {
                 gh.yaz("urunler.json", metin, "Telefondan: $mesaj")
                 try { gh.kontrolBaslat() } catch (e: Exception) {}
                 runOnUiThread {
+                    detayKapat()
                     // Sunucu yeni görevleri yazınca (yaklaşık 1,5 dk) telefon hemen bir tur başlatsın;
                     // tur zaten sürüyorsa yeni ürünün aramaları sıradaki ara gönderimde öne alınır.
                     if (ayar.calissin) android.os.Handler(mainLooper).postDelayed({

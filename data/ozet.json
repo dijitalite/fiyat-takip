@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T20:37+03:00",
+ "guncelleme": "2026-12-20T21:05+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -7,6 +7,9 @@
    "hedef": null,
    "en_dusuk": 8660.0,
    "en_dusuk_magaza": "memicioglu.com",
+   "resim": "https://cdn-s3.pttavm.com/pimages/592/144/027/b07da134-369f-4b16-afda-5bd89bab9a67.webp",
+   "durum": "var",
+   "uyari": "",
    "gecmis": {
     "ilk": 8544.9,
     "ilk_ts": "2026-12-12T22:35",
@@ -169,6 +172,9 @@
    "hedef": null,
    "en_dusuk": 2754.2,
    "en_dusuk_magaza": "idefix.com",
+   "resim": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
+   "durum": "var",
+   "uyari": "",
    "gecmis": {
     "ilk": 2856.0,
     "ilk_ts": "2026-12-13T18:18",
@@ -397,6 +403,9 @@
    "hedef": 75000.0,
    "en_dusuk": 110400.0,
    "en_dusuk_magaza": "n11.com",
+   "resim": "https://image.urunai.com/images/30396640-ec9c-48d8-a717-6743616e9031",
+   "durum": "var",
+   "uyari": "",
    "gecmis": {
     "ilk": 96234.0,
     "ilk_ts": "2026-12-13T19:30",
@@ -547,6 +556,9 @@
    "hedef": 4000.0,
    "en_dusuk": 6146.0,
    "en_dusuk_magaza": "n11.com",
+   "resim": "https://www.ucuzbudur.com/images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
+   "durum": "var",
+   "uyari": "",
    "gecmis": {
     "ilk": 7421.57,
     "ilk_ts": "2026-12-13T22:02",
@@ -824,6 +836,9 @@
    "hedef": 21000.0,
    "en_dusuk": 23550.0,
    "en_dusuk_magaza": "hepsiburada.com",
+   "resim": "https://cdn.beymen.com/productimages/xsue3msl_MP_808c0a14-5f4e-4ba7-992e-9b8c683217c7_40469152054242117783201028172_415.jpg",
+   "durum": "var",
+   "uyari": "",
    "gecmis": {
     "ilk": 23550.0,
     "ilk_ts": "2026-12-14T02:42",
@@ -969,6 +984,9 @@
    "hedef": null,
    "en_dusuk": 28920.0,
    "en_dusuk_magaza": "marmarisgoldcenter.com.tr",
+   "resim": "https://static.ticimax.cloud/8454/uploads/urunresimleri/buyuk/tissot-prc-100-solar-39mm-erkek-saati--75be16.jpg",
+   "durum": "var",
+   "uyari": "",
    "gecmis": {
     "ilk": 28920.0,
     "ilk_ts": "2026-12-20T15:08",
