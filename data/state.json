@@ -71,7 +71,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T15:52:35+03:00",
+ "ev_ajan_son": "2026-12-20T15:54:02+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1580,6 +1580,8 @@
   "kara|A700W-1ADF|epey": "2026-12-13T18:00:13+03:00",
   "kara|BULOVA 98K112|cimri": "2026-12-14T23:40:27+03:00",
   "kara|BULOVA 98K112|epey": "2026-12-14T23:40:34+03:00",
+  "kara|CHROME|cimri": "2026-12-20T15:52:48+03:00",
+  "kara|CHROME|epey": "2026-12-20T15:52:54+03:00",
   "kara|L41731600|cimri": "2026-12-13T20:52:20+03:00",
   "kara|L41731600|epey": "2026-12-13T20:52:27+03:00",
   "kara|MLE.41910.LBV|cimri": "2026-12-14T02:36:24+03:00",
@@ -1698,6 +1700,9 @@
   "BULOVA 98K112": {
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-bulova-98k112-erkek-kol-saati-fiyatlari,2198678059"
   },
+  "CHROME": {
+   "cimri": "https://www.cimri.com/bebek-arabasi-ve-pusetler/en-ucuz-joie-chrome-2-raven-bebek-arabasi-puset-fiyatlari,2580799953"
+  },
   "MLE.41910.LBV": {
    "cimri": "https://www.cimri.com/kol-saatleri/en-ucuz-mondaine-doppio-mle-41910-lbv-solar-erkek-kol-saati-fiyatlari,2554084352"
   },
@@ -1714,7 +1719,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T15:53+03:00",
+ "last_check": "2026-12-20T15:54+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1870,12 +1875,36 @@
   },
   "066944acc1": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 1699.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "öne çıkan satıcı": {
+     "fiyat": 1699.0,
+     "stokta": true,
+     "zaman": "2026-12-20T15:54+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:54:02+03:00",
    "id": "066944acc1",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:54+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1699.0,
+     "satici": "öne çıkan satıcı",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "hepsiburada.com",
+   "title": "Karaca Nova Chrome 6 Parça Çelik Servis",
    "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB"
   },
   "0709a07c61": {
@@ -2869,7 +2898,10 @@
   "26995f561e": {
    "added": "2026-12-20T15:52+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:53:14+03:00",
    "id": "26995f561e",
+   "last_error": "fiyat bulunamadı",
    "product": "CHROME",
    "source": "web araması",
    "status": "approved",
@@ -4174,12 +4206,61 @@
   },
   "44e3e25a07": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 216.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1289.55,
+     "stokta": true,
+     "zaman": "2026-12-20T15:54+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:53:45+03:00",
    "id": "44e3e25a07",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:54+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 216.0,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 1233.95,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 1739.89,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 2417.36,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 2605.01,
+     "satici": "",
+     "stokta": true
+    },
+    {
+     "fiyat": 1289.55,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "web araması",
    "status": "approved",
    "store": "etsy.com",
+   "title": "Silver Eucalyptus Wall Art, Chrome Leaf Print, Dark Botanical Decor, Metallic Branch Artwork, Digital Download",
    "url": "https://www.etsy.com/market/chrome_leaf"
   },
   "4564d0024c": {
@@ -6410,12 +6491,36 @@
   },
   "92d9299288": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 5817.5,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 5817.5,
+     "stokta": true,
+     "zaman": "2026-12-20T15:54+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:53:37+03:00",
    "id": "92d9299288",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:54+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 5817.5,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "web araması",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Azzaro Chrome EDT 200 ml Erkek Parfüm",
    "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878"
   },
   "931782a143": {
@@ -8559,18 +8664,45 @@
   },
   "c63814b78d": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 1,
+   "cand_price": 5817.5,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 5817.5,
+     "stokta": true,
+     "zaman": "2026-12-20T15:54+03:00"
+    }
+   },
+   "home_ts": "2026-12-20T15:53:53+03:00",
    "id": "c63814b78d",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:54+03:00",
+   "match": "model kodu eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 5817.5,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "CHROME",
    "source": "web araması",
    "status": "approved",
    "store": "boyner.com.tr",
+   "title": "Azzaro Chrome Edt 200 ml Erkek Parfüm",
    "url": "https://www.boyner.com.tr/azzaro-chrome-edt-200-ml-erkek-parfum-p-1144554"
   },
   "c6dcdd7933": {
    "added": "2026-12-20T15:52+03:00",
    "ev": true,
+   "fail_count": 1,
+   "home_ts": "2026-12-20T15:53:23+03:00",
    "id": "c6dcdd7933",
+   "last_error": "fiyat bulunamadı",
    "product": "CHROME",
    "source": "web araması",
    "status": "approved",
@@ -9158,12 +9290,24 @@
   },
   "da0a912948": {
    "added": "2026-12-20T15:12+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
+   "fail_count": 0,
+   "home_ts": "2026-12-20T15:53:03+03:00",
    "id": "da0a912948",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:54+03:00",
+   "match": "ürün satışta değil (sayfa kaldırılmış)",
+   "mismatch": false,
+   "offers": [],
    "product": "MLE.41910.LBV",
    "source": "web araması",
    "status": "approved",
    "store": "milagron.com",
+   "title": "404 Bulunamadı – Milagron",
    "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati"
   },
   "da9b0a5886": {
@@ -9217,12 +9361,24 @@
   },
   "dba56db81e": {
    "added": "2026-12-20T15:52+03:00",
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": null,
    "ev": true,
+   "fail_count": 0,
+   "home_ts": "2026-12-20T15:53:30+03:00",
    "id": "dba56db81e",
+   "in_stock": false,
+   "last_error": "",
+   "last_seen": "2026-12-20T15:54+03:00",
+   "match": "ürün satışta değil ('tükendi')",
+   "mismatch": false,
+   "offers": [],
    "product": "CHROME",
    "source": "web araması",
    "status": "approved",
    "store": "trendyol.com",
+   "title": "Revolution DC x Chrome Eyeshadow A New Leaf Chromic Likit Far - Fiyatı",
    "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753"
   },
   "dbe54ec64c": {

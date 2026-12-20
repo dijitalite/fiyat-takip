@@ -1,22 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "kara|CHROME|cimri",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+CHROME",
+   "id": "kaysf|CHROME|cimri",
+   "url": "https://www.cimri.com/bebek-arabasi-ve-pusetler/en-ucuz-joie-chrome-2-raven-bebek-arabasi-puset-fiyatlari,2580799953",
    "urun": "CHROME",
-   "magaza": "cimri",
-   "aranan": [
-    "chrome"
-   ]
-  },
-  {
-   "id": "kara|CHROME|epey",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+CHROME",
-   "urun": "CHROME",
-   "magaza": "epey",
-   "aranan": [
-    "chrome"
-   ]
+   "magaza": "cimri"
   },
   {
    "id": "05dd6d94a6",
@@ -25,16 +13,16 @@
    "magaza": "amazon.com.tr"
   },
   {
-   "id": "066944acc1",
-   "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB",
-   "urun": "CHROME",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "0c4b7cd8c0",
    "url": "https://www.hepsiburada.com/tangle-teezer-ultimate-detangler-chrome-choc-bronze-5060926685991-pm-HBC00007SNERG",
    "urun": "CHROME",
    "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "19b78a958e",
+   "url": "https://www.teknosa.com/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449",
+   "urun": "CHROME",
+   "magaza": "teknosa.com"
   },
   {
    "id": "1b98b0f2ac",
@@ -55,16 +43,16 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "26995f561e",
-   "url": "https://www.g2a.com/tr/chrome-p10000044972",
-   "urun": "CHROME",
-   "magaza": "g2a.com"
-  },
-  {
    "id": "2b97b6df67",
    "url": "https://www.n11.com/urun/ultimate-detangler-chrome-after-party-pink-pembe-duz-ve-kivircik-saclar-icin-sac-fircasi-tarak-141517225",
    "urun": "CHROME",
    "magaza": "n11.com"
+  },
+  {
+   "id": "3b54f606a3",
+   "url": "https://www.pttavm.com/db-chrome-dacia-duster-cam-citasi-nikelaji-2010-2017-4-parca-paslanmaz-celik-p-975304227",
+   "urun": "CHROME",
+   "magaza": "pttavm.com"
   },
   {
    "id": "44dbadcebc",
@@ -73,10 +61,10 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "44e3e25a07",
-   "url": "https://www.etsy.com/market/chrome_leaf",
+   "id": "4b248a1395",
+   "url": "https://www.teknosa.com/karaca-robotea-pro-4-in-1-black-chrome-konusan-cam-cay-makinesi-p-786920883",
    "urun": "CHROME",
-   "magaza": "etsy.com"
+   "magaza": "teknosa.com"
   },
   {
    "id": "51e862ac73",
@@ -85,10 +73,40 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "54d6bc2169",
+   "url": "https://www.idefix.com/zippo-207-regular-street-chrome-cakmak-p-1330962",
+   "urun": "CHROME",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "61d63ec80a",
+   "url": "https://www.teknosa.com/karaca-gastro-grill-glass-premium-2400-w-black-chrome-tost-makinesi-p-786692230",
+   "urun": "CHROME",
+   "magaza": "teknosa.com"
+  },
+  {
+   "id": "6b5902c506",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_acer-chromebook-spin-512-dokunmatik-ekran-chrome-os-intel-celeron-n4500-8-gb-ram-64-gb-emmc-12-inc-google-chromeos-laptop-siyah-189384303.html",
+   "urun": "CHROME",
+   "magaza": "mediamarkt.com.tr"
+  },
+  {
    "id": "6b7365918f",
    "url": "https://www.trendyol.com/bovken/chrome-thorn-gotik-logo-baskili-erkek-oversize-tisort-p-1252582266",
    "urun": "CHROME",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "7d0452fc62",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_se-electronics-v7-chrome-mikrofon-190656723.html",
+   "urun": "CHROME",
+   "magaza": "mediamarkt.com.tr"
+  },
+  {
+   "id": "7d216ae630",
+   "url": "https://www.idefix.com/voit-chrome-yuzucu-gozlugu-mavi-p-6549775",
+   "urun": "CHROME",
+   "magaza": "idefix.com"
   },
   {
    "id": "908af3b514",
@@ -97,10 +115,16 @@
    "magaza": "n11.com"
   },
   {
-   "id": "92d9299288",
-   "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878",
+   "id": "931782a143",
+   "url": "https://www.pttavm.com/db-chrome-ford-connect-cam-citasi-nikelaji-2002-2014-2-parca-p-celik-p-975298578",
    "urun": "CHROME",
-   "magaza": "trendyol.com"
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "9f0d139a83",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-823-461-mm-akilli-saat-chrome-185580933.html",
+   "urun": "CHROME",
+   "magaza": "mediamarkt.com.tr"
   },
   {
    "id": "a4623e62e5",
@@ -121,46 +145,10 @@
    "magaza": "amazon.com.tr"
   },
   {
-   "id": "bb31168fc4",
-   "url": "https://www.amazon.com.tr/X-11-Chrome-Silver-Parlak-Akrilik/dp/B000BX5EKC",
+   "id": "ab4f873051",
+   "url": "https://www.idefix.com/rasasi-hawas-for-him-chrome-edp-100-ml-erkek-parfum-p-27010836",
    "urun": "CHROME",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "c63814b78d",
-   "url": "https://www.boyner.com.tr/azzaro-chrome-edt-200-ml-erkek-parfum-p-1144554",
-   "urun": "CHROME",
-   "magaza": "boyner.com.tr"
-  },
-  {
-   "id": "c6dcdd7933",
-   "url": "https://tr.beincrypto.com/fiyat/chrome-cat/price-prediction/",
-   "urun": "CHROME",
-   "magaza": "tr.beincrypto.com"
-  },
-  {
-   "id": "da0a912948",
-   "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "milagron.com"
-  },
-  {
-   "id": "dba56db81e",
-   "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753",
-   "urun": "CHROME",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "e936845567",
-   "url": "https://www.amazon.com.tr/Shark-Super-Chrome-B%C4%B1%C3%A7a%C4%9F%C4%B1-Yaprak/dp/B0H16GRF9Q",
-   "urun": "CHROME",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "931782a143",
-   "url": "https://www.pttavm.com/db-chrome-ford-connect-cam-citasi-nikelaji-2002-2014-2-parca-p-celik-p-975298578",
-   "urun": "CHROME",
-   "magaza": "pttavm.com"
+   "magaza": "idefix.com"
   },
   {
    "id": "aba68b88d1",
@@ -175,70 +163,16 @@
    "magaza": "pttavm.com"
   },
   {
-   "id": "3b54f606a3",
-   "url": "https://www.pttavm.com/db-chrome-dacia-duster-cam-citasi-nikelaji-2010-2017-4-parca-paslanmaz-celik-p-975304227",
+   "id": "bb31168fc4",
+   "url": "https://www.amazon.com.tr/X-11-Chrome-Silver-Parlak-Akrilik/dp/B000BX5EKC",
    "urun": "CHROME",
-   "magaza": "pttavm.com"
+   "magaza": "amazon.com.tr"
   },
   {
-   "id": "19b78a958e",
-   "url": "https://www.teknosa.com/karaca-refikadan-xl-chrome-2200-w-cam-cay-makinesi-p-786921449",
+   "id": "e936845567",
+   "url": "https://www.amazon.com.tr/Shark-Super-Chrome-B%C4%B1%C3%A7a%C4%9F%C4%B1-Yaprak/dp/B0H16GRF9Q",
    "urun": "CHROME",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "f930f56f2f",
-   "url": "https://www.teknosa.com/fakir-lyric-poem-25mm-sac-masasi-beyaz-rose-chrome-p-120202124",
-   "urun": "CHROME",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "61d63ec80a",
-   "url": "https://www.teknosa.com/karaca-gastro-grill-glass-premium-2400-w-black-chrome-tost-makinesi-p-786692230",
-   "urun": "CHROME",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "4b248a1395",
-   "url": "https://www.teknosa.com/karaca-robotea-pro-4-in-1-black-chrome-konusan-cam-cay-makinesi-p-786920883",
-   "urun": "CHROME",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "7d0452fc62",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_se-electronics-v7-chrome-mikrofon-190656723.html",
-   "urun": "CHROME",
-   "magaza": "mediamarkt.com.tr"
-  },
-  {
-   "id": "6b5902c506",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_acer-chromebook-spin-512-dokunmatik-ekran-chrome-os-intel-celeron-n4500-8-gb-ram-64-gb-emmc-12-inc-google-chromeos-laptop-siyah-189384303.html",
-   "urun": "CHROME",
-   "magaza": "mediamarkt.com.tr"
-  },
-  {
-   "id": "9f0d139a83",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-823-461-mm-akilli-saat-chrome-185580933.html",
-   "urun": "CHROME",
-   "magaza": "mediamarkt.com.tr"
-  },
-  {
-   "id": "fb33eedf64",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-834-464-mm-akilli-saat-dark-chrome-185580931.html",
-   "urun": "CHROME",
-   "magaza": "mediamarkt.com.tr"
-  },
-  {
-   "id": "7d216ae630",
-   "url": "https://www.idefix.com/voit-chrome-yuzucu-gozlugu-mavi-p-6549775",
-   "urun": "CHROME",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "ab4f873051",
-   "url": "https://www.idefix.com/rasasi-hawas-for-him-chrome-edp-100-ml-erkek-parfum-p-27010836",
-   "urun": "CHROME",
-   "magaza": "idefix.com"
+   "magaza": "amazon.com.tr"
   },
   {
    "id": "e9dbfaa2de",
@@ -247,10 +181,16 @@
    "magaza": "idefix.com"
   },
   {
-   "id": "54d6bc2169",
-   "url": "https://www.idefix.com/zippo-207-regular-street-chrome-cakmak-p-1330962",
+   "id": "f930f56f2f",
+   "url": "https://www.teknosa.com/fakir-lyric-poem-25mm-sac-masasi-beyaz-rose-chrome-p-120202124",
    "urun": "CHROME",
-   "magaza": "idefix.com"
+   "magaza": "teknosa.com"
+  },
+  {
+   "id": "fb33eedf64",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_oraimo-osw-834-464-mm-akilli-saat-dark-chrome-185580931.html",
+   "urun": "CHROME",
+   "magaza": "mediamarkt.com.tr"
   },
   {
    "id": "yon|045905e38a",
@@ -547,6 +487,12 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "066944acc1",
+   "url": "https://www.hepsiburada.com/karaca-nova-chrome-6-parca-servis-gereci-pm-HBC00002SOZTB",
+   "urun": "CHROME",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "07cfa72280",
    "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
    "urun": "MSM6M974",
@@ -685,6 +631,12 @@
    "magaza": "n11.com"
   },
   {
+   "id": "26995f561e",
+   "url": "https://www.g2a.com/tr/chrome-p10000044972",
+   "urun": "CHROME",
+   "magaza": "g2a.com"
+  },
+  {
    "id": "2799314dc3",
    "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
@@ -749,6 +701,12 @@
    "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
    "urun": "MLE.41910.LBV",
    "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "44e3e25a07",
+   "url": "https://www.etsy.com/market/chrome_leaf",
+   "urun": "CHROME",
+   "magaza": "etsy.com"
   },
   {
    "id": "462e420cb8",
@@ -889,6 +847,18 @@
    "magaza": "xaser.com.tr"
   },
   {
+   "id": "92d9299288",
+   "url": "https://www.trendyol.com/azzaro/chrome-edt-200-ml-erkek-parfum-p-156378878",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "dba56db81e",
+   "url": "https://www.trendyol.com/revolution/dc-x-chrome-eyeshadow-a-new-leaf-chromic-likit-far-p-797236753",
+   "urun": "CHROME",
+   "magaza": "trendyol.com"
+  },
+  {
    "id": "a1f10195b6",
    "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
    "urun": "T151.422.11.351.00",
@@ -955,6 +925,18 @@
    "magaza": "harveystore.com"
   },
   {
+   "id": "c63814b78d",
+   "url": "https://www.boyner.com.tr/azzaro-chrome-edt-200-ml-erkek-parfum-p-1144554",
+   "urun": "CHROME",
+   "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "c6dcdd7933",
+   "url": "https://tr.beincrypto.com/fiyat/chrome-cat/price-prediction/",
+   "urun": "CHROME",
+   "magaza": "tr.beincrypto.com"
+  },
+  {
    "id": "c864af3af8",
    "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
    "urun": "55OLED810",
@@ -971,6 +953,12 @@
    "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
    "urun": "910-007562",
    "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "da0a912948",
+   "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
+   "urun": "MLE.41910.LBV",
+   "magaza": "milagron.com"
   },
   {
    "id": "da9b0a5886",
