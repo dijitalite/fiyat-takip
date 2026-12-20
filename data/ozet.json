@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:11+03:00",
+ "guncelleme": "2026-12-20T15:12+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -156,7 +156,7 @@
      "stokta": null,
      "son": "",
      "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -367,7 +367,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "",
+     "son": "2026-12-20T15:12+03:00",
      "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -519,7 +519,7 @@
      "stokta": null,
      "son": "",
      "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -766,18 +766,6 @@
      "fark": -3.2
     },
     {
-     "magaza": "mediamarkt.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "bizdehesapli.com",
      "satici": "",
      "fiyat": 6281.0,
@@ -809,6 +797,18 @@
      "son": "2026-12-15T19:46+03:00",
      "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
      "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "mediamarkt.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
+     "durum": "eşleşmiyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -887,6 +887,18 @@
      "fark": 0.0
     },
     {
+     "magaza": "beymen.com",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-20T15:12+03:00",
+     "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
      "magaza": "amazon.com.tr",
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
@@ -923,12 +935,12 @@
      "fark": null
     },
     {
-     "magaza": "beymen.com",
+     "magaza": "milagron.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
      "son": "",
-     "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
+     "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,

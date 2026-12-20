@@ -1,40 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "aa3e596cbc",
-   "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
+   "id": "da0a912948",
+   "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
    "urun": "MLE.41910.LBV",
-   "magaza": "beymen.com"
-  },
-  {
-   "id": "ab9af9f83f",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-inch-4k-ultra-hd-uydu-alicili-google-smart-oled-tv-philips-turkiye-garantili-pm-HBC0000I36BZ6",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "c864af3af8",
-   "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
-   "urun": "55OLED810",
-   "magaza": "vatanbilgisayar.com"
-  },
-  {
-   "id": "c9a3a05ba9",
-   "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
-   "urun": "A700W-1ADF",
-   "magaza": "edipsaat.com"
-  },
-  {
-   "id": "da9b0a5886",
-   "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
-   "urun": "MSM6M974",
-   "magaza": "hepsify.com"
-  },
-  {
-   "id": "e01e6c13ac",
-   "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
-   "urun": "910-007562",
-   "magaza": "mediamarkt.com.tr"
+   "magaza": "milagron.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -541,6 +511,12 @@
    "magaza": "chrono24.com.tr"
   },
   {
+   "id": "aa3e596cbc",
+   "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
+   "urun": "MLE.41910.LBV",
+   "magaza": "beymen.com"
+  },
+  {
    "id": "ad7b37f37a",
    "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
    "urun": "55OLED810",
@@ -571,10 +547,28 @@
    "magaza": "harveystore.com"
   },
   {
+   "id": "c864af3af8",
+   "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
+   "urun": "55OLED810",
+   "magaza": "vatanbilgisayar.com"
+  },
+  {
+   "id": "c9a3a05ba9",
+   "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
+   "urun": "A700W-1ADF",
+   "magaza": "edipsaat.com"
+  },
+  {
    "id": "d85c73b48f",
    "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
    "urun": "910-007562",
    "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "da9b0a5886",
+   "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
+   "urun": "MSM6M974",
+   "magaza": "hepsify.com"
   },
   {
    "id": "e343b736d4",
@@ -611,34 +605,6 @@
    "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
    "urun": "910-007562",
    "magaza": "bizdehesapli.com"
-  },
-  {
-   "id": "bing|MLE.41910.LBV",
-   "url": "https://www.bing.com/search?q=MLE.41910.LBV%20mondaine%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
-   "urun": "MLE.41910.LBV",
-   "magaza": "bing",
-   "aranan": [
-    "41910",
-    "mle41910lbv"
-   ]
-  },
-  {
-   "id": "e4671a0ee0",
-   "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "4ce61ced57",
-   "url": "https://www.n11.com/urun/shakkkmarket-logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-150120638?magaza=shakkk",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "2c786592ca",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-153057195?magaza=yigitelektromarket",
-   "urun": "910-007562",
-   "magaza": "n11.com"
   },
   {
    "id": "72f2d83e28",
