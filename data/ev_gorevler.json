@@ -1,28 +1,16 @@
 {
  "gorevler": [
   {
-   "id": "c53576ccbe",
-   "url": "https://www.amazon.com/Leaf-Shave-Two-Kit-single-edge/dp/B0GXKDSL1X",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "amazon.com"
-  },
-  {
-   "id": "f944b76f53",
-   "url": "https://www.amazon.com/Leaf-Shave-All-Metal-Two-Blade-Pivoting/dp/B0H6CPNBQ7",
-   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "amazon.com"
-  },
-  {
    "id": "4aa2b7bdec",
    "url": "https://leafshave.com/collections/leaf-two-razor-collection",
    "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "magaza": "leafshave.com"
   },
   {
-   "id": "c9b25617ca",
-   "url": "https://leafshave.com/products/leaf-two-razor",
+   "id": "6c78ce9371",
+   "url": "https://healf.com/products/leaf-shave-leaf-two-razor-chrome",
    "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "leafshave.com"
+   "magaza": "healf.com"
   },
   {
    "id": "ac6f7d3ad1",
@@ -31,10 +19,22 @@
    "magaza": "ecomke.com"
   },
   {
-   "id": "6c78ce9371",
-   "url": "https://healf.com/products/leaf-shave-leaf-two-razor-chrome",
+   "id": "c53576ccbe",
+   "url": "https://www.amazon.com/Leaf-Shave-Two-Kit-single-edge/dp/B0GXKDSL1X",
    "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
-   "magaza": "healf.com"
+   "magaza": "amazon.com"
+  },
+  {
+   "id": "c9b25617ca",
+   "url": "https://leafshave.com/products/leaf-two-razor",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "leafshave.com"
+  },
+  {
+   "id": "f944b76f53",
+   "url": "https://www.amazon.com/Leaf-Shave-All-Metal-Two-Blade-Pivoting/dp/B0H6CPNBQ7",
+   "urun": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
+   "magaza": "amazon.com"
   },
   {
    "id": "yon|5a43aa9eba",
