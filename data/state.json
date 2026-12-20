@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T16:28:59+03:00",
+ "ev_ajan_son": "2026-12-20T16:45:30+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T16:29+03:00",
+ "last_check": "2026-12-20T16:46+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4600,7 +4600,7 @@
    "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
-   "status": "approved",
+   "status": "pasif",
    "store": "leafshave.com",
    "url": "https://leafshave.com/collections/leaf-two-razor-collection"
   },
@@ -5566,7 +5566,7 @@
    "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
-   "status": "approved",
+   "status": "pasif",
    "store": "healf.com",
    "url": "https://healf.com/products/leaf-shave-leaf-two-razor-chrome"
   },
@@ -7780,7 +7780,7 @@
    "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
-   "status": "approved",
+   "status": "pasif",
    "store": "ecomke.com",
    "url": "https://ecomke.com/products/leaf-two-razor-kit"
   },
@@ -9050,7 +9050,7 @@
    "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com",
    "url": "https://www.amazon.com/Leaf-Shave-Two-Kit-single-edge/dp/B0GXKDSL1X"
   },
@@ -9241,7 +9241,7 @@
    "last_error": "SSL hatası",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
-   "status": "approved",
+   "status": "pasif",
    "store": "leafshave.com",
    "url": "https://leafshave.com/products/leaf-two-razor"
   },
@@ -10826,7 +10826,7 @@
    "last_error": "fiyat bulunamadı",
    "product": "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME",
    "source": "web araması",
-   "status": "approved",
+   "status": "pasif",
    "store": "amazon.com",
    "url": "https://www.amazon.com/Leaf-Shave-All-Metal-Two-Blade-Pivoting/dp/B0H6CPNBQ7"
   },
