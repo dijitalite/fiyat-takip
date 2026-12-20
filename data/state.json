@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T00:24:09+03:00",
+ "ev_ajan_son": "2026-12-21T00:25:40+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-21T00:24+03:00",
+ "last_check": "2026-12-21T00:26+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -7400,12 +7400,12 @@
      "zaman": "2026-12-20T23:12+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:10:10+03:00",
+   "home_ts": "2026-12-21T00:24:20+03:00",
    "id": "a44e452463",
    "image": "https://cdn.dsmcdn.com/ty1800/prod/QC_PREP/20251216/16/51549090-0702-3173-b036-5895348e7c97/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7532,12 +7532,12 @@
      "zaman": "2026-12-20T11:06+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:10:21+03:00",
+   "home_ts": "2026-12-21T00:24:31+03:00",
    "id": "a9823cc324",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/786709555/786709555_0_MC/1663f924bae94fa8a9af55db74a64a22.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7557,8 +7557,8 @@
   "a9b31694a5": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 6,
-   "home_ts": "2026-12-20T23:10:37+03:00",
+   "fail_count": 7,
+   "home_ts": "2026-12-21T00:24:48+03:00",
    "id": "a9b31694a5",
    "last_error": "HTTP 403",
    "product": "MLE.41910.LBV",
@@ -7592,12 +7592,12 @@
      "zaman": "2026-12-20T15:12+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:10:44+03:00",
+   "home_ts": "2026-12-21T00:24:56+03:00",
    "id": "aa3e596cbc",
    "image": "https://cdn.beymen.com/productimages/xsue3msl_MP_808c0a14-5f4e-4ba7-992e-9b8c683217c7_40469152054242117783201028172_415.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7878,13 +7878,13 @@
      "zaman": "2026-12-20T11:06+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:10:54+03:00",
+   "home_ts": "2026-12-21T00:25:06+03:00",
    "id": "ad7b37f37a",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/100000060451/100000060451_0_MC/120337100.jpg",
    "in_stock": true,
    "last_alert_price": 149163.32,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7915,13 +7915,13 @@
      "zaman": "2026-12-20T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:11:04+03:00",
+   "home_ts": "2026-12-21T00:25:16+03:00",
    "id": "afbdc0c333",
    "image": "https://724alsak.com/thumb.ashx?width=500&height=500&Resim=/Resim/72437681.jpg&v=2&Watermark=true",
    "in_stock": true,
    "last_alert_price": 5548.88,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -8498,11 +8498,11 @@
      "zaman": "2026-12-20T11:08+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:11:13+03:00",
+   "home_ts": "2026-12-21T00:25:25+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8601,8 +8601,8 @@
   "b3beeea688": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 6,
-   "home_ts": "2026-12-20T23:11:28+03:00",
+   "fail_count": 7,
+   "home_ts": "2026-12-21T00:25:40+03:00",
    "id": "b3beeea688",
    "last_error": "fiyat bulunamadı",
    "product": "T151.422.11.351.00",
@@ -9276,12 +9276,12 @@
      "zaman": "2026-12-20T22:21+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:10:29+03:00",
+   "home_ts": "2026-12-21T00:24:40+03:00",
    "id": "c999a3543d",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/786709555/786709555_0_MC/1663f924bae94fa8a9af55db74a64a22.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9954,11 +9954,11 @@
      "zaman": "2026-12-20T11:08+03:00"
     }
    },
-   "home_ts": "2026-12-20T23:11:21+03:00",
+   "home_ts": "2026-12-21T00:25:32+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:12+03:00",
+   "last_seen": "2026-12-21T00:26+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
