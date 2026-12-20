@@ -1,66 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "08a4944b89",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "194ed7709f",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-casio-a700w-1adf-erkek-kol-saati-pm-HBC0000HF9YSO",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "4a564f7423",
-   "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
-   "urun": "A700W-1ADF",
-   "magaza": "ersasaat.com.tr"
-  },
-  {
-   "id": "54bc1e5ebb",
-   "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "kronossaat.com"
-  },
-  {
-   "id": "68ed987381",
-   "url": "https://www.istshop.com.tr/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562",
-   "urun": "910-007562",
-   "magaza": "istshop.com.tr"
-  },
-  {
-   "id": "7c9028850d",
-   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
-   "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "84d82518bd",
-   "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
-   "urun": "A700W-1ADF",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "8848816f45",
-   "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
-   "urun": "55OLED810",
-   "magaza": "urunai.com"
-  },
-  {
-   "id": "91037ed5b8",
-   "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "teksaat.com"
-  },
-  {
-   "id": "a9b31694a5",
-   "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm",
-   "urun": "MLE.41910.LBV",
-   "magaza": "chrono24.com.tr"
-  },
-  {
    "id": "aa3e596cbc",
    "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
    "urun": "MLE.41910.LBV",
@@ -247,6 +187,18 @@
    "magaza": "trendyol.com"
   },
   {
+   "id": "4160679e1e",
+   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "6debbfd46e",
+   "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
+  },
+  {
    "id": "0a6c5e8f84",
    "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
    "urun": "910-007562",
@@ -415,18 +367,6 @@
    "magaza": "gamemar.com"
   },
   {
-   "id": "4160679e1e",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "6debbfd46e",
-   "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
    "id": "43b77eb848",
    "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
    "urun": "MLE.41910.LBV",
@@ -437,6 +377,12 @@
    "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
    "urun": "MSM6M974",
    "magaza": "idefix.com"
+  },
+  {
+   "id": "4a564f7423",
+   "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
+   "urun": "A700W-1ADF",
+   "magaza": "ersasaat.com.tr"
   },
   {
    "id": "4f376642f9",
@@ -455,6 +401,12 @@
    "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
    "urun": "A700W-1ADF",
    "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "54bc1e5ebb",
+   "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
+   "urun": "MLE.41910.LBV",
+   "magaza": "kronossaat.com"
   },
   {
    "id": "6185136818",
@@ -479,6 +431,12 @@
    "url": "https://www.pttavm.com/philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
    "urun": "55OLED810",
    "magaza": "pttavm.com"
+  },
+  {
+   "id": "68ed987381",
+   "url": "https://www.istshop.com.tr/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562",
+   "urun": "910-007562",
+   "magaza": "istshop.com.tr"
   },
   {
    "id": "78fe8fbef3",
@@ -529,10 +487,22 @@
    "magaza": "pttavm.com"
   },
   {
+   "id": "8848816f45",
+   "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
+   "urun": "55OLED810",
+   "magaza": "urunai.com"
+  },
+  {
    "id": "90aa40489a",
    "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati",
    "urun": "A700W-1ADF",
    "magaza": "tisaati.com"
+  },
+  {
+   "id": "91037ed5b8",
+   "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
+   "urun": "MLE.41910.LBV",
+   "magaza": "teksaat.com"
   },
   {
    "id": "92787bc1ac",
@@ -563,6 +533,12 @@
    "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020",
    "urun": "MSM6M974",
    "magaza": "teknosa.com"
+  },
+  {
+   "id": "a9b31694a5",
+   "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm",
+   "urun": "MLE.41910.LBV",
+   "magaza": "chrono24.com.tr"
   },
   {
    "id": "ad7b37f37a",

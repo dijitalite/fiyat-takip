@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:08+03:00",
+ "guncelleme": "2026-12-20T15:11+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -265,14 +265,11 @@
      "satici": "",
      "fiyat": 2975.0,
      "stokta": true,
-     "son": "2026-12-20T14:55+03:00",
-     "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
+     "son": "2026-12-20T15:11+03:00",
+     "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": {
-      "fiyat": 2979.0,
-      "ts": "2026-12-18T18:32"
-     },
+     "onceki": null,
      "fark": 8.0
     },
     {
@@ -286,6 +283,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 19.6
+    },
+    {
+     "magaza": "ersasaat.com.tr",
+     "satici": "Ersa Saat Mağazacılık A.Ş",
+     "fiyat": 3723.05,
+     "stokta": true,
+     "son": "2026-12-20T15:11+03:00",
+     "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 35.2
     },
     {
      "magaza": "sonmezsaat.com",
@@ -352,18 +361,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 35.2
-    },
-    {
-     "magaza": "ersasaat.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
     },
     {
      "magaza": "edipsaat.com",
@@ -450,6 +447,18 @@
      "fark": 0.0
     },
     {
+     "magaza": "urunai.com",
+     "satici": "",
+     "fiyat": 110400.0,
+     "stokta": true,
+     "son": "2026-12-20T15:11+03:00",
+     "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
      "magaza": "pttavm.com",
      "satici": "La casede tasarım",
      "fiyat": 115800.0,
@@ -481,14 +490,11 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 138475.0,
      "stokta": true,
-     "son": "2026-12-20T14:59+03:00",
-     "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
+     "son": "2026-12-20T15:11+03:00",
+     "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": {
-      "fiyat": 98365.0,
-      "ts": "2026-12-17T16:44"
-     },
+     "onceki": null,
      "fark": 25.4
     },
     {
@@ -505,18 +511,6 @@
       "ts": "2026-12-18T20:56"
      },
      "fark": 38.0
-    },
-    {
-     "magaza": "urunai.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -748,6 +742,18 @@
      "fark": 28.8
     },
     {
+     "magaza": "istshop.com.tr",
+     "satici": "",
+     "fiyat": 8006.56,
+     "stokta": true,
+     "son": "2026-12-20T15:11+03:00",
+     "url": "https://www.istshop.com.tr/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 30.3
+    },
+    {
      "magaza": "ucuzbudur.com",
      "satici": "Ucuzbudur.com",
      "fiyat": 5950.0,
@@ -758,18 +764,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": -3.2
-    },
-    {
-     "magaza": "istshop.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.istshop.com.tr/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
     },
     {
      "magaza": "mediamarkt.com.tr",
@@ -881,6 +875,18 @@
      "fark": 0.0
     },
     {
+     "magaza": "kronossaat.com",
+     "satici": "sayfa metni",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-20T15:11+03:00",
+     "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
      "magaza": "amazon.com.tr",
      "satici": "en düşük (2 satıcı)",
      "fiyat": 23550.0,
@@ -905,36 +911,12 @@
      "fark": 0.0
     },
     {
-     "magaza": "kronossaat.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
      "magaza": "teksaat.com",
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "",
+     "son": "2026-12-20T15:11+03:00",
      "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "chrono24.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -948,6 +930,18 @@
      "son": "",
      "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
      "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "chrono24.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm",
+     "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
