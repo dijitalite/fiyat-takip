@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T23:16:24+03:00",
+ "ev_ajan_son": "2026-12-20T23:01:00+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T23:17+03:00",
+ "last_check": "2026-12-20T23:31+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1820,7 +1820,7 @@
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:03+03:00",
+   "last_seen": "2026-12-20T23:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -1889,7 +1889,7 @@
    "image": "https://cdn-s3.pttavm.com/pimages/592/153/324/b73ba068-2cf0-467e-adf1-de945f7667a2.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:03+03:00",
+   "last_seen": "2026-12-20T23:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3788,7 +3788,7 @@
    "id": "387a5647ff",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:03+03:00",
+   "last_seen": "2026-12-20T23:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8781,7 +8781,7 @@
    "image": "https://cdn-s3.pttavm.com/pimages/592/157/505/8e736a57-bb44-4472-bfb0-9fd75ed9dad4.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-20T23:03+03:00",
+   "last_seen": "2026-12-20T23:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
