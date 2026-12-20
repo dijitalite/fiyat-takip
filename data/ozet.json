@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T18:16+03:00",
+ "guncelleme": "2026-12-20T18:18+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -548,30 +548,18 @@
    "en_dusuk": 6146.0,
    "en_dusuk_magaza": "n11.com",
    "gecmis": {
-    "ilk": 6258.0,
+    "ilk": 7421.57,
     "ilk_ts": "2026-12-13T22:02",
     "simdi": 6146.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 6268.0,
+    "en_yuksek": 7421.57,
     "dun": 5950.0,
-    "degisim_sayisi": 7,
+    "degisim_sayisi": 4,
     "seri": [
      [
       "2026-12-13T22:02",
-      6258.0
-     ],
-     [
-      "2026-12-14T09:54",
-      6261.0
-     ],
-     [
-      "2026-12-14T11:04",
-      6265.0
-     ],
-     [
-      "2026-12-15T09:16",
-      6268.0
+      7421.57
      ],
      [
       "2026-12-15T11:27",
@@ -606,21 +594,6 @@
       "ts": "2026-12-18T12:46"
      },
      "fark": 0.0
-    },
-    {
-     "magaza": "bizdehesapli.com",
-     "satici": "",
-     "fiyat": 6281.0,
-     "stokta": true,
-     "son": "2026-12-20T17:03+03:00",
-     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6274.0,
-      "ts": "2026-12-17T10:10"
-     },
-     "fark": 2.2
     },
     {
      "magaza": "amazon.com.tr",
@@ -798,6 +771,18 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": -3.2
+    },
+    {
+     "magaza": "bizdehesapli.com",
+     "satici": "",
+     "fiyat": 6281.0,
+     "stokta": true,
+     "son": "2026-12-20T17:03+03:00",
+     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 2.2
     },
     {
      "magaza": "gamemar.com",
