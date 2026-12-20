@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:02+03:00",
+ "guncelleme": "2026-12-20T15:04+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -322,7 +322,7 @@
      "satici": "",
      "fiyat": null,
      "stokta": null,
-     "son": "2026-12-20T13:58+03:00",
+     "son": "2026-12-20T15:04+03:00",
      "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
@@ -467,30 +467,18 @@
    "en_dusuk": 6146.0,
    "en_dusuk_magaza": "n11.com",
    "gecmis": {
-    "ilk": 6258.0,
+    "ilk": 7421.57,
     "ilk_ts": "2026-12-13T22:02",
     "simdi": 6146.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 6268.0,
+    "en_yuksek": 7421.57,
     "dun": 5950.0,
-    "degisim_sayisi": 6,
+    "degisim_sayisi": 3,
     "seri": [
      [
       "2026-12-13T22:02",
-      6258.0
-     ],
-     [
-      "2026-12-14T09:54",
-      6261.0
-     ],
-     [
-      "2026-12-14T11:04",
-      6265.0
-     ],
-     [
-      "2026-12-15T09:16",
-      6268.0
+      7421.57
      ],
      [
       "2026-12-15T11:27",
@@ -523,19 +511,16 @@
      "fark": 0.0
     },
     {
-     "magaza": "bizdehesapli.com",
+     "magaza": "amazon.com.tr",
      "satici": "",
-     "fiyat": 6281.0,
+     "fiyat": 6368.5,
      "stokta": true,
-     "son": "2026-12-20T13:58+03:00",
-     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+     "son": "2026-12-20T15:04+03:00",
+     "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
      "durum": "izleniyor",
      "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6274.0,
-      "ts": "2026-12-17T10:10"
-     },
-     "fark": 2.2
+     "onceki": null,
+     "fark": 3.6
     },
     {
      "magaza": "trendyol.com",
@@ -683,7 +668,7 @@
      "satici": "Ucuzbudur.com",
      "fiyat": 5950.0,
      "stokta": false,
-     "son": "2026-12-20T13:58+03:00",
+     "son": "2026-12-20T15:04+03:00",
      "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -691,16 +676,16 @@
      "fark": -3.2
     },
     {
-     "magaza": "amazon.com.tr",
+     "magaza": "bizdehesapli.com",
      "satici": "",
-     "fiyat": 6368.5,
+     "fiyat": 6281.0,
      "stokta": true,
-     "son": "2026-12-20T13:23+03:00",
-     "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+     "son": "2026-12-20T13:58+03:00",
+     "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 3.6
+     "fark": 2.2
     },
     {
      "magaza": "gamemar.com",
@@ -804,7 +789,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-20T13:58+03:00",
+     "son": "2026-12-20T15:04+03:00",
      "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
      "durum": "izleniyor",
      "en_ucuz": true,
