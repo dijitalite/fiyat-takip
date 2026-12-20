@@ -1,319 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "ara|T151.422.11.351.00|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|trendyol",
-   "url": "https://www.trendyol.com/sr?q=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "trendyol",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|trendyol",
-   "url": "https://www.trendyol.com/sr?q=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "trendyol",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|trendyol",
-   "url": "https://www.trendyol.com/sr?q=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "trendyol",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|amazon",
-   "url": "https://www.amazon.com.tr/s?k=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "amazon",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|amazon",
-   "url": "https://www.amazon.com.tr/s?k=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "amazon",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|amazon",
-   "url": "https://www.amazon.com.tr/s?k=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "amazon",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|n11",
-   "url": "https://www.n11.com/arama?q=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "n11",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|n11",
-   "url": "https://www.n11.com/arama?q=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "n11",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|n11",
-   "url": "https://www.n11.com/arama?q=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "n11",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|pttavm",
-   "url": "https://www.pttavm.com/arama?q=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "pttavm",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|pttavm",
-   "url": "https://www.pttavm.com/arama?q=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "pttavm",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|pttavm",
-   "url": "https://www.pttavm.com/arama?q=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "pttavm",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "teknosa",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "teknosa",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "teknosa",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/T151.422.11.351.00/",
-   "urun": "T151.422.11.351.00",
-   "magaza": "vatan",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/T1514221135100/",
-   "urun": "T151.422.11.351.00",
-   "magaza": "vatan",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/tissot%20solar/",
-   "urun": "T151.422.11.351.00",
-   "magaza": "vatan",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|idefix",
-   "url": "https://www.idefix.com/arama?q=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "idefix",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|idefix",
-   "url": "https://www.idefix.com/arama?q=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "idefix",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|idefix",
-   "url": "https://www.idefix.com/arama?q=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "idefix",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "ara|T151.422.11.351.00|beymen",
-   "url": "https://www.beymen.com/tr/search?q=T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "beymen",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "arak|T151.422.11.351.00|beymen",
-   "url": "https://www.beymen.com/tr/search?q=T1514221135100",
-   "urun": "T151.422.11.351.00",
-   "magaza": "beymen",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "aran|T151.422.11.351.00|beymen",
-   "url": "https://www.beymen.com/tr/search?q=tissot%20solar",
-   "urun": "T151.422.11.351.00",
-   "magaza": "beymen",
-   "aranan": [
-    "solar",
-    "tissot"
-   ]
-  },
-  {
-   "id": "web|T151.422.11.351.00",
-   "url": "https://html.duckduckgo.com/html/?q=%22T151.422.11.351.00%22%20fiyat",
-   "urun": "T151.422.11.351.00",
-   "magaza": "web",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "kara|T151.422.11.351.00|cimri",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "cimri",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "kara|T151.422.11.351.00|epey",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+T151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "epey",
-   "aranan": [
-    "t1514221135100"
-   ]
-  },
-  {
-   "id": "0a6c5e8f84",
-   "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
-   "urun": "910-007562",
-   "magaza": "pazarama.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -456,6 +143,12 @@
    "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147",
    "urun": "A700W-1ADF",
    "magaza": "trendyol.com"
+  },
+  {
+   "id": "0a6c5e8f84",
+   "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
+   "urun": "910-007562",
+   "magaza": "pazarama.com"
   },
   {
    "id": "58927545f4",
@@ -912,6 +605,156 @@
    "url": "https://www.amazon.com.tr/Cas%C4%B1o-A700W-1ADF-Unisex-Kol-Saati/dp/B07T2VXZPJ",
    "urun": "A700W-1ADF",
    "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "eeb62100c6",
+   "url": "https://www.amazon.com.tr/gp/offer-listing/B07TBPGMZM?condition=NEW",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "94a65f05e7",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "d336f45857",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "f069256949",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=aalisveris",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "aae7332c41",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "35b150a474",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=durusaatonline",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "8d2894f6a6",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "7c2ad97a42",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "826b61ccdd",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "cbe6c4ee7f",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=sislisaatcisi",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "bed5458e3f",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "5ef5f82a85",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000OK27N7",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "c487084b40",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000S0KTZ4",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "5891bea802",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000GMZO8O",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "20dc7ab2db",
+   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "d20bae478a",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "ed07976661",
+   "url": "https://www.idefix.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-p-33797217",
+   "urun": "910-007562",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "d824de1092",
+   "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
+   "urun": "55OLED810",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "d42e0160d5",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13845",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "6b54cdfab5",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=19040",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "c340afd2d0",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "7c215481ce",
+   "url": "https://www.idefix.com/casio-retro-a700w-1adf-unisex-kol-saati-p-19593867",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "d0362f39cf",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "f48c2881ee",
+   "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "76bd679287",
+   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY",
+   "urun": "MSM6M974",
+   "magaza": "hepsiburada.com"
   }
  ]
 }
