@@ -412,6 +412,11 @@ def search_tasks(st, products):
     done = st.setdefault("ev_arama", {})
     tasks = []
     for code in products:
+        # Web araması kendi zamanlamasıyla: pazaryeri aramaları bitmiş olsa da yapılmadıysa sıraya girer
+        web_ts = st.get("ev_arama_islenen", {}).get(f"web|{code}")
+        if not web_ts or (now - datetime.fromisoformat(web_ts)).total_seconds() >= ARAMA_EVERY_H * 3600:
+            tasks.append({"id": f"web|{code}", "url": "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat'),
+                          "urun": code, "magaza": "web", "aranan": search_tokens(code)})
         ts = done.get(code)
         if ts and (now - datetime.fromisoformat(ts)).total_seconds() < ARAMA_EVERY_H * 3600:
             continue
@@ -428,9 +433,6 @@ def search_tasks(st, products):
             if ad:
                 tasks.append({"id": f"aran|{code}|{name}", "url": tpl.format(q=quote(ad)), "urun": code,
                               "magaza": name, "aranan": name_tokens(ad)})
-        # Web araması (DuckDuckGo): pazaryeri dışındaki, kendi sitesinden satan mağazaları bulur
-        tasks.append({"id": f"web|{code}", "url": "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat'),
-                      "urun": code, "magaza": "web", "aranan": search_tokens(code)})
     return tasks
 
 
