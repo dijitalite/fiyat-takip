@@ -533,14 +533,18 @@ def name_tokens(ad: str) -> list[str]:
 
 def query_of(code: str, p: dict) -> str:
     """Aramada kullanılacak metin: model kodu; kodsuz üründe ürünü tanımlayan sözcükler."""
-    return code[1:].strip().lower() if code.startswith("~") else code
+    if code.startswith("~"):
+        from .prices import codeless_words
+        return " ".join(codeless_words(code)).lower()
+    return code
 
 
 def search_tokens(code: str) -> list[str]:
     """Telefonun bağlantı süzmesi için model kodunun ayırt edici parçaları (MLE.41910.LDV -> 41910, mle41910ldv)."""
     import re as _re
     if code.startswith("~"):
-        return sorted({w for w in (_re.sub(r"[^a-z0-9]", "", x) for x in code[1:].lower().split()) if len(w) >= 3})
+        from .prices import codeless_words
+        return sorted({w.lower() for w in codeless_words(code) if len(w) >= 3} or {w.lower() for w in codeless_words(code)})
     parts = [p.lower() for p in _re.findall(r"[A-Za-z0-9]+", code)]
     toks = {"".join(parts)} | {p for p in parts if len(p) >= 5}
     return sorted(toks)
@@ -670,7 +674,6 @@ def process_seller_links(st, products, readings: dict) -> int:
 KAYNAK_SITELERI = {
     # site: (telefonla arama adresi, ürün sayfası deseni)
     "cimri": ("https://html.duckduckgo.com/html/?q=site%3Acimri.com+{q}", r"cimri\.com/[^/]+/en-ucuz-[^?#]*,\d+$"),
-    "epey": ("https://html.duckduckgo.com/html/?q=site%3Aepey.com+{q}", r"epey\.com/[a-z0-9\-]+/[a-z0-9\-]+\.html$"),
 }
 KAYNAK_SAYFA_EVERY_H = 24
 

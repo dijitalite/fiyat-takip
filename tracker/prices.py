@@ -350,11 +350,26 @@ def is_codeless(model_code: str) -> bool:
     return model_code.startswith("~")
 
 
+CODELESS_STOP = {"THE", "A", "AN", "AND", "WITH", "FOR", "KIT", "SET", "SETI", "SETİ", "RAZOR", "JILET",
+                 "TIRAS", "TIRAŞ", "MAKINESI", "MAKİNESİ", "DOUBLE", "BLADE", "PIVOTING", "CHROME", "KROM",
+                 "BLACK", "SIYAH", "SİYAH", "WHITE", "BEYAZ", "SILVER", "GUMUS", "GÜMÜŞ", "GOLD", "ALTIN",
+                 "ERKEK", "KADIN", "UNISEX", "YENI", "YENİ", "ORIJINAL", "ORİJİNAL", "VE", "ILE", "İLE"}
+
+
+def codeless_words(model_code: str) -> list[str]:
+    """Kodsuz ürünün ayırt edici sözcükleri: marka ve model (renk, 'kit', 'razor' gibi genel sözcükler
+    atılır, en fazla 3 sözcük). 'THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME' -> LEAF, TWO."""
+    raw = model_code.lstrip("~").replace("İ", "I").replace("ı", "I").upper()
+    words = [w for w in re.findall(r"[A-Z0-9ÇĞÖŞÜ]+", raw) if len(w) >= 2 or w.isdigit()]
+    keep = [w for w in words if w not in CODELESS_STOP]
+    return (keep or words)[:3]
+
+
 def code_regex(model_code: str) -> re.Pattern:
     """MLE.41910.LDV -> 'MLE41910LDV', 'MLE.41910.LDV', 'MLE 41910 LDV' biçimlerini yakalar,
     ama daha uzun bir kodun parçasını (MSM6M974X) yakalamaz."""
     if is_codeless(model_code):
-        words = re.findall(r"[A-Z0-9ÇĞİÖŞÜ]+", model_code[1:].upper())
+        words = codeless_words(model_code)
         return re.compile(r"\A" + "".join(rf"(?=[\s\S]*(?<![A-Z0-9]){re.escape(w)}(?![A-Z0-9]))" for w in words))
     parts = re.findall(r"[A-Z0-9]+", model_code.upper())
     sep = r"[\s.\-_/]*"

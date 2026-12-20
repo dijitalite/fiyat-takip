@@ -429,7 +429,7 @@ class MainActivity : Activity() {
                     if (ad.split(Regex("\\s+")).filter { it.length >= 2 }.size < 2) {
                         eAd.error = "Kodu olmayan ürün için en az iki sözcük yaz (marka ve model)"; return@setOnClickListener
                     }
-                    kod = "~" + ad.uppercase(Locale("tr"))
+                    kod = "~" + ad.uppercase(Locale.ROOT)
                 } else if (kod.length < 3) { eKod.error = "Model kodu çok kısa"; return@setOnClickListener }
                 if (sira == null) {
                     for (i in 0 until liste.length()) if (liste.getJSONObject(i).optString("model_kodu").equals(kod, true)) {
