@@ -60,7 +60,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-20T14:35:36+03:00",
+ "ev_ajan_son": "2026-12-20T14:37:11+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-19T21:32+03:00",
   "910-007562": "2026-12-19T22:42+03:00",
@@ -71,14 +71,19 @@
   "MLE.41910.LDV": "2026-12-12T23:51+03:00",
   "MSM6M974": "2026-12-19T01:45+03:00",
   "NF0A8D8XKX71": "2026-12-13T23:04+03:00",
-  "T1514221135100": "2026-12-20T14:36+03:00"
+  "T1514221135100": "2026-12-20T14:37+03:00"
  },
  "ev_arama_islenen": {
   "aran|T1514221135100|amazon": "2026-12-20T14:34:59+03:00",
+  "aran|T1514221135100|beymen": "2026-12-20T14:37:11+03:00",
   "aran|T1514221135100|hepsiburada": "2026-12-20T14:34:27+03:00",
+  "aran|T1514221135100|idefix": "2026-12-20T14:36:54+03:00",
+  "aran|T1514221135100|mediamarkt": "2026-12-20T14:36:17+03:00",
   "aran|T1514221135100|n11": "2026-12-20T14:35:22+03:00",
   "aran|T1514221135100|pttavm": "2026-12-20T14:35:36+03:00",
+  "aran|T1514221135100|teknosa": "2026-12-20T14:35:59+03:00",
   "aran|T1514221135100|trendyol": "2026-12-20T14:34:44+03:00",
+  "aran|T1514221135100|vatan": "2026-12-20T14:36:37+03:00",
   "ara|55OLED810|amazon": "2026-12-19T21:30:29+03:00",
   "ara|55OLED810|beymen": "2026-12-19T21:31:28+03:00",
   "ara|55OLED810|hepsiburada": "2026-12-19T21:30:14+03:00",
@@ -170,10 +175,15 @@
   "ara|NF0A8D8XKX71|trendyol": "2026-12-13T23:00:43+03:00",
   "ara|NF0A8D8XKX71|vatan": "2026-12-13T23:01:33+03:00",
   "ara|T1514221135100|amazon": "2026-12-20T14:34:51+03:00",
+  "ara|T1514221135100|beymen": "2026-12-20T14:37:02+03:00",
   "ara|T1514221135100|hepsiburada": "2026-12-20T14:34:16+03:00",
+  "ara|T1514221135100|idefix": "2026-12-20T14:36:45+03:00",
+  "ara|T1514221135100|mediamarkt": "2026-12-20T14:36:09+03:00",
   "ara|T1514221135100|n11": "2026-12-20T14:35:14+03:00",
   "ara|T1514221135100|pttavm": "2026-12-20T14:35:30+03:00",
-  "ara|T1514221135100|trendyol": "2026-12-20T14:34:36+03:00"
+  "ara|T1514221135100|teknosa": "2026-12-20T14:35:49+03:00",
+  "ara|T1514221135100|trendyol": "2026-12-20T14:34:36+03:00",
+  "ara|T1514221135100|vatan": "2026-12-20T14:36:29+03:00"
  },
  "ev_uyarildi": false,
  "kaynak": {
@@ -1312,7 +1322,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-20T14:36+03:00",
+ "last_check": "2026-12-20T14:37+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -3838,6 +3848,16 @@
    "store": "mediamarkt.com.tr",
    "title": "PHILIPS 77OLED810/12 77 inç 194 Ekran Uydu Alıcılı 4K Smart Dolby Vision Dolby Atmos Google UHD Ambilight OLED TV",
    "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
+  },
+  "5491842949": {
+   "added": "2026-12-20T14:37+03:00",
+   "ev": true,
+   "id": "5491842949",
+   "product": "T1514221135100",
+   "source": "ad ile arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186"
   },
   "550464d38e": {
    "added": "2026-12-13T23:05+03:00",
@@ -7976,6 +7996,16 @@
    "store": "amazon.com.tr",
    "title": "MLE.41910.LBV Mondaine Doppio Solar Erkek Kol Saati : Amazon.com.tr: Moda",
    "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW"
+  },
+  "e057775589": {
+   "added": "2026-12-20T14:37+03:00",
+   "ev": true,
+   "id": "e057775589",
+   "product": "T1514221135100",
+   "source": "ad ile arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091"
   },
   "e2a4b3aa34": {
    "added": "2026-12-19T22:42+03:00",

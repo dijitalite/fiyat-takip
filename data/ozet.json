@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T14:36+03:00",
+ "guncelleme": "2026-12-20T14:37+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -816,6 +816,18 @@
      "stokta": null,
      "son": "",
      "url": "https://www.n11.com/urun/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-gri-151135112",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.idefix.com/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186",
      "durum": "ev cihazı bekleniyor",
      "en_ucuz": false,
      "onceki": null,
