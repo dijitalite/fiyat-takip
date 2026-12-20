@@ -583,3 +583,24 @@ def test_bing_results_decoded():
     assert m.process_searches(st, p, {"bing|T151.422.11.351.00": {"ts": ts, "passes": [{"raw": raw}]}}) == 1
     tasks = m.search_tasks({"listings": {}}, p)
     assert {"web|T151.422.11.351.00", "bing|T151.422.11.351.00"} <= {t["id"] for t in tasks}
+
+
+def test_codeless_product_by_title_words():
+    """Kodu olmayan ürün (Leaf Two tıraş makinesi): ad sözcüklerinin hepsi ilan başlığında olmalı."""
+    import tracker.main as m
+    from tracker.okuma import make_pass
+    from tracker.prices import code_regex
+    code = "~LEAF TWO"
+    rx = code_regex(code)
+    assert rx.search("THE LEAF TWO DOUBLE BLADE RAZOR") and rx.search("TWO BLADE LEAF RAZOR")
+    assert not rx.search("THE LEAF THORN RAZOR")
+    p = {"model_kodu": code, "ad": "Leaf Two"}
+    ld = '<script type="application/ld+json">{"@type":"Product","name":"%s","offers":{"@type":"Offer","price":"4250","priceCurrency":"TRY","availability":"InStock"}}</script>'
+    ok = f"<html><head><title>The Leaf Two Tıraş Makinesi Krom</title>{ld % 'The Leaf Two'}</head><body>The Leaf Two 4.250 TL Sepete Ekle</body></html>"
+    assert make_pass(ok, "https://x.com/leaf-two", p)["match_ok"]
+    bad = f"<html><head><title>Leaf Thorn Tıraş Makinesi</title>{ld % 'Leaf Thorn'}</head><body>Leaf Thorn 4.250 TL Sepete Ekle. Benzer: Leaf Two</body></html>"
+    assert not make_pass(bad, "https://x.com/leaf-thorn", p)["match_ok"]
+    tasks = m.search_tasks({"listings": {}}, {code: p})
+    ids = {t["id"].split("|")[0] for t in tasks}
+    assert "ara" in ids and "arak" not in ids and "aran" not in ids
+    assert any("leaf%20two" in t["url"] for t in tasks if t["id"].startswith("ara|"))

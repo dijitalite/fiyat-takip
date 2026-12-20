@@ -325,12 +325,18 @@ def match_product(html: str, reading: PageReading, model_code: str, gtin: str | 
         return True, "barkod eşleşti"
     barkod_farkli = bool(gtin and reading.gtins)
 
-    text = (reading.title + " " + " ".join(reading.mpns) + " " + visible_text(html)[:30000])
+    if is_codeless(model_code):
+        # Kodsuz üründe sözcükler sayfanın gövdesinde (öneri listelerinde) değil, BAŞLIKTA aranır
+        text = reading.title + " " + (re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I) or [None, ""])[1]
+    else:
+        text = (reading.title + " " + " ".join(reading.mpns) + " " + visible_text(html)[:30000])
     text = text.upper().replace("İ", "I").replace("ı", "I")
     found = code_regex(model_code).search(text)
     for ex in exclude_codes or []:
         if code_regex(ex).search(text) and not found:
             return False, f"farklı varyant ({ex})"
+    if found and is_codeless(model_code):
+        return True, "ürün adı sözcükleri başlıkta eşleşti"
     if found:
         return True, "model kodu eşleşti (barkod farklı)" if barkod_farkli else "model kodu eşleşti"
     if barkod_farkli:
@@ -338,9 +344,18 @@ def match_product(html: str, reading: PageReading, model_code: str, gtin: str | 
     return False, "model kodu sayfada yok"
 
 
+def is_codeless(model_code: str) -> bool:
+    """Kodu olmayan ürün: anahtarı '~' ile başlar, ardından ürünü tanımlayan sözcükler gelir
+    (ör. '~LEAF TWO'). Bu sözcüklerin hepsi ilan BAŞLIĞINDA geçmelidir."""
+    return model_code.startswith("~")
+
+
 def code_regex(model_code: str) -> re.Pattern:
     """MLE.41910.LDV -> 'MLE41910LDV', 'MLE.41910.LDV', 'MLE 41910 LDV' biçimlerini yakalar,
     ama daha uzun bir kodun parçasını (MSM6M974X) yakalamaz."""
+    if is_codeless(model_code):
+        words = re.findall(r"[A-Z0-9ÇĞİÖŞÜ]+", model_code[1:].upper())
+        return re.compile(r"\A" + "".join(rf"(?=[\s\S]*(?<![A-Z0-9]){re.escape(w)}(?![A-Z0-9]))" for w in words))
     parts = re.findall(r"[A-Z0-9]+", model_code.upper())
     sep = r"[\s.\-_/]*"
     # Uzun parçalar mağazalarda bölünerek yazılabilir: T1514221135100 = T151.422.11.351.00

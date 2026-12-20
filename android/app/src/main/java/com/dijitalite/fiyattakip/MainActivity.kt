@@ -335,7 +335,7 @@ class MainActivity : Activity() {
             ust.addView(kucukDugme("Kaldır") { urunKaldir(i) }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { leftMargin = dp(6) })
             ayrinti.ekle(ust, 10)
             val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
-            ayrinti.ekle(etiket("Model ${u.optString("kod")}" + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
+            ayrinti.ekle(etiket((if (u.optString("kod").startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${u.optString("kod").drop(1).lowercase(Locale("tr"))}" else "Model ${u.optString("kod")}") + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
             if (g != null) {
                 val seri = g.optJSONArray("seri") ?: JSONArray()
                 ayrinti.addView(FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi")),
@@ -401,14 +401,16 @@ class MainActivity : Activity() {
             setPadding(dp(20), dp(8), dp(20), dp(4))
         }
         val eAd = alan(kok, "Ürün adı", p.optString("ad"), "ör. Bosch Serie 6 El Blenderı")
-        val eKod = alan(kok, "Model kodu (zorunlu, üreticinin tam kodu)", p.optString("model_kodu"), "ör. MSM6M974")
+        val eKod = alan(kok, "Model kodu (varsa — üreticinin tam kodu)", p.optString("model_kodu").let { if (it.startsWith("~")) "" else it }, "ör. MSM6M974 · kodu yoksa boş bırak")
         if (sira != null) { eKod.isEnabled = false; eKod.alpha = 0.6f }
         val hedef = if (p.has("hedef_fiyat") && !p.isNull("hedef_fiyat")) p.optDouble("hedef_fiyat").toLong().toString() else ""
         val eHedef = alan(kok, "Hedef fiyat (TL, isteğe bağlı)", hedef, "ör. 6500", sayi = true)
         val eBarkod = alan(kok, "Barkod (isteğe bağlı)", p.optString("barkod"), "kutunun üzerindeki 13 haneli sayı", sayi = true)
         val ilk = p.optJSONArray("baglantilar")?.optString(0) ?: ""
         val eLink = alan(kok, "Bildiğin bir ürün bağlantısı (isteğe bağlı)", ilk, "https://…")
-        kok.ekle(etiket("Mağazaları sistem kendisi arar. Bağlantı vermek zorunlu değil.", 11f), 10)
+        kok.ekle(etiket("Mağazaları sistem kendisi arar. Bağlantı vermek zorunlu değil.\n" +
+            "Kodu olmayan üründe ürün adına yalnızca marka ve modeli yaz (ör. \"Leaf Two\"): " +
+            "bu sözcüklerin hepsi ilan başlığında geçmelidir.", 11f), 10)
 
         val d = AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
             .setTitle(if (sira == null) "Ürün ekle" else "Ürünü düzenle")
@@ -419,8 +421,16 @@ class MainActivity : Activity() {
         d.setOnDismissListener { pencereAcik = false }
         d.setOnShowListener {
             d.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
-                val kod = eKod.text.toString().trim().uppercase(Locale.ROOT)
-                if (kod.length < 3) { eKod.error = "Model kodu gerekli"; return@setOnClickListener }
+                var kod = eKod.text.toString().trim().uppercase(Locale.ROOT)
+                if (sira != null) kod = p.optString("model_kodu")
+                if (kod.isEmpty()) {
+                    // Kodsuz ürün: anahtar ürün adındaki sözcüklerden oluşur
+                    val ad = eAd.text.toString().trim()
+                    if (ad.split(Regex("\\s+")).filter { it.length >= 2 }.size < 2) {
+                        eAd.error = "Kodu olmayan ürün için en az iki sözcük yaz (marka ve model)"; return@setOnClickListener
+                    }
+                    kod = "~" + ad.uppercase(Locale("tr"))
+                } else if (kod.length < 3) { eKod.error = "Model kodu çok kısa"; return@setOnClickListener }
                 if (sira == null) {
                     for (i in 0 until liste.length()) if (liste.getJSONObject(i).optString("model_kodu").equals(kod, true)) {
                         eKod.error = "Bu ürün zaten listede"; return@setOnClickListener

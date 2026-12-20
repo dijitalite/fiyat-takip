@@ -414,8 +414,9 @@ def search_tasks(st, products):
     tasks = []
     for code in products:
         # Web araması kendi zamanlamasıyla: pazaryeri aramaları bitmiş olsa da yapılmadıysa sıraya girer
-        for eng, url in (("web", "https://html.duckduckgo.com/html/?q=" + quote(f'"{code}" fiyat')),
-                         ("bing", "https://www.bing.com/search?q=" + quote(f'{code} {brand_of(products[code])} fiyat'.replace("  ", " "))
+        q = query_of(code, products[code])
+        for eng, url in (("web", "https://html.duckduckgo.com/html/?q=" + quote(f'"{q}" fiyat' if not code.startswith("~") else f"{q} fiyat")),
+                         ("bing", "https://www.bing.com/search?q=" + quote((f'{q} {brand_of(products[code])} fiyat' if not code.startswith("~") else f"{q} fiyat").replace("  ", " "))
                           + "&setlang=tr&cc=TR&mkt=tr-TR")):
             wts = st.get("ev_arama_islenen", {}).get(f"{eng}|{code}")
             if not wts or (now - datetime.fromisoformat(wts)).total_seconds() >= ARAMA_EVERY_H * 3600:
@@ -425,8 +426,10 @@ def search_tasks(st, products):
         if ts and (now - datetime.fromisoformat(ts)).total_seconds() < ARAMA_EVERY_H * 3600:
             continue
         for name, (tpl, _) in PAZARYERLERI.items():
-            tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(code)), "urun": code, "magaza": name,
+            tasks.append({"id": f"ara|{code}|{name}", "url": tpl.format(q=quote(q)), "urun": code, "magaza": name,
                           "aranan": search_tokens(code)})
+            if code.startswith("~"):
+                continue        # kodsuz ürün: ad ile arama yukarıdaki aramanın kendisi
             flat = norm_code(code)
             if flat != code.upper().replace(" ", ""):
                 tasks.append({"id": f"arak|{code}|{name}", "url": tpl.format(q=quote(flat)), "urun": code,
@@ -528,9 +531,16 @@ def name_tokens(ad: str) -> list[str]:
                    if len(w) >= 3 and w not in GENERIC_WORDS})
 
 
+def query_of(code: str, p: dict) -> str:
+    """Aramada kullanılacak metin: model kodu; kodsuz üründe ürünü tanımlayan sözcükler."""
+    return code[1:].strip().lower() if code.startswith("~") else code
+
+
 def search_tokens(code: str) -> list[str]:
     """Telefonun bağlantı süzmesi için model kodunun ayırt edici parçaları (MLE.41910.LDV -> 41910, mle41910ldv)."""
     import re as _re
+    if code.startswith("~"):
+        return sorted({w for w in (_re.sub(r"[^a-z0-9]", "", x) for x in code[1:].lower().split()) if len(w) >= 3})
     parts = [p.lower() for p in _re.findall(r"[A-Za-z0-9]+", code)]
     toks = {"".join(parts)} | {p for p in parts if len(p) >= 5}
     return sorted(toks)
