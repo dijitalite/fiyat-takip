@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:14+03:00",
+ "guncelleme": "2026-12-20T15:47+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1080,6 +1080,15 @@
      "fark": null
     }
    ]
+  },
+  {
+   "kod": "CHROME",
+   "ad": "Leaf | The Leaf Two Double Blade Pivoting Razor Kit - Chrome",
+   "hedef": null,
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
+   "gecmis": null,
+   "magazalar": []
   }
  ]
 }

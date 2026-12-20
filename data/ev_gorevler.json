@@ -1,6 +1,302 @@
 {
  "gorevler": [
   {
+   "id": "web|CHROME",
+   "url": "https://html.duckduckgo.com/html/?q=%22CHROME%22%20fiyat",
+   "urun": "CHROME",
+   "magaza": "web",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "bing|CHROME",
+   "url": "https://www.bing.com/search?q=CHROME%20Leaf%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
+   "urun": "CHROME",
+   "magaza": "bing",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "ara|CHROME|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=CHROME",
+   "urun": "CHROME",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|trendyol",
+   "url": "https://www.trendyol.com/sr?q=CHROME",
+   "urun": "CHROME",
+   "magaza": "trendyol",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|trendyol",
+   "url": "https://www.trendyol.com/sr?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "trendyol",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|amazon",
+   "url": "https://www.amazon.com.tr/s?k=CHROME",
+   "urun": "CHROME",
+   "magaza": "amazon",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|amazon",
+   "url": "https://www.amazon.com.tr/s?k=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "amazon",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|n11",
+   "url": "https://www.n11.com/arama?q=CHROME",
+   "urun": "CHROME",
+   "magaza": "n11",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|n11",
+   "url": "https://www.n11.com/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "n11",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|pttavm",
+   "url": "https://www.pttavm.com/arama?q=CHROME",
+   "urun": "CHROME",
+   "magaza": "pttavm",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|pttavm",
+   "url": "https://www.pttavm.com/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "pttavm",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=CHROME",
+   "urun": "CHROME",
+   "magaza": "teknosa",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "teknosa",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=CHROME",
+   "urun": "CHROME",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/CHROME/",
+   "urun": "CHROME",
+   "magaza": "vatan",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome/",
+   "urun": "CHROME",
+   "magaza": "vatan",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|idefix",
+   "url": "https://www.idefix.com/arama?q=CHROME",
+   "urun": "CHROME",
+   "magaza": "idefix",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|idefix",
+   "url": "https://www.idefix.com/arama?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "idefix",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "ara|CHROME|beymen",
+   "url": "https://www.beymen.com/tr/search?q=CHROME",
+   "urun": "CHROME",
+   "magaza": "beymen",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "aran|CHROME|beymen",
+   "url": "https://www.beymen.com/tr/search?q=Leaf%20%7C%20The%20Leaf%20Two%20Double%20Blade%20Pivoting%20Razor%20Kit%20-%20Chrome",
+   "urun": "CHROME",
+   "magaza": "beymen",
+   "aranan": [
+    "blade",
+    "chrome",
+    "double",
+    "kit",
+    "leaf",
+    "pivoting",
+    "razor",
+    "the",
+    "two"
+   ]
+  },
+  {
+   "id": "kara|CHROME|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+CHROME",
+   "urun": "CHROME",
+   "magaza": "cimri",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "kara|CHROME|epey",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+CHROME",
+   "urun": "CHROME",
+   "magaza": "epey",
+   "aranan": [
+    "chrome"
+   ]
+  },
+  {
    "id": "da0a912948",
    "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
    "urun": "MLE.41910.LBV",
@@ -95,6 +391,168 @@
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dlacasedegrup",
    "urun": "55OLED810",
    "magaza": "epey"
+  },
+  {
+   "id": "yon|2ebbacf451",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1431528087",
+   "urun": "CHROME",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|13a6c6a93f",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=10694&pg=1431544721",
+   "urun": "CHROME",
+   "magaza": "Pazarama"
+  },
+  {
+   "id": "yon|dae093a35f",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=10001&pg=1455301701",
+   "urun": "CHROME",
+   "magaza": "Amazon Türkiye"
+  },
+  {
+   "id": "yon|aad3b39327",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=13275&pg=1431590118",
+   "urun": "CHROME",
+   "magaza": "idefix"
+  },
+  {
+   "id": "yon|08f608c432",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11707&pg=1431646757",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|46afdf827c",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=2870&pg=1430224203",
+   "urun": "CHROME",
+   "magaza": "Karaca"
+  },
+  {
+   "id": "yon|fe0f8883ec",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1684506196",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|8db6ba7886",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=335&pg=1431676802",
+   "urun": "CHROME",
+   "magaza": "Boyner"
+  },
+  {
+   "id": "yon|86344bb943",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1898941453",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|045905e38a",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1808375021",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|21177462dc",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=13275&pg=1899566206",
+   "urun": "CHROME",
+   "magaza": "idefix"
+  },
+  {
+   "id": "yon|1bc9496f41",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11707&pg=1744994640",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|9bba96bede",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1809675062",
+   "urun": "CHROME",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|6f249cd4b1",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=10402&pg=1899898138",
+   "urun": "CHROME",
+   "magaza": "Teknosa"
+  },
+  {
+   "id": "yon|3b4fbdbce6",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1900041628",
+   "urun": "CHROME",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|bde7bcecb4",
+   "url": "https://www.akakce.com/r/?pr=788900426&vd=12088&pg=1451838713",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|b7f626ae06",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=10001&pg=1882884556",
+   "urun": "CHROME",
+   "magaza": "Amazon Türkiye"
+  },
+  {
+   "id": "yon|50e3ec5fcb",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1591319261",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|a94474e8d3",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=3008&pg=1591477575",
+   "urun": "CHROME",
+   "magaza": "Beymen"
+  },
+  {
+   "id": "yon|4bbeddb902",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=10694&pg=1426961721",
+   "urun": "CHROME",
+   "magaza": "Pazarama"
+  },
+  {
+   "id": "yon|6b1eb99f24",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11707&pg=1427737114",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|8d0df660d2",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11707&pg=1430925481",
+   "urun": "CHROME",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|6df07d80a1",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=3674&pg=1715524293",
+   "urun": "CHROME",
+   "magaza": "Desibela.com"
+  },
+  {
+   "id": "yon|31d1bc5a2e",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892488563",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|706c3ab0a6",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892464208",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|d771c9f515",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=12088&pg=1892605245",
+   "urun": "CHROME",
+   "magaza": "Hepsiburada"
+  },
+  {
+   "id": "yon|af0a324bae",
+   "url": "https://www.akakce.com/r/?pr=1430930120&vd=11281&pg=1888342752",
+   "urun": "CHROME",
+   "magaza": "Pttavm"
   },
   {
    "id": "0011d570f4",
