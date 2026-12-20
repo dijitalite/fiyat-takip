@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T14:37+03:00",
+ "guncelleme": "2026-12-20T14:40+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -834,6 +834,15 @@
      "fark": null
     }
    ]
+  },
+  {
+   "kod": "T151.422.11.351.00",
+   "ad": "tissot solar",
+   "hedef": null,
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
+   "gecmis": null,
+   "magazalar": []
   }
  ]
 }

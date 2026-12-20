@@ -1,14 +1,216 @@
 {
  "gorevler": [
   {
-   "id": "42bf418c0c",
-   "url": "https://www.n11.com/urun/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-gri-151135112",
-   "urun": "T1514221135100",
-   "magaza": "n11.com"
+   "id": "ara|T151.422.11.351.00|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "t1514221135100"
+   ]
   },
   {
-   "id": "8c8835c020",
-   "url": "https://www.n11.com/urun/tissot-prc100-solar-bayan-kol-saati-t1518221135100-gri-151135017",
+   "id": "aran|T151.422.11.351.00|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|trendyol",
+   "url": "https://www.trendyol.com/sr?q=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "trendyol",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|trendyol",
+   "url": "https://www.trendyol.com/sr?q=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "trendyol",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|amazon",
+   "url": "https://www.amazon.com.tr/s?k=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "amazon",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|amazon",
+   "url": "https://www.amazon.com.tr/s?k=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "amazon",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|n11",
+   "url": "https://www.n11.com/arama?q=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "n11",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|n11",
+   "url": "https://www.n11.com/arama?q=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "n11",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|pttavm",
+   "url": "https://www.pttavm.com/arama?q=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "pttavm",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|pttavm",
+   "url": "https://www.pttavm.com/arama?q=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "pttavm",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "teknosa",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "teknosa",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/T151.422.11.351.00/",
+   "urun": "T151.422.11.351.00",
+   "magaza": "vatan",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/tissot%20solar/",
+   "urun": "T151.422.11.351.00",
+   "magaza": "vatan",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|idefix",
+   "url": "https://www.idefix.com/arama?q=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "idefix",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|idefix",
+   "url": "https://www.idefix.com/arama?q=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "idefix",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "ara|T151.422.11.351.00|beymen",
+   "url": "https://www.beymen.com/tr/search?q=T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "beymen",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "aran|T151.422.11.351.00|beymen",
+   "url": "https://www.beymen.com/tr/search?q=tissot%20solar",
+   "urun": "T151.422.11.351.00",
+   "magaza": "beymen",
+   "aranan": [
+    "solar",
+    "tissot"
+   ]
+  },
+  {
+   "id": "kara|T151.422.11.351.00|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "cimri",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "kara|T151.422.11.351.00|epey",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Aepey.com+T151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "epey",
+   "aranan": [
+    "t1514221135100"
+   ]
+  },
+  {
+   "id": "42bf418c0c",
+   "url": "https://www.n11.com/urun/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-gri-151135112",
    "urun": "T1514221135100",
    "magaza": "n11.com"
   },
@@ -17,6 +219,12 @@
    "url": "https://www.idefix.com/tissot-prc-100-solar-erkek-kol-saati-t1514221109100-p-34588186",
    "urun": "T1514221135100",
    "magaza": "idefix.com"
+  },
+  {
+   "id": "8c8835c020",
+   "url": "https://www.n11.com/urun/tissot-prc100-solar-bayan-kol-saati-t1518221135100-gri-151135017",
+   "urun": "T1514221135100",
+   "magaza": "n11.com"
   },
   {
    "id": "e057775589",
