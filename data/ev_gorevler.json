@@ -1,64 +1,281 @@
 {
  "gorevler": [
   {
-   "id": "yon|5a43aa9eba",
-   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
-   "urun": "55OLED810",
-   "magaza": "epey"
+   "id": "d2bb290969",
+   "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "amazon.com.tr",
+   "tekrar": true
   },
   {
-   "id": "yon|61e60b7934",
-   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS%3Fmagaza%3DYANARDA%C4%9E+AVM",
+   "id": "e26426e574",
+   "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu10-lt-pm-HBC000058WA3Z",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "hepsiburada.com",
+   "tekrar": true
+  },
+  {
+   "id": "ea3270f242",
+   "url": "https://www.amazon.com.tr/Feles-Kedi-Kumu-100-Tozsuz/dp/B0HR9RWP6C",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "amazon.com.tr",
+   "tekrar": true
+  },
+  {
+   "id": "fd2ed0a577",
+   "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "idefix.com",
+   "tekrar": true
+  },
+  {
+   "id": "c0ee60678e",
+   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "n11.com",
+   "tekrar": true
+  },
+  {
+   "id": "c3a9d32090",
+   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "pttavm.com",
+   "tekrar": true
+  },
+  {
+   "id": "1352bfb022",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com",
+   "tekrar": true
+  },
+  {
+   "id": "0011d570f4",
+   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "1a8cba0279",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "43b77eb848",
+   "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+   "urun": "MLE.41910.LBV",
+   "magaza": "boyner.com.tr"
+  },
+  {
+   "id": "54bc1e5ebb",
+   "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
+   "urun": "MLE.41910.LBV",
+   "magaza": "kronossaat.com"
+  },
+  {
+   "id": "aa3e596cbc",
+   "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
+   "urun": "MLE.41910.LBV",
+   "magaza": "beymen.com"
+  },
+  {
+   "id": "b17f8080eb",
+   "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
+   "urun": "MLE.41910.LBV",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "3e1e4e307f",
+   "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "36ec042c1a",
+   "url": "https://www.trendyol.com/feles/aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-385586610",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "d1e5cb4523",
+   "url": "https://www.amazon.com.tr/Feles-100-Tozsuz-Kedi-Laboratuvar-Onayl%C4%B1/dp/B0HR9P18CW",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "351a1c5b33",
+   "url": "https://www.pttavm.com/feles-ultra-light-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-8-lt-p-1402651090",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "97ea939338",
+   "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "5c59d82bfc",
+   "url": "https://www.n11.com/urun/feles-tozsuz-kedi-kumu-poset-3-x-10-l-59086457",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "58927545f4",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "fd53dfc64f",
+   "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
+   "urun": "910-007562",
+   "magaza": "bizdehesapli.com"
+  },
+  {
+   "id": "d85c73b48f",
+   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+   "urun": "910-007562",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "0191036907",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "40ce036388",
+   "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
+   "urun": "910-007562",
+   "magaza": "gamemar.com"
+  },
+  {
+   "id": "a646d4dd10",
+   "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
+   "urun": "910-007562",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "4f376642f9",
+   "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
    "urun": "MSM6M974",
-   "magaza": "epey"
+   "magaza": "memicioglu.com"
   },
   {
-   "id": "yon|6cae65f826",
-   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dtekloji",
-   "urun": "55OLED810",
-   "magaza": "epey"
-  },
-  {
-   "id": "yon|7b8bce7e5b",
-   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A%3Fmagaza%3DBiTechnology",
+   "id": "9cbdd448fc",
+   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
    "urun": "MSM6M974",
-   "magaza": "epey"
+   "magaza": "trendyol.com"
   },
   {
-   "id": "yon|80a103439a",
-   "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
-   "urun": "55OLED810",
-   "magaza": "epey"
-  },
-  {
-   "id": "yon|8a7ad98928",
-   "url": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+   "id": "9c9c227d4a",
+   "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
    "urun": "MSM6M974",
-   "magaza": "epey"
+   "magaza": "hepsiburada.com"
   },
   {
-   "id": "yon|8dc942a17b",
-   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Devimmm",
-   "urun": "55OLED810",
-   "magaza": "epey"
-  },
-  {
-   "id": "yon|957581d5da",
-   "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
-   "urun": "55OLED810",
-   "magaza": "epey"
-  },
-  {
-   "id": "yon|9fd23f2c31",
-   "url": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fmsm6m974-bosch-uzun-mikser-p-1090218716%3FmerchantId%3D312016%26v%3Dtek-ebat",
+   "id": "2799314dc3",
+   "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
    "urun": "MSM6M974",
-   "magaza": "epey"
+   "magaza": "pttavm.com"
   },
   {
-   "id": "yon|a1f2439dff",
-   "url": "https%3A%2F%2Fwww.pttavm.com%2Fuzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910",
+   "id": "a9823cc324",
+   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
    "urun": "MSM6M974",
-   "magaza": "epey"
+   "magaza": "teknosa.com"
+  },
+  {
+   "id": "78fe8fbef3",
+   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
+   "urun": "A700W-1ADF",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "9d2e747509",
+   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
+   "urun": "A700W-1ADF",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "84d82518bd",
+   "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
+   "urun": "A700W-1ADF",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "5aafe210d7",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "4a564f7423",
+   "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
+   "urun": "A700W-1ADF",
+   "magaza": "ersasaat.com.tr"
+  },
+  {
+   "id": "35b39ec4eb",
+   "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
+   "urun": "A700W-1ADF",
+   "magaza": "sonmezsaat.com"
+  },
+  {
+   "id": "26876c932d",
+   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
+   "urun": "55OLED810",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "8848816f45",
+   "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
+   "urun": "55OLED810",
+   "magaza": "urunai.com"
+  },
+  {
+   "id": "683487841a",
+   "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
+   "urun": "55OLED810",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "a44e452463",
+   "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
+   "urun": "55OLED810",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "08a4944b89",
+   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "ad7b37f37a",
+   "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
+   "urun": "55OLED810",
+   "magaza": "teknosa.com"
+  },
+  {
+   "id": "632ae8d654",
+   "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "marmarisgoldcenter.com.tr"
+  },
+  {
+   "id": "e6524a726d",
+   "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
+   "urun": "T151.422.11.351.00",
+   "magaza": "samiwatches.com"
+  },
+  {
+   "id": "576b96e226",
+   "url": "https://sterilisa.com.tr/products/sterilisa-air",
+   "urun": "~STERILISA AIR",
+   "magaza": "sterilisa.com.tr"
   },
   {
    "id": "yon|a64e648b6a",
@@ -89,600 +306,6 @@
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dlacasedegrup",
    "urun": "55OLED810",
    "magaza": "epey"
-  },
-  {
-   "id": "0011d570f4",
-   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
-   "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "387a5647ff",
-   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
-   "urun": "MLE.41910.LBV",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "d1e5cb4523",
-   "url": "https://www.amazon.com.tr/Feles-100-Tozsuz-Kedi-Laboratuvar-Onayl%C4%B1/dp/B0HR9P18CW",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "001b1b5c70",
-   "url": "https://www.amazon.com.tr/ADET-FELES-TOZSUZ-KEDİ-POŞET/dp/B0DFZR8VDP",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "00939c3c7a",
-   "url": "https://www.exbilisim.com/urun/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562",
-   "urun": "910-007562",
-   "magaza": "exbilisim.com"
-  },
-  {
-   "id": "00aee56bbd",
-   "url": "https://www.pttavm.com/logitech-mx-master-4-performans-8000dpi-optik-sensorlu-sessiz-kablosuz-mouse-siyah-910-007562-p-1533240858",
-   "urun": "910-007562",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "b9a8746f4e",
-   "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
-   "urun": "910-007562",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "0191036907",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "6479291392",
-   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
-   "urun": "910-007562",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "07cfa72280",
-   "url": "https://www.pazarama.com/bosch-serie-6-ergomaster-el-blenderi-1600w-gri-siyah-msm6m974-p-MSM6M974",
-   "urun": "MSM6M974",
-   "magaza": "pazarama.com"
-  },
-  {
-   "id": "84d82518bd",
-   "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
-   "urun": "A700W-1ADF",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "cfd99efcd8",
-   "url": "https://www.trendyol.com/casio/a700w-1adf-retro-dijital-kol-saati-2-yil-turkiye-tek-distributoru-ersa-saat-garantilidir-p-6762097",
-   "urun": "A700W-1ADF",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "08a4944b89",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "4160679e1e",
-   "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR",
-   "urun": "55OLED810",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "0a6c5e8f84",
-   "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
-   "urun": "910-007562",
-   "magaza": "pazarama.com"
-  },
-  {
-   "id": "58927545f4",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "7600c54cca",
-   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=techofuniverse",
-   "urun": "910-007562",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "5aafe210d7",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "9af3de1141",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
-   "urun": "A700W-1ADF",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "fd4afb17d0",
-   "url": "https://www.amazon.com.tr/dp/B0DJ1TZ1KM?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "A700W-1ADF",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "181fe1cc75",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0DJ1TZ1KM?condition=NEW",
-   "urun": "A700W-1ADF",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "18f49981e7",
-   "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
-   "urun": "T151.422.11.351.00",
-   "magaza": "chrono24.com"
-  },
-  {
-   "id": "1a8cba0279",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "719f93c5e5",
-   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
-   "urun": "MLE.41910.LBV",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "97ea939338",
-   "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "1ac24a0541",
-   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "1f87f4fd03",
-   "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "thewatchconnection.com"
-  },
-  {
-   "id": "9d2e747509",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "b0a6d1290d",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "a646d4dd10",
-   "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
-   "urun": "910-007562",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "2a09763820",
-   "url": "https://www.hepsiburada.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-pm-HBC0000JYAPCV",
-   "urun": "910-007562",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "21b3a3059f",
-   "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "sinansaat.com"
-  },
-  {
-   "id": "26876c932d",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
-   "urun": "55OLED810",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "8f69d591cc",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=tekloji",
-   "urun": "55OLED810",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "2799314dc3",
-   "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "b4db90a3a7",
-   "url": "https://www.pttavm.com/bosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-p-2017887074",
-   "urun": "MSM6M974",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "93cff73fb2",
-   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-33190436",
-   "urun": "910-007562",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "2dd64b97e7",
-   "url": "https://www.idefix.com/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-p-34953190",
-   "urun": "910-007562",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "325390d69c",
-   "url": "https://www.gumuscudtm.com/urun/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-   "urun": "MSM6M974",
-   "magaza": "gumuscudtm.com"
-  },
-  {
-   "id": "3453b68a72",
-   "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
-   "urun": "910-007562",
-   "magaza": "beymen.com"
-  },
-  {
-   "id": "351a1c5b33",
-   "url": "https://www.pttavm.com/feles-ultra-light-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-8-lt-p-1402651090",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "45c36a6644",
-   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-p-1413790113",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "35b39ec4eb",
-   "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
-   "urun": "A700W-1ADF",
-   "magaza": "sonmezsaat.com"
-  },
-  {
-   "id": "36ec042c1a",
-   "url": "https://www.trendyol.com/feles/aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-385586610",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "5c536ce0ba",
-   "url": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-30-litre-p-824178175",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "3b2292c5b7",
-   "url": "https://www.sinerji.gen.tr/logitech-mx-master-4-grafit-kablosu-mouse-p-58873",
-   "urun": "910-007562",
-   "magaza": "sinerji.gen.tr"
-  },
-  {
-   "id": "3e1e4e307f",
-   "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "4682d578e7",
-   "url": "https://www.hepsiburada.com/feles-tozsuz-kedi-kumu-40-lt-kokusuz-topaklasan-ozelligi-ile-alerjik-kediler-icin-ideal-pm-HBC00006AC94X",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "3fefe99039",
-   "url": "https://www.vatanbilgisayar.com/logitech-mx-master-4-8-000-dpi-silent-optik-kablosuz-mouse-siyah.html",
-   "urun": "910-007562",
-   "magaza": "vatanbilgisayar.com"
-  },
-  {
-   "id": "40ce036388",
-   "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245",
-   "urun": "910-007562",
-   "magaza": "gamemar.com"
-  },
-  {
-   "id": "43b77eb848",
-   "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
-   "urun": "MLE.41910.LBV",
-   "magaza": "boyner.com.tr"
-  },
-  {
-   "id": "462e420cb8",
-   "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896",
-   "urun": "MSM6M974",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "4a564f7423",
-   "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
-   "urun": "A700W-1ADF",
-   "magaza": "ersasaat.com.tr"
-  },
-  {
-   "id": "5c59d82bfc",
-   "url": "https://www.n11.com/urun/feles-tozsuz-kedi-kumu-poset-3-x-10-l-59086457",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "4af595534e",
-   "url": "https://www.n11.com/urun/feles-tozsuz-topaklasan-kedi-kumu-4-x-10-l-52923558",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "4f376642f9",
-   "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-   "urun": "MSM6M974",
-   "magaza": "memicioglu.com"
-  },
-  {
-   "id": "52ce125ab5",
-   "url": "https://www.nevaelektronik.net/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse",
-   "urun": "910-007562",
-   "magaza": "nevaelektronik.net"
-  },
-  {
-   "id": "53b1cdfa43",
-   "url": "https://www.boyner.com.tr/a700w-1adf-casio-retro-unisex-kol-saati-p-15585565",
-   "urun": "A700W-1ADF",
-   "magaza": "boyner.com.tr"
-  },
-  {
-   "id": "54bc1e5ebb",
-   "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "kronossaat.com"
-  },
-  {
-   "id": "576b96e226",
-   "url": "https://sterilisa.com.tr/products/sterilisa-air",
-   "urun": "~STERILISA AIR",
-   "magaza": "sterilisa.com.tr"
-  },
-  {
-   "id": "6185136818",
-   "url": "https://watchcharts.com/watch_model/57060-tissot-prc-100-solar-t151-422-11-351-00/overview",
-   "urun": "T151.422.11.351.00",
-   "magaza": "watchcharts.com"
-  },
-  {
-   "id": "632ae8d654",
-   "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
-   "urun": "T151.422.11.351.00",
-   "magaza": "marmarisgoldcenter.com.tr"
-  },
-  {
-   "id": "683487841a",
-   "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
-   "urun": "55OLED810",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "ed5c3a7f34",
-   "url": "https://www.pttavm.com/philips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
-   "urun": "55OLED810",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "68ed987381",
-   "url": "https://www.istshop.com.tr/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562",
-   "urun": "910-007562",
-   "magaza": "istshop.com.tr"
-  },
-  {
-   "id": "78fe8fbef3",
-   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
-   "urun": "A700W-1ADF",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "a5a6b119dd",
-   "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550",
-   "urun": "A700W-1ADF",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "9c9c227d4a",
-   "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "eab0c61d15",
-   "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-pm-HBC0000CCKL35",
-   "urun": "MSM6M974",
-   "magaza": "hepsiburada.com"
-  },
-  {
-   "id": "9cbdd448fc",
-   "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "7ba5b1e135",
-   "url": "https://www.trendyol.com/bosch/msm6m974-serie-6-ergomaster-el-blenderi-p-1200757922",
-   "urun": "MSM6M974",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "ab9ba9a719",
-   "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-1430444812",
-   "urun": "A700W-1ADF",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "7bd7dd07a4",
-   "url": "https://www.pttavm.com/casio-a700w-1adf-erkek-kol-saati-p-2005744320",
-   "urun": "A700W-1ADF",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "8848816f45",
-   "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
-   "urun": "55OLED810",
-   "magaza": "urunai.com"
-  },
-  {
-   "id": "90aa40489a",
-   "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati",
-   "urun": "A700W-1ADF",
-   "magaza": "tisaati.com"
-  },
-  {
-   "id": "91037ed5b8",
-   "url": "https://www.teksaat.com/mondaine-mle41910lbv-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "teksaat.com"
-  },
-  {
-   "id": "92787bc1ac",
-   "url": "https://www.xaser.com.tr/logitech-mx-master-4-grafit-kablosu-mouse",
-   "urun": "910-007562",
-   "magaza": "xaser.com.tr"
-  },
-  {
-   "id": "a1f10195b6",
-   "url": "https://www.laguardajoiers.com/en/t151-422-11-351-00-reloj-tissot-pr-100-solar-39mm.html",
-   "urun": "T151.422.11.351.00",
-   "magaza": "laguardajoiers.com"
-  },
-  {
-   "id": "a44e452463",
-   "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
-   "urun": "55OLED810",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "a9823cc324",
-   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
-   "urun": "MSM6M974",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "c999a3543d",
-   "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020",
-   "urun": "MSM6M974",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "a9b31694a5",
-   "url": "https://www.chrono24.com.tr/mondaine/mle41910lbv-herrenuhr-doppio-solar-schwarzweiss-41-mm--id41843041.htm",
-   "urun": "MLE.41910.LBV",
-   "magaza": "chrono24.com.tr"
-  },
-  {
-   "id": "aa3e596cbc",
-   "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
-   "urun": "MLE.41910.LBV",
-   "magaza": "beymen.com"
-  },
-  {
-   "id": "ad7b37f37a",
-   "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
-   "urun": "55OLED810",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "afbdc0c333",
-   "url": "https://724alsak.com/bilgisayar-aksesuarlari/cep-telefonu-aksesuarlari/fritoz/prd-logitech-mx-master-4-sarj-edilebilir-mouse-siyah",
-   "urun": "910-007562",
-   "magaza": "724alsak.com"
-  },
-  {
-   "id": "b17f8080eb",
-   "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
-   "urun": "MLE.41910.LBV",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "dd125d4097",
-   "url": "https://www.amazon.com.tr/gp/offer-listing/B0FLF4FYL9?condition=NEW",
-   "urun": "MLE.41910.LBV",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "b3beeea688",
-   "url": "https://www.harveystore.com/products/tissot-t1514221135100-prc-100-quartz-mens-watch",
-   "urun": "T151.422.11.351.00",
-   "magaza": "harveystore.com"
-  },
-  {
-   "id": "c864af3af8",
-   "url": "https://www.vatanbilgisayar.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-googl.html",
-   "urun": "55OLED810",
-   "magaza": "vatanbilgisayar.com"
-  },
-  {
-   "id": "c9a3a05ba9",
-   "url": "https://www.edipsaat.com/casio-a700w-1adf-cas-a700w1adf",
-   "urun": "A700W-1ADF",
-   "magaza": "edipsaat.com"
-  },
-  {
-   "id": "d85c73b48f",
-   "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-   "urun": "910-007562",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "da0a912948",
-   "url": "https://milagron.com/products/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati",
-   "urun": "MLE.41910.LBV",
-   "magaza": "milagron.com"
-  },
-  {
-   "id": "da9b0a5886",
-   "url": "https://hepsify.com/urun/bosch-serie-6-msm6m974-blender",
-   "urun": "MSM6M974",
-   "magaza": "hepsify.com"
-  },
-  {
-   "id": "e343b736d4",
-   "url": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
-   "urun": "910-007562",
-   "magaza": "ucuzbudur.com"
-  },
-  {
-   "id": "e3de7d02a5",
-   "url": "https://www.teknosa.com/casio-retro-dijital-kol-saati-a700w-1adf-p-780177979",
-   "urun": "A700W-1ADF",
-   "magaza": "teknosa.com"
-  },
-  {
-   "id": "e6524a726d",
-   "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
-   "urun": "T151.422.11.351.00",
-   "magaza": "samiwatches.com"
-  },
-  {
-   "id": "edf6f49b14",
-   "url": "https://www.trendyol.com/mondaine/doppio-solar-mle-41910-lbv-erkek-kol-saati-p-946566201",
-   "urun": "MLE.41910.LBV",
-   "magaza": "trendyol.com"
-  },
-  {
-   "id": "f32f464461",
-   "url": "https://www.bosch-home.com.tr/tr/product/mutfak-aletleri/el-blenderlari/ergomaster-series6/MSM6M974",
-   "urun": "MSM6M974",
-   "magaza": "bosch-home.com.tr"
-  },
-  {
-   "id": "fd53dfc64f",
-   "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-   "urun": "910-007562",
-   "magaza": "bizdehesapli.com"
   }
  ]
 }
