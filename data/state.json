@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T09:32:01+03:00",
+ "ev_ajan_son": "2026-12-21T09:33:28+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1874,7 +1874,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T09:33+03:00",
+ "last_check": "2026-12-21T09:34+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4195,13 +4195,13 @@
      "zaman": "2026-12-18T18:38+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:05+03:00",
+   "home_ts": "2026-12-21T09:32:13+03:00",
    "id": "3b2292c5b7",
    "image": "https://static.sinerji.gen.tr/Images/LG/L7C-image.jpg",
    "in_stock": true,
    "last_alert_price": 769.75,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4318,12 +4318,12 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:13+03:00",
+   "home_ts": "2026-12-21T09:32:21+03:00",
    "id": "3e1e4e307f",
    "in_stock": true,
    "last_alert_price": 503.38,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -4373,12 +4373,12 @@
      "zaman": "2026-12-19T02:39+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:29+03:00",
+   "home_ts": "2026-12-21T09:32:36+03:00",
    "id": "3fefe99039",
    "image": "https://cdn.vatanbilgisayar.com/Upload/PRODUCT/logitech/thumb/153541-1_small.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4473,7 +4473,7 @@
    "cand_price": null,
    "confirmed_price": 6524.99,
    "confirmed_seller": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-   "fail_count": 35,
+   "fail_count": 36,
    "hist_last": {
     "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası": {
      "fiyat": 6544.98,
@@ -4481,7 +4481,7 @@
      "zaman": "2026-12-19T11:26+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:37+03:00",
+   "home_ts": "2026-12-21T09:32:44+03:00",
    "id": "40ce036388",
    "image": "https://platincdn.com/3393/pictures/UDYHC2306_logitech-910-007562-mx-master-4-siyah-bl.png",
    "in_stock": true,
@@ -4674,12 +4674,12 @@
      "zaman": "2026-12-20T11:04+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:44+03:00",
+   "home_ts": "2026-12-21T09:32:51+03:00",
    "id": "43b77eb848",
    "image": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/MLE.41910.LBV_3025_0_20260123152222962.jpg?v=1769409108",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4863,13 +4863,13 @@
      "zaman": "2026-12-18T23:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:51+03:00",
+   "home_ts": "2026-12-21T09:32:58+03:00",
    "id": "462e420cb8",
    "image": "https://image03.idefix.com/resize/3200/0/product/19771086/bosch-msm6m974-serie-inox-blender-seti-6985a56a97c2c.webp",
    "in_stock": false,
    "last_alert_price": 299.5,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
    "offers": [],
@@ -4896,11 +4896,11 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:35:21+03:00",
+   "home_ts": "2026-12-21T09:32:28+03:00",
    "id": "4682d578e7",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -4932,12 +4932,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:36:03+03:00",
+   "home_ts": "2026-12-21T09:33:06+03:00",
    "id": "4a564f7423",
    "image": "https://www.ersasaat.com.tr/Templates/Temp6/content/assets/img/logo.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4982,12 +4982,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:36:13+03:00",
+   "home_ts": "2026-12-21T09:33:28+03:00",
    "id": "4af595534e",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -5568,12 +5568,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T08:36:23+03:00",
+   "home_ts": "2026-12-21T09:33:17+03:00",
    "id": "5c59d82bfc",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T08:37+03:00",
+   "last_seen": "2026-12-21T09:34+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
