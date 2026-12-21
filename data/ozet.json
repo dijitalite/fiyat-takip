@@ -1,7 +1,107 @@
 {
- "guncelleme": "2026-12-21T12:10+03:00",
- "ev_ts": "2026-12-21T12:08:31+03:00",
+ "guncelleme": "2026-12-21T12:12+03:00",
+ "ev_ts": "2026-12-21T12:12:27+03:00",
  "urunler": [
+  {
+   "kod": "~FELES TOZSUZ KEDI KUMU",
+   "ad": "feles tozsuz kedi kumu",
+   "hedef": null,
+   "en_dusuk": 490.0,
+   "en_dusuk_magaza": "amazon.com.tr",
+   "resim": "https://cdn.dsmcdn.com/ty1711/prod/QC_PREP/20250717/13/b5832491-105d-3e80-84b0-899f0fe51b58/1_org_zoom.jpg",
+   "durum": "var",
+   "uyari": "",
+   "gecmis": {
+    "ilk": 490.0,
+    "ilk_ts": "2026-12-21T07:32",
+    "simdi": 490.0,
+    "en_dusuk": 490.0,
+    "en_dusuk_ts": "2026-12-21T07:32",
+    "en_yuksek": 490.0,
+    "dun": null,
+    "degisim_sayisi": 0,
+    "seri": [
+     [
+      "2026-12-21T07:32",
+      490.0
+     ]
+    ]
+   },
+   "magazalar": [
+    {
+     "magaza": "amazon.com.tr",
+     "satici": "",
+     "fiyat": 490.0,
+     "stokta": true,
+     "son": "2026-12-21T12:12+03:00",
+     "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 503.38,
+     "stokta": true,
+     "son": "2026-12-21T11:18+03:00",
+     "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 2.7
+    },
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 540.0,
+     "stokta": true,
+     "son": "2026-12-21T11:16+03:00",
+     "url": "https://www.trendyol.com/feles/aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-385586610",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 10.2
+    },
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 549.0,
+     "stokta": true,
+     "son": "2026-12-21T12:12+03:00",
+     "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 12.0
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 653.64,
+     "stokta": true,
+     "son": "2026-12-21T12:12+03:00",
+     "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 33.4
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "Mamacı Teyze",
+     "fiyat": 655.8,
+     "stokta": true,
+     "son": "2026-12-21T12:12+03:00",
+     "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 33.8
+    }
+   ]
+  },
   {
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
@@ -865,7 +965,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-21T11:11+03:00",
+     "son": "2026-12-21T12:12+03:00",
      "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -889,7 +989,7 @@
      "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-21T11:18+03:00",
+     "son": "2026-12-21T12:12+03:00",
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -901,7 +1001,7 @@
      "satici": "sayfa metni",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-21T11:19+03:00",
+     "son": "2026-12-21T12:12+03:00",
      "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -1103,106 +1203,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": null
-    }
-   ]
-  },
-  {
-   "kod": "~FELES TOZSUZ KEDI KUMU",
-   "ad": "feles tozsuz kedi kumu",
-   "hedef": null,
-   "en_dusuk": 490.0,
-   "en_dusuk_magaza": "amazon.com.tr",
-   "resim": "https://cdn.dsmcdn.com/ty1711/prod/QC_PREP/20250717/13/b5832491-105d-3e80-84b0-899f0fe51b58/1_org_zoom.jpg",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 490.0,
-    "ilk_ts": "2026-12-21T07:32",
-    "simdi": 490.0,
-    "en_dusuk": 490.0,
-    "en_dusuk_ts": "2026-12-21T07:32",
-    "en_yuksek": 490.0,
-    "dun": null,
-    "degisim_sayisi": 0,
-    "seri": [
-     [
-      "2026-12-21T07:32",
-      490.0
-     ]
-    ]
-   },
-   "magazalar": [
-    {
-     "magaza": "amazon.com.tr",
-     "satici": "",
-     "fiyat": 490.0,
-     "stokta": true,
-     "son": "2026-12-21T07:34+03:00",
-     "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 503.38,
-     "stokta": true,
-     "son": "2026-12-21T11:18+03:00",
-     "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 2.7
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 540.0,
-     "stokta": true,
-     "son": "2026-12-21T11:16+03:00",
-     "url": "https://www.trendyol.com/feles/aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-385586610",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 10.2
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": 549.0,
-     "stokta": true,
-     "son": "2026-12-21T07:35+03:00",
-     "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 12.0
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 653.64,
-     "stokta": true,
-     "son": "2026-12-21T07:34+03:00",
-     "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 33.4
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "Mamacı Teyze",
-     "fiyat": 655.8,
-     "stokta": true,
-     "son": "2026-12-21T07:34+03:00",
-     "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 33.8
     }
    ]
   },

@@ -1,45 +1,45 @@
 {
  "gorevler": [
   {
-   "id": "d2bb290969",
-   "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
+   "id": "dd0b3afaa7",
+   "url": "https://www.pttavm.com/feles-aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-1408985043",
    "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr",
+   "magaza": "pttavm.com",
    "tekrar": true
   },
   {
-   "id": "e26426e574",
-   "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu10-lt-pm-HBC000058WA3Z",
+   "id": "73dcc6fd98",
+   "url": "https://www.hepsiburada.com/feles-tozsuz-kedi-kumu-2-adet-tamamen-dogal-aktif-karbonlu-10-lt-pm-HBC00006W0SF0",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "hepsiburada.com",
    "tekrar": true
   },
   {
-   "id": "ea3270f242",
-   "url": "https://www.amazon.com.tr/Feles-Kedi-Kumu-100-Tozsuz/dp/B0HR9RWP6C",
+   "id": "b5a28a8cd3",
+   "url": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-20-litre-p-824167816",
    "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr",
+   "magaza": "trendyol.com",
    "tekrar": true
   },
   {
-   "id": "fd2ed0a577",
-   "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
+   "id": "c2de89cf35",
+   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-10-10-20-lt-p-3382395",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "idefix.com",
    "tekrar": true
   },
   {
-   "id": "c0ee60678e",
-   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
+   "id": "6c2bf5e043",
+   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-116603251",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "n11.com",
    "tekrar": true
   },
   {
-   "id": "c3a9d32090",
-   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
+   "id": "c419918eb3",
+   "url": "https://www.hepsiburada.com/feles-tozsuz-kedi-kumu-4-adet-tamamen-dogal-aktif-karbonlu-10-lt-pm-HBC00006W0SWG",
    "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com",
+   "magaza": "hepsiburada.com",
    "tekrar": true
   },
   {
@@ -86,6 +86,12 @@
    "magaza": "amazon.com.tr"
   },
   {
+   "id": "d2bb290969",
+   "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "3e1e4e307f",
    "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K",
    "urun": "~FELES TOZSUZ KEDI KUMU",
@@ -98,28 +104,22 @@
    "magaza": "trendyol.com"
   },
   {
-   "id": "d1e5cb4523",
-   "url": "https://www.amazon.com.tr/Feles-100-Tozsuz-Kedi-Laboratuvar-Onayl%C4%B1/dp/B0HR9P18CW",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "351a1c5b33",
-   "url": "https://www.pttavm.com/feles-ultra-light-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-8-lt-p-1402651090",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "97ea939338",
-   "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481",
+   "id": "fd2ed0a577",
+   "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "idefix.com"
   },
   {
-   "id": "5c59d82bfc",
-   "url": "https://www.n11.com/urun/feles-tozsuz-kedi-kumu-poset-3-x-10-l-59086457",
+   "id": "c0ee60678e",
+   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "n11.com"
+  },
+  {
+   "id": "c3a9d32090",
+   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "pttavm.com"
   },
   {
    "id": "58927545f4",
