@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T07:29+03:00",
+ "guncelleme": "2026-12-21T07:30+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1110,9 +1110,70 @@
    "en_dusuk_magaza": "",
    "resim": "",
    "durum": "araniyor",
-   "uyari": "Mağazalar aranıyor",
+   "uyari": "Bulunan sayfalar okunuyor",
    "gecmis": null,
-   "magazalar": []
+   "magazalar": [
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-20-litre-p-824167816",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu10-lt-pm-HBC000058WA3Z",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "amazon.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.amazon.com.tr/ADET-FELES-TOZSUZ-KEDİ-POŞET/dp/B0DFZR8VDP",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-p-1413790113",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    }
+   ]
   }
  ]
 }

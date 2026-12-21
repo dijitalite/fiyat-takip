@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T07:28:06+03:00",
+ "ev_ajan_son": "2026-12-21T07:29:34+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -93,6 +93,7 @@
   "NF0A8D8XKX71": "2026-12-13T23:04+03:00",
   "T151.422.11.351.00": "2026-12-20T15:08+03:00",
   "T1514221135100": "2026-12-20T14:37+03:00",
+  "~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:30+03:00",
   "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:25+03:00"
  },
  "ev_arama_islenen": {
@@ -254,6 +255,14 @@
   "ara|T1514221135100|teknosa": "2026-12-20T14:35:49+03:00",
   "ara|T1514221135100|trendyol": "2026-12-20T14:34:36+03:00",
   "ara|T1514221135100|vatan": "2026-12-20T14:36:29+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|amazon": "2026-12-21T07:28:48+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|hepsiburada": "2026-12-21T07:28:32+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|mediamarkt": "2026-12-21T07:29:26+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|n11": "2026-12-21T07:28:58+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|pttavm": "2026-12-21T07:29:05+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|teknosa": "2026-12-21T07:29:16+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|trendyol": "2026-12-21T07:28:40+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|vatan": "2026-12-21T07:29:34+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|amazon": "2026-12-20T16:15:02+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|beymen": "2026-12-20T16:16:09+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|hepsiburada": "2026-12-20T16:14:45+03:00",
@@ -271,6 +280,7 @@
   "bing|MLE.41910.LBV": "2026-12-20T15:11:42+03:00",
   "bing|MSM6M974": "2026-12-20T15:05:13+03:00",
   "bing|T151.422.11.351.00": "2026-12-20T15:05:07+03:00",
+  "bing|~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:28:23+03:00",
   "bing|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:14:35+03:00",
   "web|55OLED810": "2026-12-20T15:03:59+03:00",
   "web|910-007562": "2026-12-20T15:04:06+03:00",
@@ -279,9 +289,13 @@
   "web|MLE.41910.LBV": "2026-12-20T15:04:13+03:00",
   "web|MSM6M974": "2026-12-20T15:03:46+03:00",
   "web|T151.422.11.351.00": "2026-12-20T15:03:39+03:00",
+  "web|~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:28:16+03:00",
   "web|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:14:28+03:00"
  },
  "ev_uyarildi": false,
+ "gorsel_aday": {
+  "~FELES TOZSUZ KEDI KUMU": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-20-litre-p-824167816"
+ },
  "kaynak": {
   "55OLED810": {
    "cozulen": {
@@ -1807,7 +1821,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-21T07:29+03:00",
+ "last_check": "2026-12-21T07:30+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1846,6 +1860,16 @@
    "store": "hepsiburada.com",
    "title": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol",
    "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+  },
+  "001b1b5c70": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "001b1b5c70",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "web araması",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/ADET-FELES-TOZSUZ-KEDİ-POŞET/dp/B0DFZR8VDP"
   },
   "00939c3c7a": {
    "added": "2026-12-15T11:21+03:00",
@@ -3629,6 +3653,16 @@
    "title": "MX Master 4 Siyah Kablosuz Performans Mouse 910-007562",
    "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093"
   },
+  "351a1c5b33": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "351a1c5b33",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/feles-ultra-light-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-8-lt-p-1402651090"
+  },
   "35b150a474": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 0,
@@ -3777,6 +3811,16 @@
    "store": "hepsiburada.com",
    "title": "Salomon Supercross 4 Gtx Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-pm-HBC0000MZ74U5"
+  },
+  "36ec042c1a": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "36ec042c1a",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "web araması",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/feles/aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-385586610"
   },
   "387a5647ff": {
    "added": "2026-12-14T02:36+03:00",
@@ -4087,6 +4131,16 @@
    "store": "hepsiburada.com",
    "title": "Salomon Supercross 4 GTX Erkek Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/salomon-supercross-4-gtx-erkek-kosu-ayakkabisi-l41731600-p-HBCV00002QU5DA"
+  },
+  "3e1e4e307f": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "3e1e4e307f",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K"
   },
   "3ef4e7e28a": {
    "added": "2026-12-13T20:52+03:00",
@@ -4559,6 +4613,16 @@
    "store": "n11.com",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285?magaza=dalkilicspor"
   },
+  "45c36a6644": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "45c36a6644",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-p-1413790113"
+  },
   "462e420cb8": {
    "added": "2026-12-13T16:25+03:00",
    "cand_count": 0,
@@ -4591,6 +4655,16 @@
    "store": "idefix.com",
    "title": "Bosch MSM6M974 Serie İnox Blender Seti",
    "url": "https://www.idefix.com/bosch-msm6m974-serie-inox-blender-seti-p-19771086?vendorId=6896"
+  },
+  "4682d578e7": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "4682d578e7",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/feles-tozsuz-kedi-kumu-40-lt-kokusuz-topaklasan-ozelligi-ile-alerjik-kediler-icin-ideal-pm-HBC00006AC94X"
   },
   "4a564f7423": {
    "added": "2026-12-20T15:05+03:00",
@@ -4641,6 +4715,16 @@
    "status": "pasif",
    "store": "leafshave.com",
    "url": "https://leafshave.com/collections/leaf-two-razor-collection"
+  },
+  "4af595534e": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "4af595534e",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/feles-tozsuz-topaklasan-kedi-kumu-4-x-10-l-52923558"
   },
   "4b248a1395": {
    "added": "2026-12-20T15:53+03:00",
@@ -5154,6 +5238,26 @@
    "title": "Casıo A700W-1ADF Unisex Kol",
    "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T"
   },
+  "5c536ce0ba": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "5c536ce0ba",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "web araması",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-30-litre-p-824178175"
+  },
+  "5c59d82bfc": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "5c59d82bfc",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/feles-tozsuz-kedi-kumu-poset-3-x-10-l-59086457"
+  },
   "5e0c05e282": {
    "added": "2026-12-13T23:05+03:00",
    "confirmed_price": null,
@@ -5606,6 +5710,16 @@
    "title": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı",
    "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A"
   },
+  "6c2bf5e043": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "6c2bf5e043",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-116603251"
+  },
   "6c78ce9371": {
    "added": "2026-12-20T16:25+03:00",
    "ev": true,
@@ -5738,6 +5852,16 @@
    "store": "n11.com",
    "title": "Logitech 910-007562 Mx Master 4 Siyah Şarjlı Sessiz Kablosuz Mouse Diğer Çokrenkli Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-diger-145788828"
+  },
+  "73dcc6fd98": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "73dcc6fd98",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/feles-tozsuz-kedi-kumu-2-adet-tamamen-dogal-aktif-karbonlu-10-lt-pm-HBC00006W0SF0"
   },
   "73e6ea99dc": {
    "added": "2026-12-12T23:51+03:00",
@@ -8727,6 +8851,16 @@
    "title": "Erkekler İçin The North Face Clyffe Mıd Insulated Wp Siyah Ayakkabı Yalıtımlı ve Dayanıklı",
    "url": "https://www.hepsiburada.com/erkekler-icin-the-north-face-clyffe-mid-insulated-wp-siyah-ayakkabi-yalitimli-ve-dayanikli-nf0a8d8xkx71-p-HBCV0000A3F4W9"
   },
+  "b5a28a8cd3": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "b5a28a8cd3",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "web araması",
+   "status": "approved",
+   "store": "trendyol.com",
+   "url": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-20-litre-p-824167816"
+  },
   "b73527c42d": {
    "added": "2026-12-13T23:04+03:00",
    "cand_count": 1,
@@ -8912,6 +9046,16 @@
    "title": "Casio A700W-1ADF Erkek Kol Saati Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=friend-watch"
   },
+  "c0ee60678e": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "c0ee60678e",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "n11.com",
+   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081"
+  },
   "c206dd7dba": {
    "added": "2026-12-13T23:05+03:00",
    "id": "c206dd7dba",
@@ -9031,6 +9175,16 @@
    "title": "Salomon Supercross 4 Gtx Siyah Erkek Gore-Tex Koşu Ayakkabısı",
    "url": "https://www.hepsiburada.com/supercross-4-gtx-siyah-erkek-gore-tex-kosu-ayakkabisi-l41731600-pm-HBC0000GY5WL8"
   },
+  "c3a9d32090": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "c3a9d32090",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980"
+  },
   "c3c3850607": {
    "added": "2026-12-13T20:52+03:00",
    "cand_count": 0,
@@ -9066,6 +9220,16 @@
    "store": "idefix.com",
    "title": "Salomon Supercross 4 Gtx Erkek Siyah Koşu & Antrenman Ayakkabı L41731600",
    "url": "https://www.idefix.com/salomon-supercross-4-gtx-erkek-siyah-kosu-antrenman-ayakkabi-l41731600-p-1001473"
+  },
+  "c419918eb3": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "c419918eb3",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/feles-tozsuz-kedi-kumu-4-adet-tamamen-dogal-aktif-karbonlu-10-lt-pm-HBC00006W0SWG"
   },
   "c487084b40": {
    "added": "2026-12-13T21:54+03:00",
@@ -9574,6 +9738,16 @@
    "title": "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600",
    "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-pm-HBC0000ED4WDH"
   },
+  "d1e5cb4523": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "d1e5cb4523",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Feles-100-Tozsuz-Kedi-Laboratuvar-Onayl%C4%B1/dp/B0HR9P18CW"
+  },
   "d20bae478a": {
    "added": "2026-12-13T18:57+03:00",
    "cand_count": 0,
@@ -9610,6 +9784,16 @@
    "store": "n11.com",
    "title": "Philips 55OLED810/12 4K Ultra HD 55\" 139 Ekran Uydu Alıcılı Google Smart OLED TV Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup"
+  },
+  "d2bb290969": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "d2bb290969",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY"
   },
   "d336f45857": {
    "added": "2026-12-13T18:03+03:00",
@@ -9957,6 +10141,16 @@
    "title": "The North Face Clyffe Mıd Insulated Wp Erkek Trekking Bot Ve Ayakkabısı Nf0a8d8xkx71 Siyah 40 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-138263285"
   },
+  "dd0b3afaa7": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "dd0b3afaa7",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "pttavm.com",
+   "url": "https://www.pttavm.com/feles-aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-1408985043"
+  },
   "dd125d4097": {
    "added": "2026-12-14T02:42+03:00",
    "cand_count": 0,
@@ -10016,6 +10210,16 @@
    "status": "pasif",
    "store": "idefix.com",
    "url": "https://www.idefix.com/tissot-prc100-solar-bayan-kol-saati-t1518221135100-p-34588091"
+  },
+  "e26426e574": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "e26426e574",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "web araması",
+   "status": "approved",
+   "store": "hepsiburada.com",
+   "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu10-lt-pm-HBC000058WA3Z"
   },
   "e2a4b3aa34": {
    "added": "2026-12-19T22:42+03:00",
@@ -10264,6 +10468,16 @@
    "status": "pasif",
    "store": "idefix.com",
    "url": "https://www.idefix.com/mosso-chrome-edition-29-jant-20k-hdisk-11-vites-silver-chrome-p-28602113"
+  },
+  "ea3270f242": {
+   "added": "2026-12-21T07:30+03:00",
+   "ev": true,
+   "id": "ea3270f242",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "amazon.com.tr",
+   "url": "https://www.amazon.com.tr/Feles-Kedi-Kumu-100-Tozsuz/dp/B0HR9RWP6C"
   },
   "eab0c61d15": {
    "added": "2026-12-12T23:51+03:00",
