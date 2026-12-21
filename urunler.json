@@ -1,6 +1,10 @@
 {
  "urunler": [
   {
+   "model_kodu": "~FELES TOZSUZ KEDI KUMU",
+   "ad": "feles tozsuz kedi kumu"
+  },
+  {
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "model_kodu": "MSM6M974",
    "barkod": "4242005561582",
@@ -34,10 +38,6 @@
   {
    "model_kodu": "T151.422.11.351.00",
    "ad": "tissot solar"
-  },
-  {
-   "model_kodu": "~FELES TOZSUZ KEDI KUMU",
-   "ad": "feles tozsuz kedi kumu"
   },
   {
    "model_kodu": "~STERILISA AIR",
