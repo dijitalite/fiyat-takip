@@ -31,7 +31,12 @@ object Okuma {
         "currently unavailable", "geçici olarak temin edilemiyor")
     val OUT_OF_STOCK_NEAR_TITLE = listOf("stokta yok", "tükendi", "stokta bulunmamaktadır", "stoklarımızda bulunmamaktadır",
         "gelince haber ver", "stoğa girince haber ver", "stoklara girince haber ver",
-        "stok gelince haber ver", "temin edilemiyor", "satışa kapalı")
+        "stok gelince haber ver", "temin edilemiyor", "satışa kapalı",
+        "stoklarımızda kalmamıştır", "stokta kalmamıştır", "stokta kalmadı", "stoklarda kalmadı", "tükenmiştir",
+        "stok dışı", "stokta mevcut değil", "ürün stokta değil", "gelince bildir", "gelince haberdar ol",
+        "out of stock", "sold out")
+    /** "stok(lar)ımızda / stokta … kalmamış / kalmadı / yok / bulunmuyor" kalıbı (ifade sitesine göre değişiyor) */
+    private val STOK_YOK_RX = Metin.rx("sto(?:k|ğ)\\p{L}{0,12}\\s+(?:\\p{L}+\\s+){0,2}(?:kalmamış|kalmadı|yok\\b|bulunmuyor|bulunmamakta|tükendi)")
 
     fun outOfStock(text: String, title: String, code: String): String? {
         val low = Metin.kucuk(text)
@@ -41,7 +46,8 @@ object Okuma {
         if (anchors.isEmpty()) return null
         val start = anchors.min()
         val window = low.substring(start, minOf(low.length, start + 1200))
-        return OUT_OF_STOCK_NEAR_TITLE.firstOrNull { it in window }
+        OUT_OF_STOCK_NEAR_TITLE.firstOrNull { it in window }?.let { return it }
+        return STOK_YOK_RX.matcher(window).let { if (it.find()) it.group(0) else null }
     }
 
     private val TOKEN = rx("[0-9a-zçğıöşü]+")

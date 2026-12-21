@@ -119,24 +119,8 @@ class AlarmEkrani : Activity() {
         setContentView(kok)
     }
 
-    private fun sesCal() {
-        try {
-            // Alarm ses seviyesinde çalar: bildirim sesi kısık ya da kapalı olsa da duyulur.
-            calar = MediaPlayer().apply {
-                setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ALARM)
-                    .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build())
-                setDataSource(this@AlarmEkrani, Uri.parse("android.resource://$packageName/${R.raw.hedef_sesi}"))
-                prepare()
-                var kalan = 4
-                setOnCompletionListener { if (--kalan > 0) it.start() }
-                start()
-            }
-        } catch (e: Exception) {}
-        try {
-            val v = getSystemService(Vibrator::class.java)
-            v?.vibrate(VibrationEffect.createWaveform(longArrayOf(0, 300, 150, 300, 150, 600, 800), -1))
-        } catch (e: Exception) {}
-    }
+    /** Ses bildirimin kendisinden gelir (telefonda seçtiğin ses); bu ekran ayrıca ses çalmaz. */
+    private fun sesCal() {}
 
     private fun sesDurdur() { try { calar?.stop(); calar?.release() } catch (e: Exception) {}; calar = null }
     override fun onDestroy() { sesDurdur(); super.onDestroy() }

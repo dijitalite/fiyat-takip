@@ -52,7 +52,7 @@ class TakipServisi : Service() {
         const val KANAL = "takip"
         const val TUR = "com.dijitalite.fiyattakip.TUR"
         const val YENILE = "com.dijitalite.fiyattakip.YENILE"
-        const val HEDEF_KANAL = "hedef_fiyat"
+        const val HEDEF_KANAL = "hedef_fiyat_2"   // v4.2: uygulamanın kendi sesi kaldırıldı, telefonun seçtiğin sesi çalar
         const val BILDIRIM_NO = 7
         private val gunluk = ArrayDeque<String>()
         var sonTur: String = "henüz yok"

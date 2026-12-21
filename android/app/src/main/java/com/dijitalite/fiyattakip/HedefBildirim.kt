@@ -10,18 +10,16 @@ import android.media.AudioAttributes
 import android.net.Uri
 import android.os.Build
 
-/** Hedef fiyat bildirimi: kendine özel ses (res/raw/hedef_sesi.ogg) ile, ayrı bir bildirim kanalında.
- *  Sesi Android'in kanal ayarlarından istediğin sesle değiştirebilirsin. */
+/** Hedef fiyat / fiyat düştü bildirimi, ayrı bir bildirim kanalında. Uygulamanın kendi sesi YOK:
+ *  telefonun bildirim sesi çalar; sesi Android'in bu kanala ait ayarından sen seçersin. */
 fun hedefKanaliOlustur(ctx: Context) {
     if (Build.VERSION.SDK_INT < 26) return
     val nm = ctx.getSystemService(NotificationManager::class.java)
+    // Eski kanalın (uygulamanın kendi sesiyle kurulmuştu) sesi değiştirilemez: kanal silinir
+    try { nm.deleteNotificationChannel("hedef_fiyat") } catch (e: Exception) {}
     if (nm.getNotificationChannel(TakipServisi.HEDEF_KANAL) != null) return
-    val ses = Uri.parse("android.resource://${ctx.packageName}/${R.raw.hedef_sesi}")
-    val k = NotificationChannel(TakipServisi.HEDEF_KANAL, "Hedef fiyat uyarısı", NotificationManager.IMPORTANCE_HIGH).apply {
-        description = "Bir ürün hedef fiyatına indiğinde çalar"
-        setSound(ses, AudioAttributes.Builder()
-            .setUsage(AudioAttributes.USAGE_NOTIFICATION)
-            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build())
+    val k = NotificationChannel(TakipServisi.HEDEF_KANAL, "Fiyat uyarısı", NotificationManager.IMPORTANCE_HIGH).apply {
+        description = "Fiyat hedefe indiğinde ya da düştüğünde. Sesi buradan seçebilirsin."
         enableVibration(true)
         vibrationPattern = longArrayOf(0, 180, 120, 180, 120, 400)
         enableLights(true)
