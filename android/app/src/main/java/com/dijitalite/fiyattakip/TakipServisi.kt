@@ -290,6 +290,7 @@ class TakipServisi : Service() {
                 else -> "fiyat"
             }
             sayac[tur] = (sayac[tur] ?: 0) + 1
+            Tanilama.ekle(id, url, ham)
             toplam = maxOf(toplam, yapilan.size + kuyruk.size)
             turDurumu = "${yapilan.size}/$toplam sayfa"
             bildirimGuncelle("Okunuyor ${yapilan.size}/$toplam")
@@ -340,6 +341,12 @@ class TakipServisi : Service() {
             if (m.hatalar.isNotEmpty()) {
                 m.hatalar.takeLast(3).forEach { kayit("Atlanan hata: $it") }
                 m.hatalar.clear()
+            }
+            Tanilama.turBitti(this)
+            // Günde bir yeni sürüm denetimi: varsa indirilir, kurulum onayı bildirimle gelir
+            if (System.currentTimeMillis() - ayar.sonGuncellemeDenetimi > 24 * 3_600_000L) {
+                ayar.sonGuncellemeDenetimi = System.currentTimeMillis()
+                try { Guncelleme.denetleVeKur(this) } catch (e: Exception) {}
             }
             ana.post {
                 if (no != turNo) return@post

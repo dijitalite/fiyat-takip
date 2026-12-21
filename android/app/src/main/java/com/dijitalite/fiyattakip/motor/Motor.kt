@@ -68,6 +68,13 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
         fun listingId(url: String) = Metin.sha1(url).take(10)
 
+        /** Ürünün sistemdeki kimliği: model kodu; numara/beden varsa "KOD@42" (aynı ayakkabının
+         *  farklı numaraları ayrı ürün olarak izlenir). */
+        fun anahtar(kod: String, numara: String?): String {
+            val n = Numara.sade(numara ?: "")
+            return if (n.isEmpty()) kod else "$kod@$n"
+        }
+
         fun hoursSince(ts: String?): Double = Metin.saatOnce(ts)
     }
 
@@ -118,7 +125,11 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             if (u["hedef_fiyat"] == "" || (u["hedef_fiyat"] as? Number)?.toDouble() == 0.0) u["hedef_fiyat"] = null
             if (u.s("model_kodu").isEmpty()) continue
             if (dogru(u["barkod"])) u["barkod"] = Fiyat.pyStr(u["barkod"]).trim()
-            p[u.s("model_kodu")] = u
+            u["numara"] = Numara.sade(u.s("numara"))
+            if (u.s("numara").isEmpty()) u.remove("numara")
+            val key = anahtar(u.s("model_kodu"), u.s("numara"))
+            u["_anahtar"] = key
+            p[key] = u
         }
         products = p
     }
@@ -164,6 +175,9 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     private fun allListings(): List<Obj> = listings().values.mapNotNull { it.asObj() }
 
     private fun now() = Metin.dakika()
+
+    /** Ürün kimliğinden (KOD@42) arama ve eşleştirmede kullanılan model kodu */
+    fun kodOf(key: String): String = products[key]?.s("model_kodu") ?: key.substringBefore('@')
 
     fun isExcluded(p: Map<String, Any?>, url: String): Boolean {
         for (x0 in p.l("haric_magazalar") ?: emptyList()) {
@@ -246,7 +260,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             val changed = prev == null || Math.abs((prev.d("fiyat") ?: 0.0) - fiyat) > 0.009 || prev["stokta"] != stokta ||
                 hoursSince(prev.s("zaman")) > HISTORY_KEEPALIVE_H
             if (changed) {
-                yeniGecmis.add(obj("zaman" to stamp, "urun" to p.s("model_kodu"), "magaza" to l.s("store"), "satici" to o.s("satici"),
+                yeniGecmis.add(obj("zaman" to stamp, "urun" to l.s("product"), "magaza" to l.s("store"), "satici" to o.s("satici"),
                     "fiyat" to String.format(java.util.Locale.US, "%.2f", fiyat), "stokta" to (if (stokta) "1" else "0"), "url" to l.s("url")))
                 last[key] = obj("fiyat" to fiyat, "stokta" to stokta, "zaman" to stamp)
             }
@@ -331,7 +345,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val p = products[l.s("product")] ?: return
         val why = alertBlocked(l, p, ev)
         if (why != null) return
-        uyar(UyariBilgisi(ev.kind, p.s("model_kodu"), p.s("ad").ifEmpty { p.s("model_kodu") }, ev.new, ev.old,
+        val ad = p.s("ad").ifEmpty { p.s("model_kodu") } + (p.s("numara").let { if (it.isEmpty()) "" else " · $it numara" })
+        uyar(UyariBilgisi(ev.kind, p.s("_anahtar"), ad, ev.new, ev.old,
             p.d("hedef_fiyat")?.takeIf { it != 0.0 }, l.s("store"), ev.seller, l.s("url"), ev.suspicious && med != null))
     }
 
@@ -535,7 +550,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                         }
                         f
                     }
-                    rid.startsWith("ara|") || rid.startsWith("arak|") -> linksFromSearch(raw, store, code)
+                    rid.startsWith("ara|") || rid.startsWith("arak|") -> linksFromSearch(raw, store, kodOf(code))
                     else -> linksByName(raw, store, p)
                 }
                 for (url in found) {
@@ -591,7 +606,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                     val (_, code, site) = rid.split("|", limit = 3)
                     val rxs = KAYNAK_SITELERI[site]?.second ?: continue
                     val hits = ddgTargets(raw).map { it.split("?")[0] }.filter { u ->
-                        rxs.bulur(u) && Fiyat.codeRegex(code).bulur(Metin.buyuk(u).replace("-", " "))
+                        rxs.bulur(u) && Fiyat.codeRegex(kodOf(code)).bulur(Metin.buyuk(u).replace("-", " "))
                     }
                     if (hits.isNotEmpty()) st.alt("kaynak_sayfa").alt(code)[site] = hits[0]
                     continue
@@ -647,12 +662,12 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 if (pages.isNullOrEmpty()) {
                     var c = pagesCache.o(code) ?: obj()
                     if ((c.l("pages") ?: emptyList()).isEmpty() || hoursSince(c.s("ts")) >= AKAKCE_FIND_EVERY_H) {
-                        c = try { obj("ts" to now(), "pages" to Akakce.findPages(code, g, p.s("ad"))) } catch (e: Exception) { obj() }
+                        c = try { obj("ts" to now(), "pages" to Akakce.findPages(kodOf(code), g, p.s("ad"))) } catch (e: Exception) { obj() }
                         pagesCache[code] = c
                     }
                     pages = c.l("pages")?.map { Fiyat.pyStr(it) } ?: emptyList()
                 }
-                val offers = try { Akakce.akakceOffers(code, p, g, pages) } catch (e: Exception) { continue }
+                val offers = try { Akakce.akakceOffers(kodOf(code), p, g, pages) } catch (e: Exception) { continue }
                 val known = allListings().map { it.s("url") }.toMutableSet()
                 val resolved = k.o("cozulen") ?: obj()
                 val rows = ArrayList<Any?>()
@@ -688,24 +703,25 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val done = st.alt("ev_arama")
         val tasks = ArrayList<Obj>()
         for ((code, p) in products) {
-            val q = queryOf(code)
-            val webQ = if (!code.startsWith("~")) "\"$q\" fiyat" else "$q fiyat"
-            val bingQ = (if (!code.startsWith("~")) "$q ${brandOf(p)} fiyat" else "$q fiyat").replace("  ", " ")
+            val kod = p.s("model_kodu")
+            val q = queryOf(kod)
+            val webQ = if (!kod.startsWith("~")) "\"$q\" fiyat" else "$q fiyat"
+            val bingQ = (if (!kod.startsWith("~")) "$q ${brandOf(p)} fiyat" else "$q fiyat").replace("  ", " ")
             for ((eng, url) in listOf("web" to "https://html.duckduckgo.com/html/?q=" + Metin.quote(webQ),
                                       "bing" to "https://www.bing.com/search?q=" + Metin.quote(bingQ) + "&setlang=tr&cc=TR&mkt=tr-TR")) {
                 val wts = st.o("ev_arama_islenen")?.s("$eng|$code") ?: ""
                 if (wts.isEmpty() || hoursSince(wts) >= ARAMA_EVERY_H)
-                    tasks.add(obj("id" to "$eng|$code", "url" to url, "urun" to code, "magaza" to eng, "aranan" to searchTokens(code)))
+                    tasks.add(obj("id" to "$eng|$code", "url" to url, "urun" to code, "magaza" to eng, "aranan" to searchTokens(kod)))
             }
             val ts = done.s(code)
             if (ts.isNotEmpty() && hoursSince(ts) < ARAMA_EVERY_H) continue
             for ((name, v) in PAZARYERLERI) {
                 val tpl = v.first
-                tasks.add(obj("id" to "ara|$code|$name", "url" to tpl.replace("{q}", Metin.quote(q)), "urun" to code, "magaza" to name, "aranan" to searchTokens(code)))
-                if (code.startsWith("~")) continue
-                val flat = Fiyat.normCode(code)
-                if (flat != Metin.buyuk(code).replace(" ", ""))
-                    tasks.add(obj("id" to "arak|$code|$name", "url" to tpl.replace("{q}", Metin.quote(flat)), "urun" to code, "magaza" to name, "aranan" to searchTokens(code)))
+                tasks.add(obj("id" to "ara|$code|$name", "url" to tpl.replace("{q}", Metin.quote(q)), "urun" to code, "magaza" to name, "aranan" to searchTokens(kod)))
+                if (kod.startsWith("~")) continue
+                val flat = Fiyat.normCode(kod)
+                if (flat != Metin.buyuk(kod).replace(" ", ""))
+                    tasks.add(obj("id" to "arak|$code|$name", "url" to tpl.replace("{q}", Metin.quote(flat)), "urun" to code, "magaza" to name, "aranan" to searchTokens(kod)))
                 val ad = nameQuery(p)
                 if (ad.isNotEmpty())
                     tasks.add(obj("id" to "aran|$code|$name", "url" to tpl.replace("{q}", Metin.quote(ad)), "urun" to code, "magaza" to name, "aranan" to nameTokens(ad)))
@@ -723,8 +739,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 val url = p.o("kaynak_sayfalari")?.s(site)?.ifEmpty { null } ?: pages.o(code)?.s(site)?.ifEmpty { null }
                 if (url == null) {
                     if (hoursSince(st.o("kaynak_islenen")?.s("kara|$code|$site")) < ARAMA_EVERY_H) continue
-                    tasks.add(obj("id" to "kara|$code|$site", "url" to v.first.replace("{q}", Metin.quote(code)), "urun" to code,
-                        "magaza" to site, "aranan" to searchTokens(code)))
+                    tasks.add(obj("id" to "kara|$code|$site", "url" to v.first.replace("{q}", Metin.quote(kodOf(code))), "urun" to code,
+                        "magaza" to site, "aranan" to searchTokens(kodOf(code))))
                     continue
                 }
                 val ts = read.s("$code|$site")
@@ -793,7 +809,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
     fun listingStatus(l: Map<String, Any?>, p: Map<String, Any?>): String = when {
         l.s("status") == "excluded" || isExcluded(p, l.s("url")) -> "hariç"
-        dogru(l["mismatch"]) -> "eşleşmiyor"
+        dogru(l["mismatch"]) -> if (l.s("match").startsWith("numara doğrulanamadı")) "numara doğrulanamadı" else "eşleşmiyor"
         l.i("fail_count") >= 1 -> "okunamıyor"
         dogru(l["offers"]) && hoursSince(l.s("last_seen")) > STALE_HOURS -> "eski veri"
         !dogru(l["offers"]) -> if (dogru(l["ev"])) "ev cihazı bekleniyor" else "bekliyor"
@@ -803,7 +819,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     fun comparison(p: Map<String, Any?>, tekil: Boolean = true): List<Row> {
         var rows = ArrayList<Row>()
         for (l in allListings()) {
-            if (l.s("product") != p.s("model_kodu") || l.s("status") == "pasif") continue
+            if (l.s("product") != p.s("_anahtar") || l.s("status") == "pasif") continue
             val status = listingStatus(l, p)
             val seen = l.s("last_seen")
             val offers = l.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()
@@ -824,7 +840,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             }
         }
         val order = mapOf("izleniyor" to 0, "çok ucuz (aksesuar olabilir)" to 1, "eski veri" to 2, "bekliyor" to 1,
-            "ev cihazı bekleniyor" to 1, "okunamıyor" to 2, "eşleşmiyor" to 3, "hariç" to 4)
+            "ev cihazı bekleniyor" to 1, "okunamıyor" to 2, "numara doğrulanamadı" to 3, "eşleşmiyor" to 3, "hariç" to 4)
         rows = ArrayList(rows.sortedWith(compareBy<Row>({ order[it.status] ?: 9 }, { it.inStock != true }, { if (it.price != null && it.price != 0.0) it.price else 1e18 })))
         if (tekil) {
             val seen = HashSet<Pair<String, Boolean>>(); val kept = ArrayList<Row>()
@@ -903,7 +919,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     }
 
     fun productImage(p: Map<String, Any?>, best: Row?): String {
-        val code = p.s("model_kodu")
+        val code = p.s("_anahtar")
         val owners = HashMap<String, MutableSet<String>>()
         for (x in allListings()) if (x.s("image").isNotEmpty()) owners.getOrPut(x.s("image")) { HashSet() }.add(x.s("product"))
         fun good(img: String) = img.isNotEmpty() && (owners[img]?.size ?: 1) <= 1
@@ -917,7 +933,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
     fun availability(p: Map<String, Any?>, best: Row?): Pair<String, String> {
         if (best != null) return "var" to ""
-        val code = p.s("model_kodu")
+        val code = p.s("_anahtar")
         val done = st.o("ev_arama_islenen") ?: obj()
         val searched = code in (st.o("ev_arama") ?: obj()) && "web|$code" in done && "bing|$code" in done
         if (!searched) return "araniyor" to "Mağazalar aranıyor"
@@ -961,7 +977,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             }
             val (durum, uyari) = availability(p, best)
             out.add(obj(
-                "kod" to p.s("model_kodu"), "ad" to p.s("ad"),
+                "kod" to p.s("_anahtar"), "ad" to p.s("ad"), "numara" to p["numara"],
                 "hedef" to p.d("hedef_fiyat")?.takeIf { it != 0.0 },
                 "en_dusuk" to best?.price, "en_dusuk_magaza" to (best?.store ?: ""),
                 "resim" to productImage(p, best), "durum" to durum, "uyari" to uyari, "gecmis" to gecmis,

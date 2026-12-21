@@ -113,18 +113,10 @@ class MainActivity : Activity() {
         }
         baslik.addView(noktalar)
         sutun.addView(baslik)
-        val surum = try { packageManager.getPackageInfo(packageName, 0).versionName } catch (e: Exception) { "?" }
-        sutun.addView(etiket("sağa-sola kaydırarak Ürünler ↔ Ayarlar  ·  sürüm $surum", 11f).apply {
-            setPadding(dp(18), 0, dp(18), dp(8))
-        })
-        guncellemeSerit = etiket("", 13f, BG, true).apply {
-            background = yuvarlak(ORANGE, null, 10)
-            setPadding(dp(14), dp(10), dp(14), dp(10))
-            visibility = android.view.View.GONE
-        }
-        sutun.addView(guncellemeSerit, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply {
-            setMargins(dp(14), 0, dp(14), dp(8))
-        })
+        baslikSatiri = baslik
+        ustBosluk = android.view.View(this)
+        sutun.addView(ustBosluk, LinearLayout.LayoutParams(MATCH_PARENT, dp(14)))
+
         sayfaKap = android.widget.FrameLayout(this)
         sutun.addView(sayfaKap, LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
         kok.addView(sutun)
@@ -156,15 +148,18 @@ class MainActivity : Activity() {
             requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
         }
         sayfaGit(0, animasyon = false)
+        try { getSystemService(android.app.NotificationManager::class.java).cancel(77) } catch (e: Exception) {}
         ilkAcilis()
     }
 
-    private lateinit var guncellemeSerit: TextView
+    private lateinit var baslikSatiri: LinearLayout
+    private lateinit var ustBosluk: android.view.View
 
     /** Uygulama açılınca: eski sistemden veri aktarımı (bir kez), takibin çalıştığından emin olma,
      *  yeni sürüm denetimi (12 saatte bir). */
     private fun ilkAcilis() {
         if (ayar.eskiSistemVar && !ayar.aktarimYapildi && !MotorKap.veriVar(this)) {
+            fiyatDurum.visibility = android.view.View.VISIBLE
             fiyatDurum.text = "Eski sistemdeki ürünlerin, mağazaların ve fiyat geçmişin bu telefona aktarılıyor…"
             thread {
                 try {
@@ -174,12 +169,15 @@ class MainActivity : Activity() {
                         fiyatlariYukle()
                     }
                 } catch (e: Exception) {
-                    runOnUiThread { fiyatDurum.text = "Eski veriler aktarılamadı: ${e.message}. Ayarlar'dan yeniden deneyebilirsin." }
+                    runOnUiThread { fiyatDurum.text = "Eski veriler aktarılamadı: ${e.message}. Uygulama bir sonraki açılışta yeniden deneyecek." }
                 }
             }
         }
         if (ayar.calissin && !TakipServisi.turSuruyorMu && !servisCalisiyor()) TakipServisi.baslat(this)
-        if (System.currentTimeMillis() - ayar.sonGuncellemeDenetimi > 12 * 3_600_000L) guncellemeDenetle(sessiz = true)
+        if (System.currentTimeMillis() - ayar.sonGuncellemeDenetimi > 3 * 3_600_000L) {
+            ayar.sonGuncellemeDenetimi = System.currentTimeMillis()
+            thread { Guncelleme.denetleVeKur(this) }
+        }
     }
 
     @Suppress("DEPRECATION")
@@ -188,21 +186,6 @@ class MainActivity : Activity() {
             .any { it.service.className == TakipServisi::class.java.name }
     } catch (e: Exception) { false }
 
-    private fun guncellemeDenetle(sessiz: Boolean) {
-        thread {
-            val s = Guncelleme.denetle(this)
-            ayar.sonGuncellemeDenetimi = System.currentTimeMillis()
-            runOnUiThread {
-                if (s != null) {
-                    guncellemeSerit.text = "Yeni sürüm var (${s.ad}). İndirmek için dokun."
-                    guncellemeSerit.visibility = android.view.View.VISIBLE
-                    guncellemeSerit.setOnClickListener {
-                        try { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(s.indir))) } catch (e: Exception) {}
-                    }
-                } else if (!sessiz) Toast.makeText(this, "Uygulama güncel.", Toast.LENGTH_SHORT).show()
-            }
-        }
-    }
 
     override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean {
         if (!pencereAcik && !Izgara.surukleniyor) jest.onTouchEvent(ev)
@@ -234,8 +217,10 @@ class MainActivity : Activity() {
                    else (ayarGorunumu ?: kaydirma(ayarlarKur()).also { ayarGorunumu = it })
         val yon = if (n > sayfa) 1 else -1
         sayfa = n
-        baslikYazi.text = if (n == 0) "Ürünler" else "Ayarlar"
-        noktalar.text = if (n == 0) "●  ○" else "○  ●"
+        baslikYazi.text = "Ayarlar"
+        noktalar.text = "○  ●"
+        baslikSatiri.visibility = if (n == 0) android.view.View.GONE else android.view.View.VISIBLE
+        ustBosluk.visibility = if (n == 0) android.view.View.VISIBLE else android.view.View.GONE
         ekleDugme.visibility = if (n == 0 && detay == null) android.view.View.VISIBLE else android.view.View.GONE
         if (eski === yeni) return
         (yeni.parent as? android.view.ViewGroup)?.removeView(yeni)
@@ -249,127 +234,134 @@ class MainActivity : Activity() {
         if (n == 0) fiyatlariYukle() else durumYaz()
     }
 
+    private val izinYenile = ArrayList<() -> Unit>()
+
+    /** İzin satırı: solda ad, sağda ✓ (verilmiş) ya da "İzin ver" düğmesi */
+    private fun izinSatiri(kap: LinearLayout, ad: String, verilmis: () -> Boolean, iste: () -> Unit) {
+        val satir = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+            setPadding(0, dp(6), 0, dp(6))
+        }
+        satir.addView(etiket(ad, 14f, TEXT), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        val sag = etiket("", 13f, BG, true).apply { gravity = Gravity.CENTER; setPadding(dp(12), dp(6), dp(12), dp(6)) }
+        satir.addView(sag)
+        val guncelle = {
+            if (verilmis()) {
+                sag.text = "✓"; sag.setTextColor(YESIL2); sag.background = null; sag.setOnClickListener(null)
+            } else {
+                sag.text = "İzin ver"; sag.setTextColor(BG); sag.background = yuvarlak(ORANGE, null, 10)
+                sag.setOnClickListener { iste() }
+            }
+        }
+        guncelle()
+        izinYenile.add(guncelle)
+        kap.ekle(satir, 4)
+    }
+
+    private fun bildirimIzniVar(): Boolean = Build.VERSION.SDK_INT < 33 ||
+        checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == android.content.pm.PackageManager.PERMISSION_GRANTED
+
     private fun ayarlarKur(): LinearLayout {
         val kok = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        kok.addView(etiket("Mağazaları ve pazaryerlerini (Hepsiburada, Trendyol, Amazon…) senin internetinden, telefonun " +
-                "tarayıcı motoruyla okur. Her şey bu telefonda çalışır; hesap, sunucu ya da başka bir uygulama gerekmez. " +
-                "Fiyat düşünce telefon tam ekran ve sesli uyarır.", 13f))
+        izinYenile.clear()
 
-        // Tarama sıklığı
+        // Takip: durum, aralık, aç/kapa
         val k1 = kart()
-        k1.addView(etiket("Tarama", 15f, TEXT, true))
-        k1.ekle(etiket("Kaç dakikada bir taransın"), 10)
-        val kAralik = kutu(ayar.aralikDk.toString(), sayi = true); k1.ekle(kAralik, 4)
-        k1.ekle(etiket("Ürünler ekranını aşağı çekersen tarama hemen başlar; sonraki tarama bu süre kadar sonra yapılır.", 11f), 6)
-        val kaydet = Button(this).apply {
-            text = "Kaydet"; setTextColor(TEXT); isAllCaps = false
-            background = yuvarlak(CARD2, LINE, 10)
-            setOnClickListener {
-                ayar.aralikDk = kAralik.text.toString().toIntOrNull() ?: 30
-                kAralik.setText(ayar.aralikDk.toString())
-                Toast.makeText(this@MainActivity, "Kaydedildi", Toast.LENGTH_SHORT).show()
-                durumYaz()
-            }
-        }
-        k1.ekle(kaydet, 12)
-        kok.ekle(k1, 16)
-
-        // Çalıştırma kartı
-        val k2 = kart()
-        durum = etiket("", 14f, TEXT)
-        k2.addView(durum)
+        k1.addView(etiket("Takip", 15f, TEXT, true))
+        durum = etiket("", 13f, MUTED)
+        k1.ekle(durum, 4)
+        val satir = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        satir.addView(etiket("Her", 14f, TEXT))
+        val kAralik = kutu(ayar.aralikDk.toString(), sayi = true).apply { gravity = Gravity.CENTER }
+        satir.addView(kAralik, LinearLayout.LayoutParams(dp(64), WRAP_CONTENT).apply { setMargins(dp(8), 0, dp(8), 0) })
+        satir.addView(etiket("dakikada bir tara", 14f, TEXT), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        satir.addView(kucukDugme("Kaydet") {
+            ayar.aralikDk = kAralik.text.toString().toIntOrNull() ?: 30
+            kAralik.setText(ayar.aralikDk.toString())
+            Toast.makeText(this, "Kaydedildi", Toast.LENGTH_SHORT).show()
+            durumYaz()
+        })
+        k1.ekle(satir, 12)
         dugme = Button(this).apply {
-            isAllCaps = false; textSize = 16f; typeface = Typeface.DEFAULT_BOLD
+            isAllCaps = false; textSize = 15f; typeface = Typeface.DEFAULT_BOLD
             setOnClickListener { degistir() }
         }
-        k2.ekle(dugme, 12)
-        val pil = Button(this).apply {
-            text = "Pil kısıtlamasını kaldır"; setTextColor(TEXT); isAllCaps = false
-            background = yuvarlak(CARD2, LINE, 10)
-            setOnClickListener { pilIzni() }
-        }
-        k2.ekle(pil, 10)
-        val sesDugme = Button(this).apply {
-            text = "Fiyat düştü uyarısını dene"; setTextColor(TEXT); isAllCaps = false
-            background = yuvarlak(CARD2, LINE, 10)
-            setOnClickListener {
-                FiyatAlarmi.cal(this@MainActivity, "deneme", "DENEME UYARISI", "Fiyat düştüğünde bu ekran açılır",
-                    1234.5, 1500.0, null, "örnek mağaza", "")
+        k1.ekle(dugme, 12)
+        kok.ekle(k1, 4)
+
+        // İzinler: her biri ✓ ya da "İzin ver"
+        val k2 = kart()
+        k2.addView(etiket("İzinler", 15f, TEXT, true))
+        izinSatiri(k2, "Bildirimler", { bildirimIzniVar() }) {
+            if (Build.VERSION.SDK_INT >= 33 && !shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS) && ayar.bildirimSoruldu) {
+                try { startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, packageName)) } catch (e: Exception) {}
+            } else if (Build.VERSION.SDK_INT >= 33) {
+                ayar.bildirimSoruldu = true
+                requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
             }
         }
-        k2.ekle(sesDugme, 10)
-        if (Build.VERSION.SDK_INT >= 26) {
-            val sesSec = Button(this).apply {
-                text = "Uyarı sesini değiştir"; setTextColor(TEXT); isAllCaps = false
-                background = yuvarlak(CARD2, LINE, 10)
-                setOnClickListener {
-                    hedefKanaliOlustur(this@MainActivity)
-                    startActivity(Intent(Settings.ACTION_CHANNEL_NOTIFICATION_SETTINGS)
-                        .putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
-                        .putExtra(Settings.EXTRA_CHANNEL_ID, TakipServisi.HEDEF_KANAL))
-                }
-            }
-            k2.ekle(sesSec, 10)
+        izinSatiri(k2, "Arka planda çalışma", { (getSystemService(POWER_SERVICE) as PowerManager).isIgnoringBatteryOptimizations(packageName) }) { pilIzni() }
+        if (Build.VERSION.SDK_INT >= 31) izinSatiri(k2, "Taramaları zamanında başlatma",
+            { (getSystemService(ALARM_SERVICE) as android.app.AlarmManager).canScheduleExactAlarms() }) { alarmIzni() }
+        if (Build.VERSION.SDK_INT >= 34) izinSatiri(k2, "Kilit ekranında tam ekran uyarı", { FiyatAlarmi.tamEkranIzniVar(this) }) {
+            try { startActivity(Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT, Uri.parse("package:$packageName"))) } catch (e: Exception) {}
         }
-        if (Build.VERSION.SDK_INT >= 34) {
-            val tam = Button(this).apply {
-                text = "Kilit ekranında tam ekran uyarıya izin ver"; setTextColor(TEXT); isAllCaps = false
-                background = yuvarlak(CARD2, LINE, 10)
-                setOnClickListener {
-                    if (FiyatAlarmi.tamEkranIzniVar(this@MainActivity)) {
-                        Toast.makeText(this@MainActivity, "İzin zaten verilmiş.", Toast.LENGTH_SHORT).show()
-                    } else try {
-                        startActivity(Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT, Uri.parse("package:$packageName")))
-                    } catch (e: Exception) {}
-                }
-            }
-            k2.ekle(tam, 10)
-        }
-        if (Build.VERSION.SDK_INT >= 31) {
-            val alarm = Button(this).apply {
-                text = "Turları zamanında başlat (alarm izni)"; setTextColor(TEXT); isAllCaps = false
-                background = yuvarlak(CARD2, LINE, 10)
-                setOnClickListener { alarmIzni() }
-            }
-            k2.ekle(alarm, 10)
+        izinSatiri(k2, "Kendiliğinden güncelleme", { packageManager.canRequestPackageInstalls() }) {
+            try { startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:$packageName"))) } catch (e: Exception) {}
         }
         kok.ekle(k2, 12)
 
-        // Uygulama: güncelleme, eski sistemden aktarım
+        // Uyarı
+        val k3 = kart()
+        k3.addView(etiket("Uyarı", 15f, TEXT, true))
+        val us = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        us.addView(kucukDugme("Uyarıyı dene") {
+            FiyatAlarmi.cal(this, "deneme", "DENEME UYARISI", "Fiyat düştüğünde bu ekran açılır",
+                1234.5, 1500.0, null, "örnek mağaza", "")
+        }, LinearLayout.LayoutParams(0, dp(44), 1f))
+        us.addView(kucukDugme("Sesi değiştir") {
+            hedefKanaliOlustur(this)
+            startActivity(Intent(Settings.ACTION_CHANNEL_NOTIFICATION_SETTINGS)
+                .putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
+                .putExtra(Settings.EXTRA_CHANNEL_ID, TakipServisi.HEDEF_KANAL))
+        }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { leftMargin = dp(8) })
+        k3.ekle(us, 10)
+        kok.ekle(k3, 12)
+
+        // Son işlemler: sabit yükseklikte, kendi içinde kayan kutu
         val k4 = kart()
-        k4.addView(etiket("Uygulama", 15f, TEXT, true))
-        k4.ekle(Button(this).apply {
-            text = "Yeni sürüm var mı?"; setTextColor(TEXT); isAllCaps = false
-            background = yuvarlak(CARD2, LINE, 10)
-            setOnClickListener { guncellemeDenetle(sessiz = false) }
-        }, 10)
-        if (ayar.eskiSistemVar) {
-            k4.ekle(Button(this).apply {
-                text = "Eski sistemden verileri yeniden aktar"; setTextColor(TEXT); isAllCaps = false
-                background = yuvarlak(CARD2, LINE, 10)
-                setOnClickListener {
-                    AlertDialog.Builder(this@MainActivity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
-                        .setTitle("Eski sistemden aktar")
-                        .setMessage("Bu telefondaki ürün listesi, mağazalar ve fiyat geçmişi silinip eski sistemdekilerle değiştirilecek. Devam edilsin mi?")
-                        .setPositiveButton("Aktar") { _, _ ->
-                            thread {
-                                val m = try { "${EskiSistem.aktar(this@MainActivity)} ürün aktarıldı." } catch (e: Exception) { "Aktarılamadı: ${e.message}" }
-                                runOnUiThread { Toast.makeText(this@MainActivity, m, Toast.LENGTH_LONG).show(); fiyatlariYukle() }
-                            }
-                        }
-                        .setNegativeButton("Vazgeç", null).show()
-                }
-            }, 10)
+        k4.addView(etiket("Son işlemler", 15f, TEXT, true))
+        gunluk = etiket("", 11f, MUTED).apply { typeface = Typeface.MONOSPACE; setPadding(dp(10), dp(8), dp(10), dp(8)) }
+        val gk = ScrollView(this).apply {
+            background = yuvarlak(BG, null, 10)
+            isVerticalScrollBarEnabled = true
+            addView(gunluk)
+            // Dıştaki sayfa değil, bu kutu kaysın
+            setOnTouchListener { v, _ -> v.parent.requestDisallowInterceptTouchEvent(true); false }
         }
+        k4.addView(gk, LinearLayout.LayoutParams(MATCH_PARENT, dp(190)).apply { topMargin = dp(8) })
+        k4.ekle(kucukDugme("Tanılama dosyası gönder") { tanilamaGonder() }, 10)
         kok.ekle(k4, 12)
 
-        // Günlük
-        val k3 = kart()
-        k3.addView(etiket("Son işlemler", 15f, TEXT, true))
-        gunluk = etiket("", 12f, MUTED).apply { typeface = Typeface.MONOSPACE }
-        k3.ekle(gunluk, 8)
-        kok.ekle(k3, 12)
+        val surum = try { packageManager.getPackageInfo(packageName, 0).versionName } catch (e: Exception) { "" }
+        kok.ekle(etiket("Fiyat Takip $surum", 11f).apply { gravity = Gravity.CENTER }, 16)
         return kok
+    }
+
+    /** Son taramada okunan sayfaları tek bir dosyada toplar ve telefonun paylaş menüsünü açar. */
+    private fun tanilamaGonder() {
+        thread {
+            val f = try { Tanilama.dosyaHazirla(this) } catch (e: Exception) { null }
+            runOnUiThread {
+                if (f == null) { Toast.makeText(this, "Henüz tanılama verisi yok. Bir tarama bitince yeniden dene.", Toast.LENGTH_LONG).show(); return@runOnUiThread }
+                val uri = Uri.parse("content://$packageName.dosya/${f.name}")
+                val i = Intent(Intent.ACTION_SEND).setType("application/json")
+                    .putExtra(Intent.EXTRA_STREAM, uri)
+                    .putExtra(Intent.EXTRA_SUBJECT, "Fiyat Takip tanılama dosyası")
+                    .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                startActivity(Intent.createChooser(i, "Tanılama dosyasını gönder"))
+            }
+        }
     }
 
     // ------------------------------------------------------------------ Fiyatlar ekranı
@@ -382,14 +374,18 @@ class MainActivity : Activity() {
 
     private fun para(v: Double?) = if (v == null) "–" else tl.format(v) + " TL"
 
-    private lateinit var taramaDurum: TextView
+    private lateinit var taramaDurum: android.widget.ProgressBar
 
     private fun fiyatlarKur(): LinearLayout {
         val kok = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         fiyatDurum = etiket("", 12f).apply { setOnClickListener { fiyatlariYukle() } }
         kok.addView(fiyatDurum)
-        taramaDurum = etiket("", 12f, ORANGE, true).apply { visibility = android.view.View.GONE }
-        kok.ekle(taramaDurum, 4)
+        taramaDurum = android.widget.ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
+            isIndeterminate = true
+            indeterminateTintList = android.content.res.ColorStateList.valueOf(ORANGE)
+            visibility = android.view.View.GONE
+        }
+        kok.addView(taramaDurum, LinearLayout.LayoutParams(MATCH_PARENT, dp(4)))
         fiyatListe = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         kok.ekle(fiyatListe, 10)
         return kok
@@ -409,7 +405,7 @@ class MainActivity : Activity() {
                     fiyatlariCiz(if (metin == null) null else JSONObject(metin))
                 }
             } catch (e: Exception) {
-                runOnUiThread { fiyatDurum.text = "Yüklenemedi: ${e.message}  (yenilemek için dokun)" }
+                runOnUiThread { fiyatDurum.visibility = android.view.View.VISIBLE; fiyatDurum.text = "Yüklenemedi: ${e.message}  (yenilemek için dokun)" }
             }
         }
     }
@@ -419,9 +415,19 @@ class MainActivity : Activity() {
     private val KIRMIZI2 = Color.parseColor("#E5695B")
     private val YESIL2 = Color.parseColor("#7CC96B")
 
+    /** Ürünün kimliği: model kodu; numara/beden varsa "KOD@42" */
+    private fun anahtar(p: JSONObject) = com.dijitalite.fiyattakip.motor.Motor.anahtar(p.optString("model_kodu"), p.optString("numara"))
+
+    /** Kartta ve ayrıntıda görünen ad: numaralı üründe numara da yazılır */
+    private fun gorunenAd(p: JSONObject): String {
+        val ad = p.optString("ad").ifBlank { p.optString("model_kodu") }
+        val n = p.optString("numara")
+        return if (n.isBlank()) ad else "$ad · $n numara"
+    }
+
     /** Ürün için özet satırı (henüz özet yoksa ürün listesinden kurulur). */
     private fun ozetOf(p: JSONObject): JSONObject {
-        val kod = p.optString("model_kodu")
+        val kod = anahtar(p)
         return ozet[kod] ?: JSONObject().put("ad", p.optString("ad")).put("kod", kod)
             .put("hedef", if (p.isNull("hedef_fiyat") || !p.has("hedef_fiyat")) JSONObject.NULL else p.optDouble("hedef_fiyat"))
             .put("en_dusuk", JSONObject.NULL).put("durum", "araniyor").put("uyari", "Mağazalar aranıyor")
@@ -433,14 +439,14 @@ class MainActivity : Activity() {
     private fun fiyatlariCiz(o: JSONObject?) {
         sonOzet = o
         fiyatListe.removeAllViews()
-        fiyatDurum.text = if (o == null) "Henüz özet yok. İlk kontrolden sonra burada görünecek."
-                          else "Güncellendi " + o.optString("guncelleme").replace("T", " ").take(16).drop(5).replace("-", ".") +
-                               "  ·  taramak için aşağı çek  ·  sıralamak için basılı tutup sürükle"
+        fiyatDurum.text = ""
+        fiyatDurum.visibility = android.view.View.GONE
         ozet.clear()
         o?.optJSONArray("urunler")?.let { a -> for (i in 0 until a.length()) a.getJSONObject(i).let { ozet[it.optString("kod")] = it } }
         val liste = urunDoc.optJSONArray("urunler") ?: JSONArray()
         if (liste.length() == 0) {
-            fiyatListe.ekle(etiket("Henüz ürün yok. Sağ alttaki + düğmesiyle ürün ekle.", 14f), 24)
+            fiyatListe.ekle(etiket("Ürün eklemek için + düğmesine dokun.", 16f, TEXT, true).apply { gravity = Gravity.CENTER }, 80)
+            fiyatListe.ekle(etiket("Ayarlar için ekranı sola kaydır.", 13f).apply { gravity = Gravity.CENTER }, 8)
             return
         }
         // İki sütunlu kare kutular; basılı tutup sürükleyerek sıralanır
@@ -450,7 +456,7 @@ class MainActivity : Activity() {
         val g = Izgara(this, bosluk) { yeniSira -> siralamaKaydet(yeniSira) }
         for (i in 0 until liste.length()) {
             val p = liste.getJSONObject(i)
-            g.ekle(urunKutusu(g, p, ozetOf(p), kutuW), p.optString("model_kodu"))
+            g.ekle(urunKutusu(g, p, ozetOf(p), kutuW), anahtar(p))
         }
         izgara = g
         fiyatListe.addView(g, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
@@ -459,7 +465,7 @@ class MainActivity : Activity() {
     /** Ürünün listedeki güncel yeri (sıralama değişse de doğru ürün açılsın diye koda göre bulunur). */
     private fun siraBul(kod: String): Int? {
         val liste = urunDoc.optJSONArray("urunler") ?: return null
-        for (i in 0 until liste.length()) if (liste.getJSONObject(i).optString("model_kodu") == kod) return i
+        for (i in 0 until liste.length()) if (anahtar(liste.getJSONObject(i)) == kod) return i
         return null
     }
 
@@ -474,7 +480,7 @@ class MainActivity : Activity() {
     private fun siralamaKaydet(kodlar: List<String>) {
         val liste = urunDoc.optJSONArray("urunler") ?: return
         val harita = HashMap<String, JSONObject>()
-        for (i in 0 until liste.length()) liste.getJSONObject(i).let { harita[it.optString("model_kodu")] = it }
+        for (i in 0 until liste.length()) liste.getJSONObject(i).let { harita[anahtar(it)] = it }
         val yeni = JSONArray()
         kodlar.forEach { k -> harita.remove(k)?.let { yeni.put(it) } }
         harita.values.forEach { yeni.put(it) }               // listede olup ızgarada olmayan (olmamalı)
@@ -503,7 +509,7 @@ class MainActivity : Activity() {
         if (System.currentTimeMillis() - yerelSiraZamani > 5 * 60_000L) { yerelSira = null; return gelen }
         val liste = gelen.optJSONArray("urunler") ?: return gelen
         val harita = LinkedHashMap<String, JSONObject>()
-        for (i in 0 until liste.length()) liste.getJSONObject(i).let { harita[it.optString("model_kodu")] = it }
+        for (i in 0 until liste.length()) liste.getJSONObject(i).let { harita[anahtar(it)] = it }
         val yeni = JSONArray()
         kodlar.forEach { k -> harita.remove(k)?.let { yeni.put(it) } }
         harita.values.forEach { yeni.put(it) }               // telefonda sonradan eklenenler sona
@@ -540,7 +546,6 @@ class MainActivity : Activity() {
         if (!::taramaDurum.isInitialized) return
         val suruyor = TakipServisi.turSuruyorMu
         taramaDurum.visibility = if (suruyor) android.view.View.VISIBLE else android.view.View.GONE
-        if (suruyor) taramaDurum.text = "● Tarama sürüyor · ${TakipServisi.turDurumu}"
         // Tur bitince ya da tarama sürerken özet her güncellendiğinde ekran yenilensin
         val degisti = MotorKap.ozetDosyasi(this).lastModified() != ozetZamani
         if (((oncekiTurSuruyor && !suruyor) || degisti) && sayfa == 0 && detay == null && !pencereAcik) fiyatlariYukle()
@@ -576,7 +581,7 @@ class MainActivity : Activity() {
     }
 
     private fun urunKutusu(g: Izgara, p: JSONObject, u: JSONObject, kutuW: Int): LinearLayout {
-        val kod = p.optString("model_kodu")
+        val kod = anahtar(p)
         var rawX = 0f; var rawY = 0f
         val k = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -596,7 +601,7 @@ class MainActivity : Activity() {
                 true
             }
         }
-        val ad = p.optString("ad").ifBlank { p.optString("model_kodu") }
+        val ad = gorunenAd(p)
         k.addView(fotograf(u, ad, kutuW - dp(16), 12))
         k.ekle(etiket(ad, 13f, TEXT, true).apply {
             maxLines = 2; ellipsize = android.text.TextUtils.TruncateAt.END; setPadding(dp(4), 0, dp(4), 0)
@@ -623,7 +628,7 @@ class MainActivity : Activity() {
         if (i >= liste.length()) return
         val p = liste.getJSONObject(i)
         val u = ozetOf(p)
-        val ad = p.optString("ad").ifBlank { p.optString("model_kodu") }
+        val ad = gorunenAd(p)
         val ic = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(16), dp(10), dp(16), dp(40))
@@ -652,7 +657,7 @@ class MainActivity : Activity() {
         val ayrinti = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         val g = u.optJSONObject("gecmis")
         val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
-        ayrinti.ekle(etiket((if (u.optString("kod").startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${u.optString("kod").drop(1).lowercase(Locale("tr"))}" else "Model ${u.optString("kod")}") + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
+        ayrinti.ekle(etiket((p.optString("model_kodu").let { k -> if (k.startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${k.drop(1).lowercase(Locale("tr"))}" else "Model $k" }) + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
         if (g != null) {
             val seri = g.optJSONArray("seri") ?: JSONArray()
             ayrinti.addView(FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi")),
@@ -751,7 +756,8 @@ class MainActivity : Activity() {
         }
         val eAd = alan(kok, "Ürün adı", p.optString("ad"), "ör. Bosch Serie 6 El Blenderı")
         val eKod = alan(kok, "Model kodu (varsa — üreticinin tam kodu)", p.optString("model_kodu").let { if (it.startsWith("~")) "" else it }, "ör. MSM6M974 · kodu yoksa boş bırak")
-        if (sira != null) { eKod.isEnabled = false; eKod.alpha = 0.6f }
+        val eNumara = alan(kok, "Numara / beden (ayakkabı, giyim — isteğe bağlı)", p.optString("numara"), "ör. 42 · 42,5 · M")
+        if (sira != null) { eKod.isEnabled = false; eKod.alpha = 0.6f; eNumara.isEnabled = false; eNumara.alpha = 0.6f }
         val hedef = if (p.has("hedef_fiyat") && !p.isNull("hedef_fiyat")) p.optDouble("hedef_fiyat").toLong().toString() else ""
         val eHedef = alan(kok, "Hedef fiyat (TL, isteğe bağlı)", hedef, "ör. 6500", sayi = true)
         val eBarkod = alan(kok, "Barkod (isteğe bağlı)", p.optString("barkod"), "kutunun üzerindeki 13 haneli sayı", sayi = true)
@@ -759,7 +765,9 @@ class MainActivity : Activity() {
         val eLink = alan(kok, "Bildiğin bir ürün bağlantısı (isteğe bağlı)", ilk, "https://…")
         kok.ekle(etiket("Mağazaları sistem kendisi arar. Bağlantı vermek zorunlu değil.\n" +
             "Kodu olmayan üründe ürün adına yalnızca marka ve modeli yaz (ör. \"Leaf Two\"): " +
-            "bu sözcüklerin hepsi ilan başlığında geçmelidir.", 11f), 10)
+            "bu sözcüklerin hepsi ilan başlığında geçmelidir.\n" +
+            "Ayakkabı ve giyimde numara/bedeni yaz: fiyat yalnızca o numaranın fiyatı okunabilen sayfalardan alınır. " +
+            "İki numarayı izlemek için ürünü iki kez ekle.", 11f), 10)
 
         val d = AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
             .setTitle(if (sira == null) "Ürün ekle" else "Ürünü düzenle")
@@ -772,6 +780,11 @@ class MainActivity : Activity() {
             d.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
                 var kod = eKod.text.toString().trim().uppercase(Locale.ROOT)
                 if (sira != null) kod = p.optString("model_kodu")
+                val numara = if (sira != null) p.optString("numara") else eNumara.text.toString().trim()
+                if (numara.isNotEmpty() && (kod.isEmpty() || kod.startsWith("~"))) {
+                    eKod.error = "Numaralı üründe model kodu gerekli: renkler karışmasın diye fiyat bu koda göre aranır"
+                    return@setOnClickListener
+                }
                 if (kod.isEmpty()) {
                     // Kodsuz ürün: anahtar ürün adındaki sözcüklerden oluşur
                     val ad = eAd.text.toString().trim()
@@ -781,10 +794,12 @@ class MainActivity : Activity() {
                     kod = "~" + ad.uppercase(Locale.ROOT)
                 } else if (kod.length < 3) { eKod.error = "Model kodu çok kısa"; return@setOnClickListener }
                 if (sira == null) {
-                    for (i in 0 until liste.length()) if (liste.getJSONObject(i).optString("model_kodu").equals(kod, true)) {
-                        eKod.error = "Bu ürün zaten listede"; return@setOnClickListener
+                    val yeniAnahtar = com.dijitalite.fiyattakip.motor.Motor.anahtar(kod, numara)
+                    for (i in 0 until liste.length()) if (anahtar(liste.getJSONObject(i)).equals(yeniAnahtar, true)) {
+                        (if (numara.isNotEmpty()) eNumara else eKod).error = "Bu ürün zaten listede"; return@setOnClickListener
                     }
                     p.put("model_kodu", kod)
+                    if (numara.isNotEmpty()) p.put("numara", numara)
                 }
                 p.put("ad", eAd.text.toString().trim().ifBlank { kod })
                 val h = eHedef.text.toString().trim().toDoubleOrNull()
@@ -935,9 +950,11 @@ class MainActivity : Activity() {
         if (ayarGorunumu == null) return
         val acik = ayar.calissin
         durum.text = when {
-            acik -> "Takip AÇIK · her ${ayar.aralikDk} dk · son tur ${TakipServisi.sonTur}"
-            else -> "Takip kapalı."
+            TakipServisi.turSuruyorMu -> "Tarama sürüyor · ${TakipServisi.turDurumu}"
+            acik -> "Takip açık · son tarama ${TakipServisi.sonTur}"
+            else -> "Takip kapalı"
         }
+        izinYenile.forEach { it() }
         dugme.text = if (acik) "Takibi durdur" else "Takibi başlat"
         dugme.setTextColor(if (acik) TEXT else BG)
         dugme.background = if (acik) yuvarlak(CARD2, LINE, 10) else yuvarlak(ORANGE, null, 10)

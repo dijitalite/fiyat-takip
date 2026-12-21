@@ -15,7 +15,7 @@ import java.util.regex.Pattern
  */
 object Fiyat {
 
-    class Offer(var price: Double, var seller: String = "", var inStock: Boolean = true, val urun: String = "")
+    class Offer(var price: Double, var seller: String = "", var inStock: Boolean = true, val urun: String = "", val beden: String = "")
 
     class PageReading {
         var ok = true
@@ -175,7 +175,8 @@ object Fiyat {
                         var seller = ""
                         val sl = off["seller"]
                         if (sl is Map<*, *>) seller = if (sl.containsKey("name")) pyStr(sl["name"]) else ""
-                        r.offers.add(Offer(p, seller, availability(off["availability"]), if (dogru(node["name"])) pyStr(node["name"]) else ""))
+                        r.offers.add(Offer(p, seller, availability(off["availability"]), if (dogru(node["name"])) pyStr(node["name"]) else "",
+                            Numara.dugumNumarasi(node)))
                     }
                 }
             }

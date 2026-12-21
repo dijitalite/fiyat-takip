@@ -88,7 +88,16 @@ object Okuma {
             return gecis(true, "", pt.take(150).ifEmpty { r.title.take(150) }, emptyList(), true,
                 "ürün satışta değil (fiyat gösterilmiyor)", true, satistaDegil = true)
         }
-        if (r.ok) {
+        // Numaralı ürün (ayakkabı/giyim): yapısal veride numaralar ayrı ayrı yazıyorsa yalnızca bu numaranın teklifleri
+        val numara = product.s("numara")
+        var numaraDogru = false
+        var numaraYok = false
+        if (r.ok && numara.isNotEmpty() && r.offers.any { it.beden.isNotEmpty() }) {
+            val bu = r.offers.filter { Numara.esit(it.beden, numara) }
+            if (bu.isEmpty()) numaraYok = true
+            else { r.offers.clear(); r.offers.addAll(bu); numaraDogru = true }
+        }
+        if (r.ok && !numaraDogru && !numaraYok) {
             val (offers, whyMulti) = mainProductOffers(html, r, code)
             val ilkSatici = offers.firstOrNull()?.seller ?: ""
             r.offers.clear(); r.offers.addAll(offers)
@@ -116,6 +125,21 @@ object Okuma {
             val other = siblingInTitle(r.title, code)
             if (other != null) { ok = false; why = "başlıkta başka model var ($other)" }
         }
+        if (ok && numara.isNotEmpty() && !numaraDogru) {
+            val sec = Numara.secenekler(html)
+            if (!numaraYok && sec.isNotEmpty()) {
+                val bu = sec.firstOrNull { Numara.esit(it.first, numara) }
+                if (bu == null) numaraYok = true
+                else { if (bu.second) r.offers.forEach { it.inStock = false }; numaraDogru = true }
+            } else if (!numaraYok && (Numara.metindeVar(r.title + " " + pt, numara) || Numara.adresteVar(url, numara))) {
+                numaraDogru = true
+            }
+            if (numaraYok) {
+                return gecis(true, "", r.title.take(150).ifEmpty { pt.take(150) }, emptyList(), true,
+                    "bu numara satışta değil ($numara)", r.currencyOk, satistaDegil = true)
+            }
+            if (!numaraDogru) { ok = false; why = "numara doğrulanamadı ($numara)" }
+        }
         return gecis(true, "", r.title.take(150),
             r.offers.map { obj("satici" to it.seller, "fiyat" to it.price, "stokta" to it.inStock) },
             ok, why, r.currencyOk)
@@ -141,6 +165,10 @@ object Okuma {
         sb.append("<title>").append(Metin.escape(raw.s("title"))).append("</title>")
         for (ld in raw.l("ld") ?: emptyList()) sb.append("<script type=\"application/ld+json\">").append(Fiyat.pyStr(ld)).append("</script>")
         val mn = raw.l("mn") ?: emptyList(); val mp = raw.l("mp") ?: emptyList()
+        for (x in raw.l("beden") ?: emptyList()) {
+            val b = x.asObj() ?: continue
+            sb.append("<div data-beden=\"").append(Metin.escape(b.s("t"))).append("\" data-yok=\"").append(if (b.b("yok")) "1" else "0").append("\"></div>")
+        }
         for (k in 0 until minOf(mn.size, mp.size)) {
             sb.append("<div data-test-id=\"merchant-name\">").append(Metin.escape(Fiyat.pyStr(mn[k]))).append("</div>")
             sb.append("<div data-test-id=\"price-current-price\">").append(Metin.escape(Fiyat.pyStr(mp[k]))).append("</div>")

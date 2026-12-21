@@ -10,6 +10,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <application
         android:label="Fiyat Takip"
@@ -34,6 +35,12 @@
             android:name=".TakipServisi"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
+        <receiver android:name=".KurulumAlici" android:exported="false" />
+        <provider
+            android:name=".Dosyalar"
+            android:authorities="com.dijitalite.fiyattakip.dosya"
+            android:exported="false"
+            android:grantUriPermissions="true" />
         <receiver android:name=".AcilisAlici" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />

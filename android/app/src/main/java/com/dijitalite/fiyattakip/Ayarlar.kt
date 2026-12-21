@@ -22,6 +22,10 @@ class Ayarlar(ctx: Context) {
         get() = sp.getBoolean("aktarim_yapildi", false)
         set(v) = sp.edit().putBoolean("aktarim_yapildi", v).apply()
 
+    var bildirimSoruldu: Boolean
+        get() = sp.getBoolean("bildirim_soruldu", false)
+        set(v) = sp.edit().putBoolean("bildirim_soruldu", v).apply()
+
     var sonGuncellemeDenetimi: Long
         get() = sp.getLong("son_guncelleme_denetimi", 0L)
         set(v) = sp.edit().putLong("son_guncelleme_denetimi", v).apply()
