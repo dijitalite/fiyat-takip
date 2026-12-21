@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T11:21:54+03:00",
+ "ev_ajan_son": "2026-12-21T11:23:48+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1902,7 +1902,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T11:22+03:00",
+ "last_check": "2026-12-21T11:24+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -9124,14 +9124,14 @@
     "en düşük (2 satıcı)": {
      "fiyat": 23550.0,
      "stokta": true,
-     "zaman": "2026-12-20T11:08+03:00"
+     "zaman": "2026-12-21T11:24+03:00"
     }
    },
-   "home_ts": "2026-12-21T10:23:51+03:00",
+   "home_ts": "2026-12-21T11:22:06+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:25+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9230,8 +9230,8 @@
   "b3beeea688": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 16,
-   "home_ts": "2026-12-21T10:24:05+03:00",
+   "fail_count": 17,
+   "home_ts": "2026-12-21T11:22:21+03:00",
    "id": "b3beeea688",
    "last_error": "fiyat bulunamadı",
    "product": "T151.422.11.351.00",
@@ -10016,8 +10016,8 @@
   "c864af3af8": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 16,
-   "home_ts": "2026-12-21T10:24:13+03:00",
+   "fail_count": 17,
+   "home_ts": "2026-12-21T11:22:30+03:00",
    "id": "c864af3af8",
    "last_error": "fiyat bulunamadı",
    "product": "55OLED810",
@@ -10109,12 +10109,12 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T10:24:20+03:00",
+   "home_ts": "2026-12-21T11:22:37+03:00",
    "id": "c9a3a05ba9",
    "image": "https://be.edipsaat.com/media/catalog/product/cache/34e5c7d0782f54562d19a9a577645e65/i/m/img-p-1-2-2-0-8-12208.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:25+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "ürün satışta değil ('gelince haber ver')",
    "mismatch": false,
    "offers": [],
@@ -10630,11 +10630,11 @@
      "zaman": "2026-12-20T18:16+03:00"
     }
    },
-   "home_ts": "2026-12-21T10:24:32+03:00",
+   "home_ts": "2026-12-21T11:22:45+03:00",
    "id": "d85c73b48f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:28+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -10693,11 +10693,11 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T10:24:39+03:00",
+   "home_ts": "2026-12-21T11:22:53+03:00",
    "id": "da0a912948",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:28+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -10714,11 +10714,11 @@
    "cand_price": null,
    "confirmed_price": null,
    "ev": true,
-   "fail_count": 0,
-   "home_ts": "2026-12-21T10:24:46+03:00",
+   "fail_count": 1,
+   "home_ts": "2026-12-21T11:23:29+03:00",
    "id": "da9b0a5886",
    "in_stock": false,
-   "last_error": "",
+   "last_error": "fiyat bulunamadı",
    "last_seen": "2026-12-21T10:28+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
@@ -10869,14 +10869,14 @@
     "en düşük (2 satıcı)": {
      "fiyat": 23550.0,
      "stokta": true,
-     "zaman": "2026-12-20T11:08+03:00"
+     "zaman": "2026-12-21T11:24+03:00"
     }
    },
-   "home_ts": "2026-12-21T10:23:57+03:00",
+   "home_ts": "2026-12-21T11:22:13+03:00",
    "id": "dd125d4097",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:25+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11015,12 +11015,12 @@
      "zaman": "2026-12-20T18:16+03:00"
     }
    },
-   "home_ts": "2026-12-21T10:24:54+03:00",
+   "home_ts": "2026-12-21T11:23:39+03:00",
    "id": "e343b736d4",
    "image": "https://www.ucuzbudur.com/include/resize.php?path=images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:28+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11053,12 +11053,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-21T10:25:05+03:00",
+   "home_ts": "2026-12-21T11:23:48+03:00",
    "id": "e3de7d02a5",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/780177979/780177979_0_MC/675f6f7287c9426587e10cf88c3f9de1.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:28+03:00",
+   "last_seen": "2026-12-21T11:24+03:00",
    "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
    "offers": [],
