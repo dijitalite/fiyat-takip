@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T06:30+03:00",
+ "guncelleme": "2026-12-21T07:25+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1101,6 +1101,18 @@
      "fark": null
     }
    ]
+  },
+  {
+   "kod": "~FELES TOZSUZ KEDI KUMU",
+   "ad": "feles tozsuz kedi kumu",
+   "hedef": null,
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
+   "resim": "",
+   "durum": "araniyor",
+   "uyari": "Mağazalar aranıyor",
+   "gecmis": null,
+   "magazalar": []
   }
  ]
 }
