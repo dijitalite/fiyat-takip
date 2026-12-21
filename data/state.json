@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T07:29:34+03:00",
+ "ev_ajan_son": "2026-12-21T07:30:55+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -93,7 +93,7 @@
   "NF0A8D8XKX71": "2026-12-13T23:04+03:00",
   "T151.422.11.351.00": "2026-12-20T15:08+03:00",
   "T1514221135100": "2026-12-20T14:37+03:00",
-  "~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:30+03:00",
+  "~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:31+03:00",
   "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:25+03:00"
  },
  "ev_arama_islenen": {
@@ -256,7 +256,9 @@
   "ara|T1514221135100|trendyol": "2026-12-20T14:34:36+03:00",
   "ara|T1514221135100|vatan": "2026-12-20T14:36:29+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|amazon": "2026-12-21T07:28:48+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|beymen": "2026-12-21T07:29:53+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|hepsiburada": "2026-12-21T07:28:32+03:00",
+  "ara|~FELES TOZSUZ KEDI KUMU|idefix": "2026-12-21T07:29:45+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|mediamarkt": "2026-12-21T07:29:26+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|n11": "2026-12-21T07:28:58+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|pttavm": "2026-12-21T07:29:05+03:00",
@@ -1690,6 +1692,7 @@
   "kara|T151.422.11.351.00|epey": "2026-12-20T14:45:47+03:00",
   "kara|T1514221135100|cimri": "2026-12-19T21:21:43+03:00",
   "kara|T1514221135100|epey": "2026-12-19T21:21:50+03:00",
+  "kara|~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:30:00+03:00",
   "kara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|cimri": "2026-12-20T16:16:16+03:00",
   "kara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|epey": "2026-12-20T16:16:24+03:00",
   "kaysf|55OLED810|epey": "2026-12-20T15:02:54+03:00",
@@ -1809,6 +1812,9 @@
   },
   "NF0A8D8XKX71": {
    "cimri": "https://www.cimri.com/bot/en-ucuz-the-north-face-clyfee-mid-nf0a8d8xkx71-siyah-unisex-bot-fiyatlari,2645936066"
+  },
+  "~FELES TOZSUZ KEDI KUMU": {
+   "cimri": "https://www.cimri.com/kedi-kumu/en-ucuz-feles-40-lt-100-tozsuz-kedi-kumu-fiyatlari,2477347922"
   }
  },
  "kaynak_sayfa_okundu": {
@@ -1821,7 +1827,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-21T07:30+03:00",
+ "last_check": "2026-12-21T07:31+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1953,13 +1959,13 @@
      "zaman": "2026-12-21T00:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:14:18+03:00",
+   "home_ts": "2026-12-21T07:30:08+03:00",
    "id": "0191036907",
    "image": "https://cdn.dsmcdn.com/ty1000409/product/media/images/prod/PIM/20260618/13/a48c4362-d595-40a1-aa39-77380536fa95/1_org_zoom.jpg",
    "in_stock": true,
    "last_alert_price": 6431.49,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2089,12 +2095,12 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T06:14:33+03:00",
+   "home_ts": "2026-12-21T07:30:25+03:00",
    "id": "07cfa72280",
    "image": "https://img.pzrmcdn.com/mnresize/512/512/asset/icons/pwa.png",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -2194,11 +2200,11 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:14:55+03:00",
+   "home_ts": "2026-12-21T07:30:48+03:00",
    "id": "08a4944b89",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2752,6 +2758,16 @@
    "store": "n11.com",
    "title": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943"
+  },
+  "1ac24a0541": {
+   "added": "2026-12-21T07:31+03:00",
+   "ev": true,
+   "id": "1ac24a0541",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196"
   },
   "1b98b0f2ac": {
    "added": "2026-12-20T15:52+03:00",
@@ -4354,11 +4370,11 @@
      "zaman": "2026-12-20T21:46+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:15:02+03:00",
+   "home_ts": "2026-12-21T07:30:55+03:00",
    "id": "4160679e1e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5452,13 +5468,13 @@
      "zaman": "2026-12-21T00:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:14:24+03:00",
+   "home_ts": "2026-12-21T07:30:16+03:00",
    "id": "6479291392",
    "image": "https://cdn.dsmcdn.com/ty1000409/product/media/images/prod/PIM/20260618/13/a48c4362-d595-40a1-aa39-77380536fa95/1_org_zoom.jpg",
    "in_stock": true,
    "last_alert_price": 6410.55,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6652,12 +6668,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:14:40+03:00",
+   "home_ts": "2026-12-21T07:30:33+03:00",
    "id": "84d82518bd",
    "image": "https://cdn.dsmcdn.com/ty1814/prod/QC_ENRICHMENT/20260116/23/1d12376f-a791-3ae7-9374-e5fda0429383/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7261,6 +7277,16 @@
    "store": "pttavm.com",
    "title": "PTTAVM: A700W-1ADF Casio Retro Unisex Kol Saati",
    "url": "https://www.pttavm.com/a700w-1adf-casio-retro-unisex-kol-saati-p-182079597"
+  },
+  "97ea939338": {
+   "added": "2026-12-21T07:31+03:00",
+   "ev": true,
+   "id": "97ea939338",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481"
   },
   "9ac608dc14": {
    "added": "2026-12-13T20:52+03:00",
@@ -9102,6 +9128,16 @@
    "title": "Salomon Supercross 4 Gore-tex Erkek Siyah Outdoor Ayakkabı Düz L41731600 Siyah 45 Fiyatları ve Özellikleri",
    "url": "https://www.n11.com/urun/salomon-supercross-4-gore-tex-erkek-siyah-outdoor-ayakkabi-duz-l41731600-siyah-95595917"
   },
+  "c2de89cf35": {
+   "added": "2026-12-21T07:31+03:00",
+   "ev": true,
+   "id": "c2de89cf35",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-10-10-20-lt-p-3382395"
+  },
   "c340afd2d0": {
    "added": "2026-12-17T12:13+03:00",
    "cand_count": 0,
@@ -9646,12 +9682,12 @@
      "zaman": "2026-12-20T13:49+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:14:47+03:00",
+   "home_ts": "2026-12-21T07:30:40+03:00",
    "id": "cfd99efcd8",
    "image": "https://cdn.dsmcdn.com/ty1814/prod/QC_ENRICHMENT/20260116/23/1d12376f-a791-3ae7-9374-e5fda0429383/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:31+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11289,6 +11325,16 @@
    "store": "hepsiburada.com",
    "title": "The North Face Clyffe Izolasyonlu Mid Unisex Su Geçirmez Bot",
    "url": "https://www.hepsiburada.com/the-north-face-clyffe-izolasyonlu-mid-unisex-su-gecirmez-bot-nf0a8d8xkx71-p-HBCV0000MZNLJB"
+  },
+  "fd2ed0a577": {
+   "added": "2026-12-21T07:31+03:00",
+   "ev": true,
+   "id": "fd2ed0a577",
+   "product": "~FELES TOZSUZ KEDI KUMU",
+   "source": "pazaryeri arama",
+   "status": "approved",
+   "store": "idefix.com",
+   "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208"
   },
   "fd4afb17d0": {
    "added": "2026-12-13T18:03+03:00",
