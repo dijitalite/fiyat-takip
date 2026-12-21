@@ -1,46 +1,10 @@
 {
  "gorevler": [
   {
-   "id": "kaysf|~FELES TOZSUZ KEDI KUMU|cimri",
-   "url": "https://www.cimri.com/kedi-kumu/en-ucuz-feles-40-lt-100-tozsuz-kedi-kumu-fiyatlari,2477347922",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "cimri"
-  },
-  {
    "id": "1ac24a0541",
    "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "idefix.com"
-  },
-  {
-   "id": "351a1c5b33",
-   "url": "https://www.pttavm.com/feles-ultra-light-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-8-lt-p-1402651090",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "45c36a6644",
-   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-p-1413790113",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "4af595534e",
-   "url": "https://www.n11.com/urun/feles-tozsuz-topaklasan-kedi-kumu-4-x-10-l-52923558",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "5c59d82bfc",
-   "url": "https://www.n11.com/urun/feles-tozsuz-kedi-kumu-poset-3-x-10-l-59086457",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "6c2bf5e043",
-   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-116603251",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "n11.com"
   },
   {
    "id": "97ea939338",
@@ -49,34 +13,10 @@
    "magaza": "idefix.com"
   },
   {
-   "id": "c0ee60678e",
-   "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "n11.com"
-  },
-  {
    "id": "c2de89cf35",
    "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-10-10-20-lt-p-3382395",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "idefix.com"
-  },
-  {
-   "id": "c3a9d32090",
-   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "d1e5cb4523",
-   "url": "https://www.amazon.com.tr/Feles-100-Tozsuz-Kedi-Laboratuvar-Onayl%C4%B1/dp/B0HR9P18CW",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "d2bb290969",
-   "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr"
   },
   {
    "id": "dd0b3afaa7",
@@ -201,6 +141,12 @@
   {
    "id": "001b1b5c70",
    "url": "https://www.amazon.com.tr/ADET-FELES-TOZSUZ-KEDİ-POŞET/dp/B0DFZR8VDP",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "d1e5cb4523",
+   "url": "https://www.amazon.com.tr/Feles-100-Tozsuz-Kedi-Laboratuvar-Onayl%C4%B1/dp/B0HR9P18CW",
    "urun": "~FELES TOZSUZ KEDI KUMU",
    "magaza": "amazon.com.tr"
   },
@@ -409,6 +355,18 @@
    "magaza": "beymen.com"
   },
   {
+   "id": "351a1c5b33",
+   "url": "https://www.pttavm.com/feles-ultra-light-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-8-lt-p-1402651090",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "45c36a6644",
+   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-p-1413790113",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "pttavm.com"
+  },
+  {
    "id": "35b39ec4eb",
    "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
    "urun": "A700W-1ADF",
@@ -473,6 +431,18 @@
    "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
    "urun": "A700W-1ADF",
    "magaza": "ersasaat.com.tr"
+  },
+  {
+   "id": "4af595534e",
+   "url": "https://www.n11.com/urun/feles-tozsuz-topaklasan-kedi-kumu-4-x-10-l-52923558",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "5c59d82bfc",
+   "url": "https://www.n11.com/urun/feles-tozsuz-kedi-kumu-poset-3-x-10-l-59086457",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "n11.com"
   },
   {
    "id": "4f376642f9",
