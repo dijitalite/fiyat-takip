@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T12:45:38+03:00",
+ "ev_ajan_son": "2026-12-21T12:46:01+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -2292,11 +2292,11 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:16+03:00",
+   "home_ts": "2026-12-21T12:45:45+03:00",
    "id": "08a4944b89",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:14+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2638,7 +2638,7 @@
    "cand_price": 175.0,
    "confirmed_price": null,
    "confirmed_seller": "öne çıkan satıcı",
-   "fail_count": 24,
+   "fail_count": 25,
    "hist_last": {
     "öne çıkan satıcı": {
      "fiyat": 175.0,
@@ -2646,7 +2646,7 @@
      "zaman": "2026-12-15T13:33+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:45:03+03:00",
+   "home_ts": "2026-12-21T12:45:53+03:00",
    "id": "1352bfb022",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -3255,12 +3255,12 @@
      "zaman": "2026-12-21T03:58+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:56+03:00",
+   "home_ts": "2026-12-21T12:45:41+03:00",
    "id": "26876c932d",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5453,12 +5453,12 @@
      "zaman": "2026-12-21T10:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:12+03:00",
+   "home_ts": "2026-12-21T12:45:50+03:00",
    "id": "576b96e226",
    "image": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:14+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -5780,12 +5780,12 @@
      "zaman": "2026-12-20T15:08+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:09+03:00",
+   "home_ts": "2026-12-21T12:45:50+03:00",
    "id": "632ae8d654",
    "image": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/8454/uploads/urunresimleri/buyuk/tissot-prc-100-solar-39mm-erkek-saati--75be16.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5923,13 +5923,13 @@
      "zaman": "2026-12-20T18:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:04+03:00",
+   "home_ts": "2026-12-21T12:45:41+03:00",
    "id": "683487841a",
    "image": "https://cdn-s3.pttavm.com/pimages/592/200/574/ba9dd383-1348-4e55-89d7-73aa3f44e316.webp",
    "in_stock": true,
    "last_alert_price": 115800.0,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7219,12 +7219,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:02+03:00",
+   "home_ts": "2026-12-21T12:45:41+03:00",
    "id": "8848816f45",
    "image": "https://urunai.com/api/og?type=product&title=55OLED810+Ultra+HD+4K+TV&image=https%3A%2F%2Fimage.urunai.com%2Fimages%2F30396640-ec9c-48d8-a717-6743616e9031&price=110.400&brandName=Philips&categoryName=Televizyon",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8024,12 +8024,12 @@
      "zaman": "2026-12-20T23:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:07+03:00",
+   "home_ts": "2026-12-21T12:45:45+03:00",
    "id": "a44e452463",
    "image": "https://cdn.dsmcdn.com/ty1800/prod/QC_PREP/20251216/16/51549090-0702-3173-b036-5895348e7c97/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8442,7 +8442,7 @@
      "zaman": "2026-12-17T20:06+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:14:26+03:00",
+   "home_ts": "2026-12-21T12:45:54+03:00",
    "id": "ac2ffcbb47",
    "in_stock": true,
    "last_error": "",
@@ -8502,13 +8502,13 @@
      "zaman": "2026-12-21T11:22+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:08+03:00",
+   "home_ts": "2026-12-21T12:45:45+03:00",
    "id": "ad7b37f37a",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/100000060451/100000060451_0_MC/120337100.jpg",
    "in_stock": true,
    "last_alert_price": 149163.32,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11133,12 +11133,12 @@
      "zaman": "2026-12-20T15:08+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:12+03:00",
+   "home_ts": "2026-12-21T12:45:50+03:00",
    "id": "e6524a726d",
    "image": "https://samiwatches.com/wp-content/uploads/2026/01/T151.422.11.351.00-scaled.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11298,7 +11298,7 @@
      "zaman": "2026-12-17T23:27+03:00"
     }
    },
-   "home_ts": "2026-12-20T12:14:37+03:00",
+   "home_ts": "2026-12-21T12:46:01+03:00",
    "id": "ebbd21c2d5",
    "in_stock": true,
    "last_error": "",
@@ -12259,9 +12259,9 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2026-12-21T12:46:28+03:00",
+  "son_hatasiz_tur": "2026-12-21T12:46:47+03:00",
   "son_komut": "check",
-  "son_tur": "2026-12-21T12:46:28+03:00",
+  "son_tur": "2026-12-21T12:46:47+03:00",
   "son_tur_hatalari": [],
   "sure_sn": 1
  },
