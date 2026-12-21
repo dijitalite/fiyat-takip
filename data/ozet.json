@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T04:55+03:00",
+ "guncelleme": "2026-12-21T04:59+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -560,18 +560,18 @@
    "durum": "var",
    "uyari": "",
    "gecmis": {
-    "ilk": 8483.79,
+    "ilk": 7421.57,
     "ilk_ts": "2026-12-13T22:02",
     "simdi": 6146.0,
     "en_dusuk": 5699.0,
     "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 8483.79,
+    "en_yuksek": 7421.57,
     "dun": 5950.0,
     "degisim_sayisi": 3,
     "seri": [
      [
       "2026-12-13T22:02",
-      8483.79
+      7421.57
      ],
      [
       "2026-12-15T11:27",
@@ -721,24 +721,24 @@
      "fark": 17.1
     },
     {
+     "magaza": "pttavm.com",
+     "satici": "Ucuz Sepet",
+     "fiyat": 7421.57,
+     "stokta": true,
+     "son": "2026-12-21T04:59+03:00",
+     "url": "https://www.pttavm.com/logitech-mx-master-4-sarj-edilebilir-mouse-siyah-910-007562-p-1575055704",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 20.8
+    },
+    {
      "magaza": "beymen.com",
      "satici": "",
      "fiyat": 7499.0,
      "stokta": true,
      "son": "2026-12-21T03:59+03:00",
      "url": "https://www.beymen.com/tr/p_logitech-mx-master-4-siyah-kablosuz-performans-mouse-910-007562_2144093",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 22.0
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "nepalbilişim",
-     "fiyat": 7499.0,
-     "stokta": true,
-     "son": "2026-12-21T04:01+03:00",
-     "url": "https://www.pttavm.com/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954",
      "durum": "izleniyor",
      "en_ucuz": false,
      "onceki": null,
@@ -835,7 +835,7 @@
    "ad": "mondaine solar",
    "hedef": 21000.0,
    "en_dusuk": 23550.0,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk_magaza": "hepsiburada.com",
    "resim": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/MLE.41910.LBV_3025_0_20260123152222962.jpg?v=1769409108",
    "durum": "var",
    "uyari": "",
@@ -857,24 +857,24 @@
    },
    "magazalar": [
     {
-     "magaza": "n11.com",
-     "satici": "",
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-21T03:51+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+     "son": "2026-12-21T04:59+03:00",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
      "fark": 0.0
     },
     {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
+     "magaza": "n11.com",
+     "satici": "",
      "fiyat": 23550.0,
      "stokta": true,
-     "son": "2026-12-21T03:48+03:00",
-     "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+     "son": "2026-12-21T03:51+03:00",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
      "durum": "izleniyor",
      "en_ucuz": true,
      "onceki": null,
