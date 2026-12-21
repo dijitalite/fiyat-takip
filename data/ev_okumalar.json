@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-21T12:13:54+03:00",
+  "ts": "2026-12-21T12:14:30+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 54
+  "okunan": 56
  },
  "okumalar": {
   "e26426e574": {
@@ -35145,7 +35145,7 @@
   },
   "c419918eb3": {
    "url": "https:\/\/www.hepsiburada.com\/feles-tozsuz-kedi-kumu-4-adet-tamamen-dogal-aktif-karbonlu-10-lt-pm-HBC00006W0SWG",
-   "ts": "2026-12-21T12:13:04+03:00",
+   "ts": "2026-12-21T12:13:55+03:00",
    "passes": [
     {
      "raw": {
@@ -40132,6 +40132,28 @@
   "yon|bc011d0ca7": {
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
    "ts": "2026-12-21T12:13:51+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|e4b16f1751": {
+   "url": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fuzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-1263748176%3FmerchantId%3D881452%26v%3Dtek-ebat",
+   "ts": "2026-12-21T12:14:28+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|f25fdb72e5": {
+   "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dlacasedegrup",
+   "ts": "2026-12-21T12:14:30+03:00",
    "passes": [
     {
      "raw": {
