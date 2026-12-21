@@ -236,22 +236,58 @@
    "magaza": "sterilisa.com.tr"
   },
   {
-   "id": "5ef5f82a85",
-   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000OK27N7",
-   "urun": "910-007562",
+   "id": "7c9028850d",
+   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "urun": "MLE.41910.LBV",
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "c487084b40",
-   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000S0KTZ4",
-   "urun": "910-007562",
+   "id": "387a5647ff",
+   "url": "https://www.hepsiburada.com/mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "urun": "MLE.41910.LBV",
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "5891bea802",
-   "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-sarjli-sessiz-kablosuz-mouse-pm-HBC0000GMZO8O",
+   "id": "719f93c5e5",
+   "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
+   "urun": "MLE.41910.LBV",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "001b1b5c70",
+   "url": "https://www.amazon.com.tr/ADET-FELES-TOZSUZ-KEDİ-POŞET/dp/B0DFZR8VDP",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "amazon.com.tr"
+  },
+  {
+   "id": "1ac24a0541",
+   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "45c36a6644",
+   "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-x-2-adet-p-1413790113",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "e01e6c13ac",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_logitech-mx-master-4-performans-kablosuz-mouse-siyah-166253836.html",
    "urun": "910-007562",
-   "magaza": "hepsiburada.com"
+   "magaza": "mediamarkt.com.tr"
+  },
+  {
+   "id": "295ac86c9b",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=nefesbilgisayar",
+   "urun": "910-007562",
+   "magaza": "n11.com"
+  },
+  {
+   "id": "efea605b8e",
+   "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?magaza=tng",
+   "urun": "910-007562",
+   "magaza": "n11.com"
   },
   {
    "id": "d0362f39cf",
@@ -272,22 +308,28 @@
    "magaza": "hepsiburada.com"
   },
   {
+   "id": "bca7d49f9b",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-pm-HBC0000QCOD3B",
+   "urun": "A700W-1ADF",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "f6dcfe840a",
+   "url": "https://www.amazon.com.tr/Casio-A700W-1ADF-Erkek-Kol-Saati/dp/B0DJ1TZ1KM",
+   "urun": "A700W-1ADF",
+   "magaza": "amazon.com.tr"
+  },
+  {
    "id": "8d2894f6a6",
    "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187",
    "urun": "A700W-1ADF",
    "magaza": "n11.com"
   },
   {
-   "id": "7c2ad97a42",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=kumrularsaat",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
-  },
-  {
-   "id": "826b61ccdd",
-   "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-gri-119580187?magaza=sislisaatcisi",
-   "urun": "A700W-1ADF",
-   "magaza": "n11.com"
+   "id": "544007b3a1",
+   "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html",
+   "urun": "55OLED810",
+   "magaza": "mediamarkt.com.tr"
   },
   {
    "id": "d20bae478a",
@@ -300,6 +342,48 @@
    "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
    "urun": "55OLED810",
    "magaza": "pttavm.com"
+  },
+  {
+   "id": "18f49981e7",
+   "url": "https://www.chrono24.com/tissot/prc-100-quartz-mens-watch-t1514221135100--id50055060.htm",
+   "urun": "T151.422.11.351.00",
+   "magaza": "chrono24.com"
+  },
+  {
+   "id": "1f87f4fd03",
+   "url": "https://thewatchconnection.com/products/t151-422-11-351-00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "thewatchconnection.com"
+  },
+  {
+   "id": "21b3a3059f",
+   "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
+   "urun": "T151.422.11.351.00",
+   "magaza": "sinansaat.com"
+  },
+  {
+   "id": "yon|8222bcf939",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1905226422",
+   "urun": "MSM6M974",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|12af6bd617",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1658533420",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
+   "id": "yon|d6d85a62e9",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1904715015",
+   "urun": "910-007562",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|4704028cc4",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=13275&pg=1885306084",
+   "urun": "910-007562",
+   "magaza": "idefix"
   }
  ]
 }
