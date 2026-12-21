@@ -32,6 +32,11 @@ import kotlin.concurrent.thread
 
 /** Tek ekranlı kontrol paneli: bağlantı ayarları, başlat/durdur, son işlemler. */
 class MainActivity : Activity() {
+    companion object {
+        /** Ekranda açık olan ana ekran (fiyat düşünce uygulama içi şerit göstermek için) */
+        @Volatile var onde: MainActivity? = null
+    }
+
 
     private val BG = Color.parseColor("#1C1D20")
     private val CARD = Color.parseColor("#26282C")
@@ -609,6 +614,13 @@ class MainActivity : Activity() {
         val fiyat = if (u.isNull("en_dusuk")) null else u.optDouble("en_dusuk")
         val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
         val alt = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(4), 0, dp(4), 0) }
+        val dusus = dusenler().getString(kod, null)?.split("|")
+        if (dusus != null && fiyat != null) {
+            k.background = yuvarlak(CARD, ORANGE, 16)
+            val once = dusus.getOrNull(0)?.toDoubleOrNull()
+            alt.addView(etiket("▼ FİYAT DÜŞTÜ" + (if (once != null && !once.isNaN()) "  (${para(once)})" else ""), 10f, ORANGE, true)
+                .apply { maxLines = 1; ellipsize = android.text.TextUtils.TruncateAt.END })
+        }
         if (fiyat != null) {
             alt.addView(etiket(para(fiyat), 17f, if (hedef != null && fiyat <= hedef) YESIL2 else ORANGE, true))
             alt.addView(etiket(u.optString("en_dusuk_magaza"), 11f).apply { maxLines = 1; ellipsize = android.text.TextUtils.TruncateAt.END })
@@ -629,6 +641,7 @@ class MainActivity : Activity() {
         val p = liste.getJSONObject(i)
         val u = ozetOf(p)
         val ad = gorunenAd(p)
+        dusenler().edit().remove(anahtar(p)).apply()
         val ic = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(16), dp(10), dp(16), dp(40))
@@ -660,8 +673,28 @@ class MainActivity : Activity() {
         ayrinti.ekle(etiket((p.optString("model_kodu").let { k -> if (k.startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${k.drop(1).lowercase(Locale("tr"))}" else "Model $k" }) + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
         if (g != null) {
             val seri = g.optJSONArray("seri") ?: JSONArray()
-            ayrinti.addView(FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi")),
-                LinearLayout.LayoutParams(MATCH_PARENT, dp(110)).apply { topMargin = dp(12) })
+            val grafik = FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi"))
+            // Grafiğin üstünde aralık düğmeleri: Gün (7 gün) · Hafta (8 hafta) · Ay (12 ay) · Yıl
+            val secici = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            val secenekler = listOf("Gün" to FiyatGrafigi.Aralik.GUN, "Hafta" to FiyatGrafigi.Aralik.HAFTA,
+                "Ay" to FiyatGrafigi.Aralik.AY, "Yıl" to FiyatGrafigi.Aralik.YIL)
+            val cipler = ArrayList<TextView>()
+            fun boya() = cipler.forEachIndexed { k, t ->
+                val sec = secenekler[k].second == grafik.aralik
+                t.setTextColor(if (sec) BG else TEXT)
+                t.background = if (sec) yuvarlak(ORANGE, null, 10) else yuvarlak(CARD2, LINE, 10)
+            }
+            secenekler.forEachIndexed { k, (ad, a) ->
+                val t = etiket(ad, 12f, TEXT, true).apply {
+                    gravity = Gravity.CENTER; setPadding(dp(14), dp(6), dp(14), dp(6))
+                    setOnClickListener { grafik.aralik = a; boya() }
+                }
+                cipler.add(t)
+                secici.addView(t, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { if (k > 0) leftMargin = dp(6) })
+            }
+            boya()
+            ayrinti.ekle(secici, 12)
+            ayrinti.addView(grafik, LinearLayout.LayoutParams(MATCH_PARENT, dp(200)).apply { topMargin = dp(8) })
             val simdi = enDusuk0 ?: g.optDouble("simdi")
             val bilgi = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
             bilgi.addView(etiket("EN DÜŞÜK FİYATIN SEYRİ", 11f, MUTED, true))
@@ -716,6 +749,51 @@ class MainActivity : Activity() {
         ekleDugme.visibility = android.view.View.GONE
     }
 
+    private fun dusenler() = getSharedPreferences("dusus", MODE_PRIVATE)
+
+    private var serit: android.view.View? = null
+
+    /** Uygulama açıkken fiyat düşerse: üstten kayan turuncu şerit (dokununca ürün açılır), liste yenilenir. */
+    fun uygulamaIciUyari(kod: String, neden: String, ad: String, fiyat: Double, once: Double, hedef: Double?, magaza: String) {
+        runOnUiThread {
+            serit?.let { kok.removeView(it) }
+            val s = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                background = yuvarlak(CARD2, ORANGE, 14)
+                elevation = dp(10).toFloat()
+                setPadding(dp(16), dp(12), dp(16), dp(12))
+            }
+            s.addView(etiket("🔔 $neden", 12f, ORANGE, true))
+            s.addView(etiket(ad, 15f, TEXT, true).apply { maxLines = 2; ellipsize = android.text.TextUtils.TruncateAt.END })
+            val fark = if (!once.isNaN()) "${para(once)}  →  " else ""
+            s.addView(etiket(fark + para(fiyat), 17f, if (hedef != null && fiyat <= hedef) YESIL2 else ORANGE, true))
+            s.addView(etiket(magaza + "   ·   görmek için dokun", 12f))
+            fun kapat() {
+                if (serit !== s) return
+                serit = null
+                s.animate().translationY(-dp(200).toFloat()).alpha(0f).setDuration(220).withEndAction { kok.removeView(s) }.start()
+            }
+            s.setOnClickListener {
+                kapat()
+                if (detay != null) detayKapat(false)
+                if (sayfa != 0) sayfaGit(0, false)
+                siraBul(kod)?.let { detayAc(it) }
+            }
+            kok.addView(s, android.widget.FrameLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT, Gravity.TOP).apply {
+                setMargins(dp(12), dp(12), dp(12), 0)
+            })
+            serit = s
+            s.translationY = -dp(200).toFloat()
+            s.animate().translationY(0f).setDuration(260).start()
+            try {
+                getSystemService(android.os.Vibrator::class.java)?.vibrate(
+                    android.os.VibrationEffect.createWaveform(longArrayOf(0, 120, 80, 120), -1))
+            } catch (e: Exception) {}
+            h.postDelayed({ kapat() }, 12_000)
+            if (detay == null) fiyatlariYukle()
+        }
+    }
+
     private fun detayKapat(animasyon: Boolean = true) {
         val d = detay ?: return
         detay = null
@@ -723,6 +801,7 @@ class MainActivity : Activity() {
             .withEndAction { kok.removeView(d) }.start()
         else kok.removeView(d)
         if (sayfa == 0) ekleDugme.visibility = android.view.View.VISIBLE
+        fiyatlariYukle()
     }
 
     private fun kucukDugme(t: String, f: () -> Unit) = Button(this).apply {
@@ -922,6 +1001,7 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        onde = this
         // Uygulama öne geldiğinde ve açık kaldığı sürece dakikada bir fiyatları yenile
         h.post(object : Runnable {
             override fun run() {
@@ -942,6 +1022,7 @@ class MainActivity : Activity() {
     }
 
     override fun onPause() {
+        if (onde === this) onde = null
         h.removeCallbacksAndMessages(null)
         super.onPause()
     }

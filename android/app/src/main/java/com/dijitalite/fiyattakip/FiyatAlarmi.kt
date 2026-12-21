@@ -36,7 +36,29 @@ object FiyatAlarmi {
         val pi = PendingIntent.getActivity(ctx, kod.hashCode(), i,
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         hedefKanaliOlustur(ctx)
+        // Ürün kutusunda "düştü" işareti: ürün ayrıntısı açılana kadar kalır
+        try {
+            ctx.getSharedPreferences("dusus", Context.MODE_PRIVATE).edit()
+                .putString(kod, "$once|$fiyat|${System.currentTimeMillis()}").apply()
+        } catch (e: Exception) {}
         val tl = String.format(Locale("tr"), "%,.2f TL", fiyat)
+        val acik = MainActivity.onde
+        if (acik != null) {
+            // Uygulama açıkken tam ekran yerine: üstte kayan şerit + telefonun seçili bildirim sesi
+            val n0 = Notification.Builder(ctx, TakipServisi.HEDEF_KANAL)
+                .setContentTitle("🔔 $neden: $ad")
+                .setContentText("$tl · $magaza")
+                .setSmallIcon(android.R.drawable.star_big_on)
+                .setColor(0xFFFF8A1F.toInt())
+                .setContentIntent(PendingIntent.getActivity(ctx, kod.hashCode(), Intent(ctx, MainActivity::class.java),
+                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT))
+                .setAutoCancel(true)
+                .setTimeoutAfter(15_000)
+                .build()
+            ctx.getSystemService(NotificationManager::class.java).notify(2000 + (kod.hashCode() and 0xFFFF), n0)
+            acik.uygulamaIciUyari(kod, neden, ad, fiyat, once, hedef, magaza)
+            return
+        }
         val n = Notification.Builder(ctx, TakipServisi.HEDEF_KANAL)
             .setContentTitle("🔔 $neden: $ad")
             .setContentText("$tl · $magaza")

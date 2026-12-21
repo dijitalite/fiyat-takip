@@ -334,12 +334,54 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             val ps = Okuma.rawToPass(raw, l.s("url"), products[l.s("product")]!!)
             val ev = applyPass(l, ps)
             l["home_ts"] = ts
-            if (ev != null) olayiIsle(l, ev.first, ev.second)
+            urunEnDusukDenetle(l.s("product"))
             return Uyari.needsRecheck(l) && !dogru(l["mismatch"])
         } catch (e: Exception) {
             hatalar.add("okuma $id: ${e.javaClass.simpleName}: ${e.message}")
             return false
         }
+    }
+
+    /**
+     * Uyarı ürünün TÜM mağazalardaki en düşük (onaylı, stokta, güncel) fiyatına göre verilir:
+     * en düşük fiyat önceki en düşükten en az 1 TL aşağı inerse uyarır (hedef varsa yalnızca hedefe ya da altına inince).
+     * Küçük düşüşler de bildirilir. Önceki en ucuz sayfa okunamadığı için en düşüğün geçici yükselmesi
+     * taban fiyatı yükseltmez; böylece o sayfa yeniden okununca sahte "düştü" uyarısı çıkmaz.
+     */
+    private fun urunEnDusukDenetle(code: String) {
+        val p = products[code] ?: return
+        val ls = productListings(code).filter {
+            it["in_stock"] != false && !dogru(it["mismatch"]) && isFresh(it) && (it.d("confirmed_price") ?: 0.0) > 0
+        }
+        val taban = st.alt("urun_taban")
+        val onceki = taban.o(code)
+        if (ls.isEmpty()) return
+        val fiyatlar = ls.map { it.d("confirmed_price")!! }.sorted()
+        val alt = if (fiyatlar.size >= 3) fiyatlar[fiyatlar.size / 2] * 0.4 else 0.0
+        val enU = ls.filter { it.d("confirmed_price")!! >= alt }.minByOrNull { it.d("confirmed_price")!! } ?: return
+        val low = enU.d("confirmed_price")!!
+        val kayit = obj("fiyat" to low, "ilan" to enU.s("id"), "ts" to now(), "ilk" to (onceki?.s("ilk")?.ifEmpty { null } ?: now()))
+        val oncekiFiyat = onceki?.d("fiyat")
+        if (oncekiFiyat == null) { taban[code] = kayit; return }        // ilk fiyat: uyarı yok
+        // Yeni eklenen ürünün ilk 2 saati: mağazalar bulunurken her yeni ucuz sayfa için uyarı verilmez
+        if (hoursSince(kayit.s("ilk")) < 2) { taban[code] = kayit; return }
+        if (low > oncekiFiyat) {
+            // Yükseliş gerçek mi? Önceki en ucuz sayfa güncel okunduysa (fiyatı arttı ya da stok bitti) evet.
+            val eski = listings().o(onceki.s("ilan"))
+            val gercek = eski == null || eski.s("status") != "approved" || dogru(eski["mismatch"]) ||
+                (!dogru(eski["fail_count"]) && hoursSince(eski.s("last_seen")) <= STALE_HOURS &&
+                    (eski["in_stock"] == false || (eski.d("confirmed_price") ?: 0.0) > oncekiFiyat + 0.01))
+            if (gercek) taban[code] = kayit
+            return
+        }
+        if (low > oncekiFiyat - 0.99) { if (low < oncekiFiyat) taban[code] = kayit; return }
+        taban[code] = kayit
+        val target = p.d("hedef_fiyat")?.takeIf { it != 0.0 }
+        if (target != null && low > target) return
+        val med = Uyari.marketMedian(fiyatlar)
+        val ad = p.s("ad").ifEmpty { p.s("model_kodu") } + (p.s("numara").let { if (it.isEmpty()) "" else " · $it numara" })
+        uyar(UyariBilgisi(if (target != null) "hedef" else "dusus", p.s("_anahtar"), ad, low, oncekiFiyat, target,
+            enU.s("store"), enU.s("confirmed_seller").ifEmpty { enU.s("satici_adi") }, enU.s("url"), med != null && low < med * 0.7))
     }
 
     private fun olayiIsle(l: Obj, ev: Uyari.Olay, med: Double?) {
@@ -1008,7 +1050,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 gecmis = obj("ilk" to seri[0].second, "ilk_ts" to seri[0].first, "simdi" to nowP,
                     "en_dusuk" to low.second, "en_dusuk_ts" to low.first, "en_yuksek" to seri.maxOf { it.second },
                     "dun" to dun, "degisim_sayisi" to seri.size - 1,
-                    "seri" to seri.takeLast(80).map { listOf(it.first, it.second) })
+                    "seri" to seri.takeLast(1500).map { listOf(it.first, it.second) })
             }
             val (durum, uyari) = availability(p, best)
             out.add(obj(
