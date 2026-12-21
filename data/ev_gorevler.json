@@ -1,6 +1,136 @@
 {
  "gorevler": [
   {
+   "id": "web|~STERILISA AIR",
+   "url": "https://html.duckduckgo.com/html/?q=sterilisa%20air%20fiyat",
+   "urun": "~STERILISA AIR",
+   "magaza": "web",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "bing|~STERILISA AIR",
+   "url": "https://www.bing.com/search?q=sterilisa%20air%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
+   "urun": "~STERILISA AIR",
+   "magaza": "bing",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|hepsiburada",
+   "url": "https://www.hepsiburada.com/ara?q=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "hepsiburada",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|trendyol",
+   "url": "https://www.trendyol.com/sr?q=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "trendyol",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|amazon",
+   "url": "https://www.amazon.com.tr/s?k=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "amazon",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|n11",
+   "url": "https://www.n11.com/arama?q=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "n11",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|pttavm",
+   "url": "https://www.pttavm.com/arama?q=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "pttavm",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|teknosa",
+   "url": "https://www.teknosa.com/arama/?s=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "teknosa",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|mediamarkt",
+   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "mediamarkt",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|vatan",
+   "url": "https://www.vatanbilgisayar.com/arama/sterilisa%20air/",
+   "urun": "~STERILISA AIR",
+   "magaza": "vatan",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|idefix",
+   "url": "https://www.idefix.com/arama?q=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "idefix",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "ara|~STERILISA AIR|beymen",
+   "url": "https://www.beymen.com/tr/search?q=sterilisa%20air",
+   "urun": "~STERILISA AIR",
+   "magaza": "beymen",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
+   "id": "kara|~STERILISA AIR|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+~STERILISA%20AIR",
+   "urun": "~STERILISA AIR",
+   "magaza": "cimri",
+   "aranan": [
+    "air",
+    "sterilisa"
+   ]
+  },
+  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
