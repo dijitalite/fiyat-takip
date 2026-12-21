@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T09:40:05+03:00",
+ "ev_ajan_son": "2026-12-21T10:00:57+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -101,6 +101,7 @@
   "T151.422.11.351.00": "2026-12-20T15:08+03:00",
   "T1514221135100": "2026-12-20T14:37+03:00",
   "~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:31+03:00",
+  "~STERILISA AIR": "2026-12-21T10:02+03:00",
   "~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:25+03:00"
  },
  "ev_arama_islenen": {
@@ -272,6 +273,14 @@
   "ara|~FELES TOZSUZ KEDI KUMU|teknosa": "2026-12-21T07:29:16+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|trendyol": "2026-12-21T07:28:40+03:00",
   "ara|~FELES TOZSUZ KEDI KUMU|vatan": "2026-12-21T07:29:34+03:00",
+  "ara|~STERILISA AIR|amazon": "2026-12-21T10:00:12+03:00",
+  "ara|~STERILISA AIR|hepsiburada": "2026-12-21T09:59:56+03:00",
+  "ara|~STERILISA AIR|mediamarkt": "2026-12-21T10:00:50+03:00",
+  "ara|~STERILISA AIR|n11": "2026-12-21T10:00:22+03:00",
+  "ara|~STERILISA AIR|pttavm": "2026-12-21T10:00:29+03:00",
+  "ara|~STERILISA AIR|teknosa": "2026-12-21T10:00:41+03:00",
+  "ara|~STERILISA AIR|trendyol": "2026-12-21T10:00:04+03:00",
+  "ara|~STERILISA AIR|vatan": "2026-12-21T10:00:57+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|amazon": "2026-12-20T16:15:02+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|beymen": "2026-12-20T16:16:09+03:00",
   "ara|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME|hepsiburada": "2026-12-20T16:14:45+03:00",
@@ -290,6 +299,7 @@
   "bing|MSM6M974": "2026-12-20T15:05:13+03:00",
   "bing|T151.422.11.351.00": "2026-12-20T15:05:07+03:00",
   "bing|~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:28:23+03:00",
+  "bing|~STERILISA AIR": "2026-12-21T09:59:47+03:00",
   "bing|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:14:35+03:00",
   "web|55OLED810": "2026-12-20T15:03:59+03:00",
   "web|910-007562": "2026-12-20T15:04:06+03:00",
@@ -299,11 +309,13 @@
   "web|MSM6M974": "2026-12-20T15:03:46+03:00",
   "web|T151.422.11.351.00": "2026-12-20T15:03:39+03:00",
   "web|~FELES TOZSUZ KEDI KUMU": "2026-12-21T07:28:16+03:00",
+  "web|~STERILISA AIR": "2026-12-21T09:59:40+03:00",
   "web|~THE LEAF TWO DOUBLE BLADE PİVOTİNG RAZOR KİT - CHROME": "2026-12-20T16:14:28+03:00"
  },
  "ev_uyarildi": false,
  "gorsel_aday": {
-  "~FELES TOZSUZ KEDI KUMU": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-20-litre-p-824167816"
+  "~FELES TOZSUZ KEDI KUMU": "https://www.trendyol.com/feles/100-tozsuz-kedi-kumu-20-litre-p-824167816",
+  "~STERILISA AIR": "https://sterilisa.com.tr/products/sterilisa-air"
  },
  "kaynak": {
   "55OLED810": {
@@ -1886,7 +1898,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T09:58+03:00",
+ "last_check": "2026-12-21T10:02+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4586,6 +4598,16 @@
    "title": "Philips 55OLED810 55\" 127 Ekran Uydu Alıcılı  4K Ultra HD Google Smart OLED",
    "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR"
   },
+  "41de784695": {
+   "added": "2026-12-21T10:02+03:00",
+   "ev": true,
+   "id": "41de784695",
+   "product": "~STERILISA AIR",
+   "source": "web araması",
+   "status": "approved",
+   "store": "beymen.com",
+   "url": "https://www.beymen.com/tr/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831"
+  },
   "4220d1078e": {
    "added": "2026-12-13T21:54+03:00",
    "cand_count": 0,
@@ -5417,6 +5439,16 @@
    "status": "pasif",
    "store": "hepsiburada.com",
    "url": "https://www.hepsiburada.com/the-north-face-clyffe-mid-insulated-wp-erkek-trekking-bot-ve-ayakkabisi-nf0a8d8xkx71-siyah-p-HBCV0000I58SG0"
+  },
+  "576b96e226": {
+   "added": "2026-12-21T10:02+03:00",
+   "ev": true,
+   "id": "576b96e226",
+   "product": "~STERILISA AIR",
+   "source": "web araması",
+   "status": "approved",
+   "store": "sterilisa.com.tr",
+   "url": "https://sterilisa.com.tr/products/sterilisa-air"
   },
   "5891bea802": {
    "added": "2026-12-17T22:26+03:00",

@@ -1,126 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "web|~STERILISA AIR",
-   "url": "https://html.duckduckgo.com/html/?q=sterilisa%20air%20fiyat",
-   "urun": "~STERILISA AIR",
-   "magaza": "web",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "bing|~STERILISA AIR",
-   "url": "https://www.bing.com/search?q=sterilisa%20air%20fiyat&setlang=tr&cc=TR&mkt=tr-TR",
-   "urun": "~STERILISA AIR",
-   "magaza": "bing",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|hepsiburada",
-   "url": "https://www.hepsiburada.com/ara?q=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "hepsiburada",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|trendyol",
-   "url": "https://www.trendyol.com/sr?q=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "trendyol",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|amazon",
-   "url": "https://www.amazon.com.tr/s?k=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "amazon",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|n11",
-   "url": "https://www.n11.com/arama?q=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "n11",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|pttavm",
-   "url": "https://www.pttavm.com/arama?q=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "pttavm",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|teknosa",
-   "url": "https://www.teknosa.com/arama/?s=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "teknosa",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|mediamarkt",
-   "url": "https://www.mediamarkt.com.tr/tr/search.html?query=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "mediamarkt",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|vatan",
-   "url": "https://www.vatanbilgisayar.com/arama/sterilisa%20air/",
-   "urun": "~STERILISA AIR",
-   "magaza": "vatan",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|idefix",
-   "url": "https://www.idefix.com/arama?q=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "idefix",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
-   "id": "ara|~STERILISA AIR|beymen",
-   "url": "https://www.beymen.com/tr/search?q=sterilisa%20air",
-   "urun": "~STERILISA AIR",
-   "magaza": "beymen",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
    "id": "kara|~STERILISA AIR|cimri",
    "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+~STERILISA%20AIR",
    "urun": "~STERILISA AIR",
@@ -129,6 +9,24 @@
     "air",
     "sterilisa"
    ]
+  },
+  {
+   "id": "gorsel|~STERILISA AIR",
+   "url": "https://sterilisa.com.tr/products/sterilisa-air",
+   "urun": "~STERILISA AIR",
+   "magaza": "fotoğraf"
+  },
+  {
+   "id": "576b96e226",
+   "url": "https://sterilisa.com.tr/products/sterilisa-air",
+   "urun": "~STERILISA AIR",
+   "magaza": "sterilisa.com.tr"
+  },
+  {
+   "id": "41de784695",
+   "url": "https://www.beymen.com/tr/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831",
+   "urun": "~STERILISA AIR",
+   "magaza": "beymen.com"
   },
   {
    "id": "yon|5a43aa9eba",
@@ -807,6 +705,48 @@
    "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
    "urun": "910-007562",
    "magaza": "bizdehesapli.com"
+  },
+  {
+   "id": "7c9028850d",
+   "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-pm-HBC0000CCSUMF",
+   "urun": "MLE.41910.LBV",
+   "magaza": "hepsiburada.com"
+  },
+  {
+   "id": "eed9b4fb9f",
+   "url": "https://www.pttavm.com/logitech-mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1535558954",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "ce5c70f499",
+   "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2010005280",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "4220d1078e",
+   "url": "https://www.pttavm.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-p-2001974683",
+   "urun": "910-007562",
+   "magaza": "pttavm.com"
+  },
+  {
+   "id": "b1f9c9a92e",
+   "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
+   "urun": "910-007562",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "0830fc26ee",
+   "url": "https://www.trendyol.com/casio/cas-a700w1adf-retro-kol-saati-p-38465147",
+   "urun": "A700W-1ADF",
+   "magaza": "trendyol.com"
+  },
+  {
+   "id": "6debbfd46e",
+   "url": "https://www.hepsiburada.com/philips-ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-pm-HBC0000BHGKLQ",
+   "urun": "55OLED810",
+   "magaza": "hepsiburada.com"
   }
  ]
 }

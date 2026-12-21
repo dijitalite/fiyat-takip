@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T09:58+03:00",
+ "guncelleme": "2026-12-21T10:02+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1228,9 +1228,34 @@
    "en_dusuk_magaza": "",
    "resim": "",
    "durum": "araniyor",
-   "uyari": "Mağazalar aranıyor",
+   "uyari": "Bulunan sayfalar okunuyor",
    "gecmis": null,
-   "magazalar": []
+   "magazalar": [
+    {
+     "magaza": "sterilisa.com.tr",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://sterilisa.com.tr/products/sterilisa-air",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "beymen.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "",
+     "url": "https://www.beymen.com/tr/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    }
+   ]
   }
  ]
 }
