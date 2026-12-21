@@ -28,8 +28,11 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      # Chromium bir kez indirilir, sonraki çalıştırmalarda önbellekten gelir
+      # Tarayıcı yalnızca zamanlanmış çalıştırmalarda ve elle istenen mağaza taramasında kurulur.
+      # Telefonun başlattığı çalıştırmalarda bütün sayfalar telefondan geldiği için gerekmez;
+      # gerekirse program düz HTTP okumasına geçer. Bu, her telefon gönderiminin işlenmesini ~20 sn kısaltır.
       - name: Tarayıcı önbelleği
+        if: github.event_name == 'schedule' || github.event.inputs.komut == 'discover'
         uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
@@ -46,6 +49,7 @@ jobs:
       # Bu adım hiçbir zaman işi durdurmaz. Tarayıcı kurulamazsa program sayfaları
       # düz HTTP ile okur; fiyat takibi ve uyarılar yine çalışır.
       - name: Tarayıcıyı kur (hata verirse yedek yol kullanılır)
+        if: github.event_name == 'schedule' || github.event.inputs.komut == 'discover'
         continue-on-error: true
         run: |
           set +e

@@ -819,6 +819,9 @@ def process_sources(st, products, readings: dict) -> int:
             if not rid.startswith(("kara|", "kaysf|", "yon|")) or r.get("ts", "") <= done.get(rid, ""):
                 continue
             raw = (r.get("passes") or [{}])[0].get("raw") or {}
+            if rid.startswith("yon|"):
+                # Başarısız denemeler de yazılır: zaman aşımına düşen yönlendirme her turda yeniden denenmez
+                st.setdefault("yon_deneme", {})[rid] = r["ts"]
             if raw.get("hata"):
                 continue
             done[rid] = r["ts"]
@@ -1023,14 +1026,18 @@ def write_summary(st, products):
                            "onceki": onceki(r),
                            "fark": round(r.diff_pct, 1) if r.diff_pct is not None else None} for r in rows],
         })
-    doc = {"guncelleme": now_tr().isoformat(timespec="minutes"), "urunler": out}
+    # ev_ts: işlenen son telefon gönderiminin zamanı; telefon, gönderdiği okumaların işlendiğini buradan anlar
+    doc = {"guncelleme": now_tr().isoformat(timespec="minutes"), "ev_ts": st.get("ev_ajan_son"), "urunler": out}
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(os.path.join(DATA_DIR, "ozet.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
 
 
-HOME_REREAD_H = 6        # en ucuz olmayan ilanlar en fazla bu sıklıkta okunur
-HOME_CHEAPEST_PER_STORE = 2
+HOME_REREAD_H = 6         # sınır dışında kalan ilanlar en fazla bu sıklıkta okunur
+URUN_EN_UCUZ = 6          # her turda okunan: en ucuz bu kadar mağazanın en ucuz ilanı
+URUN_YENI = 3             # her turda okunan: hiç okunmamış yeni sayfa
+URUN_DONGU = 3            # her turda okunan: kalanlardan en uzun süredir okunmayanlar
+YON_EVERY_H = 24          # karşılaştırma sitesi yönlendirmeleri günde bir
 
 
 def _hours_since(ts: str | None) -> float:
@@ -1043,39 +1050,63 @@ def _hours_since(ts: str | None) -> float:
 
 
 def order_home_tasks(st, products, cfg) -> list[dict]:
-    """Telefonun okuyacağı sayfalar, önem sırasıyla:
-    1) Fiyatı henüz olmayan (yeni) ürünlerin aramaları ve hiç okunmamış sayfalar
-    2) Karşılaştırma sitesi yönlendirmeleri
-    3) Her mağazanın en ucuz 2 ilanı (her turda)
-    4) Diğer ilanlar (6 saatte bir) ve kalan aramalar
-    Eşleşmeyen (başka ürün/aksesuar) ilanlar günde bir kez yeniden denenir."""
+    """Telefonun okuyacağı sayfalar, önem sırasıyla. Bir ürün için bir turda en fazla
+    URUN_EN_UCUZ + URUN_YENI + URUN_DONGU (6+3+3 = 12) fiyat sayfası okunur:
+    0) Fiyatı değişip doğrulama bekleyen sayfalar ("tekrar": telefon aynı turda yeniden okur)
+    1) Fiyatı henüz olmayan (yeni) ürünlerin aramaları
+    2) Her ürünün en ucuz 6 mağazası (mağaza başına en ucuz ilan)
+    3) Hiç okunmamış yeni sayfalar (ürün başına 3)
+    4) Kalanlar sırayla (ürün başına 3; en uzun süredir okunmayan önce, en sık 6 saatte bir)
+    5) Kalan aramalar, karşılaştırma sitesi yönlendirmeleri (günde bir)"""
     listings = [l for l in st["listings"].values()
                 if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
                 and l.get("source") != "akakce"]
     priced = {l["product"] for l in listings if l.get("confirmed_price") and not l.get("mismatch")}
-    first, cheap, rest = [], [], []
-    groups: dict = {}
+
+    def task(l, **extra):
+        return {"id": l["id"], "url": l["url"], "urun": l["product"], "magaza": l["store"], **extra}
+
+    recheck, cheap, fresh, rotate = [], [], [], []
+    by_product: dict = {}
     for l in listings:
-        t = {"id": l["id"], "url": l["url"], "urun": l["product"], "magaza": l["store"]}
-        if not l.get("offers") and not l.get("home_ts"):
-            first.append(t)
-        elif l.get("mismatch"):
-            if _hours_since(l.get("home_ts")) >= 24:
-                rest.append(t)
-        else:
-            groups.setdefault((l["product"], l["store"]), []).append((l, t))
-    for items in groups.values():
-        items.sort(key=lambda x: x[0].get("confirmed_price") or 1e18)
-        for i, (l, t) in enumerate(items):
-            if i < HOME_CHEAPEST_PER_STORE:
-                cheap.append(t)
-            elif _hours_since(l.get("home_ts")) >= HOME_REREAD_H:
-                rest.append(t)
+        by_product.setdefault(l["product"], []).append(l)
+    for code, ls in by_product.items():
+        picked = set()
+        # 0) doğrulama bekleyen düşüşler
+        bekleyen = sorted((l for l in ls if needs_recheck(l) and not l.get("mismatch")),
+                          key=lambda x: x.get("cand_price") or 1e18)
+        for l in bekleyen[:URUN_EN_UCUZ]:
+            recheck.append(task(l, tekrar=True)); picked.add(l["id"])
+        # 2) en ucuz mağazalar: her mağazanın en ucuz geçerli ilanı, fiyata göre
+        best: dict = {}
+        for l in ls:
+            if l.get("mismatch") or l.get("in_stock") is False or not l.get("confirmed_price"):
+                continue
+            b = best.get(l["store"])
+            if b is None or l["confirmed_price"] < b["confirmed_price"]:
+                best[l["store"]] = l
+        for l in sorted(best.values(), key=lambda x: x["confirmed_price"])[:URUN_EN_UCUZ]:
+            if l["id"] not in picked:
+                cheap.append(task(l)); picked.add(l["id"])
+        # 3) hiç okunmamış sayfalar (eklenme sırasıyla)
+        new = [l for l in ls if l["id"] not in picked and not l.get("offers") and not l.get("home_ts")]
+        new.sort(key=lambda x: x.get("added") or "")
+        for l in new[:URUN_YENI]:
+            fresh.append(task(l)); picked.add(l["id"])
+        # 4) kalanlar sırayla; eşleşmeyenler günde bir
+        rest = [l for l in ls if l["id"] not in picked and (l.get("offers") or l.get("home_ts"))
+                and _hours_since(l.get("home_ts")) >= (24 if l.get("mismatch") else HOME_REREAD_H)]
+        rest.sort(key=lambda x: x.get("home_ts") or "")
+        rotate += [task(l) for l in rest[:URUN_DONGU]]
+
     searches = (search_tasks(st, products) + source_tasks(st, products)) if ev_enabled(cfg) else []
+    done = st.get("kaynak_islenen") or {}
+    tried = st.get("yon_deneme") or {}
     new_prod = [t for t in searches if t["urun"] not in priced and not t["id"].startswith("yon|")]
-    yon = [t for t in searches if t["id"].startswith("yon|")]
+    yon = [t for t in searches if t["id"].startswith("yon|")
+           and min(_hours_since(done.get(t["id"])), _hours_since(tried.get(t["id"]))) >= YON_EVERY_H]
     other = [t for t in searches if t["urun"] in priced and not t["id"].startswith("yon|")]
-    tasks = new_prod + first + yon + cheap + other + rest
+    tasks = recheck + new_prod + cheap + fresh + rotate + other + yon
     if not st.get("erisim_testi_bitti"):
         tasks += [{"id": k, "url": u, "urun": "", "magaza": k.removeprefix("test_")} for k, u in ERISIM_TESTI.items()]
     return tasks

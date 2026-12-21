@@ -615,9 +615,27 @@ class MainActivity : Activity() {
             ayrinti.ekle(etiket("Mağazalar aranıyor. Telefon her turda pazaryerlerinde ve karşılaştırma sitelerinde arar; " +
                     "bulunan sayfaların fiyatı bir sonraki turda okunur.", 12f), 10)
         } else {
-            for (j in 0 until mg.length()) {
-                val m = mg.getJSONObject(j)
-                ayrinti.ekle(magazaSatiri(m), if (j == 0) 12 else 6)
+            // En ucuz 3 geçerli mağaza (stokta, izlenen) her zaman görünür; diğerleri istenirse açılır
+            val tum = (0 until mg.length()).map { mg.getJSONObject(it) }
+            fun gecerli(m: JSONObject) = m.optString("durum") == "izleniyor" && m.optBoolean("stokta", false) && !m.isNull("fiyat")
+            val sirali = tum.filter { gecerli(it) }.sortedBy { it.optDouble("fiyat") } + tum.filter { !gecerli(it) }
+            val ilk = sirali.take(3)
+            val kalan = sirali.drop(3)
+            ayrinti.ekle(etiket("EN UCUZ ${ilk.size} MAĞAZA", 11f, MUTED, true), 14)
+            ilk.forEachIndexed { j, m -> ayrinti.ekle(magazaSatiri(m), if (j == 0) 6 else 6) }
+            if (kalan.isNotEmpty()) {
+                val digerleri = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; visibility = android.view.View.GONE }
+                kalan.forEach { digerleri.ekle(magazaSatiri(it), 6) }
+                val ac = etiket("Diğer ${kalan.size} mağazayı göster  ▾", 13f, ORANGE, true).apply {
+                    setPadding(dp(4), dp(12), dp(4), dp(8))
+                }
+                ac.setOnClickListener {
+                    val acik = digerleri.visibility == android.view.View.VISIBLE
+                    digerleri.visibility = if (acik) android.view.View.GONE else android.view.View.VISIBLE
+                    ac.text = if (acik) "Diğer ${kalan.size} mağazayı göster  ▾" else "Diğer mağazaları gizle  ▴"
+                }
+                ayrinti.ekle(ac, 4)
+                ayrinti.ekle(digerleri, 0)
             }
         }
         ic.ekle(ayrinti, 6)

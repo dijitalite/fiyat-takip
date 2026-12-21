@@ -38,7 +38,10 @@ import kotlin.concurrent.thread
  *  1. GitHub'dan okunacak sayfaların listesini alır (data/ev_gorevler.json).
  *  2. Her sayfayı telefonun kendi tarayıcı motoruyla (WebView) açar; sayfa yüklenince
  *     başlığı, ürün verisini (JSON-LD), satıcı listesini ve sayfa metnini okur.
- *  3. Okumaları GitHub'a yazar (data/ev_okumalar.json).
+ *     Aynı anda 3 sayfa okunur (aynı siteye hiçbir zaman aynı anda gidilmez); fiyat sayfada
+ *     belirdiği anda okunur; reklam/analiz istekleri engellenir.
+ *  3. Okumaları GitHub'a yazar (data/ev_okumalar.json). Fiyatı değişen sayfa aynı turda
+ *     yeniden okunur; böylece doğrulanmış uyarı bir tur beklemeden gelir.
  *  4. GitHub'daki fiyat kontrolünü başlatır; uyarıyı Telegram'a oradan gelir.
  */
 class TakipServisi : Service() {
@@ -95,7 +98,6 @@ class TakipServisi : Service() {
     private val ana = Handler(Looper.getMainLooper())
     private lateinit var ayar: Ayarlar
     private lateinit var gh: GitHub
-    private var web: WebView? = null
     private var kilit: PowerManager.WakeLock? = null
     private var calisiyor = false
 
@@ -133,8 +135,7 @@ class TakipServisi : Service() {
         turSuruyorMu = false
         alarmIptal()
         ana.removeCallbacksAndMessages(null)
-        web?.destroy()
-        web = null
+        for (k in webler.indices) { webler[k]?.destroy(); webler[k] = null }
         kilit?.let { if (it.isHeld) it.release() }
         kayit("Servis durduruldu.")
         super.onDestroy()
@@ -168,6 +169,7 @@ class TakipServisi : Service() {
      *  - Hedef fiyatı olan ürün: en düşük fiyat hedefe ya da altına indiğinde; hedefin altında
      *    %1'den fazla daha düşerse yine. Hedefin üstüne çıkınca sıfırlanır.
      *  - Hedefi olmayan ürün: en düşük fiyat bir öncekinden %0,5'ten fazla düştüğünde. */
+    @Synchronized
     private fun fiyatKontrol() {
         try {
             val metin = gh.oku("data/ozet.json") ?: return
@@ -203,14 +205,6 @@ class TakipServisi : Service() {
             }
         } catch (e: Exception) {
             kayit("Fiyat kontrolü yapılamadı: ${e.message}")
-        }
-    }
-
-    /** Sunucu yeni okumaları işleyip özeti yazdıktan sonra (≈2,5 dk) fiyatları kontrol et. */
-    private fun gecikmeliKontrol() {
-        thread {
-            try { Thread.sleep(150_000L) } catch (e: InterruptedException) {}
-            fiyatKontrol()
         }
     }
 
@@ -272,26 +266,127 @@ class TakipServisi : Service() {
                 catch (e: Exception) { kayit("Okuma betiği alınamadı, yerleşik betik kullanılacak") }
                 val gorevler = gorevleriAl()
                 ana.post {
+                    turNo++
                     kuyruk.clear(); kuyruk.addAll(gorevler)
-                    yapilan.clear(); sayac.clear()
+                    yapilan.clear(); sayac.clear(); okumaSayisi.clear(); okumaZamani.clear()
+                    okunanAlan.clear(); alanBos.clear()
+                    turSonuc = JSONObject()
+                    okunanSayfa = 0; gonderilen = 0; ekTurYapildi = false
                     toplam = gorevler.size
                     turDurumu = "0/$toplam sayfa"
-                    kayit("Tur başladı: $toplam sayfa okunacak. Sonuçlar 10 sayfada bir gönderilir.")
-                    sonraki(JSONObject())
+                    kayit("Tur başladı: $toplam sayfa, aynı anda $ISCI sayfa okunacak.")
+                    iscileriBaslat()
                 }
             } catch (e: Exception) {
                 kayit("GitHub'a ulaşılamadı: ${e.message}")
-                ana.post { bitir(JSONObject()) }
+                ana.post { turSonu(turNo) }
             }
         }
     }
 
+    // ------------------------------------------------------------------ paralel okuma
+
+    private val ISCI = 3                 // aynı anda okunan sayfa sayısı
+    private val PARCA = 10               // bu kadar okumada bir sonuçlar gönderilir
+    private val TUR_SINIRI = 200         // bir turda en fazla okunacak farklı sayfa
+    private val TEKRAR_ARASI = 45_000L   // değişen fiyatın yeniden okunması için en az bekleme
+    private val webler = arrayOfNulls<WebView>(ISCI)
+
     private val sayac = LinkedHashMap<String, Int>()
-    private val kuyruk = ArrayDeque<JSONObject>()
+    private val kuyruk = ArrayList<JSONObject>()
     private val yapilan = HashSet<String>()
+    private val okumaSayisi = HashMap<String, Int>()
+    private val okumaZamani = HashMap<String, Long>()
+    private val okunanAlan = HashSet<String>()           // şu an okunmakta olan siteler
+    private val alanBos = HashMap<String, Long>()         // site -> şu zamandan sonra yeniden gidilebilir
+    private var turSonuc = JSONObject()
     private var toplam = 0
-    private val PARCA = 10          // bu kadar sayfada bir sonuç gönderilir
-    private val TUR_SINIRI = 200    // bir turda en fazla okunacak sayfa
+    private var okunanSayfa = 0
+    private var gonderilen = 0
+    private var gonderimSuruyor = false
+    private var calisanIsci = 0
+    private var turNo = 0
+    private var ekTurYapildi = false
+
+    private fun iscileriBaslat() {
+        calisanIsci = ISCI
+        val no = turNo
+        for (s in 0 until ISCI) ana.postDelayed({ isle(s, no) }, s * 400L)
+    }
+
+    private fun alanAdi(url: String): String = try {
+        val h = java.net.URI(url).host ?: url
+        h.removePrefix("www.").removePrefix("m.")
+    } catch (e: Exception) { url }
+
+    /** Görev bu turda (yeniden) okunabilir mi? Değişen fiyat ("tekrar") bir kez daha okunur. */
+    private fun okunabilir(g: JSONObject): Boolean {
+        val id = g.optString("id")
+        val n = okumaSayisi[id] ?: 0
+        return n == 0 || (g.optBoolean("tekrar") && n == 1)
+    }
+
+    private fun isle(slot: Int, no: Int) {
+        if (!calisiyor || no != turNo) return
+        if (yapilan.size >= TUR_SINIRI) { isciBitti(no); return }
+        val simdiMs = SystemClock.elapsedRealtime()
+        var secilen: JSONObject? = null
+        var enYakin = Long.MAX_VALUE
+        val it = kuyruk.iterator()
+        while (it.hasNext()) {
+            val g = it.next()
+            if (!okunabilir(g)) { it.remove(); continue }
+            val id = g.optString("id")
+            var hazir = simdiMs
+            // Aynı turda ikinci okuma: sunucunun ilk okumayı işlemesine zaman tanı
+            okumaZamani[id]?.let { hazir = maxOf(hazir, it + TEKRAR_ARASI) }
+            val alan = alanAdi(g.optString("url"))
+            hazir = maxOf(hazir, alanBos[alan] ?: 0L)
+            if (alan !in okunanAlan && hazir <= simdiMs) { secilen = g; it.remove(); break }
+            enYakin = minOf(enYakin, if (alan in okunanAlan) simdiMs + 300 else hazir)
+        }
+        val g = secilen
+        if (g == null) {
+            if (kuyruk.isEmpty()) { isciBitti(no); return }
+            ana.postDelayed({ isle(slot, no) }, (enYakin - simdiMs).coerceIn(200L, 3000L))
+            return
+        }
+        val id = g.getString("id")
+        val url = g.getString("url")
+        val alan = alanAdi(url)
+        okunanAlan.add(alan)
+        sayfaOku(slot, url, g.optJSONArray("aranan") ?: JSONArray()) { ham ->
+            okunanAlan.remove(alan)
+            // Aynı siteye arka arkaya gidilirken kısa ara (farklı sitelere geçerken beklenmez)
+            alanBos[alan] = SystemClock.elapsedRealtime() + (900L..1800L).random()
+            if (no != turNo) return@sayfaOku
+            turSonuc.put(id, JSONObject().put("url", url).put("ts", simdi())
+                .put("passes", JSONArray().put(JSONObject().put("raw", ham))))
+            yapilan.add(id)
+            okumaSayisi[id] = (okumaSayisi[id] ?: 0) + 1
+            okumaZamani[id] = SystemClock.elapsedRealtime()
+            okunanSayfa++
+            if (ham.has("hata")) kayit("${g.optString("magaza")}: ${ham.getString("hata")}")
+            val tur = when {
+                okumaSayisi[id]!! > 1 -> "doğrulama"
+                id.startsWith("ara|") || id.startsWith("kara|") || id.startsWith("web|") || id.startsWith("bing|") -> "arama"
+                id.startsWith("yon|") || id.startsWith("kaysf|") -> "karşılaştırma sitesi"
+                else -> "fiyat"
+            }
+            sayac[tur] = (sayac[tur] ?: 0) + 1
+            toplam = maxOf(toplam, yapilan.size + kuyruk.size)
+            turDurumu = "${yapilan.size}/$toplam sayfa"
+            bildirimGuncelle("Okunuyor ${yapilan.size}/$toplam")
+            if (okunanSayfa - gonderilen >= PARCA) araGonder(no)
+            isle(slot, no)
+        }
+    }
+
+    private fun isciBitti(no: Int) {
+        if (no != turNo) return
+        calisanIsci--
+        if (calisanIsci <= 0) turSonu(no)
+    }
 
     /** GitHub'daki güncel görev listesi (önem sırasıyla). */
     private fun gorevleriAl(): List<JSONObject> {
@@ -300,93 +395,112 @@ class TakipServisi : Service() {
         return (0 until a.length()).map { a.getJSONObject(it) }
     }
 
-    private fun sonraki(sonuc: JSONObject) {
-        if (!calisiyor) return
-        val g = kuyruk.removeFirstOrNull()
-        if (g == null || yapilan.size >= TUR_SINIRI) {
-            bitir(sonuc)
-            return
-        }
-        val id = g.getString("id")
-        if (id in yapilan) { sonraki(sonuc); return }
-        val url = g.getString("url")
-        val aranan = g.optJSONArray("aranan") ?: JSONArray()
-        sayfaOku(url, aranan) { ham ->
-            sonuc.put(id, JSONObject().put("url", url).put("ts", simdi())
-                .put("passes", JSONArray().put(JSONObject().put("raw", ham))))
-            yapilan.add(id)
-            if (ham.has("hata")) kayit("${g.optString("magaza")}: ${ham.getString("hata")}")
-            val tur = when {
-                id.startsWith("ara|") || id.startsWith("kara|") -> "arama"
-                id.startsWith("yon|") || id.startsWith("kaysf|") -> "karşılaştırma sitesi"
-                else -> "fiyat"
-            }
-            sayac[tur] = (sayac[tur] ?: 0) + 1
-            bildirimGuncelle("Okunuyor ${yapilan.size}/$toplam")
-            turDurumu = "${yapilan.size}/$toplam sayfa"
-            if (yapilan.size % PARCA == 0 && kuyruk.isNotEmpty()) araGonder(sonuc)
-            else ana.postDelayed({ sonraki(sonuc) }, 800L + (0..1200).random())
-        }
-    }
-
-    /** Tur sürerken o ana kadarki sonuçları gönderir, kontrolü başlatır ve görev listesini yeniler
-     *  (yeni eklenen ürünün aramaları bu sayede tur bitmeden öne geçer). */
-    private fun araGonder(sonuc: JSONObject) {
-        val metin = belge(sonuc)
+    /** Tur sürerken o ana kadarki sonuçları gönderir ve görev listesini yeniler. Okuma durmaz:
+     *  diğer sayfalar okunmaya devam eder. Yeni liste, sunucunun işlediği önceki gönderimlere göre
+     *  "tekrar" (fiyatı değişmiş, yeniden okunacak) sayfaları da içerir. */
+    private fun araGonder(no: Int) {
+        if (gonderimSuruyor) return
+        gonderimSuruyor = true
+        gonderilen = okunanSayfa
+        val metin = belge(turSonuc)
+        val adet = turSonuc.length()
         thread {
             try {
-                gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma (tur sürüyor)")
+                gh.yaz("data/ev_okumalar.json", metin, "telefon: $adet okuma (tur sürüyor)")
                 gh.kontrolBaslat()
-                gecikmeliKontrol()
-                kayit("${yapilan.size}/$toplam sayfa okundu, sonuçlar gönderildi.")
-                val yeni = gorevleriAl().filter { it.getString("id") !in yapilan }
+                ozetBekleVeKontrolEt(JSONObject(metin).getJSONObject("ajan").getString("ts"))
+                kayit("$adet sayfa okundu, sonuçlar gönderildi.")
+                val yeni = gorevleriAl()
                 ana.post {
-                    if (yeni.isNotEmpty()) { kuyruk.clear(); kuyruk.addAll(yeni) }
-                    toplam = yapilan.size + kuyruk.size
-                    sonraki(sonuc)
+                    gonderimSuruyor = false
+                    if (no == turNo && calisanIsci > 0) {
+                        kuyruk.clear()
+                        kuyruk.addAll(yeni.filter { okunabilir(it) })
+                        toplam = yapilan.size + kuyruk.size
+                    }
                 }
             } catch (e: Exception) {
                 kayit("Ara sonuç gönderilemedi: ${e.message}")
-                ana.post { sonraki(sonuc) }
+                ana.post { gonderimSuruyor = false }
             }
         }
+    }
+
+    /** Arka planda: sunucu bu gönderimi işleyip özeti yazınca fiyatları kontrol eder (sabit bekleme yok). */
+    private fun ozetBekleVeKontrolEt(ts: String) {
+        thread { if (ozetiBekle(ts, 240_000L)) fiyatKontrol() }
+    }
+
+    /** data/ozet.json, verilen telefon gönderimini (ts) işlemiş olana kadar bekler. */
+    private fun ozetiBekle(ts: String, enFazlaMs: Long): Boolean {
+        val son = SystemClock.elapsedRealtime() + enFazlaMs
+        Thread.sleep(20_000L)
+        while (SystemClock.elapsedRealtime() < son) {
+            try {
+                val o = gh.oku("data/ozet.json")?.let { JSONObject(it) }
+                val islenen = o?.optString("ev_ts") ?: ""
+                if (islenen.isNotEmpty() && islenen >= ts) return true
+            } catch (e: Exception) {}
+            Thread.sleep(12_000L)
+        }
+        return false
     }
 
     private fun belge(sonuc: JSONObject): String = JSONObject()
         .put("ajan", JSONObject().put("ts", simdi()).put("cihaz", "android ${Build.MODEL}").put("okunan", sonuc.length()))
         .put("okumalar", sonuc).toString(1)
 
-    private fun bitir(sonuc: JSONObject) {
-        val metin = if (sonuc.length() > 0) belge(sonuc) else null
+    /** Tüm sayfalar okununca: sonuçları gönderir, sunucunun işlemesini bekler; fiyatı değişen
+     *  sayfa varsa onları bir kez daha okur (doğrulama aynı turda biter, uyarı bir tur erken gelir). */
+    private fun turSonu(no: Int) {
         turDurumu = "okuma bitti, sunucu fiyatları işliyor"
+        val metin = if (turSonuc.length() > 0) belge(turSonuc) else null
+        val adet = turSonuc.length()
         thread {
+            var ekOkuma: List<JSONObject> = emptyList()
             try {
-                if (metin != null) gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma")
+                var bekle = 0
+                while (gonderimSuruyor && bekle++ < 60) Thread.sleep(1000L)
+                if (metin != null) gh.yaz("data/ev_okumalar.json", metin, "telefon: $adet okuma")
                 gh.kontrolBaslat()
-                kayit("Tur bitti: " + sayac.entries.joinToString(", ") { "${it.value} ${it.key}" } + " sayfası okundu.")
-                sonTur = SimpleDateFormat("HH:mm", Locale("tr")).format(Date())
-                ana.post { bildirimGuncelle("Son tur $sonTur · ${sonuc.length()} sayfa okundu") }
+                if (metin != null && ozetiBekle(JSONObject(metin).getJSONObject("ajan").getString("ts"), 300_000L)) {
+                    fiyatKontrol()
+                    if (!ekTurYapildi) ekOkuma = gorevleriAl().filter { it.optBoolean("tekrar") && (okumaSayisi[it.optString("id")] ?: 0) == 1 }
+                }
             } catch (e: Exception) {
                 kayit("Sonuç gönderilemedi: ${e.message}")
                 ana.post { bildirimGuncelle("Son turda hata: ${e.message?.take(60)}") }
             }
-            try { Thread.sleep(150_000L) } catch (e: InterruptedException) {}
-            fiyatKontrol()
-            ana.post { sonrakiTur() }
+            ana.post {
+                if (ekOkuma.isNotEmpty() && no == turNo && calisiyor) {
+                    ekTurYapildi = true
+                    kayit("${ekOkuma.size} sayfada fiyat değişti; doğrulamak için yeniden okunuyor.")
+                    kuyruk.clear(); kuyruk.addAll(ekOkuma)
+                    toplam = yapilan.size + kuyruk.size
+                    turDurumu = "değişen fiyatlar doğrulanıyor"
+                    iscileriBaslat()
+                } else {
+                    kayit("Tur bitti: " + sayac.entries.joinToString(", ") { "${it.value} ${it.key}" } + " sayfası okundu.")
+                    sonTur = SimpleDateFormat("HH:mm", Locale("tr")).format(Date())
+                    bildirimGuncelle("Son tur $sonTur · ${yapilan.size} sayfa okundu")
+                    sonrakiTur()
+                }
+            }
         }
     }
 
     // ------------------------------------------------------------------ sayfa okuma (WebView)
 
     @SuppressLint("SetJavaScriptEnabled")
-    private fun webHazirla(): WebView {
-        web?.let { return it }
+    private fun webHazirla(slot: Int): WebView {
+        webler[slot]?.let { return it }
         val w = WebView(applicationContext)
         w.settings.javaScriptEnabled = true
         w.settings.domStorageEnabled = true
         w.settings.loadsImagesAutomatically = false
+        w.settings.blockNetworkImage = true
         w.layout(0, 0, 1080, 2200)
-        web = w
+        webler[slot] = w
         return w
     }
 
@@ -395,9 +509,41 @@ class TakipServisi : Service() {
         return if (govde != null) "($govde)(${aranan})" else OKUMA_JS
     }
 
-    private fun sayfaOku(url: String, aranan: JSONArray, sonra: (JSONObject) -> Unit) {
-        val w = webHazirla()
+    /** Fiyatın ya da arama sonuçlarının sayfada belirip belirmediği (1/0). */
+    private val HAZIR_JS = """
+        (function(){try{
+          var ld=document.querySelectorAll('script[type="application/ld+json"]');
+          for(var i=0;i<ld.length;i++){ if(/"price"\s*:/.test(ld[i].textContent)) return 1; }
+          if(document.querySelector('[itemprop="price"],[data-test-id="price-current-price"],[data-test-id="default-price"],meta[property="product:price:amount"]')) return 1;
+          var t=document.body?document.body.innerText:'';
+          if(t.length>2000 && /\d[\d.]*,\d{2}\s*(TL|₺)/.test(t)) return 1;
+          if(document.readyState=='complete' && document.querySelectorAll('a[href]').length>80) return 1;
+          return 0;
+        }catch(e){return 0;}})()
+    """
+
+    /** Reklam, analiz ve yazı tipi istekleri: sayfayı yavaşlatır, fiyat için gereksiz. */
+    private val ENGELLI = listOf(
+        "doubleclick.net", "googlesyndication.com", "googleadservices.com", "google-analytics.com",
+        "googletagmanager.com", "adservice.google", "facebook.net", "facebook.com/tr", "connect.facebook",
+        "hotjar.com", "criteo.com", "criteo.net", "taboola.com", "outbrain.com", "yandex.ru/metrika",
+        "mc.yandex", "clarity.ms", "tiktok.com", "analytics.tiktok", "insider", "useinsider.com",
+        "segmentify", "adform.net", "smartadserver", "rtbhouse", "onesignal.com", "newrelic.com", "nr-data.net",
+    )
+    private val BOS = { WebResourceResponse("text/plain", "utf-8", java.io.ByteArrayInputStream(ByteArray(0))) }
+
+    private fun engellensinMi(r: WebResourceRequest): Boolean {
+        if (r.isForMainFrame) return false
+        val u = r.url.toString().lowercase(Locale.ROOT)
+        if (u.substringBefore('?').let { it.endsWith(".woff") || it.endsWith(".woff2") || it.endsWith(".ttf") || it.endsWith(".otf") }) return true
+        val host = (r.url.host ?: "").lowercase(Locale.ROOT)
+        return ENGELLI.any { host.contains(it) || u.contains(it) }
+    }
+
+    private fun sayfaOku(slot: Int, url: String, aranan: JSONArray, sonra: (JSONObject) -> Unit) {
+        val w = webHazirla(slot)
         var bitti = false
+        var basladi = false
         var httpHata: String? = null
 
         fun tamamla(sonuc: JSONObject) {
@@ -408,9 +554,43 @@ class TakipServisi : Service() {
         }
 
         val zamanAsimi = Runnable { tamamla(JSONObject().put("hata", "zaman aşımı")) }
-        ana.postDelayed(zamanAsimi, 40_000L)
+        ana.postDelayed(zamanAsimi, 35_000L)
+
+        fun oku() {
+            if (bitti) return
+            w.evaluateJavascript(betik(aranan)) { sonuc ->
+                ana.removeCallbacks(zamanAsimi)
+                val ham = try {
+                    JSONObject(JSONTokener(sonuc).nextValue() as String)
+                } catch (e: Exception) {
+                    JSONObject().put("hata", "sayfa okunamadı")
+                }
+                httpHata?.let { ham.put("hata", it) }
+                tamamla(ham)
+            }
+        }
+
+        // Fiyat (ya da arama sonuçları) belirdiği anda oku; en fazla 4,5 sn bekle. Okumadan önce
+        // sayfayı aşağı kaydır: "diğer satıcılar" gibi bölümler ancak kaydırınca yükleniyor.
+        fun hazirMi(bas: Long) {
+            if (bitti) return
+            w.evaluateJavascript(HAZIR_JS) { r ->
+                if (bitti) return@evaluateJavascript
+                val gecen = SystemClock.elapsedRealtime() - bas
+                if ((r?.contains("1") == true && gecen >= 700) || gecen >= 4500) {
+                    w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
+                    ana.postDelayed({ if (!bitti) w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null) }, 450L)
+                    ana.postDelayed({ oku() }, 1100L)
+                } else {
+                    ana.postDelayed({ hazirMi(bas) }, 350L)
+                }
+            }
+        }
 
         w.webViewClient = object : WebViewClient() {
+            override fun shouldInterceptRequest(v: WebView, r: WebResourceRequest): WebResourceResponse? =
+                if (engellensinMi(r)) BOS() else null
+
             override fun onReceivedHttpError(v: WebView, r: WebResourceRequest, resp: WebResourceResponse) {
                 if (r.isForMainFrame) httpHata = "HTTP ${resp.statusCode}"
             }
@@ -421,30 +601,9 @@ class TakipServisi : Service() {
             }
 
             override fun onPageFinished(v: WebView, u: String) {
-                if (bitti) return
-                // Sayfa yüklensin, sonra aşağı kaydır (alttaki "diğer satıcılar" gibi bölümler
-                // ancak kaydırınca yükleniyor), biraz daha bekle ve oku.
-                ana.postDelayed({
-                    if (bitti) return@postDelayed
-                    v.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
-                }, 1500L)
-                ana.postDelayed({
-                    if (bitti) return@postDelayed
-                    v.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null)
-                }, 3000L)
-                ana.postDelayed({
-                    if (bitti) return@postDelayed
-                    v.evaluateJavascript(betik(aranan)) { sonuc ->
-                        ana.removeCallbacks(zamanAsimi)
-                        val ham = try {
-                            JSONObject(JSONTokener(sonuc).nextValue() as String)
-                        } catch (e: Exception) {
-                            JSONObject().put("hata", "sayfa okunamadı")
-                        }
-                        httpHata?.let { ham.put("hata", it) }
-                        tamamla(ham)
-                    }
-                }, 4500L)
+                if (bitti || basladi) return
+                basladi = true
+                hazirMi(SystemClock.elapsedRealtime())
             }
         }
         w.loadUrl(url)
