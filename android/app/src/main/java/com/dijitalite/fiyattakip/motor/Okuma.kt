@@ -1,0 +1,172 @@
+package com.dijitalite.fiyattakip.motor
+
+import com.dijitalite.fiyattakip.motor.Metin.hepsi
+import com.dijitalite.fiyattakip.motor.Metin.kacis
+import com.dijitalite.fiyattakip.motor.Metin.rx
+import com.dijitalite.fiyattakip.motor.Metin.ara
+import com.dijitalite.fiyattakip.motor.Metin.bulur
+
+/**
+ * Bir sayfa okumasını ortak "geçiş" biçimine çevirir (tracker/okuma.py + main.raw_to_pass/image_of).
+ * Geçiş: ok, error, title, offers[{satici, fiyat, stokta}], match_ok, match_why, currency_ok, (satista_degil), (image)
+ */
+object Okuma {
+
+    private val HARF_RAKAM_PARCA = rx("[A-Z]+|\\d+")
+
+    /** Başlıkta aynı ailenin başka bir modeli geçiyor ve bizim kod geçmiyorsa onu döndürür. */
+    fun siblingInTitle(title: String, code: String): String? {
+        val up = Metin.buyuk(title)
+        if (Fiyat.codeRegex(code).bulur(up)) return null
+        val parts = HARF_RAKAM_PARCA.hepsi(Metin.buyuk(code), 0)
+        if (parts.size < 2 || parts.none { p -> p.all { it.isDigit() } } || parts.none { p -> p.all { it.isLetter() } }) return null
+        val pat = parts.joinToString("[\\s.\\-_/]*") { p -> if (p.all { it.isDigit() }) "\\d+" else kacis(p) }
+        return rx("(?<![A-Z0-9])$pat(?![A-Z0-9])").ara(up)?.group(0)
+    }
+
+    val NOT_FOR_SALE = listOf("ürün satışta değil", "bu ürün satışta değil", "satışta değildir", "satılmamaktadır",
+        "ürün bulunamadı", "aradığınız ürün bulunamadı", "sayfa bulunamadı", "ürün yayından kaldırılmış",
+        "bu ürün artık satılmıyor", "ürün artık mevcut değil", "şu anda mevcut değil",
+        "tekrar stoklara girip girmeyeceğini bilmiyoruz", "öne çıkan teklif yok",
+        "currently unavailable", "geçici olarak temin edilemiyor")
+    val OUT_OF_STOCK_NEAR_TITLE = listOf("stokta yok", "tükendi", "stokta bulunmamaktadır", "stoklarımızda bulunmamaktadır",
+        "gelince haber ver", "stoğa girince haber ver", "stoklara girince haber ver",
+        "stok gelince haber ver", "temin edilemiyor", "satışa kapalı")
+
+    fun outOfStock(text: String, title: String, code: String): String? {
+        val low = Metin.kucuk(text)
+        NOT_FOR_SALE.firstOrNull { it in low }?.let { return it }
+        val anchors = listOf(Metin.kucuk(title.take(30)).trim(), Metin.kucuk(code))
+            .filter { it.isNotEmpty() }.map { low.indexOf(it) }.filter { it >= 0 }
+        if (anchors.isEmpty()) return null
+        val start = anchors.min()
+        val window = low.substring(start, minOf(low.length, start + 1200))
+        return OUT_OF_STOCK_NEAR_TITLE.firstOrNull { it in window }
+    }
+
+    private val TOKEN = rx("[0-9a-zçğıöşü]+")
+
+    private fun tokens(t: String?): Set<String> = TOKEN.hepsi(Metin.kucuk(t ?: ""), 0).filter { it.length > 1 }.toSet()
+
+    fun pageTitle(html: String): String = Fiyat.titleGroup(html)?.let { Metin.unescape(it.trim()) } ?: ""
+
+    /** Yapısal veride birden çok ürün varsa yalnızca asıl ürünün tekliflerini bırakır. */
+    fun mainProductOffers(html: String, r: Fiyat.PageReading, code: String): Pair<List<Fiyat.Offer>, String> {
+        val names = r.offers.filter { it.urun.isNotEmpty() }.map { it.urun }.toSet()
+        if (names.size <= 1) return r.offers.toList() to ""
+        val rxk = Fiyat.codeRegex(code)
+        val keep = r.offers.filter { rxk.bulur(Metin.buyuk(it.urun).replace("İ", "I")) }
+        if (keep.isNotEmpty()) return keep to ""
+        val tt = tokens(pageTitle(html))
+        if (tt.isNotEmpty()) {
+            val k2 = r.offers.filter { o ->
+                o.urun.isNotEmpty() && tokens(o.urun).intersect(tt).size >= 0.7 * maxOf(1, tokens(o.urun).size)
+            }
+            if (k2.isNotEmpty() && k2.map { it.urun }.toSet().size == 1) return k2 to ""
+        }
+        return emptyList<Fiyat.Offer>() to "sayfada ${names.size} farklı ürün var, asıl ürünün fiyatı ayırt edilemedi"
+    }
+
+    private fun gecis(ok: Boolean, error: String, title: String, offers: List<Any?>, matchOk: Boolean, why: String,
+                      currencyOk: Boolean, satistaDegil: Boolean = false): Obj {
+        val o = obj("ok" to ok, "error" to error, "title" to title, "offers" to ArrayList(offers),
+            "match_ok" to matchOk, "match_why" to why, "currency_ok" to currencyOk)
+        if (satistaDegil) o["satista_degil"] = true
+        return o
+    }
+
+    fun makePass(html: String, url: String, product: Map<String, Any?>): Obj {
+        val r = Fiyat.readPage(html, url)
+        val code = product.s("model_kodu")
+        val pt = pageTitle(html)
+        val gone = outOfStock(Fiyat.visibleText(html).take(40000), pt.ifEmpty { r.title }, code)
+        if (gone != null) {
+            return gecis(true, "", pt.take(150).ifEmpty { r.title.take(150) }, emptyList(), true,
+                "ürün satışta değil ('$gone')", true, satistaDegil = true)
+        }
+        if (!r.ok && r.outOfStockHint) {
+            return gecis(true, "", pt.take(150).ifEmpty { r.title.take(150) }, emptyList(), true,
+                "ürün satışta değil (fiyat gösterilmiyor)", true, satistaDegil = true)
+        }
+        if (r.ok) {
+            val (offers, whyMulti) = mainProductOffers(html, r, code)
+            val ilkSatici = offers.firstOrNull()?.seller ?: ""
+            r.offers.clear(); r.offers.addAll(offers)
+            val vt = Fiyat.visibleText(html)
+            val vp = Fiyat.visiblePrices(vt)
+            var seen: List<Fiyat.Offer> = if (vp.isNotEmpty()) r.offers.filter { Fiyat.priceIsVisible(it.price, vp) } else r.offers.toList()
+            if (vp.isNotEmpty() && (whyMulti.isNotEmpty() || seen.isEmpty())) {
+                val cp = Fiyat.cartPrice(vt, vp)
+                seen = if (cp != null && cp != 0.0) listOf(Fiyat.Offer(cp, ilkSatici, true)) else emptyList()
+            }
+            if (seen.isEmpty()) {
+                return gecis(false, whyMulti.ifEmpty { "yapısal verideki fiyat sayfada görünmüyor" }, pt.take(150),
+                    emptyList(), false, "", r.currencyOk)
+            }
+            r.offers.clear(); r.offers.addAll(seen)
+        }
+        if (!r.ok) return gecis(false, r.error, r.title.take(150), emptyList(), false, "", r.currencyOk)
+        var (ok, why) = Fiyat.matchProduct(html, r, code, product.s("barkod").ifEmpty { null },
+            product.l("haric_kodlar")?.map { Fiyat.pyStr(it) })
+        if (ok) {
+            val hit = Akakce.accessoryHit(r.title + " " + pt, product.s("ad"))
+            if (hit != null) { ok = false; why = "aksesuar ilanı (başlıkta '$hit')" }
+        }
+        if (ok) {
+            val other = siblingInTitle(r.title, code)
+            if (other != null) { ok = false; why = "başlıkta başka model var ($other)" }
+        }
+        return gecis(true, "", r.title.take(150),
+            r.offers.map { obj("satici" to it.seller, "fiyat" to it.price, "stokta" to it.inStock) },
+            ok, why, r.currencyOk)
+    }
+
+    fun errorPass(error: String): Obj = gecis(false, error, "", emptyList(), false, "", true)
+
+    fun bestOffer(offers: List<Any?>): Obj? {
+        val all = offers.mapNotNull { it.asObj() }
+        val stocked = all.filter { it.b("stokta") }
+        val pool = stocked.ifEmpty { all }
+        return pool.minByOrNull { it.d("fiyat") ?: Double.MAX_VALUE }
+    }
+
+    /** Telefonun tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin) okumaya çevirir. */
+    fun rawToPass(raw: Map<String, Any?>?, url: String, product: Map<String, Any?>): Obj {
+        val hata = raw?.s("hata") ?: ""
+        if (raw != null && (hata.startsWith("HTTP 404") || hata.startsWith("HTTP 410"))) {
+            return gecis(true, "", raw.s("title"), emptyList(), true, "ürün satışta değil (sayfa kaldırılmış)", true, satistaDegil = true)
+        }
+        if (raw.isNullOrEmpty() || dogru(raw["hata"])) return errorPass(hata.ifEmpty { "boş okuma" })
+        val sb = StringBuilder()
+        sb.append("<title>").append(Metin.escape(raw.s("title"))).append("</title>")
+        for (ld in raw.l("ld") ?: emptyList()) sb.append("<script type=\"application/ld+json\">").append(Fiyat.pyStr(ld)).append("</script>")
+        val mn = raw.l("mn") ?: emptyList(); val mp = raw.l("mp") ?: emptyList()
+        for (k in 0 until minOf(mn.size, mp.size)) {
+            sb.append("<div data-test-id=\"merchant-name\">").append(Metin.escape(Fiyat.pyStr(mn[k]))).append("</div>")
+            sb.append("<div data-test-id=\"price-current-price\">").append(Metin.escape(Fiyat.pyStr(mp[k]))).append("</div>")
+        }
+        sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
+        val ps = makePass(sb.toString(), url, product)
+        ps["image"] = imageOf(raw)
+        return ps
+    }
+
+    /** Sayfanın ürün fotoğrafı: og:image ya da yapısal verideki image. */
+    fun imageOf(raw: Map<String, Any?>?): String {
+        var img = raw?.s("img") ?: ""
+        if (img.isEmpty()) {
+            dis@ for (block in raw?.l("ld") ?: emptyList()) {
+                val d = Fiyat.looseJson(Fiyat.pyStr(block))
+                for (node in (if (d is List<*>) d else listOf(d))) {
+                    if (node is Map<*, *> && "Product" in (node["@type"]?.toString() ?: "")) {
+                        var im = node["image"]
+                        if (im is List<*>) im = im.firstOrNull() ?: ""
+                        if (im is Map<*, *>) im = (im["url"] as? String)?.ifEmpty { null } ?: (im["contentUrl"] as? String) ?: ""
+                        if (im is String && im.startsWith("http")) { img = im; break@dis }
+                    }
+                }
+            }
+        }
+        return if (img.startsWith("http")) img else ""
+    }
+}

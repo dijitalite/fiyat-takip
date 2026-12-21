@@ -1,0 +1,387 @@
+package com.dijitalite.fiyattakip.motor
+
+import com.dijitalite.fiyattakip.motor.Metin.ara
+import com.dijitalite.fiyattakip.motor.Metin.bastan
+import com.dijitalite.fiyattakip.motor.Metin.degistir
+import com.dijitalite.fiyattakip.motor.Metin.hepsi
+import com.dijitalite.fiyattakip.motor.Metin.kacis
+import com.dijitalite.fiyattakip.motor.Metin.rx
+import com.dijitalite.fiyattakip.motor.Metin.bulur
+import java.util.regex.Pattern
+
+/**
+ * Sayfadan fiyat, stok ve ürün kimliği okuma (Python'daki tracker/prices.py'nin birebir karşılığı).
+ * Sıra: 1) schema.org JSON-LD  2) meta etiketleri  3) siteye özel okuyucular  4) sayfa metni.
+ */
+object Fiyat {
+
+    class Offer(var price: Double, var seller: String = "", var inStock: Boolean = true, val urun: String = "")
+
+    class PageReading {
+        var ok = true
+        val offers = ArrayList<Offer>()
+        var title = ""
+        val gtins = LinkedHashSet<String>()
+        val mpns = LinkedHashSet<String>()
+        var currencyOk = true
+        var error = ""
+        var outOfStockHint = false
+    }
+
+    private val TRACKING = Pattern.compile(
+        "^(utm_.*|adj_.*|wt_.*|gclid|fbclid|yclid|mwebtoapp|v|magaza|merchantId|boutiqueId|ref|srsltid)$",
+        Pattern.CASE_INSENSITIVE or Pattern.DOTALL)
+
+    val OUT_OF_STOCK_WORDS = listOf("tükendi", "stokta yok", "stok yok", "gelince haber ver", "satışta değil",
+        "ürün satışta değildir", "temin edilemiyor", "out of stock")
+
+    // ------------------------------------------------------------------ yardımcılar
+
+    /** Python str(): JSON'dan gelen değerin metin hali */
+    fun pyStr(v: Any?): String = when (v) {
+        null -> "None"
+        is String -> v
+        is Boolean -> if (v) "True" else "False"
+        is Double -> if (!v.isNaN() && !v.isInfinite() && v == Math.floor(v) && Math.abs(v) < 1e16) "${v.toLong()}.0" else v.toString()
+        is Number -> v.toString()
+        else -> v.toString()
+    }
+
+    /** İzleme parametrelerini ve #parçasını atar. */
+    fun cleanUrl(url: String): String {
+        val p = Metin.urlsplit(url.trim())
+        val q = Metin.parseQsl(p.query).filter { !TRACKING.matcher(it.first).matches() }
+        return Metin.urlunsplit(Metin.Parca(p.scheme, Metin.kucuk(p.netloc), p.path, Metin.urlencode(q), ""))
+    }
+
+    fun domainOf(url: String): String {
+        val d = Metin.kucuk(Metin.urlsplit(url).netloc)
+        return if (d.startsWith("www.")) d.substring(4) else d
+    }
+
+    private val KOD_DISI = rx("[^A-Z0-9]")
+
+    /** MLE.41910.LDV -> MLE41910LDV */
+    fun normCode(s0: String): String {
+        val s = Metin.buyuk(s0).replace("İ", "I").replace("ı", "I")
+        return KOD_DISI.degistir(s, "")
+    }
+
+    private val SAYI_DISI = rx("[^\\d.,]")
+
+    /** JSON-LD fiyatı: '8544.90', 8544.9, '8.544,90' */
+    fun parseNumber(v: Any?): Double? {
+        if (v == null) return null
+        if (v is Boolean) return if (v) 1.0 else 0.0
+        if (v is Number) return v.toDouble()
+        var s = pyStr(v).trim().replace(" ", "").replace("\u00A0", "").replace("\u202F", "")
+        s = SAYI_DISI.degistir(s, "")
+        if (s.isEmpty()) return null
+        if ("," in s && "." in s) {
+            s = if (s.lastIndexOf(',') > s.lastIndexOf('.')) s.replace(".", "").replace(",", ".") else s.replace(",", "")
+        } else if ("," in s) {
+            s = if (s.split(",").last().length in 1..2) s.replace(",", ".") else s.replace(",", "")
+        } else if (s.count { it == '.' } == 1 && s.split(".").last().length == 3) {
+            s = s.replace(".", "")
+        } else if (s.count { it == '.' } > 1) {
+            s = s.replace(".", "")
+        }
+        return pyFloat(s)
+    }
+
+    /** Python float(): '.5', '5.' kabul; '' ve '.' hata */
+    private fun pyFloat(s: String): Double? {
+        if (s.isEmpty() || s == "." ) return null
+        if (!s.all { it.isDigit() || it == '.' }) return null
+        if (s.count { it == '.' } > 1) return null
+        val asc = s.map { if (it.isDigit()) ('0' + Character.getNumericValue(it)) else it }.joinToString("")
+        return asc.toDoubleOrNull()
+    }
+
+    private val TR_FIYAT = rx("(\\d{1,3}(?:\\.\\d{3})+(?:,\\d{1,2})?|\\d+(?:,\\d{1,2})?)")
+
+    /** Ekrandaki Türkçe fiyat: '8.544,90 TL', '7.076 TL', '₺23.550' */
+    fun parseTrPrice(text: String): Double? {
+        val m = TR_FIYAT.ara(text.replace("\u00A0", " ")) ?: return null
+        return pyFloat(m.group(1).replace(".", "").replace(",", "."))
+    }
+
+    private fun availability(v: Any?): Boolean {
+        if (!dogru(v)) return true
+        val s = Metin.kucuk(pyStr(v))
+        return listOf("outofstock", "soldout", "discontinued", "preorder").none { it in s }
+    }
+
+    private fun walk(o: Any?, out: MutableList<Map<String, Any?>>) {
+        when (o) {
+            is Map<*, *> -> {
+                @Suppress("UNCHECKED_CAST")
+                out.add(o as Map<String, Any?>)
+                for (v in o.values) walk(v, out)
+            }
+            is List<*> -> for (v in o) walk(v, out)
+        }
+    }
+
+    private fun types(node: Map<String, Any?>): Set<String> {
+        val t = node["@type"]
+        if (t is List<*>) return t.map { pyStr(it) }.toSet()
+        return if (dogru(t)) setOf(pyStr(t)) else emptySet()
+    }
+
+    // ------------------------------------------------------------------ okuyucular
+
+    private val YORUM = rx("^\\s*<!--|-->\\s*$")
+
+    /** Bozuk yazılmış yapısal veriyi de okur. */
+    fun looseJson(text: String): Any? {
+        var t = text.trim()
+        t = YORUM.degistir(t, "").trim()
+        return Json.okuGevsek(t) ?: Json.okuGevsek(t.trimEnd(';').trim())
+    }
+
+    private val LD_RX = rx("<script[^>]+type=[\"']application/ld\\+json[\"'][^>]*>(.*?)</script>", Metin.S or Metin.I)
+    private val RAKAM_DISI = rx("\\D")
+    private val GTIN_ANAHTAR = listOf("gtin13", "gtin", "gtin12", "gtin14", "gtin8", "ean")
+
+    fun readJsonld(html: String, r: PageReading) {
+        for (block in LD_RX.hepsi(html)) {
+            val data = looseJson(Metin.unescape(block.trim())) ?: continue
+            val nodes = ArrayList<Map<String, Any?>>()
+            walk(data, nodes)
+            for (node in nodes) {
+                if ("Product" !in types(node)) continue
+                val offers = node["offers"]
+                for (key in GTIN_ANAHTAR) if (dogru(node[key])) r.gtins.add(RAKAM_DISI.degistir(pyStr(node[key]), ""))
+                if (dogru(node["mpn"])) r.mpns.add(normCode(pyStr(node["mpn"])))
+                if (dogru(node["name"]) && r.title.isEmpty()) r.title = pyStr(node["name"])
+                if (!dogru(offers)) continue
+                val liste = if (offers is List<*>) offers else listOf(offers)
+                for (off0 in liste) {
+                    if (off0 !is Map<*, *>) continue
+                    @Suppress("UNCHECKED_CAST") val off = off0 as Map<String, Any?>
+                    val cur = Metin.buyuk(if (off.containsKey("priceCurrency")) pyStr(off["priceCurrency"]) else "TRY")
+                    if (cur !in setOf("TRY", "TL", "")) { r.currencyOk = false; continue }
+                    var p: Double?
+                    if ("AggregateOffer" in types(off)) {
+                        p = parseNumber(off["lowPrice"])
+                    } else {
+                        p = parseNumber(off["price"])
+                        val ps = off["priceSpecification"]
+                        if (p == null && ps is Map<*, *>) p = parseNumber(ps["price"])
+                    }
+                    if ((p == null || p == 0.0) && !availability(off["availability"])) r.outOfStockHint = true
+                    if (p != null && p != 0.0 && p > 0) {
+                        var seller = ""
+                        val sl = off["seller"]
+                        if (sl is Map<*, *>) seller = if (sl.containsKey("name")) pyStr(sl["name"]) else ""
+                        r.offers.add(Offer(p, seller, availability(off["availability"]), if (dogru(node["name"])) pyStr(node["name"]) else ""))
+                    }
+                }
+            }
+        }
+    }
+
+    private val META_RX = listOf(
+        "<meta[^>]+(?:property|name)=[\"'](?:product:price:amount|og:price:amount)[\"'][^>]+content=[\"']([^\"']+)",
+        "<meta[^>]+content=[\"']([^\"']+)[\"'][^>]+(?:property|name)=[\"'](?:product:price:amount|og:price:amount)",
+        "itemprop=[\"']price[\"'][^>]+content=[\"']([^\"']+)",
+        "content=[\"']([^\"']+)[\"'][^>]+itemprop=[\"']price[\"']",
+    ).map { rx(it, Metin.I) }
+
+    fun readMeta(html: String, r: PageReading) {
+        if (r.offers.isNotEmpty()) return
+        for (pat in META_RX) {
+            val m = pat.ara(html) ?: continue
+            val p = parseNumber(m.group(1))
+            if (p != null && p != 0.0 && p > 0) { r.offers.add(Offer(p)); return }
+        }
+    }
+
+    private val HB_AD = rx("data-test-id=\"merchant-name\"[^>]*>(.*?)<", Metin.S)
+    private val HB_FIYAT = rx("data-test-id=\"price-current-price\"[^>]*>(.*?)</", Metin.S)
+    private val ETIKET = rx("<[^>]+>")
+
+    fun readHepsiburada(html: String, r: PageReading) {
+        for (o in r.offers) o.seller = "öne çıkan satıcı"
+        val names = HB_AD.hepsi(html)
+        val prices = HB_FIYAT.hepsi(html)
+        for (k in 0 until minOf(names.size, prices.size)) {
+            val p = parseTrPrice(ETIKET.degistir(prices[k], ""))
+            if (p != null && p != 0.0) r.offers.add(Offer(p, Metin.unescape(names[k].trim())))
+        }
+    }
+
+    private val AMZ_KARSI = rx("karşılaştır\\s*\\((\\d+)\\)\\s*:\\s*([\\d.]+,\\d{2})\\s*TL")
+    private val AMZ_CIFT = rx("(\\d{1,3}(?:\\.\\d{3})*),(\\d{2})\\s*TL\\s*\\1\\s*,\\s*\\2\\s*TL")
+
+    fun readAmazon(html: String, r: PageReading) {
+        val txt = visibleText(html)
+        if (r.offers.isNotEmpty()) return
+        AMZ_KARSI.ara(txt)?.let { m ->
+            val p = parseTrPrice(m.group(2))
+            if (p != null && p != 0.0) r.offers.add(Offer(p, "en düşük (${m.group(1)} satıcı)"))
+        }
+        if (r.offers.isEmpty()) {
+            var cut = txt.length
+            for (stop in listOf("Müşteriler bu ürünleri", "Bu ürünü alan müşteriler", "Sponsorlu ürünler",
+                    "Benzer ürünler", "Bu ürünle ilgili ürünler")) {
+                val i = txt.indexOf(stop)
+                if (i > 0) cut = minOf(cut, i)
+            }
+            AMZ_CIFT.ara(txt.substring(0, cut))?.let { m2 ->
+                val p = parseTrPrice("${m2.group(1)},${m2.group(2)}")
+                if (p != null && p != 0.0) r.offers.add(Offer(p))
+            }
+        }
+    }
+
+    private val GIZLI = rx("<(script|style|noscript)[^>]*>.*?</\\1>", Metin.S or Metin.I)
+    private val BOSLUK = rx("\\s+")
+
+    fun visibleText(html: String): String {
+        val a = GIZLI.degistir(html, " ")
+        return Metin.unescape(BOSLUK.degistir(ETIKET.degistir(a, " "), " "))
+    }
+
+    private val TITLE_RX = rx("<title[^>]*>(.*?)</title>", Metin.S or Metin.I)
+
+    fun titleGroup(html: String): String? = TITLE_RX.ara(html)?.group(1)
+
+    fun readPage(html: String, url: String): PageReading {
+        val r = PageReading()
+        readJsonld(html, r)
+        readMeta(html, r)
+        when (domainOf(url)) {
+            "hepsiburada.com" -> readHepsiburada(html, r)
+            "amazon.com.tr" -> readAmazon(html, r)
+        }
+        if (r.title.isEmpty()) r.title = titleGroup(html)?.let { Metin.unescape(it.trim()) } ?: ""
+        if (r.offers.isNotEmpty() && r.offers.all { it.inStock } && r.offers.size == 1) {
+            val txt = Metin.kucuk(visibleText(html))
+            if (OUT_OF_STOCK_WORDS.any { it in txt } && "sepete ekle" !in txt) r.offers[0].inStock = false
+        }
+        if (r.offers.isEmpty()) readTextPrice(html, r)
+        if (r.offers.isEmpty()) {
+            r.ok = false
+            r.error = if (r.outOfStockHint) "stokta yok (fiyat gösterilmiyor)" else "fiyat bulunamadı"
+        }
+        return r
+    }
+
+    private val TEXT_PRICE = rx("(?:₺\\s?([\\d.]+(?:,\\d{1,2})?))|(?:([\\d.]+,\\d{2})\\s?(?:TL|₺))")
+    private val BASLIK_AYRAC = rx("\\s[|\\-–]\\s")
+
+    fun readTextPrice(html: String, r: PageReading) {
+        val txt = visibleText(html)
+        val title = BASLIK_AYRAC.split(r.title, -1)[0].trim()
+        val start = if (title.isNotEmpty()) txt.indexOf(title.take(40)) else -1
+        if (start < 0) return
+        val m = TEXT_PRICE.ara(txt, start, start + title.length + 1500) ?: return
+        val p = parseTrPrice(m.group(1) ?: m.group(2))
+        if (p != null && p > 1) r.offers.add(Offer(p, "sayfa metni"))
+    }
+
+    // ------------------------------------------------------------------ eşleştirme
+
+    fun matchProduct(html: String, reading: PageReading, modelCode: String, gtin: String?,
+                     excludeCodes: List<String>?): Pair<Boolean, String> {
+        if (!gtin.isNullOrEmpty() && reading.gtins.isNotEmpty() && gtin in reading.gtins) return true to "barkod eşleşti"
+        val barkodFarkli = !gtin.isNullOrEmpty() && reading.gtins.isNotEmpty()
+        var text = if (isCodeless(modelCode)) {
+            reading.title + " " + (titleGroup(html) ?: "")
+        } else {
+            reading.title + " " + reading.mpns.joinToString(" ") + " " + visibleText(html).take(30000)
+        }
+        text = Metin.buyuk(text).replace("İ", "I").replace("ı", "I")
+        val found = codeRegex(modelCode).bulur(text)
+        for (ex in excludeCodes ?: emptyList()) {
+            if (codeRegex(ex).bulur(text) && !found) return false to "farklı varyant ($ex)"
+        }
+        if (found && isCodeless(modelCode)) return true to "ürün adı sözcükleri başlıkta eşleşti"
+        if (found) return true to if (barkodFarkli) "model kodu eşleşti (barkod farklı)" else "model kodu eşleşti"
+        if (barkodFarkli) return false to "barkod farklı (${reading.gtins.sorted().joinToString(", ")}), model kodu yok"
+        return false to "model kodu sayfada yok"
+    }
+
+    fun isCodeless(code: String) = code.startsWith("~")
+
+    private val CODELESS_STOP = setOf("THE", "A", "AN", "AND", "WITH", "FOR", "KIT", "SET", "SETI", "SETİ", "RAZOR", "JILET",
+        "TIRAS", "TIRAŞ", "MAKINESI", "MAKİNESİ", "DOUBLE", "BLADE", "PIVOTING", "CHROME", "KROM",
+        "BLACK", "SIYAH", "SİYAH", "WHITE", "BEYAZ", "SILVER", "GUMUS", "GÜMÜŞ", "GOLD", "ALTIN",
+        "ERKEK", "KADIN", "UNISEX", "YENI", "YENİ", "ORIJINAL", "ORİJİNAL", "VE", "ILE", "İLE")
+    private val KODSUZ_SOZ = rx("[A-Z0-9ÇĞÖŞÜ]+")
+
+    fun codelessWords(code: String): List<String> {
+        val raw = Metin.buyuk(code.trimStart('~').replace("İ", "I").replace("ı", "I"))
+        val words = KODSUZ_SOZ.hepsi(raw, 0).filter { it.length >= 2 || (it.isNotEmpty() && it.all { c -> c.isDigit() }) }
+        val keep = words.filter { it !in CODELESS_STOP }
+        return (keep.ifEmpty { words }).take(3)
+    }
+
+    private val KOD_PARCA = rx("[A-Z0-9]+")
+    private val rxOnbellek = HashMap<String, Pattern>()
+
+    /** MLE.41910.LDV -> 'MLE41910LDV', 'MLE.41910.LDV', 'MLE 41910 LDV'; daha uzun bir kodun parçasını yakalamaz. */
+    fun codeRegex(code: String): Pattern = synchronized(rxOnbellek) {
+        rxOnbellek.getOrPut(code) {
+            if (isCodeless(code)) {
+                val words = codelessWords(code)
+                rx("\\A" + words.joinToString("") { "(?=[\\s\\S]*(?<![A-Z0-9])${kacis(it)}(?![A-Z0-9]))" })
+            } else {
+                val parts = KOD_PARCA.hepsi(Metin.buyuk(code), 0)
+                val sep = "[\\s.\\-_/]*"
+                val body = parts.joinToString(sep) { p ->
+                    if (p.length >= 6) p.map { kacis(it.toString()) }.joinToString("[\\s.\\-_/]?") else kacis(p)
+                }
+                rx("(?<![A-Z0-9])$body(?![A-Z0-9])")
+            }
+        }
+    }
+
+    // ------------------------------------------------------------------ görünür fiyat denetimi
+
+    private val PRICE_RX = rx("(?<![\\d.,])(\\d{1,3}(?:\\.\\d{3})+|\\d{1,3}(?:,\\d{3})+(?!,?\\d)|\\d+)(?:,(\\d{2}))?\\s*(?:TL|₺)(?!\\s*\\d{1,3}(?:\\.\\d{3})*,\\d{2})" +
+            "|₺\\s*(\\d{1,3}(?:\\.\\d{3})+|\\d+)(?:,(\\d{2}))?")
+    private val CART_RX = rx("sepete ekle|hemen al|satın al|add to cart|buy now|sepete at", Metin.I)
+    private val TAKSIT_ONCE = rx("\\d\\s*x\\s*$")
+    private val TAKSIT_SONRA = rx("\\s*[*x×]\\s*\\d")
+
+    class GorunenFiyat(val fiyat: Double, val bas: Int, val son: Int)
+
+    fun visiblePrices(text: String): List<GorunenFiyat> {
+        val out = ArrayList<GorunenFiyat>()
+        val m = PRICE_RX.matcher(text)
+        while (m.find()) {
+            var whole = m.group(1) ?: m.group(3) ?: continue
+            val dec = m.group(2) ?: m.group(4) ?: "00"
+            if ("," in whole) whole = whole.replace(",", "")
+            val before = Metin.kucuk(text.substring(maxOf(0, m.start() - 8), m.start()))
+            val after = Metin.kucuk(text.substring(m.end(), minOf(text.length, m.end() + 14)))
+            if (TAKSIT_ONCE.bulur(before) || "taksit" in after || TAKSIT_SONRA.bastan(after) != null) continue
+            val f = pyFloat(whole.replace(".", "") + "." + dec) ?: continue
+            out.add(GorunenFiyat(f, m.start(), m.end()))
+        }
+        return out
+    }
+
+    fun priceIsVisible(price: Double, prices: List<GorunenFiyat>): Boolean {
+        val yuvar = Math.rint(price)   // Python round(): yarımda çifte yuvarlar
+        return prices.any { Math.abs(it.fiyat - price) < 0.011 || (Math.abs(it.fiyat - yuvar) < 0.011 && Math.abs(price - yuvar) < 0.011) }
+    }
+
+    /** 'Sepete Ekle' düğmesinin hemen önündeki fiyat */
+    fun cartPrice(text: String, prices: List<GorunenFiyat>): Double? {
+        var best: Pair<Int, Double>? = null
+        val m = CART_RX.matcher(text)
+        while (m.find()) {
+            val cands = prices.filter { m.start() - it.son in 0..160 && it.fiyat > 20 }
+                .map { (m.start() - it.son) to it.fiyat }
+            if (cands.isNotEmpty()) {
+                val en = cands.minWith(compareBy<Pair<Int, Double>> { it.first }.thenBy { it.second })
+                if (best == null || en.first < best.first) best = en
+            }
+        }
+        return best?.second
+    }
+}

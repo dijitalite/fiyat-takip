@@ -1,6 +1,7 @@
 name: android-derle
 
-# Telefon uygulamasını (FiyatTakipEv.apk) derler ve "Releases" sayfasına koyar.
+# Telefon uygulamasını (FiyatTakip.apk) derler ve "Releases" sayfasına koyar.
+# Sürüm etiketi surum-<versionCode>: uygulama yeni sürümü bu numaradan tanır.
 on:
   workflow_dispatch:
   push:
@@ -9,11 +10,15 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: android-derle
+  cancel-in-progress: false
+
 jobs:
   derle:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -27,7 +32,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk FiyatTakipEv.apk
-          TAG="telefon-${{ github.run_number }}"
-          gh release create "$TAG" FiyatTakipEv.apk --title "Fiyat Takip telefon uygulaması ($TAG)" \
-            --notes "FiyatTakipEv.apk dosyasını telefona indirip kur. Kurulum için tarayıcıya 'bilinmeyen uygulama yükleme' izni vermen gerekir." --latest=false
+          KOD=$(grep -o 'versionCode = [0-9]*' android/app/build.gradle.kts | grep -o '[0-9]*$')
+          AD=$(grep -o 'versionName = "[^"]*"' android/app/build.gradle.kts | cut -d'"' -f2)
+          TAG="surum-$KOD"
+          cp android/app/build/outputs/apk/debug/app-debug.apk FiyatTakip.apk
+          # Aynı sürüm numarası yeniden derlenirse eski yayın yenisiyle değiştirilir
+          gh release delete "$TAG" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" FiyatTakip.apk --title "Fiyat Takip $AD" --latest \
+            --notes "FiyatTakip.apk dosyasını telefona indirip kur. İlk kurulumda telefon 'bilinmeyen uygulama yükleme' izni ister."

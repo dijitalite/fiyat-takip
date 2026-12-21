@@ -1,0 +1,978 @@
+package com.dijitalite.fiyattakip.motor
+
+import com.dijitalite.fiyattakip.motor.Metin.ara
+import com.dijitalite.fiyattakip.motor.Metin.bastan
+import com.dijitalite.fiyattakip.motor.Metin.bulur
+import com.dijitalite.fiyattakip.motor.Metin.degistir
+import com.dijitalite.fiyattakip.motor.Metin.hepsi
+import com.dijitalite.fiyattakip.motor.Metin.rx
+import java.io.File
+import java.util.regex.Pattern
+
+/**
+ * Fiyat takip motoru — eskiden GitHub'daki sunucuda çalışan her şey artık telefonda (tracker/main.py'nin
+ * telefon akışı). Veriler telefonun içinde, uygulamanın klasöründe durur:
+ *   urunler.json  takip edilen ürünler
+ *   state.json    mağaza sayfaları (ilanlar), güncel ve doğrulanmış fiyatlar
+ *   history.csv   fiyat geçmişi (yalnızca fiyat/stok değişince ya da günde bir)
+ *   ozet.json     ekranın gösterdiği özet
+ * Biçimler eski sistemle aynıdır; eski verileri olduğu gibi içeri aktarmak mümkündür.
+ *
+ * Motor iş parçacığı güvenli DEĞİLDİR: çağıran taraf tek bir iş parçacığından kullanmalıdır.
+ */
+class Motor(private val klasor: File, private val getir: Getir? = null, private val uyar: (UyariBilgisi) -> Unit = {}) {
+
+    class UyariBilgisi(val tur: String, val kod: String, val ad: String, val fiyat: Double, val once: Double?,
+                       val hedef: Double?, val magaza: String, val satici: String, val url: String, val supheli: Boolean)
+
+    companion object {
+        const val ARAMA_EVERY_H = 48
+        const val MAX_PER_STORE = 4
+        const val HISTORY_KEEPALIVE_H = 24
+        const val STALE_HOURS = 8
+        const val HOME_REREAD_H = 6
+        const val URUN_EN_UCUZ = 6
+        const val URUN_YENI = 3
+        const val URUN_DONGU = 3
+        const val YON_EVERY_H = 24
+        const val KAYNAK_EVERY_H = 24
+        const val KAYNAK_SAYFA_EVERY_H = 24
+        const val AKAKCE_FIND_EVERY_H = 48
+
+        val VARSAYILAN_AYAR: Map<String, Any?> = mapOf("min_dusus_yuzde" to 3.0, "supheli_dusus_yuzde" to 30.0, "onay_okuma_sayisi" to 2.0)
+
+        /** Pazaryerleri: arama sayfası ve ürün sayfası adres kalıbı. */
+        val PAZARYERLERI: LinkedHashMap<String, Pair<String, Pattern>> = linkedMapOf(
+            "hepsiburada" to ("https://www.hepsiburada.com/ara?q={q}" to rx("https://www\\.hepsiburada\\.com/[^\\s\"'?#]*-pm?-[A-Za-z0-9]+")),
+            "trendyol" to ("https://www.trendyol.com/sr?q={q}" to rx("https://www\\.trendyol\\.com/[^\\s\"'?#]*-p-\\d+")),
+            "amazon" to ("https://www.amazon.com.tr/s?k={q}" to rx("https://www\\.amazon\\.com\\.tr/(?:[^\\s\"'?#/]+/)?dp/[A-Z0-9]{10}")),
+            "n11" to ("https://www.n11.com/arama?q={q}" to rx("https://www\\.n11\\.com/urun/[^\\s\"'?#]+")),
+            "pttavm" to ("https://www.pttavm.com/arama?q={q}" to rx("https://www\\.pttavm\\.com/[^\\s\"'?#]*-p-\\d+")),
+            "teknosa" to ("https://www.teknosa.com/arama/?s={q}" to rx("https://www\\.teknosa\\.com/[^\\s\"'?#]*-p-\\d+")),
+            "mediamarkt" to ("https://www.mediamarkt.com.tr/tr/search.html?query={q}" to rx("https://www\\.mediamarkt\\.com\\.tr/tr/product/[^\\s\"'?#]+\\.html")),
+            "vatan" to ("https://www.vatanbilgisayar.com/arama/{q}/" to rx("https://www\\.vatanbilgisayar\\.com/[^\\s\"'?#/]+\\.html")),
+            "idefix" to ("https://www.idefix.com/arama?q={q}" to rx("https://www\\.idefix\\.com/[^\\s\"'?#]*-p-\\d+")),
+            "beymen" to ("https://www.beymen.com/tr/search?q={q}" to rx("https://www\\.beymen\\.com/tr/p_[^\\s\"'?#]+")),
+        )
+        val KAYNAK_SITELERI: Map<String, Pair<String, Pattern>> = mapOf(
+            "cimri" to ("https://html.duckduckgo.com/html/?q=site%3Acimri.com+{q}" to rx("cimri\\.com/[^/]+/en-ucuz-[^?#]*,\\d+$")),
+        )
+        val WEB_SKIP = listOf("duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
+            "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
+            "letgo.com", "dolap.com", "gittigidiyor.com", "eksisozluk.com", "reddit.com")
+        val TR_WORDS = listOf("erkek", "kadın", "kadin", "kol saati", "fiyat", "fiyatı", "ürün", "urun", "satın", "indirim",
+            "kargo", "taksit", "siyah", "beyaz", "çelik", "celik", "akıllı", "şarj", "kablosuz", "mağaza")
+        val GENERIC_WORDS = setOf("erkek", "kadın", "kadin", "unisex", "kol", "saati", "saat", "siyah", "beyaz", "gri", "mavi",
+            "yeni", "orijinal", "ve", "ile", "için", "icin", "model", "mm")
+        val SELLER_PARAMS = mapOf("idefix.com" to "vendorId", "n11.com" to "magaza")
+
+        fun listingId(url: String) = Metin.sha1(url).take(10)
+
+        fun hoursSince(ts: String?): Double = Metin.saatOnce(ts)
+    }
+
+    // ------------------------------------------------------------------ veriler
+
+    private val urunDosyasi = File(klasor, "urunler.json")
+    private val durumDosyasi = File(klasor, "state.json")
+    private val gecmisDosyasi = File(klasor, "history.csv")
+    private val ozetDosyasi = File(klasor, "ozet.json")
+
+    var st: Obj = obj()
+        private set
+    /** Ürünler (urunler.json sırasıyla), model koduna göre */
+    var products: LinkedHashMap<String, Obj> = LinkedHashMap()
+        private set
+    var cfg: Map<String, Any?> = VARSAYILAN_AYAR
+    private val yeniGecmis = ArrayList<Obj>()
+    var hatalar: MutableList<String> = ArrayList()
+
+    init { yukle() }
+
+    fun yukle() {
+        klasor.mkdirs()
+        st = (if (durumDosyasi.exists()) try { degistirilebilir(Json.oku(durumDosyasi.readText())).asObj() } catch (e: Exception) { null } else null) ?: obj()
+        st.alt("listings")
+        if (st["tg_offset"] == null) st["tg_offset"] = 0
+        urunleriYukle()
+        syncProducts()
+    }
+
+    /** urunler.json'daki ham belge ({"urunler": [...]}) */
+    fun urunBelgesi(): String = if (urunDosyasi.exists()) urunDosyasi.readText() else "{\"urunler\": []}"
+
+    fun urunBelgesiniYaz(metin: String) {
+        Json.oku(metin)                    // bozuk belge yazılmaz
+        yazAtomik(urunDosyasi, metin)
+        urunleriYukle()
+        syncProducts()
+        kaydet()
+    }
+
+    private fun urunleriYukle() {
+        val liste = try { Json.oku(urunBelgesi()).asObj()?.l("urunler") } catch (e: Exception) { null } ?: emptyList()
+        val p = LinkedHashMap<String, Obj>()
+        for (x in liste) {
+            val u = degistirilebilir(x).asObj() ?: continue
+            u["model_kodu"] = Fiyat.pyStr(u["model_kodu"] ?: "").trim()
+            if (u["hedef_fiyat"] == "" || (u["hedef_fiyat"] as? Number)?.toDouble() == 0.0) u["hedef_fiyat"] = null
+            if (u.s("model_kodu").isEmpty()) continue
+            if (dogru(u["barkod"])) u["barkod"] = Fiyat.pyStr(u["barkod"]).trim()
+            p[u.s("model_kodu")] = u
+        }
+        products = p
+    }
+
+    private fun yazAtomik(f: File, metin: String) {
+        val tmp = File(f.path + ".tmp")
+        tmp.writeText(metin)
+        if (!tmp.renameTo(f)) { f.delete(); tmp.renameTo(f) }
+    }
+
+    /** Durumu, yeni geçmiş satırlarını ve ekran özetini kaydeder. */
+    fun kaydet() {
+        yazAtomik(durumDosyasi, Json.yaz(st, girinti = true, sirali = true))
+        if (yeniGecmis.isNotEmpty()) {
+            val yeni = !gecmisDosyasi.exists()
+            val sb = StringBuilder()
+            if (yeni) sb.append("zaman,urun,magaza,satici,fiyat,stokta,url\r\n")
+            for (r in yeniGecmis) sb.append(listOf("zaman", "urun", "magaza", "satici", "fiyat", "stokta", "url")
+                .joinToString(",") { csvAlan(r.s(it)) }).append("\r\n")
+            gecmisDosyasi.appendText(sb.toString())
+            yeniGecmis.clear()
+        }
+        try { yazAtomik(ozetDosyasi, Json.yaz(ozetHesapla(), girinti = true)) } catch (e: Exception) { hatalar.add("özet: ${e.message}") }
+    }
+
+    fun ozetMetni(): String = if (ozetDosyasi.exists()) ozetDosyasi.readText() else Json.yaz(ozetHesapla())
+
+    private fun csvAlan(s: String): String =
+        if (s.any { it == ',' || it == '"' || it == '\n' || it == '\r' }) "\"" + s.replace("\"", "\"\"") + "\"" else s
+
+    /** Eski sistemin dosyalarını olduğu gibi alır (urunler.json, state.json, history.csv). */
+    fun iceriAktar(urunler: String?, durum: String?, gecmis: String?) {
+        if (urunler != null) { Json.oku(urunler); yazAtomik(urunDosyasi, urunler) }
+        if (durum != null) { Json.oku(durum); yazAtomik(durumDosyasi, durum) }
+        if (gecmis != null) yazAtomik(gecmisDosyasi, gecmis)
+        yukle()
+        kaydet()
+    }
+
+    // ------------------------------------------------------------------ yardımcılar
+
+    private fun listings(): Obj = st.alt("listings")
+    private fun allListings(): List<Obj> = listings().values.mapNotNull { it.asObj() }
+
+    private fun now() = Metin.dakika()
+
+    fun isExcluded(p: Map<String, Any?>, url: String): Boolean {
+        for (x0 in p.l("haric_magazalar") ?: emptyList()) {
+            var x = Metin.kucuk(Fiyat.pyStr(x0).trim())
+            if (x.isEmpty()) continue
+            if (x.startsWith("http")) {
+                if (Fiyat.cleanUrl(x) == url) return true
+            } else {
+                val d = Fiyat.domainOf(url)
+                if (x.startsWith("www.")) x = x.substring(4)
+                if (d == x || d.endsWith(".$x")) return true
+            }
+        }
+        return false
+    }
+
+    /** urunler.json ile durumu eşitler: başlangıç bağlantıları ekler, hariç tutmaları uygular. */
+    fun syncProducts() {
+        val ls = listings()
+        for ((code, p) in products) {
+            for (u in p.l("baglantilar") ?: emptyList()) {
+                val url = Fiyat.cleanUrl(Fiyat.pyStr(u))
+                val lid = listingId(url)
+                if (lid !in ls) ls[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
+                    "status" to "approved", "source" to "elle", "added" to now())
+            }
+        }
+        for (l in allListings()) {
+            val p = products[l.s("product")]
+            if (p == null) { l["status"] = "pasif"; continue }
+            when {
+                isExcluded(p, l.s("url")) -> l["status"] = "excluded"
+                l.s("source") == "akakce" -> l["status"] = "pasif"   // akakçe fiyatı kullanılmaz: fiyat mağazanın sayfasından
+                l.s("status") in setOf("excluded", "rejected", "pending", "pasif") -> l["status"] = "approved"
+            }
+        }
+    }
+
+    fun productListings(code: String, status: String = "approved") =
+        allListings().filter { it.s("product") == code && it.s("status") == status }
+
+    fun isFresh(x: Map<String, Any?>): Boolean = !dogru(x["fail_count"]) && hoursSince(x.s("last_seen")) <= STALE_HOURS
+
+    private fun storeCheapest(l: Map<String, Any?>, price: Double): Boolean {
+        for (x in productListings(l.s("product"))) {
+            if (x.s("id") == l.s("id") || x.s("store") != l.s("store") || x["in_stock"] == false || !isFresh(x)) continue
+            val cp = x.d("confirmed_price")
+            if (cp != null && cp != 0.0 && cp < price - 0.01) return false
+        }
+        return true
+    }
+
+    /** Uyarı yalnızca: hedef fiyat varsa fiyat hedefe ya da altına indiğinde; yoksa ürünün tüm mağazalardaki
+     *  en düşük fiyatı düştüğünde. Döner: engellenme sebebi ya da null (uyar). */
+    fun alertBlocked(l: Map<String, Any?>, p: Map<String, Any?>, ev: Uyari.Olay): String? {
+        val price = ev.new
+        if (price == 0.0) return "fiyat yok"
+        val target = p.d("hedef_fiyat")
+        if (target != null && target != 0.0) {
+            if (price > target) return "hedef fiyatın üstünde"
+        } else {
+            if (ev.kind !in setOf("dusus", "yeni")) return "${ev.kind} uyarısı kapalı"
+            val others = productListings(l.s("product")).filter {
+                it.s("id") != l.s("id") && dogru(it["confirmed_price"]) && it["in_stock"] != false && !dogru(it["mismatch"]) && isFresh(it)
+            }.mapNotNull { it.d("confirmed_price") }
+            if (others.isNotEmpty() && price >= others.min() - 0.01) return "ürünün en düşük fiyatı düşmedi"
+        }
+        if (!storeCheapest(l, price)) return "${l.s("store")} içinde daha ucuz satıcı var"
+        return null
+    }
+
+    private fun logHistory(l: Obj, p: Map<String, Any?>, offers: List<Any?>, stamp: String) {
+        val last = l.alt("hist_last")
+        for (o0 in offers) {
+            val o = o0.asObj() ?: continue
+            val key = o.s("satici").ifEmpty { "-" }
+            val prev = last.o(key)
+            val fiyat = o.d("fiyat") ?: continue
+            val stokta = o.b("stokta")
+            val changed = prev == null || Math.abs((prev.d("fiyat") ?: 0.0) - fiyat) > 0.009 || prev["stokta"] != stokta ||
+                hoursSince(prev.s("zaman")) > HISTORY_KEEPALIVE_H
+            if (changed) {
+                yeniGecmis.add(obj("zaman" to stamp, "urun" to p.s("model_kodu"), "magaza" to l.s("store"), "satici" to o.s("satici"),
+                    "fiyat" to String.format(java.util.Locale.US, "%.2f", fiyat), "stokta" to (if (stokta) "1" else "0"), "url" to l.s("url")))
+                last[key] = obj("fiyat" to fiyat, "stokta" to stokta, "zaman" to stamp)
+            }
+        }
+    }
+
+    /** Bir okumayı ilana uygular; gerekirse uyarı olayı döndürür. */
+    private fun applyPass(l: Obj, ps: Obj): Pair<Uyari.Olay, Double?>? {
+        val p = products[l.s("product")] ?: return null
+        if (!ps.b("ok")) {
+            l["fail_count"] = l.i("fail_count") + 1
+            l["last_error"] = ps.s("error")
+            return null
+        }
+        if (!ps.b("match_ok") && ps.s("match_why") == "model kodu sayfada yok" &&
+            (l.s("source").startsWith("kaynak") || l.s("source").startsWith("akakçe"))) {
+            ps["match_ok"] = true; ps["match_why"] = "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)"
+        }
+        l["match"] = ps.s("match_why")
+        if (ps.b("match_ok") && ps.s("image").isNotEmpty()) {
+            l["image"] = ps.s("image")
+            st.alt("resimler").putIfAbsent(l.s("product"), ps.s("image"))
+        }
+        if (!ps.b("match_ok")) { l["mismatch"] = true; return null }
+        l["mismatch"] = false
+        l["fail_count"] = 0
+        l["last_error"] = ""
+        val stamp = now()
+        l["last_seen"] = stamp
+        l["title"] = ps.s("title")
+        l["offers"] = ps["offers"]
+        val offers = ps.l("offers") ?: emptyList()
+        if (ps.b("satista_degil") || offers.isEmpty()) {
+            l["in_stock"] = false
+            l["confirmed_price"] = null
+            l["cand_price"] = null; l["cand_count"] = 0
+            return null
+        }
+        logHistory(l, p, offers, stamp)
+        val best = Okuma.bestOffer(offers) ?: return null
+        val others = productListings(l.s("product")).filter {
+            it.s("id") != l.s("id") && it["in_stock"] != false && dogru(it["confirmed_price"]) && isFresh(it)
+        }.mapNotNull { it.d("confirmed_price") }
+        val target = p.d("hedef_fiyat")?.takeIf { it != 0.0 }
+        val med = Uyari.marketMedian(others)
+        val ev = Uyari.decide(l, best.d("fiyat") ?: return null, best.s("satici"), best.b("stokta"), cfg, target, med,
+            if (others.isNotEmpty()) others.min() else null) ?: return null
+        return ev to med
+    }
+
+    // ------------------------------------------------------------------ telefonun okumalarını işleme
+
+    /**
+     * Telefonun bir sayfadan aldığı ham veriyi işler (arama sonucu, karşılaştırma sitesi, ürün sayfası).
+     * Döner: bu sayfa aynı turda doğrulama için yeniden okunmalı mı.
+     */
+    fun okumaIsle(id: String, ts: String, raw: Obj?): Boolean {
+        val r = obj("ts" to ts, "passes" to listOf(obj("raw" to raw)))
+        val tek = mapOf(id to r)
+        val onek = id.substringBefore('|')
+        try {
+            when (onek) {
+                "ara", "aran", "arak", "web", "bing" -> { processSearches(tek); return false }
+                "kara", "kaysf", "yon", "gorsel" -> { processSources(tek); return false }
+            }
+            processSellerLinks(tek)
+            val l = listings().o(id) ?: return false
+            listings()[id] = l
+            if (l.s("status") != "approved" || l.s("product") !in products) return false
+            val ps = Okuma.rawToPass(raw, l.s("url"), products[l.s("product")]!!)
+            val ev = applyPass(l, ps)
+            l["home_ts"] = ts
+            if (ev != null) olayiIsle(l, ev.first, ev.second)
+            return Uyari.needsRecheck(l) && !dogru(l["mismatch"])
+        } catch (e: Exception) {
+            hatalar.add("okuma $id: ${e.javaClass.simpleName}: ${e.message}")
+            return false
+        }
+    }
+
+    private fun olayiIsle(l: Obj, ev: Uyari.Olay, med: Double?) {
+        val p = products[l.s("product")] ?: return
+        val why = alertBlocked(l, p, ev)
+        if (why != null) return
+        uyar(UyariBilgisi(ev.kind, p.s("model_kodu"), p.s("ad").ifEmpty { p.s("model_kodu") }, ev.new, ev.old,
+            p.d("hedef_fiyat")?.takeIf { it != 0.0 }, l.s("store"), ev.seller, l.s("url"), ev.suspicious && med != null))
+    }
+
+    private fun rawOf(r: Map<String, Any?>): Obj = (r.l("passes")?.firstOrNull().asObj())?.o("raw") ?: obj()
+
+    private val SAYI_SON = rx("\\s*\\d+([.,]\\d)?$")
+
+    fun sellerLinks(raw: Map<String, Any?>, l: Map<String, Any?>): List<Pair<String, String>> {
+        val base = l.s("url").split("?")[0]
+        val out = ArrayList<Pair<String, String>>()
+        for (a in raw.l("links") ?: emptyList()) {
+            val (href, text) = baglanti(a)
+            if (href.isEmpty()) continue
+            val q = Metin.parseQs(Metin.urlsplit(href).query)
+            val same = href.split("?")[0].split("#")[0] == base
+            if (l.s("store") == "n11.com" && same && (q["magaza"]?.firstOrNull() ?: "").isNotEmpty() && "#" !in href) {
+                out.add("$base?magaza=${q["magaza"]!![0]}" to SAYI_SON.degistir(text, "").trim())
+            } else if (l.s("store") == "amazon.com.tr" && "/gp/offer-listing/" in href) {
+                val asin = href.split("/gp/offer-listing/")[1].split("/")[0].split("?")[0]
+                out.add("https://www.amazon.com.tr/gp/offer-listing/$asin?condition=NEW" to "tüm satıcılar")
+            }
+        }
+        val seen = HashSet<String>(); val uniq = ArrayList<Pair<String, String>>()
+        for ((u, t) in out) if (u !in seen && u != l.s("url")) { seen.add(u); uniq.add(u to t) }
+        return uniq.take(15)
+    }
+
+    private fun baglanti(a: Any?): Pair<String, String> = when (a) {
+        is List<*> -> Fiyat.pyStr(a.getOrNull(0) ?: "") to Fiyat.pyStr(a.getOrNull(1) ?: "")
+        is Map<*, *> -> ((a["h"] as? String) ?: "") to ((a["t"] as? String) ?: "")
+        else -> "" to ""
+    }
+
+    fun processSellerLinks(readings: Map<String, Map<String, Any?>>): Int {
+        var added = 0
+        for ((lid, r) in readings) {
+            val l = listings().o(lid) ?: continue
+            if (l.s("status") != "approved" || l.s("product") !in products) continue
+            for ((url, name) in sellerLinks(rawOf(r), l)) {
+                val nid = listingId(url)
+                if (nid in listings() || isExcluded(products[l.s("product")]!!, url)) continue
+                listings()[nid] = obj("id" to nid, "product" to l.s("product"), "url" to url, "store" to l.s("store"),
+                    "status" to "approved", "source" to "diğer satıcı", "ev" to true, "satici_adi" to name, "added" to now())
+                added++
+            }
+        }
+        return added
+    }
+
+    // ------------------------------------------------------------------ aramalar
+
+    fun brandOf(p: Map<String, Any?>): String {
+        val ad = p.s("ad").split(Regex("\\s+")).filter { it.isNotEmpty() }
+        return if (ad.isNotEmpty() && Fiyat.normCode(ad[0]) != Fiyat.normCode(p.s("model_kodu"))) ad[0] else ""
+    }
+
+    private val TR_ADRES = rx("/tr(?:-tr)?(?:/|$)|[?&](?:lang|language)=tr")
+    private val TR_HARF = rx("[çğışöü]")
+
+    fun looksTurkishShop(url: String, text: String): Boolean {
+        val host = Metin.kucuk(Metin.urlsplit(url).netloc)
+        val known = PAZARYERLERI.values.map { Metin.urlsplit(it.first).netloc.replace("www.", "") }.toSet()
+        if (known.any { host.endsWith(it) }) return true
+        if (host.endsWith(".tr") || TR_ADRES.bulur(Metin.kucuk(url))) return true
+        val hay = Metin.kucuk(text + " " + Metin.unquote(url))
+        return TR_WORDS.any { it in hay } || TR_HARF.bulur(hay)
+    }
+
+    fun realResultUrl(href: String): String {
+        val sp = Metin.urlsplit(href)
+        val q = Metin.parseQs(sp.query)
+        q["uddg"]?.let { return Metin.unquote(it[0]) }
+        val u = q["u"]?.firstOrNull() ?: ""
+        if (sp.netloc.endsWith("bing.com") && sp.path.startsWith("/ck/") && u.startsWith("a1")) {
+            val b = u.substring(2)
+            return try {
+                val pad = b + "=".repeat((4 - b.length % 4) % 4)
+                String(java.util.Base64.getUrlDecoder().decode(pad), Charsets.UTF_8).replace("\uFFFD", "")
+            } catch (e: Exception) { href }
+        }
+        return href
+    }
+
+    fun linksFromWeb(raw: Map<String, Any?>, p: Map<String, Any?>, limit: Int = 8, foreignOk: Boolean = false): List<String> {
+        val rxk = Fiyat.codeRegex(p.s("model_kodu"))
+        val out = ArrayList<String>()
+        for (a in raw.l("links") ?: emptyList()) {
+            var (href, text) = baglanti(a)
+            href = realResultUrl(href)
+            if (!href.startsWith("http") || WEB_SKIP.any { it in href }) continue
+            val hay = Metin.buyuk(text + " " + Metin.unquote(href).replace("-", " ").replace("_", " ")).replace("İ", "I")
+            if (!rxk.bulur(hay) || isAccessory(text, p.s("ad")) || (!foreignOk && !looksTurkishShop(href, text))) continue
+            val url = Fiyat.cleanUrl(href)
+            if (Metin.urlsplit(url).path in setOf("", "/") || url in out) continue
+            out.add(url)
+            if (out.size >= limit) break
+        }
+        return out
+    }
+
+    fun nameTokens(ad: String): List<String> =
+        Metin.kucuk(ad).split(Regex("\\s+")).filter { it.isNotEmpty() }.map { it.replace(Regex("[^a-z0-9]"), "") }
+            .filter { it.length >= 3 && it !in GENERIC_WORDS }.toSortedSet().toList()
+
+    fun nameQuery(p: Map<String, Any?>): String {
+        val ad = p.s("ad").trim()
+        if (ad.isEmpty() || Fiyat.normCode(ad) == Fiyat.normCode(p.s("model_kodu")) || nameTokens(ad).size < 2) return ""
+        return ad
+    }
+
+    fun queryOf(code: String): String = if (code.startsWith("~")) Metin.kucuk(Fiyat.codelessWords(code).joinToString(" ")) else code
+
+    fun searchTokens(code: String): List<String> {
+        if (code.startsWith("~")) {
+            val w = Fiyat.codelessWords(code)
+            val a = w.filter { it.length >= 3 }.map { Metin.kucuk(it) }.toSortedSet()
+            return (a.ifEmpty { w.map { Metin.kucuk(it) }.toSortedSet() }).toList()
+        }
+        val parts = rx("[A-Za-z0-9]+").hepsi(code, 0).map { Metin.kucuk(it) }
+        val toks = sortedSetOf(parts.joinToString("")); toks.addAll(parts.filter { it.length >= 5 })
+        return toks.toList()
+    }
+
+    fun isAccessory(text: String, own: String = "") = Akakce.accessoryHit(text, own) != null
+
+    fun linksFromSearch(raw: Map<String, Any?>, store: String, code: String): List<String> {
+        val pat = PAZARYERLERI[store]!!.second
+        val rxk = Fiyat.codeRegex(code)
+        val out = ArrayList<String>()
+        for (a in raw.l("links") ?: emptyList()) {
+            val (href, text) = baglanti(a)
+            val m = pat.bastan(href) ?: continue
+            val url = Fiyat.cleanUrl(m.group(0))
+            val hay = Metin.buyuk(text + " " + url.replace("-", " ")).replace("İ", "I").replace("ı", "I")
+            if (isAccessory("$text $url")) continue
+            if (rxk.bulur(hay) && url !in out) out.add(url)
+            if (out.size >= MAX_PER_STORE) break
+        }
+        return out
+    }
+
+    private val AILE_TOKEN = rx("[A-Z0-9](?:[A-Z0-9.\\-_/ ]*[A-Z0-9])?")
+
+    fun otherVariant(text: String, code: String): String? {
+        val up = Metin.buyuk(text).replace("İ", "I")
+        if (Fiyat.codeRegex(code).bulur(up)) return null
+        val flat = Fiyat.normCode(code)
+        val shape = flat.replace(Regex("\\d"), "9")
+        if (flat.length < 6 || !flat.any { it.isDigit() }) return null
+        for (tok in AILE_TOKEN.hepsi(up, 0)) {
+            val f = Fiyat.normCode(tok)
+            for (i in 0 until maxOf(1, f.length - flat.length + 1)) {
+                val part = f.substring(minOf(i, f.length), minOf(i + flat.length, f.length))
+                if (part.length == flat.length && part.replace(Regex("\\d"), "9") == shape && part != flat && part.take(2) == flat.take(2)) return part
+            }
+        }
+        return null
+    }
+
+    fun linksByName(raw: Map<String, Any?>, store: String, p: Map<String, Any?>, limit: Int = 3): List<String> {
+        val pat = PAZARYERLERI[store]!!.second
+        val toks = nameTokens(nameQuery(p))
+        if (toks.size < 2) return emptyList()
+        val out = ArrayList<String>()
+        for (a in raw.l("links") ?: emptyList()) {
+            val (href, text) = baglanti(a)
+            val m = pat.bastan(href) ?: continue
+            val url = Fiyat.cleanUrl(m.group(0))
+            val hay = Metin.kucuk("$text $url").replace(Regex("[^a-z0-9]"), "")
+            if (otherVariant("$text $url", p.s("model_kodu")) != null) continue
+            val hit = toks.count { it in hay }
+            if (hit >= maxOf(2, Math.rint(toks.size * 0.7).toInt()) && !isAccessory("$text $url", p.s("ad")) && url !in out) out.add(url)
+            if (out.size >= limit) break
+        }
+        return out
+    }
+
+    fun processSearches(readings: Map<String, Map<String, Any?>>): Int {
+        var added = 0
+        val finished = LinkedHashSet<String>()
+        val islenen = st.alt("ev_arama_islenen")
+        for ((rid, r) in readings) {
+            try {
+                if (!(rid.startsWith("ara|") || rid.startsWith("aran|") || rid.startsWith("arak|") || rid.startsWith("web|") || rid.startsWith("bing|"))) continue
+                if (r.s("ts") <= islenen.s(rid)) continue
+                islenen[rid] = r.s("ts")
+                val code: String; val store: String
+                if (rid.startsWith("web|") || rid.startsWith("bing|")) { code = rid.split("|", limit = 2)[1]; store = "web" }
+                else { val pr = rid.split("|", limit = 3); code = pr[1]; store = pr.getOrElse(2) { "" } }
+                if (code !in products || (store !in PAZARYERLERI && store != "web")) continue
+                val raw = rawOf(r)
+                if (dogru(raw["hata"]) || "links" !in raw) continue
+                finished.add(code)
+                val p = products[code]!!
+                val found = when {
+                    rid.startsWith("web|") || rid.startsWith("bing|") -> {
+                        val f = linksFromWeb(raw, p)
+                        if (!dogru(st.o("gorsel_aday")?.get(code))) {
+                            val fa = linksFromWeb(raw, p, limit = 1, foreignOk = true)
+                            if (fa.isNotEmpty()) st.alt("gorsel_aday")[code] = fa[0]
+                        }
+                        f
+                    }
+                    rid.startsWith("ara|") || rid.startsWith("arak|") -> linksFromSearch(raw, store, code)
+                    else -> linksByName(raw, store, p)
+                }
+                for (url in found) {
+                    if (isExcluded(p, url)) continue
+                    val lid = listingId(url)
+                    if (lid in listings()) continue
+                    val kaynak = when (rid.substringBefore('|')) { "aran" -> "ad ile arama"; "web", "bing" -> "web araması"; else -> "pazaryeri arama" }
+                    listings()[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
+                        "status" to "approved", "ev" to true, "source" to kaynak, "added" to now())
+                    added++
+                }
+            } catch (e: Exception) { hatalar.add("arama $rid: ${e.message}") }
+        }
+        for (code in finished) st.alt("ev_arama")[code] = now()
+        return added
+    }
+
+    // ------------------------------------------------------------------ karşılaştırma siteleri
+
+    private fun ddgTargets(raw: Map<String, Any?>): List<String> = (raw.l("links") ?: emptyList()).map { a ->
+        val h = baglanti(a).first
+        val q = Metin.parseQs(Metin.urlsplit(h).query)
+        q["uddg"]?.let { Metin.unquote(it[0]) } ?: h
+    }
+
+    fun keepSeller(url: String): String {
+        val base = Fiyat.cleanUrl(url)
+        val key = SELLER_PARAMS[Fiyat.domainOf(url)]
+        val v = if (key != null) Metin.parseQs(Metin.urlsplit(url).query)[key]?.firstOrNull() ?: "" else ""
+        if (v.isEmpty() || "$key=" in Metin.urlsplit(base).query) return base
+        return base + (if ("?" in base) "&" else "?") + Metin.urlencode(listOf(key!! to v))
+    }
+
+    fun processSources(readings: Map<String, Map<String, Any?>>): Int {
+        var added = 0
+        val done = st.alt("kaynak_islenen")
+        for ((rid, r) in readings) {
+            try {
+                if (rid.startsWith("gorsel|")) {
+                    if (r.s("ts") > done.s(rid)) {
+                        done[rid] = r.s("ts")
+                        val img = Okuma.imageOf(rawOf(r))
+                        if (img.isNotEmpty()) st.alt("resimler")[rid.split("|", limit = 2)[1]] = img
+                    }
+                    continue
+                }
+                if (!(rid.startsWith("kara|") || rid.startsWith("kaysf|") || rid.startsWith("yon|")) || r.s("ts") <= done.s(rid)) continue
+                val raw = rawOf(r)
+                if (rid.startsWith("yon|")) st.alt("yon_deneme")[rid] = r.s("ts")
+                if (dogru(raw["hata"])) continue
+                done[rid] = r.s("ts")
+                if (rid.startsWith("kara|")) {
+                    val (_, code, site) = rid.split("|", limit = 3)
+                    val rxs = KAYNAK_SITELERI[site]?.second ?: continue
+                    val hits = ddgTargets(raw).map { it.split("?")[0] }.filter { u ->
+                        rxs.bulur(u) && Fiyat.codeRegex(code).bulur(Metin.buyuk(u).replace("-", " "))
+                    }
+                    if (hits.isNotEmpty()) st.alt("kaynak_sayfa").alt(code)[site] = hits[0]
+                    continue
+                }
+                if (rid.startsWith("kaysf|")) {
+                    val (_, code, site) = rid.split("|", limit = 3)
+                    st.alt("kaynak_sayfa_okundu")["$code|$site"] = r.s("ts")
+                    for (g0 in raw.l("git") ?: emptyList()) {
+                        val g = g0.asObj() ?: continue
+                        val at = g.o("at") ?: obj()
+                        val cand = listOf(g.s("a")) + at.filterKeys { it in setOf("href", "data-url", "data-href", "data-link") }.values.map { Fiyat.pyStr(it) }
+                        for (c in cand) {
+                            if (c.startsWith("http") && !c.startsWith("https://www.cimri.com/#") && !c.startsWith("https://www.epey.com/#")) {
+                                val tid = "yon|" + listingId(c)
+                                st.alt("yon_gorevleri").putIfAbsent(tid, obj("link" to c, "urun" to code, "magaza" to site, "satici" to g.s("kap").take(60)))
+                                break
+                            }
+                        }
+                    }
+                    continue
+                }
+                // yon|: telefon yönlendirmeyi izledi; raw.url mağazanın sayfası
+                val t = st.alt("yon_gorevleri").remove(rid).asObj()
+                val final = raw.s("url")
+                if (t == null || !final.startsWith("http") || Akakce.isAggregator(final)) continue
+                val url = keepSeller(final)
+                val code = t.s("urun")
+                if (code !in products || isExcluded(products[code]!!, url)) continue
+                val lid = listingId(url)
+                st.alt("kaynak").alt(code).alt("cozulen")[t.s("link")] = url
+                if (lid in listings()) continue
+                listings()[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
+                    "status" to "approved", "source" to "kaynak sitesi", "satici_adi" to t.s("satici"), "added" to now())
+                added++
+            } catch (e: Exception) { hatalar.add("kaynak $rid: ${e.message}") }
+        }
+        return added
+    }
+
+    // ------------------------------------------------------------------ akakçe'den mağaza bulma (ağ)
+
+    /** Karşılaştırma sitelerinin listelediği mağazaların ürün sayfalarını bulur (günde bir, ürün başına).
+     *  İnternet isteği yapar; ana iş parçacığında çağrılmamalıdır. */
+    fun kaynakKesfi(force: Boolean = false) {
+        val g = getir ?: return
+        val info = st.alt("kaynak")
+        val pagesCache = st.alt("akakce_sayfalar")
+        for ((code, p) in products.toList()) {
+            try {
+                val k = info.o(code) ?: obj()
+                if (!force && k.s("ts").isNotEmpty() && hoursSince(k.s("ts")) < KAYNAK_EVERY_H) continue
+                var pages = (p["akakce"] as? String)?.let { listOf(it) } ?: p.l("akakce")?.map { Fiyat.pyStr(it) }
+                if (pages.isNullOrEmpty()) {
+                    var c = pagesCache.o(code) ?: obj()
+                    if ((c.l("pages") ?: emptyList()).isEmpty() || hoursSince(c.s("ts")) >= AKAKCE_FIND_EVERY_H) {
+                        c = try { obj("ts" to now(), "pages" to Akakce.findPages(code, g, p.s("ad"))) } catch (e: Exception) { obj() }
+                        pagesCache[code] = c
+                    }
+                    pages = c.l("pages")?.map { Fiyat.pyStr(it) } ?: emptyList()
+                }
+                val offers = try { Akakce.akakceOffers(code, p, g, pages) } catch (e: Exception) { continue }
+                val known = allListings().map { it.s("url") }.toMutableSet()
+                val resolved = k.o("cozulen") ?: obj()
+                val rows = ArrayList<Any?>()
+                for (o in offers) {
+                    var url = resolved.s(o.s("link"))
+                    if (url.isEmpty()) {
+                        url = try { Akakce.storeUrl(o.s("link"), g) ?: "" } catch (e: Exception) { "" }
+                        resolved[o.s("link")] = url
+                        Thread.sleep(1000)
+                    }
+                    rows.add(LinkedHashMap(o).apply { put("url", url) })
+                    if (url.isEmpty()) {
+                        // Telefonun tarayıcısı bağlantıyı açıp mağazanın sayfasına varsın
+                        val tid = "yon|" + listingId(o.s("link"))
+                        st.alt("yon_gorevleri")[tid] = obj("link" to o.s("link"), "urun" to code, "magaza" to o.s("magaza"), "satici" to o.s("satici"))
+                        continue
+                    }
+                    if (isExcluded(p, url)) continue
+                    val lid = listingId(url)
+                    if (lid in listings() || url in known) continue
+                    listings()[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
+                        "status" to "approved", "source" to "${o.s("kaynak")} kaynağı", "satici_adi" to o.s("satici"), "added" to now())
+                    known.add(url)
+                }
+                info[code] = obj("ts" to now(), "ilanlar" to rows, "cozulen" to resolved)
+            } catch (e: Exception) { hatalar.add("kaynak keşfi $code: ${e.message}") }
+        }
+    }
+
+    // ------------------------------------------------------------------ telefonun okuyacağı sayfalar
+
+    fun searchTasks(): List<Obj> {
+        val done = st.alt("ev_arama")
+        val tasks = ArrayList<Obj>()
+        for ((code, p) in products) {
+            val q = queryOf(code)
+            val webQ = if (!code.startsWith("~")) "\"$q\" fiyat" else "$q fiyat"
+            val bingQ = (if (!code.startsWith("~")) "$q ${brandOf(p)} fiyat" else "$q fiyat").replace("  ", " ")
+            for ((eng, url) in listOf("web" to "https://html.duckduckgo.com/html/?q=" + Metin.quote(webQ),
+                                      "bing" to "https://www.bing.com/search?q=" + Metin.quote(bingQ) + "&setlang=tr&cc=TR&mkt=tr-TR")) {
+                val wts = st.o("ev_arama_islenen")?.s("$eng|$code") ?: ""
+                if (wts.isEmpty() || hoursSince(wts) >= ARAMA_EVERY_H)
+                    tasks.add(obj("id" to "$eng|$code", "url" to url, "urun" to code, "magaza" to eng, "aranan" to searchTokens(code)))
+            }
+            val ts = done.s(code)
+            if (ts.isNotEmpty() && hoursSince(ts) < ARAMA_EVERY_H) continue
+            for ((name, v) in PAZARYERLERI) {
+                val tpl = v.first
+                tasks.add(obj("id" to "ara|$code|$name", "url" to tpl.replace("{q}", Metin.quote(q)), "urun" to code, "magaza" to name, "aranan" to searchTokens(code)))
+                if (code.startsWith("~")) continue
+                val flat = Fiyat.normCode(code)
+                if (flat != Metin.buyuk(code).replace(" ", ""))
+                    tasks.add(obj("id" to "arak|$code|$name", "url" to tpl.replace("{q}", Metin.quote(flat)), "urun" to code, "magaza" to name, "aranan" to searchTokens(code)))
+                val ad = nameQuery(p)
+                if (ad.isNotEmpty())
+                    tasks.add(obj("id" to "aran|$code|$name", "url" to tpl.replace("{q}", Metin.quote(ad)), "urun" to code, "magaza" to name, "aranan" to nameTokens(ad)))
+            }
+        }
+        return tasks
+    }
+
+    fun sourceTasks(): List<Obj> {
+        val tasks = ArrayList<Obj>()
+        val pages = st.alt("kaynak_sayfa")
+        val read = st.alt("kaynak_sayfa_okundu")
+        for ((code, p) in products) {
+            for ((site, v) in KAYNAK_SITELERI) {
+                val url = p.o("kaynak_sayfalari")?.s(site)?.ifEmpty { null } ?: pages.o(code)?.s(site)?.ifEmpty { null }
+                if (url == null) {
+                    if (hoursSince(st.o("kaynak_islenen")?.s("kara|$code|$site")) < ARAMA_EVERY_H) continue
+                    tasks.add(obj("id" to "kara|$code|$site", "url" to v.first.replace("{q}", Metin.quote(code)), "urun" to code,
+                        "magaza" to site, "aranan" to searchTokens(code)))
+                    continue
+                }
+                val ts = read.s("$code|$site")
+                if (ts.isNotEmpty() && hoursSince(ts) < KAYNAK_SAYFA_EVERY_H) continue
+                tasks.add(obj("id" to "kaysf|$code|$site", "url" to url, "urun" to code, "magaza" to site))
+            }
+        }
+        for (code in products.keys) {
+            val cand = st.o("gorsel_aday")?.s(code) ?: ""
+            if (cand.isNotEmpty() && (st.o("resimler")?.s(code) ?: "").isEmpty() && "gorsel|$code" !in (st.o("kaynak_islenen") ?: obj()))
+                tasks.add(obj("id" to "gorsel|$code", "url" to cand, "urun" to code, "magaza" to "fotoğraf"))
+        }
+        for ((tid, t0) in st.alt("yon_gorevleri")) {
+            val t = t0.asObj() ?: continue
+            if (t.s("urun") in products) tasks.add(obj("id" to tid, "url" to t.s("link"), "urun" to t.s("urun"), "magaza" to t.s("magaza")))
+        }
+        return tasks
+    }
+
+    /**
+     * Telefonun bir turda okuyacağı sayfalar, önem sırasıyla. Bir ürün için en fazla 6+3+3 = 12 fiyat sayfası:
+     * doğrulama bekleyenler ("tekrar"), yeni ürün aramaları, en ucuz 6 mağaza, 3 yeni sayfa, 3 sırayla; sonra
+     * kalan aramalar ve karşılaştırma sitesi yönlendirmeleri (günde bir).
+     */
+    fun gorevler(): List<Obj> {
+        syncProducts()
+        val ls = allListings().filter { it.s("status") == "approved" && it.s("product") in products && it.s("source") != "akakce" }
+        val priced = ls.filter { dogru(it["confirmed_price"]) && !dogru(it["mismatch"]) }.map { it.s("product") }.toSet()
+        fun task(l: Map<String, Any?>, tekrar: Boolean = false) = obj("id" to l.s("id"), "url" to l.s("url"), "urun" to l.s("product"), "magaza" to l.s("store"))
+            .also { if (tekrar) it["tekrar"] = true }
+
+        val recheck = ArrayList<Obj>(); val cheap = ArrayList<Obj>(); val fresh = ArrayList<Obj>(); val rotate = ArrayList<Obj>()
+        val byProduct = LinkedHashMap<String, MutableList<Obj>>()
+        for (l in ls) byProduct.getOrPut(l.s("product")) { ArrayList() }.add(l)
+        for ((_, lst) in byProduct) {
+            val picked = HashSet<String>()
+            lst.filter { Uyari.needsRecheck(it) && !dogru(it["mismatch"]) }.sortedBy { it.d("cand_price") ?: 1e18 }.take(URUN_EN_UCUZ)
+                .forEach { recheck.add(task(it, true)); picked.add(it.s("id")) }
+            val best = LinkedHashMap<String, Obj>()
+            for (l in lst) {
+                if (dogru(l["mismatch"]) || l["in_stock"] == false || !dogru(l["confirmed_price"])) continue
+                val b = best[l.s("store")]
+                if (b == null || l.d("confirmed_price")!! < b.d("confirmed_price")!!) best[l.s("store")] = l
+            }
+            for (l in best.values.sortedBy { it.d("confirmed_price") }.take(URUN_EN_UCUZ))
+                if (l.s("id") !in picked) { cheap.add(task(l)); picked.add(l.s("id")) }
+            val new = lst.filter { it.s("id") !in picked && !dogru(it["offers"]) && !dogru(it["home_ts"]) }.sortedBy { it.s("added") }
+            for (l in new.take(URUN_YENI)) { fresh.add(task(l)); picked.add(l.s("id")) }
+            val rest = lst.filter { it.s("id") !in picked && (dogru(it["offers"]) || dogru(it["home_ts"])) &&
+                hoursSince(it.s("home_ts")) >= (if (dogru(it["mismatch"])) 24 else HOME_REREAD_H) }.sortedBy { it.s("home_ts") }
+            rest.take(URUN_DONGU).forEach { rotate.add(task(it)) }
+        }
+        val searches = searchTasks() + sourceTasks()
+        val done = st.o("kaynak_islenen") ?: obj()
+        val tried = st.o("yon_deneme") ?: obj()
+        val newProd = searches.filter { it.s("urun") !in priced && !it.s("id").startsWith("yon|") }
+        val yon = searches.filter { it.s("id").startsWith("yon|") && minOf(hoursSince(done.s(it.s("id"))), hoursSince(tried.s(it.s("id")))) >= YON_EVERY_H }
+        val other = searches.filter { it.s("urun") in priced && !it.s("id").startsWith("yon|") }
+        return recheck + newProd + cheap + fresh + rotate + other + yon
+    }
+
+    // ------------------------------------------------------------------ ekran özeti (panel/model.py + write_summary)
+
+    class Row(val listingId: String, val store: String, val seller: String, val price: Double?, val inStock: Boolean?,
+              val lastSeen: String, var status: String, val url: String, var diffPct: Double? = null, var isBest: Boolean = false)
+
+    fun listingStatus(l: Map<String, Any?>, p: Map<String, Any?>): String = when {
+        l.s("status") == "excluded" || isExcluded(p, l.s("url")) -> "hariç"
+        dogru(l["mismatch"]) -> "eşleşmiyor"
+        l.i("fail_count") >= 1 -> "okunamıyor"
+        dogru(l["offers"]) && hoursSince(l.s("last_seen")) > STALE_HOURS -> "eski veri"
+        !dogru(l["offers"]) -> if (dogru(l["ev"])) "ev cihazı bekleniyor" else "bekliyor"
+        else -> "izleniyor"
+    }
+
+    fun comparison(p: Map<String, Any?>, tekil: Boolean = true): List<Row> {
+        var rows = ArrayList<Row>()
+        for (l in allListings()) {
+            if (l.s("product") != p.s("model_kodu") || l.s("status") == "pasif") continue
+            val status = listingStatus(l, p)
+            val seen = l.s("last_seen")
+            val offers = l.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()
+            if (offers.isEmpty()) rows.add(Row(l.s("id"), l.s("store"), "", null, null, seen, status, l.s("url")))
+            for (o in offers) rows.add(Row(l.s("id"), l.s("store"), o.s("satici"), o.d("fiyat"), o["stokta"] as? Boolean, seen, status, l.s("url")))
+        }
+        var valid = rows.filter { (it.price ?: 0.0) != 0.0 && it.inStock == true && it.status == "izleniyor" }.map { it.price!! }.sorted()
+        if (valid.size >= 3) {
+            val med = valid[valid.size / 2]
+            for (r in rows) if (r.status == "izleniyor" && r.price != null && r.price != 0.0 && r.price < med * 0.4) r.status = "çok ucuz (aksesuar olabilir)"
+            valid = valid.filter { it >= med * 0.4 }
+        }
+        val best = valid.minOrNull()
+        for (r in rows) {
+            if (best != null && best != 0.0 && r.price != null && r.price != 0.0) {
+                r.diffPct = (r.price - best) / best * 100
+                r.isBest = r.status == "izleniyor" && r.inStock == true && Math.abs(r.price - best) < 0.01
+            }
+        }
+        val order = mapOf("izleniyor" to 0, "çok ucuz (aksesuar olabilir)" to 1, "eski veri" to 2, "bekliyor" to 1,
+            "ev cihazı bekleniyor" to 1, "okunamıyor" to 2, "eşleşmiyor" to 3, "hariç" to 4)
+        rows = ArrayList(rows.sortedWith(compareBy<Row>({ order[it.status] ?: 9 }, { it.inStock != true }, { if (it.price != null && it.price != 0.0) it.price else 1e18 })))
+        if (tekil) {
+            val seen = HashSet<Pair<String, Boolean>>(); val kept = ArrayList<Row>()
+            for (r in rows) {
+                val key = r.store to (r.status == "hariç")
+                if (key in seen) continue
+                seen.add(key); kept.add(r)
+            }
+            rows = kept
+        }
+        return rows
+    }
+
+    private fun csvOku(metin: String): List<Map<String, String>> {
+        val satirlar = ArrayList<List<String>>()
+        var alan = StringBuilder(); var satir = ArrayList<String>(); var tirnak = false; var i = 0
+        while (i < metin.length) {
+            val c = metin[i]
+            if (tirnak) {
+                if (c == '"') { if (i + 1 < metin.length && metin[i + 1] == '"') { alan.append('"'); i++ } else tirnak = false }
+                else alan.append(c)
+            } else when (c) {
+                '"' -> tirnak = true
+                ',' -> { satir.add(alan.toString()); alan = StringBuilder() }
+                '\r' -> {}
+                '\n' -> { satir.add(alan.toString()); alan = StringBuilder(); satirlar.add(satir); satir = ArrayList() }
+                else -> alan.append(c)
+            }
+            i++
+        }
+        if (alan.isNotEmpty() || satir.isNotEmpty()) { satir.add(alan.toString()); satirlar.add(satir) }
+        if (satirlar.isEmpty()) return emptyList()
+        val bas = satirlar[0]
+        return satirlar.drop(1).filter { it.isNotEmpty() && !(it.size == 1 && it[0].isEmpty()) }.map { r -> bas.indices.associate { bas[it] to r.getOrElse(it) { "" } } }
+    }
+
+    private var csvOnbellek: Pair<Long, List<Map<String, String>>>? = null
+
+    private fun gecmisSatirlari(): List<Map<String, String>> {
+        if (!gecmisDosyasi.exists()) return emptyList()
+        val boy = gecmisDosyasi.length()
+        csvOnbellek?.let { if (it.first == boy) return it.second }
+        val r = csvOku(gecmisDosyasi.readText())
+        csvOnbellek = boy to r
+        return r
+    }
+
+    class Gecmis(val seri: List<Pair<String, Double>>, val onceki: Map<Pair<String, String>, Pair<Double, String>>)
+
+    fun priceHistory(rows0: List<Map<String, String>>, valid: List<Row>): Gecmis {
+        if (rows0.isEmpty() || valid.isEmpty()) return Gecmis(emptyList(), emptyMap())
+        val urls = valid.map { it.url }.toSet()
+        val prices = valid.mapNotNull { it.price }.filter { it != 0.0 }.sorted()
+        val floor = if (prices.isNotEmpty()) prices[prices.size / 2] * 0.4 else 0.0
+        val rows = rows0.filter { (it["url"] ?: "") in urls }.sortedBy { it["zaman"] ?: "" }
+        val current = LinkedHashMap<Pair<String, String>, Pair<Double, Boolean>>()
+        val last = HashMap<Pair<String, String>, Pair<Double, String>>()
+        val prev = HashMap<Pair<String, String>, Pair<Double, String>>()
+        val series = ArrayList<Pair<String, Double>>()
+        for (r in rows) {
+            val price = r["fiyat"]?.toDoubleOrNull() ?: continue
+            if (price < floor) continue
+            val key = (r["url"] ?: "") to (r["satici"] ?: "")
+            last[key]?.let { if (Math.abs(it.first - price) > 0.009) prev[key] = it }
+            val z = r["zaman"] ?: ""
+            last[key] = price to z
+            current[key] = price to (r["stokta"] in setOf("1", "True", "true"))
+            val stocked = current.values.filter { it.second }.map { it.first }
+            if (stocked.isEmpty()) continue
+            val m = stocked.min()
+            val t = z.take(16)
+            if (series.isNotEmpty() && series.last().first == t) series[series.size - 1] = t to m
+            else if (series.isEmpty() || Math.abs(series.last().second - m) > 0.009) series.add(t to m)
+        }
+        return Gecmis(series, prev)
+    }
+
+    fun productImage(p: Map<String, Any?>, best: Row?): String {
+        val code = p.s("model_kodu")
+        val owners = HashMap<String, MutableSet<String>>()
+        for (x in allListings()) if (x.s("image").isNotEmpty()) owners.getOrPut(x.s("image")) { HashSet() }.add(x.s("product"))
+        fun good(img: String) = img.isNotEmpty() && (owners[img]?.size ?: 1) <= 1
+        val mine = allListings().filter { it.s("product") == code && it.s("image").isNotEmpty() && !dogru(it["mismatch"]) }
+        if (best != null) mine.firstOrNull { it.s("url") == best.url && good(it.s("image")) }?.let { return it.s("image") }
+        for (x in mine.sortedWith(compareBy({ it.d("confirmed_price") == null }, { it.d("confirmed_price") ?: 0.0 })))
+            if (good(x.s("image"))) return x.s("image")
+        val img = st.o("resimler")?.s(code) ?: ""
+        return if (good(img)) img else ""
+    }
+
+    fun availability(p: Map<String, Any?>, best: Row?): Pair<String, String> {
+        if (best != null) return "var" to ""
+        val code = p.s("model_kodu")
+        val done = st.o("ev_arama_islenen") ?: obj()
+        val searched = code in (st.o("ev_arama") ?: obj()) && "web|$code" in done && "bing|$code" in done
+        if (!searched) return "araniyor" to "Mağazalar aranıyor"
+        val mine = allListings().filter { it.s("product") == code && it.s("status") == "approved" }
+        val real = mine.filter { !dogru(it["mismatch"]) && (dogru(it["home_ts"]) || dogru(it["last_seen"])) }
+        if (real.isNotEmpty() && real.any { m -> listOf("model kodu", "barkod", "ürün adı", "karşılaştırma", "ürün satışta").any { m.s("match").startsWith(it) } })
+            return "stokta_yok" to "Türkiye'de şu an stokta yok"
+        if (mine.any { !dogru(it["mismatch"]) && !(dogru(it["home_ts"]) || dogru(it["last_seen"])) }) return "araniyor" to "Bulunan sayfalar okunuyor"
+        return "turkiyede_yok" to "Türkiye'de satışı bulunmuyor"
+    }
+
+    private val DAK = java.time.format.DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm")
+
+    fun ozetHesapla(): Obj {
+        val csv = gecmisSatirlari()
+        val out = ArrayList<Any?>()
+        for (p in products.values) {
+            val rows = comparison(p)
+            val best = rows.firstOrNull { it.isBest }
+            val valid = comparison(p, tekil = false).filter { it.status == "izleniyor" }
+            val h = priceHistory(csv, valid)
+            var seri = h.seri
+            if (seri.isNotEmpty()) {
+                val t0 = try { java.time.LocalDateTime.parse(seri[0].first.take(16), DAK) } catch (e: Exception) { null }
+                if (t0 != null) {
+                    val end = t0.plusHours(6).format(DAK)
+                    val ilk = seri.filter { it.first <= end }
+                    seri = listOf(seri[0].first to ilk.last().second) + seri.filter { it.first > end }
+                }
+            }
+            var gecmis: Obj? = null
+            if (seri.isNotEmpty()) {
+                val nowP = best?.price ?: seri.last().second
+                val low = seri.minBy { it.second }
+                val dayAgo = Metin.simdi().minusHours(24).toLocalDateTime().format(DAK)
+                val dun = seri.lastOrNull { it.first <= dayAgo }?.second
+                gecmis = obj("ilk" to seri[0].second, "ilk_ts" to seri[0].first, "simdi" to nowP,
+                    "en_dusuk" to low.second, "en_dusuk_ts" to low.first, "en_yuksek" to seri.maxOf { it.second },
+                    "dun" to dun, "degisim_sayisi" to seri.size - 1,
+                    "seri" to seri.takeLast(80).map { listOf(it.first, it.second) })
+            }
+            val (durum, uyari) = availability(p, best)
+            out.add(obj(
+                "kod" to p.s("model_kodu"), "ad" to p.s("ad"),
+                "hedef" to p.d("hedef_fiyat")?.takeIf { it != 0.0 },
+                "en_dusuk" to best?.price, "en_dusuk_magaza" to (best?.store ?: ""),
+                "resim" to productImage(p, best), "durum" to durum, "uyari" to uyari, "gecmis" to gecmis,
+                "magazalar" to rows.map { r ->
+                    val v = h.onceki[r.url to r.seller]
+                    obj("magaza" to r.store, "satici" to r.seller, "fiyat" to r.price, "stokta" to r.inStock,
+                        "son" to r.lastSeen, "url" to r.url, "durum" to r.status, "en_ucuz" to r.isBest,
+                        "onceki" to v?.let { obj("fiyat" to it.first, "ts" to it.second.take(16)) },
+                        "fark" to r.diffPct?.let { Math.rint(it * 10) / 10 })
+                }))
+        }
+        return obj("guncelleme" to now(), "urunler" to out)
+    }
+}

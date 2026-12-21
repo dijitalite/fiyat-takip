@@ -117,6 +117,14 @@ class MainActivity : Activity() {
         sutun.addView(etiket("sağa-sola kaydırarak Ürünler ↔ Ayarlar  ·  sürüm $surum", 11f).apply {
             setPadding(dp(18), 0, dp(18), dp(8))
         })
+        guncellemeSerit = etiket("", 13f, BG, true).apply {
+            background = yuvarlak(ORANGE, null, 10)
+            setPadding(dp(14), dp(10), dp(14), dp(10))
+            visibility = android.view.View.GONE
+        }
+        sutun.addView(guncellemeSerit, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply {
+            setMargins(dp(14), 0, dp(14), dp(8))
+        })
         sayfaKap = android.widget.FrameLayout(this)
         sutun.addView(sayfaKap, LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
         kok.addView(sutun)
@@ -147,7 +155,53 @@ class MainActivity : Activity() {
         if (Build.VERSION.SDK_INT >= 33) {
             requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
         }
-        sayfaGit(if (ayar.hazir) 0 else 1, animasyon = false)
+        sayfaGit(0, animasyon = false)
+        ilkAcilis()
+    }
+
+    private lateinit var guncellemeSerit: TextView
+
+    /** Uygulama açılınca: eski sistemden veri aktarımı (bir kez), takibin çalıştığından emin olma,
+     *  yeni sürüm denetimi (12 saatte bir). */
+    private fun ilkAcilis() {
+        if (ayar.eskiSistemVar && !ayar.aktarimYapildi && !MotorKap.veriVar(this)) {
+            fiyatDurum.text = "Eski sistemdeki ürünlerin, mağazaların ve fiyat geçmişin bu telefona aktarılıyor…"
+            thread {
+                try {
+                    val n = EskiSistem.aktar(this)
+                    runOnUiThread {
+                        Toast.makeText(this, "$n ürün, bütün mağazaları ve fiyat geçmişiyle aktarıldı.", Toast.LENGTH_LONG).show()
+                        fiyatlariYukle()
+                    }
+                } catch (e: Exception) {
+                    runOnUiThread { fiyatDurum.text = "Eski veriler aktarılamadı: ${e.message}. Ayarlar'dan yeniden deneyebilirsin." }
+                }
+            }
+        }
+        if (ayar.calissin && !TakipServisi.turSuruyorMu && !servisCalisiyor()) TakipServisi.baslat(this)
+        if (System.currentTimeMillis() - ayar.sonGuncellemeDenetimi > 12 * 3_600_000L) guncellemeDenetle(sessiz = true)
+    }
+
+    @Suppress("DEPRECATION")
+    private fun servisCalisiyor(): Boolean = try {
+        (getSystemService(ACTIVITY_SERVICE) as android.app.ActivityManager).getRunningServices(50)
+            .any { it.service.className == TakipServisi::class.java.name }
+    } catch (e: Exception) { false }
+
+    private fun guncellemeDenetle(sessiz: Boolean) {
+        thread {
+            val s = Guncelleme.denetle(this)
+            ayar.sonGuncellemeDenetimi = System.currentTimeMillis()
+            runOnUiThread {
+                if (s != null) {
+                    guncellemeSerit.text = "Yeni sürüm var (${s.ad}). İndirmek için dokun."
+                    guncellemeSerit.visibility = android.view.View.VISIBLE
+                    guncellemeSerit.setOnClickListener {
+                        try { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(s.indir))) } catch (e: Exception) {}
+                    }
+                } else if (!sessiz) Toast.makeText(this, "Uygulama güncel.", Toast.LENGTH_SHORT).show()
+            }
+        }
     }
 
     override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean {
@@ -197,33 +251,27 @@ class MainActivity : Activity() {
 
     private fun ayarlarKur(): LinearLayout {
         val kok = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        kok.addView(etiket("Hepsiburada, Trendyol gibi siteleri senin internetinden, telefonun tarayıcı motoruyla okur. " +
-                "Uyarılar Telegram'dan gelir.", 13f))
+        kok.addView(etiket("Mağazaları ve pazaryerlerini (Hepsiburada, Trendyol, Amazon…) senin internetinden, telefonun " +
+                "tarayıcı motoruyla okur. Her şey bu telefonda çalışır; hesap, sunucu ya da başka bir uygulama gerekmez. " +
+                "Fiyat düşünce telefon tam ekran ve sesli uyarır.", 13f))
 
-        // Bağlantı kartı
+        // Tarama sıklığı
         val k1 = kart()
-        k1.addView(etiket("GitHub bağlantısı", 15f, TEXT, true))
-        k1.ekle(etiket("Kullanıcı adı"), 10)
-        val kKul = kutu(ayar.kullanici); k1.ekle(kKul, 4)
-        k1.ekle(etiket("Depo adı"), 10)
-        val kDepo = kutu(ayar.depo); k1.ekle(kDepo, 4)
-        k1.ekle(etiket("Erişim anahtarı (github_pat_…)"), 10)
-        val kAnahtar = kutu(ayar.anahtar, gizli = true); k1.ekle(kAnahtar, 4)
-        k1.ekle(etiket("Kaç dakikada bir kontrol etsin"), 10)
+        k1.addView(etiket("Tarama", 15f, TEXT, true))
+        k1.ekle(etiket("Kaç dakikada bir taransın"), 10)
         val kAralik = kutu(ayar.aralikDk.toString(), sayi = true); k1.ekle(kAralik, 4)
+        k1.ekle(etiket("Ürünler ekranını aşağı çekersen tarama hemen başlar; sonraki tarama bu süre kadar sonra yapılır.", 11f), 6)
         val kaydet = Button(this).apply {
             text = "Kaydet"; setTextColor(TEXT); isAllCaps = false
             background = yuvarlak(CARD2, LINE, 10)
             setOnClickListener {
-                ayar.kullanici = kKul.text.toString()
-                ayar.depo = kDepo.text.toString()
-                ayar.anahtar = kAnahtar.text.toString()
-                ayar.aralikDk = kAralik.text.toString().toIntOrNull() ?: 10
+                ayar.aralikDk = kAralik.text.toString().toIntOrNull() ?: 30
+                kAralik.setText(ayar.aralikDk.toString())
                 Toast.makeText(this@MainActivity, "Kaydedildi", Toast.LENGTH_SHORT).show()
                 durumYaz()
             }
         }
-        k1.ekle(kaydet, 14)
+        k1.ekle(kaydet, 12)
         kok.ekle(k1, 16)
 
         // Çalıştırma kartı
@@ -287,6 +335,34 @@ class MainActivity : Activity() {
         }
         kok.ekle(k2, 12)
 
+        // Uygulama: güncelleme, eski sistemden aktarım
+        val k4 = kart()
+        k4.addView(etiket("Uygulama", 15f, TEXT, true))
+        k4.ekle(Button(this).apply {
+            text = "Yeni sürüm var mı?"; setTextColor(TEXT); isAllCaps = false
+            background = yuvarlak(CARD2, LINE, 10)
+            setOnClickListener { guncellemeDenetle(sessiz = false) }
+        }, 10)
+        if (ayar.eskiSistemVar) {
+            k4.ekle(Button(this).apply {
+                text = "Eski sistemden verileri yeniden aktar"; setTextColor(TEXT); isAllCaps = false
+                background = yuvarlak(CARD2, LINE, 10)
+                setOnClickListener {
+                    AlertDialog.Builder(this@MainActivity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                        .setTitle("Eski sistemden aktar")
+                        .setMessage("Bu telefondaki ürün listesi, mağazalar ve fiyat geçmişi silinip eski sistemdekilerle değiştirilecek. Devam edilsin mi?")
+                        .setPositiveButton("Aktar") { _, _ ->
+                            thread {
+                                val m = try { "${EskiSistem.aktar(this@MainActivity)} ürün aktarıldı." } catch (e: Exception) { "Aktarılamadı: ${e.message}" }
+                                runOnUiThread { Toast.makeText(this@MainActivity, m, Toast.LENGTH_LONG).show(); fiyatlariYukle() }
+                            }
+                        }
+                        .setNegativeButton("Vazgeç", null).show()
+                }
+            }, 10)
+        }
+        kok.ekle(k4, 12)
+
         // Günlük
         val k3 = kart()
         k3.addView(etiket("Son işlemler", 15f, TEXT, true))
@@ -322,17 +398,11 @@ class MainActivity : Activity() {
     private fun fiyatlariYukle() {
         // Sürükleme sürerken ya da yeni sıra kaydedilirken liste yeniden kurulmaz
         if (Izgara.surukleniyor || siraKaydediliyor > 0) return
-        if (!ayar.hazir) {
-            fiyatDurum.text = "Önce sola kaydırıp Ayarlar'dan erişim anahtarını gir."
-            return
-        }
-        fiyatDurum.text = "Yükleniyor…"
         thread {
             try {
-                val gh = GitHub(ayar)
-                val metin = gh.oku("data/ozet.json")
-                val ur = gh.oku("urunler.json")
-                val gelen = if (ur == null) JSONObject().put("urunler", JSONArray()) else JSONObject(ur)
+                val metin = MotorKap.ozetMetni(this)
+                ozetZamani = MotorKap.ozetDosyasi(this).lastModified()
+                val gelen = JSONObject(MotorKap.urunMetni(this))
                 runOnUiThread {
                     if (Izgara.surukleniyor || siraKaydediliyor > 0) return@runOnUiThread
                     urunDoc = yerelSirayiKoru(gelen)
@@ -414,15 +484,11 @@ class MainActivity : Activity() {
         val doc = urunDoc
         kaydedici.execute {
             var hata: String? = null
-            for (deneme in 1..3) {
-                try {
-                    GitHub(ayar).yaz("urunler.json", doc.toString(1), "Telefondan: ürün sırası değişti")
-                    hata = null; break
-                } catch (e: Exception) {
-                    hata = e.message
-                    try { Thread.sleep(1500L * deneme) } catch (ie: InterruptedException) {}
-                }
+            val bitti = java.util.concurrent.CountDownLatch(1)
+            MotorKap.calistir(this) { m ->
+                try { m.urunBelgesiniYaz(doc.toString(1)) } catch (e: Exception) { hata = e.message } finally { bitti.countDown() }
             }
+            bitti.await()
             runOnUiThread {
                 siraKaydediliyor--
                 if (hata != null) Toast.makeText(this, "Sıra kaydedilemedi: $hata", Toast.LENGTH_LONG).show()
@@ -430,8 +496,8 @@ class MainActivity : Activity() {
         }
     }
 
-    /** GitHub'dan gelen liste, yeni kaydedilmiş sırayı birkaç dakika boyunca henüz yansıtmayabilir
-     *  (önbellek); bu sürede telefondaki sıra korunur. */
+    /** Yeni sıra motorun kuyruğunda yazılırken okunan liste eski sırada olabilir; birkaç dakika
+     *  boyunca telefondaki sıra korunur. */
     private fun yerelSirayiKoru(gelen: JSONObject): JSONObject {
         val kodlar = yerelSira ?: return gelen
         if (System.currentTimeMillis() - yerelSiraZamani > 5 * 60_000L) { yerelSira = null; return gelen }
@@ -449,10 +515,6 @@ class MainActivity : Activity() {
     /** Fiyatları hemen yeniden tarar: telefonun turunu beklemeden başlatır. Tur bitince bir sonraki
      *  tur, ayarlardaki aralık kadar sonra başlar (aralık yenilemeden itibaren yeniden sayılır). */
     private fun yenile(bitti: () -> Unit) {
-        if (!ayar.hazir) {
-            Toast.makeText(this, "Önce Ayarlar'dan erişim anahtarını gir.", Toast.LENGTH_LONG).show()
-            bitti(); return
-        }
         if (TakipServisi.turSuruyorMu) {
             Toast.makeText(this, "Tarama zaten sürüyor: ${TakipServisi.turDurumu}", Toast.LENGTH_SHORT).show()
             fiyatlariYukle()
@@ -460,8 +522,7 @@ class MainActivity : Activity() {
             return
         }
         try {
-            val i = Intent(this, TakipServisi::class.java).setAction(TakipServisi.YENILE)
-            if (Build.VERSION.SDK_INT >= 26) startForegroundService(i) else startService(i)
+            TakipServisi.yenile(this)
             TakipServisi.kayit("Elle yenileme: tarama hemen başlatıldı.")
             Toast.makeText(this, "Tarama başladı. Fiyatlar okundukça güncellenir.", Toast.LENGTH_SHORT).show()
         } catch (e: Exception) {
@@ -472,6 +533,7 @@ class MainActivity : Activity() {
     }
 
     private var oncekiTurSuruyor = false
+    private var ozetZamani = 0L
 
     /** Ürünler ekranının üstündeki "tarama sürüyor" satırı. */
     private fun taramaDurumuYaz() {
@@ -479,8 +541,9 @@ class MainActivity : Activity() {
         val suruyor = TakipServisi.turSuruyorMu
         taramaDurum.visibility = if (suruyor) android.view.View.VISIBLE else android.view.View.GONE
         if (suruyor) taramaDurum.text = "● Tarama sürüyor · ${TakipServisi.turDurumu}"
-        // Tur bitince en güncel özet gelsin
-        if (oncekiTurSuruyor && !suruyor && sayfa == 0 && detay == null && !pencereAcik) fiyatlariYukle()
+        // Tur bitince ya da tarama sürerken özet her güncellendiğinde ekran yenilensin
+        val degisti = MotorKap.ozetDosyasi(this).lastModified() != ozetZamani
+        if (((oncekiTurSuruyor && !suruyor) || degisti) && sayfa == 0 && detay == null && !pencereAcik) fiyatlariYukle()
         oncekiTurSuruyor = suruyor
     }
 
@@ -764,29 +827,24 @@ class MainActivity : Activity() {
         fiyatDurum.text = "Kaydediliyor…"
         urunDoc = doc
         val metin = doc.toString(1)
-        thread {
-            try {
-                val gh = GitHub(ayar)
-                gh.yaz("urunler.json", metin, "Telefondan: $mesaj")
-                try { gh.kontrolBaslat() } catch (e: Exception) {}
-                runOnUiThread {
-                    detayKapat()
-                    // Sunucu yeni görevleri yazınca (yaklaşık 1,5 dk) telefon hemen bir tur başlatsın;
-                    // tur zaten sürüyorsa yeni ürünün aramaları sıradaki ara gönderimde öne alınır.
-                    if (ayar.calissin) android.os.Handler(mainLooper).postDelayed({
-                        try {
-                            val i = Intent(this, TakipServisi::class.java).setAction(TakipServisi.TUR)
-                            if (Build.VERSION.SDK_INT >= 26) startForegroundService(i) else startService(i)
-                        } catch (e: Exception) {}
-                    }, 90_000L)
-                    Toast.makeText(this, "$mesaj. Arama 2 dakika içinde başlar, ilk fiyatlar birkaç dakikada gelir.", Toast.LENGTH_LONG).show()
+        MotorKap.calistir(this) { m ->
+            var hata: String? = null
+            try { m.urunBelgesiniYaz(metin) } catch (e: Exception) { hata = e.message }
+            runOnUiThread {
+                if (hata != null) {
+                    fiyatDurum.text = "Kaydedilemedi: $hata"
                     fiyatlariYukle()
+                    return@runOnUiThread
                 }
-            } catch (e: Exception) {
-                runOnUiThread {
-                    fiyatDurum.text = "Kaydedilemedi: ${e.message}"
-                    fiyatlariYukle()
+                detayKapat()
+                val kaldirma = mesaj.startsWith("Ürün kaldırıldı")
+                if (!kaldirma) {
+                    // Yeni ya da değişen ürün için arama hemen başlasın. Takip kapalıysa açılır.
+                    if (!ayar.calissin) { ayar.calissin = true; TakipServisi.baslat(this) }
+                    else if (!TakipServisi.turSuruyorMu) TakipServisi.yenile(this)
                 }
+                Toast.makeText(this, if (kaldirma) mesaj else "$mesaj. Mağazalar şimdi aranıyor; ilk fiyatlar birkaç dakikada gelir.", Toast.LENGTH_LONG).show()
+                fiyatlariYukle()
             }
         }
     }
@@ -852,7 +910,7 @@ class MainActivity : Activity() {
         // Uygulama öne geldiğinde ve açık kaldığı sürece dakikada bir fiyatları yenile
         h.post(object : Runnable {
             override fun run() {
-                if (fiyatGorunumu?.parent != null && ayar.hazir && !pencereAcik && detay == null) fiyatlariYukle()
+                if (fiyatGorunumu?.parent != null && !pencereAcik && detay == null) fiyatlariYukle()
                 h.postDelayed(this, 60_000)
             }
         })
@@ -877,7 +935,6 @@ class MainActivity : Activity() {
         if (ayarGorunumu == null) return
         val acik = ayar.calissin
         durum.text = when {
-            !ayar.hazir -> "Önce erişim anahtarını girip Kaydet'e bas."
             acik -> "Takip AÇIK · her ${ayar.aralikDk} dk · son tur ${TakipServisi.sonTur}"
             else -> "Takip kapalı."
         }
@@ -887,10 +944,6 @@ class MainActivity : Activity() {
     }
 
     private fun degistir() {
-        if (!ayar.hazir) {
-            Toast.makeText(this, "Önce erişim anahtarını gir ve kaydet.", Toast.LENGTH_LONG).show()
-            return
-        }
         if (ayar.calissin) {
             ayar.calissin = false
             TakipServisi.durdur(this)
