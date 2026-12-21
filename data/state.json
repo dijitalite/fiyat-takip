@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T10:26:19+03:00",
+ "ev_ajan_son": "2026-12-21T10:27:08+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1902,7 +1902,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T10:27+03:00",
+ "last_check": "2026-12-21T10:28+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2227,13 +2227,13 @@
      "zaman": "2026-12-21T04:01+03:00"
     }
    },
-   "home_ts": "2026-12-21T04:00:24+03:00",
+   "home_ts": "2026-12-21T10:26:58+03:00",
    "id": "0830fc26ee",
    "image": "https://cdn.dsmcdn.com/ty1/product/media/images/20200409/15/1493335/68235921/1/1_org_zoom.jpg",
    "in_stock": true,
    "last_alert_price": 3331.15,
    "last_error": "",
-   "last_seen": "2026-12-21T04:01+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4627,15 +4627,15 @@
     "Tatlıgel": {
      "fiyat": 13139.5,
      "stokta": true,
-     "zaman": "2026-12-20T08:47+03:00"
+     "zaman": "2026-12-21T10:28+03:00"
     }
    },
-   "home_ts": "2026-12-21T04:00:10+03:00",
+   "home_ts": "2026-12-21T10:26:43+03:00",
    "id": "4220d1078e",
    "image": "https://cdn-s3.pttavm.com/pimages/592/200/197/3dd16f01-e313-41e2-b665-1275fbaa19a4.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T04:01+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6191,11 +6191,11 @@
      "zaman": "2026-12-20T21:46+03:00"
     }
    },
-   "home_ts": "2026-12-21T04:00:31+03:00",
+   "home_ts": "2026-12-21T10:27:06+03:00",
    "id": "6debbfd46e",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T04:01+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6811,7 +6811,7 @@
    "id": "7c9028850d",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9160,12 +9160,12 @@
      "zaman": "2026-12-19T12:40+03:00"
     }
    },
-   "home_ts": "2026-12-21T04:00:17+03:00",
+   "home_ts": "2026-12-21T10:26:50+03:00",
    "id": "b1f9c9a92e",
    "image": "https://cdn.dsmcdn.com/ty1000409/product/media/images/prod/PIM/20260618/13/a48c4362-d595-40a1-aa39-77380536fa95/1_org_zoom.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T04:01+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -10237,12 +10237,12 @@
      "zaman": "2026-12-21T04:01+03:00"
     }
    },
-   "home_ts": "2026-12-21T04:00:04+03:00",
+   "home_ts": "2026-12-21T10:26:36+03:00",
    "id": "ce5c70f499",
    "image": "https://cdn-s3.pttavm.com/pimages/592/201/000/a293c36f-c423-43a1-8c1f-c70b0d2e83db.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T04:01+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -10632,7 +10632,7 @@
    "id": "d85c73b48f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -10695,7 +10695,7 @@
    "id": "da0a912948",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -10717,7 +10717,7 @@
    "id": "da9b0a5886",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -11018,7 +11018,7 @@
    "image": "https://www.ucuzbudur.com/include/resize.php?path=images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11056,7 +11056,7 @@
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/780177979/780177979_0_MC/675f6f7287c9426587e10cf88c3f9de1.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
    "offers": [],
@@ -11124,7 +11124,7 @@
    "image": "https://samiwatches.com/wp-content/uploads/2026/01/T151.422.11.351.00-scaled.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11437,7 +11437,7 @@
    "image": "https://cdn.dsmcdn.com/ty1816/prod/QC_PREP/20260123/12/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11492,12 +11492,12 @@
      "zaman": "2026-12-20T15:04+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:59:57+03:00",
+   "home_ts": "2026-12-21T10:26:30+03:00",
    "id": "eed9b4fb9f",
    "image": "https://cdn-s3.pttavm.com/pimages/592/153/555/8028618c-9a7d-4a67-90ff-833364f15ca6.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T04:01+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11617,7 +11617,7 @@
    "image": "https://media3.bsh-group.com/Product_Shots/27409733_BSH-EN_BO_FP_U14_MSM6M974_General_SecImg-01_plain_3200x1800px_def.webp",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T10:27+03:00",
+   "last_seen": "2026-12-21T10:28+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
