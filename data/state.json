@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T11:27:18+03:00",
+ "ev_ajan_son": "2026-12-21T11:28:45+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1893,7 +1893,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T11:28+03:00",
+ "last_check": "2026-12-21T11:29+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2638,7 +2638,7 @@
    "cand_price": 175.0,
    "confirmed_price": null,
    "confirmed_seller": "öne çıkan satıcı",
-   "fail_count": 20,
+   "fail_count": 21,
    "hist_last": {
     "öne çıkan satıcı": {
      "fiyat": 175.0,
@@ -2646,7 +2646,7 @@
      "zaman": "2026-12-15T13:33+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:13:50+03:00",
+   "home_ts": "2026-12-21T11:27:31+03:00",
    "id": "1352bfb022",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -2794,8 +2794,8 @@
   "194ed7709f": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 3,
-   "home_ts": "2026-12-21T05:13:58+03:00",
+   "fail_count": 4,
+   "home_ts": "2026-12-21T11:27:39+03:00",
    "id": "194ed7709f",
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
    "product": "A700W-1ADF",
@@ -3662,12 +3662,12 @@
      "zaman": "2026-12-15T23:14+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:14:06+03:00",
+   "home_ts": "2026-12-21T11:27:46+03:00",
    "id": "2e573221d8",
    "in_stock": false,
    "last_alert_price": 3109.0,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "ürün satışta değil ('şu anda mevcut değil')",
    "mismatch": false,
    "offers": [],
@@ -3840,12 +3840,12 @@
      "zaman": "2026-12-20T15:14+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:15:08+03:00",
+   "home_ts": "2026-12-21T11:28:45+03:00",
    "id": "35b150a474",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5892,12 +5892,12 @@
      "zaman": "2026-12-15T18:37+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:14:14+03:00",
+   "home_ts": "2026-12-21T11:27:55+03:00",
    "id": "67078c1018",
    "in_stock": false,
    "last_alert_price": 2989.9,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "ürün satışta değil ('şu anda mevcut değil')",
    "mismatch": false,
    "offers": [],
@@ -7587,12 +7587,12 @@
      "zaman": "2026-12-20T15:14+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:14:34+03:00",
+   "home_ts": "2026-12-21T11:28:10+03:00",
    "id": "94a65f05e7",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8279,15 +8279,15 @@
     "-": {
      "fiyat": 2866.71,
      "stokta": true,
-     "zaman": "2026-12-20T08:50+03:00"
+     "zaman": "2026-12-21T11:29+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:15:00+03:00",
+   "home_ts": "2026-12-21T11:28:36+03:00",
    "id": "aae7332c41",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -10482,12 +10482,12 @@
      "zaman": "2026-12-20T22:30+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:14:43+03:00",
+   "home_ts": "2026-12-21T11:28:21+03:00",
    "id": "d336f45857",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11454,11 +11454,11 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T05:14:21+03:00",
+   "home_ts": "2026-12-21T11:28:02+03:00",
    "id": "eeb62100c6",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "ürün satışta değil ('öne çıkan teklif yok')",
    "mismatch": false,
    "offers": [],
@@ -11556,15 +11556,15 @@
     "-": {
      "fiyat": 2809.0,
      "stokta": true,
-     "zaman": "2026-12-20T08:50+03:00"
+     "zaman": "2026-12-21T11:29+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:14:52+03:00",
+   "home_ts": "2026-12-21T11:28:29+03:00",
    "id": "f069256949",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:17+03:00",
+   "last_seen": "2026-12-21T11:29+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -12234,11 +12234,11 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2026-12-21T11:28:28+03:00",
+  "son_hatasiz_tur": "2026-12-21T11:29:18+03:00",
   "son_komut": "check",
-  "son_tur": "2026-12-21T11:28:28+03:00",
+  "son_tur": "2026-12-21T11:29:18+03:00",
   "son_tur_hatalari": [],
-  "sure_sn": 0
+  "sure_sn": 1
  },
  "search_usage": {
   "count": 0,
