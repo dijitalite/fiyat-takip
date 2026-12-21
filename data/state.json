@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T12:14:30+03:00",
+ "ev_ajan_son": "2026-12-21T12:45:13+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1893,7 +1893,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T12:14+03:00",
+ "last_check": "2026-12-21T12:45+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1911,11 +1911,11 @@
      "zaman": "2026-12-21T11:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:27+03:00",
+   "home_ts": "2026-12-21T12:45:08+03:00",
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2638,7 +2638,7 @@
    "cand_price": 175.0,
    "confirmed_price": null,
    "confirmed_seller": "öne çıkan satıcı",
-   "fail_count": 23,
+   "fail_count": 24,
    "hist_last": {
     "öne çıkan satıcı": {
      "fiyat": 175.0,
@@ -2646,7 +2646,7 @@
      "zaman": "2026-12-15T13:33+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:10+03:00",
+   "home_ts": "2026-12-21T12:45:03+03:00",
    "id": "1352bfb022",
    "in_stock": true,
    "last_error": "yapısal verideki fiyat sayfada görünmüyor",
@@ -2829,12 +2829,12 @@
      "zaman": "2026-12-21T11:14+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:28+03:00",
+   "home_ts": "2026-12-21T12:45:02+03:00",
    "id": "1a8cba0279",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3989,13 +3989,13 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:32+03:00",
+   "home_ts": "2026-12-21T12:45:10+03:00",
    "id": "36ec042c1a",
    "image": "https://cdn.dsmcdn.com/ty1711/prod/QC_PREP/20250717/13/b5832491-105d-3e80-84b0-899f0fe51b58/1_org_zoom.jpg",
    "in_stock": true,
    "last_alert_price": 540.0,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -4706,12 +4706,12 @@
      "zaman": "2026-12-21T11:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:24+03:00",
+   "home_ts": "2026-12-21T12:45:02+03:00",
    "id": "43b77eb848",
    "image": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/MLE.41910.LBV_3025_0_20260123152222962.jpg?v=1769409108",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5396,12 +5396,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:24+03:00",
+   "home_ts": "2026-12-21T12:45:05+03:00",
    "id": "54bc1e5ebb",
    "image": "https://www.kronossaat.com/idea/ko/15/myassets/products/788/mle-41910-lbv.jpg?revision=1782719622",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8216,12 +8216,12 @@
      "zaman": "2026-12-20T15:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:28+03:00",
+   "home_ts": "2026-12-21T12:45:05+03:00",
    "id": "aa3e596cbc",
    "image": "https://cdn.beymen.com/productimages/xsue3msl_MP_808c0a14-5f4e-4ba7-992e-9b8c683217c7_40469152054242117783201028172_415.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9122,11 +9122,11 @@
      "zaman": "2026-12-21T11:24+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:31+03:00",
+   "home_ts": "2026-12-21T12:45:07+03:00",
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9579,12 +9579,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:21+03:00",
+   "home_ts": "2026-12-21T12:45:13+03:00",
    "id": "c0ee60678e",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -12073,12 +12073,12 @@
      "zaman": "2026-12-21T07:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:17+03:00",
+   "home_ts": "2026-12-21T12:45:11+03:00",
    "id": "fd2ed0a577",
    "image": "https://image03.idefix.com/resize/1200/0/product/29210208/feles-kedi-kumu-100-tozsuz-10-lt-6a759a8cdb2bd.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:45+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -12259,11 +12259,11 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2026-12-21T12:14:48+03:00",
+  "son_hatasiz_tur": "2026-12-21T12:45:54+03:00",
   "son_komut": "check",
-  "son_tur": "2026-12-21T12:14:48+03:00",
+  "son_tur": "2026-12-21T12:45:54+03:00",
   "son_tur_hatalari": [],
-  "sure_sn": 0
+  "sure_sn": 1
  },
  "search_usage": {
   "count": 0,
