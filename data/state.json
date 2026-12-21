@@ -1893,7 +1893,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T11:26+03:00",
+ "last_check": "2026-12-21T11:27+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2934,7 +2934,7 @@
     "-": {
      "fiyat": 7904.07,
      "stokta": true,
-     "zaman": "2026-12-21T11:26+03:00"
+     "zaman": "2026-12-21T11:27+03:00"
     }
    },
    "home_ts": "2026-12-21T11:25:46+03:00",
@@ -2942,7 +2942,7 @@
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:26+03:00",
+   "last_seen": "2026-12-21T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6587,7 +6587,7 @@
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:26+03:00",
+   "last_seen": "2026-12-21T11:27+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -6894,7 +6894,7 @@
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:26+03:00",
+   "last_seen": "2026-12-21T11:27+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -11117,7 +11117,7 @@
    "image": "https://samiwatches.com/wp-content/uploads/2026/01/T151.422.11.351.00-scaled.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:26+03:00",
+   "last_seen": "2026-12-21T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11422,7 +11422,7 @@
     "-": {
      "fiyat": 23550.0,
      "stokta": true,
-     "zaman": "2026-12-21T11:26+03:00"
+     "zaman": "2026-12-21T11:27+03:00"
     }
    },
    "home_ts": "2026-12-21T11:24:09+03:00",
@@ -11430,7 +11430,7 @@
    "image": "https://cdn.dsmcdn.com/ty1816/prod/QC_PREP/20260123/12/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:26+03:00",
+   "last_seen": "2026-12-21T11:27+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11610,7 +11610,7 @@
    "image": "https://media3.bsh-group.com/Product_Shots/27409733_BSH-EN_BO_FP_U14_MSM6M974_General_SecImg-01_plain_3200x1800px_def.webp",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T11:26+03:00",
+   "last_seen": "2026-12-21T11:27+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -12233,9 +12233,69 @@
   "~FELES TOZSUZ KEDI KUMU": "https://cdn.dsmcdn.com/ty1274/product/media/images/prod/SPM/PIM/20240424/16/dc8bb015-54a5-3a45-afbb-d0c5e8f7dd14/1_org_zoom.jpg",
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
+ "saglik": {
+  "son_hatasiz_tur": "2026-12-21T11:27:24+03:00",
+  "son_komut": "check",
+  "son_tur": "2026-12-21T11:27:24+03:00",
+  "son_tur_hatalari": [],
+  "sure_sn": 1
+ },
  "search_usage": {
   "count": 0,
   "month": ""
+ },
+ "son_gecerli_urunler": {
+  "ayarlar": {
+   "aylik_arama_siniri": 800,
+   "min_dusus_yuzde": 3,
+   "onay_okuma_sayisi": 2,
+   "supheli_dusus_yuzde": 30
+  },
+  "urunler": {
+   "55OLED810": {
+    "ad": "philips 4k 55 ince tv",
+    "hedef_fiyat": 75000,
+    "model_kodu": "55OLED810"
+   },
+   "910-007562": {
+    "ad": "Logitech Mx Master 4",
+    "hedef_fiyat": 4000,
+    "model_kodu": "910-007562"
+   },
+   "A700W-1ADF": {
+    "ad": "casio A700W-1ADF",
+    "model_kodu": "A700W-1ADF"
+   },
+   "MLE.41910.LBV": {
+    "ad": "mondaine solar",
+    "hedef_fiyat": 21000,
+    "model_kodu": "MLE.41910.LBV"
+   },
+   "MSM6M974": {
+    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
+    "baglantilar": [
+     "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36"
+    ],
+    "barkod": "4242005561582",
+    "kaynak_sayfalari": {
+     "cimri": "https://www.cimri.com/blenderler/en-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari,2590353906",
+     "epey": "https://www.epey.com/blender/bosch-serie-6-msm6m974.html"
+    },
+    "model_kodu": "MSM6M974"
+   },
+   "T151.422.11.351.00": {
+    "ad": "tissot solar",
+    "model_kodu": "T151.422.11.351.00"
+   },
+   "~FELES TOZSUZ KEDI KUMU": {
+    "ad": "feles tozsuz kedi kumu",
+    "model_kodu": "~FELES TOZSUZ KEDI KUMU"
+   },
+   "~STERILISA AIR": {
+    "ad": "Sterilisa Air",
+    "model_kodu": "~STERILISA AIR"
+   }
+  }
  },
  "tg_offset": 772403603,
  "yon_gorevleri": {
