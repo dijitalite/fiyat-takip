@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T06:19:55+03:00",
+ "ev_ajan_son": "2026-12-21T06:21:17+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-21T06:20+03:00",
+ "last_check": "2026-12-21T06:21+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -4916,12 +4916,12 @@
      "zaman": "2026-12-20T20:37+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:05:15+03:00",
+   "home_ts": "2026-12-21T06:20:04+03:00",
    "id": "53b1cdfa43",
    "image": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/4549526221798_2009975675_20250708125203733.jpg?v=1753094410",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4993,12 +4993,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:05:25+03:00",
+   "home_ts": "2026-12-21T06:20:13+03:00",
    "id": "54bc1e5ebb",
    "image": "https://www.kronossaat.com/idea/ko/15/myassets/products/788/mle-41910-lbv.jpg?revision=1782719622",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5197,8 +5197,8 @@
   "6185136818": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 13,
-   "home_ts": "2026-12-21T05:05:36+03:00",
+   "fail_count": 14,
+   "home_ts": "2026-12-21T06:20:24+03:00",
    "id": "6185136818",
    "last_error": "HTTP 403",
    "product": "T151.422.11.351.00",
@@ -5266,12 +5266,12 @@
      "zaman": "2026-12-20T15:08+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:05:45+03:00",
+   "home_ts": "2026-12-21T06:20:34+03:00",
    "id": "632ae8d654",
    "image": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/8454/uploads/urunresimleri/buyuk/tissot-prc-100-solar-39mm-erkek-saati--75be16.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5409,13 +5409,13 @@
      "zaman": "2026-12-20T18:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:05:52+03:00",
+   "home_ts": "2026-12-21T06:20:41+03:00",
    "id": "683487841a",
    "image": "https://cdn-s3.pttavm.com/pimages/592/200/574/ba9dd383-1348-4e55-89d7-73aa3f44e316.webp",
    "in_stock": true,
    "last_alert_price": 115800.0,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5457,12 +5457,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:06:06+03:00",
+   "home_ts": "2026-12-21T06:20:55+03:00",
    "id": "68ed987381",
    "image": "https://public.tsoftcdn.com/Data/EditorFiles/urun-gorseli-hazirlaniyor.svg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5925,12 +5925,12 @@
      "zaman": "2026-12-20T15:00+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:06:14+03:00",
+   "home_ts": "2026-12-21T06:21:02+03:00",
    "id": "78fe8fbef3",
    "image": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7192,11 +7192,11 @@
      "zaman": "2026-12-20T19:23+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:06:30+03:00",
+   "home_ts": "2026-12-21T06:21:17+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -7447,13 +7447,13 @@
      "zaman": "2026-12-20T16:29+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:06:21+03:00",
+   "home_ts": "2026-12-21T06:21:10+03:00",
    "id": "a5a6b119dd",
    "image": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
    "in_stock": true,
    "last_alert_price": 2856.0,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -10418,13 +10418,13 @@
      "zaman": "2026-12-20T18:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T05:05:59+03:00",
+   "home_ts": "2026-12-21T06:20:48+03:00",
    "id": "ed5c3a7f34",
    "image": "https://cdn-s3.pttavm.com/pimages/592/201/671/e5a50fb5-b1f2-47d2-bc31-b762c64d1ba3.webp",
    "in_stock": true,
    "last_alert_price": 143942.61,
    "last_error": "",
-   "last_seen": "2026-12-21T05:07+03:00",
+   "last_seen": "2026-12-21T06:21+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
