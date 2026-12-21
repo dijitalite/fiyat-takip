@@ -1,57 +1,42 @@
 # Fiyat Takip
 
-Kişisel fiyat takip sistemi. İki parçadan oluşur:
-
-- **Telefon uygulaması (FiyatTakipEv.apk):** Tek arayüz. Fiyatları ve mağaza karşılaştırmasını gösterir;
-  ürün ekleme, düzenleme (ad, hedef fiyat, barkod, bağlantı) ve kaldırma buradan yapılır. Ayrıca Hepsiburada,
-  Trendyol gibi sunuculardan okunamayan siteleri telefonun tarayıcı motoruyla, ev internetinden okur.
-- **Takip motoru (GitHub Actions):** Telefonun okumalarını ve doğrudan okunabilen mağazaları işler, fiyat
-  gerçekten düştüğünde Telegram'dan haber verir.
-
-## Nasıl çalışır?
-
-- **Mağaza bulma:**
-  - Pazaryerlerinde (Hepsiburada, Trendyol, Amazon, n11, PttAVM, Teknosa, MediaMarkt, Vatan, idefix, Beymen)
-    model koduyla arama yapılır.
-  - Ürün sayfalarındaki "diğer satıcılar" ayrı ilan olarak izlenir.
-  - Fiyat karşılaştırma sitelerinin (akakçe, cimri, epey) listelediği mağazalar bulunur: telefon bu sitelerin
-    "mağazaya git" bağlantılarını açar, varılan mağaza sayfası takibe girer.
-  - **Fiyat hiçbir zaman karşılaştırma sitesinden alınmaz;** her zaman mağazanın kendi sayfasından okunur.
-- **Doğrulama:** Yeni fiyat iki ayrı okumada görülmeden uyarı gitmez. Stokta olmayan ilan, farklı varyant ya da
-  aksesuar uyarı üretmez. Diğer mağazalardan %30'dan fazla ucuz fiyat "şüpheli" etiketiyle gelir.
-- **Gösterim:** Her mağazadan (pazaryerinden) yalnızca en ucuz satıcı gösterilir; uyarı da yalnızca o mağazanın
-  en ucuz fiyatı değiştiğinde gelir.
-- **Telegram uyarıları yalnızca iki durumda gelir:** ürünün hedef fiyatı varsa fiyat hedefe ya da altına indiğinde;
-  hedef fiyat yoksa ürünün tüm mağazalardaki en düşük fiyatı düştüğünde. Günlük özet, yeni mağaza, okunamayan sayfa
-  ya da telefon bağlantısı mesajları gönderilmez.
-- Fiyat geçmişi `data/history.csv` dosyasında birikir.
-
-## Dosyalar
-
-- `urunler.json` — takip edilen ürünler. Telefon uygulaması yazar.
-- `products.yaml` — genel ayarlar (düşüş eşiği, özet saati…).
-- `data/ozet.json` — telefonun gösterdiği karşılaştırma.
-- `data/ev_gorevler.json` / `data/ev_okumalar.json` — telefonun okuyacağı sayfalar ve okuduğu sonuçlar.
+Kişisel fiyat takip uygulaması. **Tek bir APK dosyasıdır; her şey telefonda çalışır.** Sunucu, hesap,
+GitHub ya da Telegram gerekmez. Telefona kuran herkes doğrudan kullanabilir.
 
 ## Kurulum
 
-1. **Telegram:** @BotFather ile bot aç. Depo ayarlarında (Settings → Secrets and variables → Actions)
-   `TELEGRAM_TOKEN` ve `TELEGRAM_CHAT_ID` gizli değerlerini ekle.
-2. **Erişim anahtarı:** GitHub → Settings → Developer settings → Fine-grained tokens. Yalnızca bu depo için
-   **Contents: Read and write** ve **Actions: Read and write** izni ver.
-3. **Telefon:** Depodaki Releases bölümünden en yeni `telefon-…` sürümündeki `FiyatTakipEv.apk` dosyasını kur.
-   Ayarlar sekmesinde kullanıcı adı, depo adı ve anahtarı girip Kaydet'e, sonra **Takibi başlat**'a bas.
-   "Pil kısıtlamasını kaldır" düğmesine de bas; yoksa telefon ekran kapalıyken turları geciktirebilir.
+1. [En son sürümün](https://github.com/dijitalite/fiyat-takip/releases/latest) `FiyatTakip.apk` dosyasını
+   telefona indirip aç. Telefon bir kez "bilinmeyen uygulama yükleme" izni ister.
+2. Uygulamada sağ alttaki **+** düğmesiyle ürün ekle (ad ve varsa model kodu). Takip kendiliğinden başlar.
+3. Ayarlar'da **Pil kısıtlamasını kaldır** ve **Turları zamanında başlat** düğmelerine bas; yoksa telefon,
+   ekran kapalıyken taramaları geciktirebilir.
 
-## Telegram komutları
+Yeni sürüm çıkınca uygulamanın üstünde "Yeni sürüm var" şeridi görünür.
 
-- `/durum` — her ürünün şu anki en düşük fiyatı
-- `/tara` — yeni mağaza taramasını hemen başlat
-- `/yardim` — komut listesi
+## Nasıl çalışır?
+
+- **Mağaza bulma:** Pazaryerlerinde (Hepsiburada, Trendyol, Amazon, n11, PttAVM, Teknosa, MediaMarkt, Vatan,
+  idefix, Beymen) model koduyla ve ürün adıyla, ayrıca web'de (DuckDuckGo, Bing) arama yapılır. Karşılaştırma
+  sitelerinin (akakçe, cimri) listelediği mağazalar bulunur. **Fiyat hiçbir zaman karşılaştırma sitesinden
+  alınmaz;** her zaman mağazanın kendi sayfasından okunur.
+- **Okuma:** Sayfalar telefonun kendi internetinden, tarayıcı motoruyla okunur (aynı anda 3 sayfa; aynı siteye
+  hiçbir zaman aynı anda gidilmez). Bir turda ürün başına en fazla 12 sayfa okunur: en ucuz 6 mağaza, 3 yeni
+  bulunan sayfa ve kalanlardan sırayla 3'ü.
+- **Doğrulama:** Yeni fiyat iki ayrı okumada görülmeden geçerli sayılmaz; fiyatı değişen sayfa aynı turda
+  yeniden okunur. Stokta olmayan ilan, farklı varyant ya da aksesuar uyarı üretmez. Diğer mağazalardan %30'dan
+  fazla ucuz fiyat "şüpheli" etiketiyle gelir.
+- **Uyarı (tam ekran, sesli):** ürünün hedef fiyatı varsa fiyat hedefe ya da altına indiğinde; hedef fiyat
+  yoksa ürünün tüm mağazalardaki en düşük fiyatı düştüğünde.
+- **Ekran:** Ürünler kare kutular halinde; basılı tutup sürükleyerek sıralanır. Ekranı aşağı çekince tarama
+  hemen başlar. Ürün ayrıntısında en ucuz 3 mağaza ve fiyat geçmişi görünür.
+
+## Kod
+
+- `android/` — uygulama. Takip motoru `android/app/src/main/java/com/dijitalite/fiyattakip/motor/` altındadır.
+- `tracker/`, `panel/` — eski sunucu sürümünün (Python) kodu. Telefondaki motor bu kodun birebir karşılığıdır;
+  ikisi gerçek okumalarla karşılaştırmalı olarak sınanmıştır. Yeni sistem bu kodu çalıştırmaz.
 
 ## Sınırlar
 
-- Telefon kapalıysa ya da internete bağlı değilse pazaryerleri okunamaz (bunun için Telegram mesajı gelmez).
+- Telefon kapalıysa ya da internete bağlı değilse tarama yapılmaz.
 - Web sitesi olmayan, yalnızca Instagram ya da sahibinden.com üzerinden satan mağazalar bulunamaz.
-- cimri'nin "mağazaya git" bağlantıları sayfada hazır durmadığı için cimri'den mağaza bulma henüz sınırlı;
-  epey telefonu da engelliyor.
