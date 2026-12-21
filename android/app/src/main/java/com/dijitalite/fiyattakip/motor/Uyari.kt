@@ -40,6 +40,7 @@ object Uyari {
         if (same(conf, price)) {
             lst["cand_price"] = null; lst["cand_count"] = 0
             lst["confirmed_seller"] = seller
+            lst["confirmed_price"] = price   // küçük farklar da kayda geçer (eski fiyat takılı kalmasın)
             if (wasOut && target != null && target != 0.0 && price <= target && !same(lst.d("last_alert_price"), price)) {
                 lst["last_alert_price"] = price
                 return Olay("stok", null, price, seller, suspicious(price))

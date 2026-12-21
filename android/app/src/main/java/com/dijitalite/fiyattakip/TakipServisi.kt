@@ -91,6 +91,7 @@ class TakipServisi : Service() {
     private var calisiyor = false
     private var turSuruyor = false
     private var okumaBetigi: String? = null
+    private var zorlaKesif = false
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -109,7 +110,7 @@ class TakipServisi : Service() {
         calisiyor = true
         // Elle yenileme: bekleyen alarmı iptal edip turu hemen başlat; sonraki tur bu turdan
         // itibaren ayarlardaki aralık kadar sonra kurulur.
-        if (intent?.action == YENILE && !turSuruyor) alarmIptal()
+        if (intent?.action == YENILE && !turSuruyor) { alarmIptal(); zorlaKesif = true }
         if (!turSuruyor) ana.post { tur() }
         return START_STICKY
     }
@@ -192,7 +193,11 @@ class TakipServisi : Service() {
         val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
         kilit = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "fiyattakip:tur").apply { acquire(40 * 60_000L) }
         bildirimGuncelle("Fiyatlar okunuyor…")
+        val zorla = zorlaKesif; zorlaKesif = false
         MotorKap.calistir(this) { m ->
+            // Önce karşılaştırma siteleri: bizden ucuz görünen sayfalar bu turda ilk okunur
+            ana.post { turDurumu = "karşılaştırma siteleri denetleniyor" }
+            try { m.kaynakKesfi(zorla) } catch (e: Exception) { kayit("Karşılaştırma siteleri okunamadı: ${e.message}") }
             val gorevler = try { m.gorevler() } catch (e: Exception) {
                 kayit("Okunacak sayfalar hazırlanamadı: ${e.message}"); emptyList()
             }

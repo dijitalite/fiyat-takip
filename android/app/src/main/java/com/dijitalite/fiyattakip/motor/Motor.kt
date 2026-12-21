@@ -35,7 +35,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         const val URUN_YENI = 3
         const val URUN_DONGU = 3
         const val YON_EVERY_H = 24
-        const val KAYNAK_EVERY_H = 24
+        const val KAYNAK_EVERY_H = 1      // akakçe/cimri karşılaştırması: her turda (en çok saatte bir; elle yenilemede hemen)
         const val KAYNAK_SAYFA_EVERY_H = 24
         const val AKAKCE_FIND_EVERY_H = 48
 
@@ -270,6 +270,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     /** Bir okumayı ilana uygular; gerekirse uyarı olayı döndürür. */
     private fun applyPass(l: Obj, ps: Obj): Pair<Uyari.Olay, Double?>? {
         val p = products[l.s("product")] ?: return null
+        l.remove("oncelik")
         if (!ps.b("ok")) {
             l["fail_count"] = l.i("fail_count") + 1
             l["last_error"] = ps.s("error")
@@ -576,6 +577,12 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         q["uddg"]?.let { Metin.unquote(it[0]) } ?: h
     }
 
+    /** Sayfanın son okunan (stoktaki) en düşük fiyatı; yoksa onaylı fiyat. */
+    fun sonFiyat(l: Map<String, Any?>): Double? {
+        val o = (l.l("offers") ?: emptyList()).mapNotNull { it.asObj() }.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.filter { it > 0 }
+        return o.minOrNull() ?: l.d("confirmed_price")
+    }
+
     fun keepSeller(url: String): String {
         val base = Fiyat.cleanUrl(url)
         val key = SELLER_PARAMS[Fiyat.domainOf(url)]
@@ -637,9 +644,12 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 if (code !in products || isExcluded(products[code]!!, url)) continue
                 val lid = listingId(url)
                 st.alt("kaynak").alt(code).alt("cozulen")[t.s("link")] = url
+                listings().o(lid)?.let { v -> val af = t.d("akakce_fiyat") ?: 0.0; val b = sonFiyat(v)
+                    if (af > 0 && (b == null || af < b - 0.5)) { v["oncelik"] = true; v["akakce_fiyat"] = af } }
                 if (lid in listings()) continue
                 listings()[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
-                    "status" to "approved", "source" to "kaynak sitesi", "satici_adi" to t.s("satici"), "added" to now())
+                    "status" to "approved", "source" to "kaynak sitesi", "satici_adi" to t.s("satici"), "added" to now(),
+                    "akakce_fiyat" to (t.d("akakce_fiyat") ?: 0.0), "oncelik" to true)
                 added++
             } catch (e: Exception) { hatalar.add("kaynak $rid: ${e.message}") }
         }
@@ -651,6 +661,9 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     /** Karşılaştırma sitelerinin listelediği mağazaların ürün sayfalarını bulur (günde bir, ürün başına).
      *  İnternet isteği yapar; ana iş parçacığında çağrılmamalıdır. */
     fun kaynakKesfi(force: Boolean = false) {
+        val sonGenel = st.s("kaynak_son")
+        if (!force && sonGenel.isNotEmpty() && hoursSince(sonGenel) < KAYNAK_EVERY_H) return
+        st["kaynak_son"] = now()
         val g = getir ?: return
         val info = st.alt("kaynak")
         val pagesCache = st.alt("akakce_sayfalar")
@@ -679,17 +692,28 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                         Thread.sleep(1000)
                     }
                     rows.add(LinkedHashMap(o).apply { put("url", url) })
+                    val af = o.d("fiyat") ?: 0.0
                     if (url.isEmpty()) {
                         // Telefonun tarayıcısı bağlantıyı açıp mağazanın sayfasına varsın
                         val tid = "yon|" + listingId(o.s("link"))
-                        st.alt("yon_gorevleri")[tid] = obj("link" to o.s("link"), "urun" to code, "magaza" to o.s("magaza"), "satici" to o.s("satici"))
+                        st.alt("yon_gorevleri")[tid] = obj("link" to o.s("link"), "urun" to code, "magaza" to o.s("magaza"),
+                            "satici" to o.s("satici"), "akakce_fiyat" to af)
                         continue
                     }
                     if (isExcluded(p, url)) continue
                     val lid = listingId(url)
-                    if (lid in listings() || url in known) continue
+                    val var0 = listings().o(lid)
+                    if (var0 != null) {
+                        // Karşılaştırma sitesi bu sayfada bizden ucuz fiyat görüyorsa sayfa bir sonraki okumada ilk sırada
+                        var0["akakce_fiyat"] = af
+                        val bizim = sonFiyat(var0)
+                        if (af > 0 && (bizim == null || af < bizim - 0.5)) var0["oncelik"] = true
+                        continue
+                    }
+                    if (url in known) continue
                     listings()[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
-                        "status" to "approved", "source" to "${o.s("kaynak")} kaynağı", "satici_adi" to o.s("satici"), "added" to now())
+                        "status" to "approved", "source" to "${o.s("kaynak")} kaynağı", "satici_adi" to o.s("satici"), "added" to now(),
+                        "akakce_fiyat" to af, "oncelik" to true)
                     known.add(url)
                 }
                 info[code] = obj("ts" to now(), "ilanlar" to rows, "cozulen" to resolved)
@@ -773,21 +797,30 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             .also { if (tekrar) it["tekrar"] = true }
 
         val recheck = ArrayList<Obj>(); val cheap = ArrayList<Obj>(); val fresh = ArrayList<Obj>(); val rotate = ArrayList<Obj>()
+        val oncelikli = ArrayList<Obj>()
         val byProduct = LinkedHashMap<String, MutableList<Obj>>()
         for (l in ls) byProduct.getOrPut(l.s("product")) { ArrayList() }.add(l)
         for ((_, lst) in byProduct) {
             val picked = HashSet<String>()
             lst.filter { Uyari.needsRecheck(it) && !dogru(it["mismatch"]) }.sortedBy { it.d("cand_price") ?: 1e18 }.take(URUN_EN_UCUZ)
                 .forEach { recheck.add(task(it, true)); picked.add(it.s("id")) }
+            // Karşılaştırma sitesinin bizden ucuz gördüğü sayfalar: her turda, en başta
+            lst.filter { dogru(it["oncelik"]) && it.s("id") !in picked && !dogru(it["mismatch"]) }
+                .sortedBy { it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }.take(8)
+                .forEach { oncelikli.add(task(it)); picked.add(it.s("id")) }
+            // En ucuz sayfalar: aynı mağazanın farklı satıcıları dahil, en düşük fiyata %10 yakın her sayfa (en çok 10)
+            // + en ucuz 6 mağazanın en ucuz sayfası. Pazaryerinde öne çıkan satıcı değişebildiği için tek sayfa yetmez.
+            val fiyatli = lst.filter { !dogru(it["mismatch"]) && it["in_stock"] != false && sonFiyat(it) != null }
+                .sortedBy { sonFiyat(it) }
+            val enDusuk = fiyatli.firstOrNull()?.let { sonFiyat(it) }
+            if (enDusuk != null) fiyatli.filter { sonFiyat(it)!! <= enDusuk * 1.10 }.take(10)
+                .forEach { if (it.s("id") !in picked) { cheap.add(task(it)); picked.add(it.s("id")) } }
             val best = LinkedHashMap<String, Obj>()
-            for (l in lst) {
-                if (dogru(l["mismatch"]) || l["in_stock"] == false || !dogru(l["confirmed_price"])) continue
-                val b = best[l.s("store")]
-                if (b == null || l.d("confirmed_price")!! < b.d("confirmed_price")!!) best[l.s("store")] = l
-            }
-            for (l in best.values.sortedBy { it.d("confirmed_price") }.take(URUN_EN_UCUZ))
+            for (l in fiyatli) if (l.s("store") !in best) best[l.s("store")] = l
+            for (l in best.values.take(URUN_EN_UCUZ))
                 if (l.s("id") !in picked) { cheap.add(task(l)); picked.add(l.s("id")) }
-            val new = lst.filter { it.s("id") !in picked && !dogru(it["offers"]) && !dogru(it["home_ts"]) }.sortedBy { it.s("added") }
+            val new = lst.filter { it.s("id") !in picked && !dogru(it["offers"]) && !dogru(it["home_ts"]) }
+                .sortedWith(compareBy<Obj>({ it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }, { it.s("added") }))
             for (l in new.take(URUN_YENI)) { fresh.add(task(l)); picked.add(l.s("id")) }
             val rest = lst.filter { it.s("id") !in picked && (dogru(it["offers"]) || dogru(it["home_ts"])) &&
                 hoursSince(it.s("home_ts")) >= (if (dogru(it["mismatch"])) 24 else HOME_REREAD_H) }.sortedBy { it.s("home_ts") }
@@ -799,7 +832,9 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val newProd = searches.filter { it.s("urun") !in priced && !it.s("id").startsWith("yon|") }
         val yon = searches.filter { it.s("id").startsWith("yon|") && minOf(hoursSince(done.s(it.s("id"))), hoursSince(tried.s(it.s("id")))) >= YON_EVERY_H }
         val other = searches.filter { it.s("urun") in priced && !it.s("id").startsWith("yon|") }
-        return recheck + newProd + cheap + fresh + rotate + other + yon
+        // Karşılaştırma sitesindeki, henüz adresi çözülmemiş satıcılar: ucuz olanlar öne
+        val yonSirali = yon.sortedBy { st.o("yon_gorevleri")?.o(it.s("id"))?.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }
+        return recheck + oncelikli + newProd + yonSirali.take(6) + cheap + fresh + rotate + other + yonSirali.drop(6)
     }
 
     // ------------------------------------------------------------------ ekran özeti (panel/model.py + write_summary)
