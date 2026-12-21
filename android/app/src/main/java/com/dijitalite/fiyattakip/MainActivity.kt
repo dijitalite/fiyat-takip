@@ -151,7 +151,7 @@ class MainActivity : Activity() {
     }
 
     override fun dispatchTouchEvent(ev: android.view.MotionEvent): Boolean {
-        if (!pencereAcik) jest.onTouchEvent(ev)
+        if (!pencereAcik && !Izgara.surukleniyor) jest.onTouchEvent(ev)
         return super.dispatchTouchEvent(ev)
     }
 
@@ -175,7 +175,8 @@ class MainActivity : Activity() {
 
     private fun sayfaGit(n: Int, animasyon: Boolean = true) {
         val eski = sayfaKap.getChildAt(0)
-        val yeni = if (n == 0) (fiyatGorunumu ?: kaydirma(fiyatlarKur()).also { fiyatGorunumu = it })
+        val yeni = if (n == 0) (fiyatGorunumu ?: CekYenile(this, kaydirma(fiyatlarKur()), ORANGE, CARD) { bitti -> yenile(bitti) }
+                                   .also { fiyatGorunumu = it })
                    else (ayarGorunumu ?: kaydirma(ayarlarKur()).also { ayarGorunumu = it })
         val yon = if (n > sayfa) 1 else -1
         sayfa = n
@@ -305,16 +306,22 @@ class MainActivity : Activity() {
 
     private fun para(v: Double?) = if (v == null) "–" else tl.format(v) + " TL"
 
+    private lateinit var taramaDurum: TextView
+
     private fun fiyatlarKur(): LinearLayout {
         val kok = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         fiyatDurum = etiket("", 12f).apply { setOnClickListener { fiyatlariYukle() } }
         kok.addView(fiyatDurum)
+        taramaDurum = etiket("", 12f, ORANGE, true).apply { visibility = android.view.View.GONE }
+        kok.ekle(taramaDurum, 4)
         fiyatListe = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         kok.ekle(fiyatListe, 10)
         return kok
     }
 
     private fun fiyatlariYukle() {
+        // Sürükleme sürerken ya da yeni sıra kaydedilirken liste yeniden kurulmaz
+        if (Izgara.surukleniyor || siraKaydediliyor > 0) return
         if (!ayar.hazir) {
             fiyatDurum.text = "Önce sola kaydırıp Ayarlar'dan erişim anahtarını gir."
             return
@@ -325,8 +332,12 @@ class MainActivity : Activity() {
                 val gh = GitHub(ayar)
                 val metin = gh.oku("data/ozet.json")
                 val ur = gh.oku("urunler.json")
-                urunDoc = if (ur == null) JSONObject().put("urunler", JSONArray()) else JSONObject(ur)
-                runOnUiThread { fiyatlariCiz(if (metin == null) null else JSONObject(metin)) }
+                val gelen = if (ur == null) JSONObject().put("urunler", JSONArray()) else JSONObject(ur)
+                runOnUiThread {
+                    if (Izgara.surukleniyor || siraKaydediliyor > 0) return@runOnUiThread
+                    urunDoc = yerelSirayiKoru(gelen)
+                    fiyatlariCiz(if (metin == null) null else JSONObject(metin))
+                }
             } catch (e: Exception) {
                 runOnUiThread { fiyatDurum.text = "Yüklenemedi: ${e.message}  (yenilemek için dokun)" }
             }
@@ -346,10 +357,15 @@ class MainActivity : Activity() {
             .put("en_dusuk", JSONObject.NULL).put("durum", "araniyor").put("uyari", "Mağazalar aranıyor")
     }
 
+    private var sonOzet: JSONObject? = null
+    private var izgara: Izgara? = null
+
     private fun fiyatlariCiz(o: JSONObject?) {
+        sonOzet = o
         fiyatListe.removeAllViews()
         fiyatDurum.text = if (o == null) "Henüz özet yok. İlk kontrolden sonra burada görünecek."
-                          else "Güncellendi " + o.optString("guncelleme").replace("T", " ").take(16).drop(5).replace("-", ".") + "  ·  yenilemek için dokun"
+                          else "Güncellendi " + o.optString("guncelleme").replace("T", " ").take(16).drop(5).replace("-", ".") +
+                               "  ·  taramak için aşağı çek  ·  sıralamak için basılı tutup sürükle"
         ozet.clear()
         o?.optJSONArray("urunler")?.let { a -> for (i in 0 until a.length()) a.getJSONObject(i).let { ozet[it.optString("kod")] = it } }
         val liste = urunDoc.optJSONArray("urunler") ?: JSONArray()
@@ -357,20 +373,115 @@ class MainActivity : Activity() {
             fiyatListe.ekle(etiket("Henüz ürün yok. Sağ alttaki + düğmesiyle ürün ekle.", 14f), 24)
             return
         }
-        // İki sütunlu kare kutular
+        // İki sütunlu kare kutular; basılı tutup sürükleyerek sıralanır
         val ekranW = resources.displayMetrics.widthPixels
         val bosluk = dp(12)
         val kutuW = (ekranW - dp(28) - bosluk) / 2
-        var satir: LinearLayout? = null
+        val g = Izgara(this, bosluk) { yeniSira -> siralamaKaydet(yeniSira) }
         for (i in 0 until liste.length()) {
-            if (i % 2 == 0) {
-                satir = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-                fiyatListe.addView(satir, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { if (i > 0) topMargin = bosluk })
-            }
             val p = liste.getJSONObject(i)
-            satir!!.addView(urunKutusu(i, p, ozetOf(p), kutuW),
-                LinearLayout.LayoutParams(kutuW, WRAP_CONTENT).apply { if (i % 2 == 1) leftMargin = bosluk })
+            g.ekle(urunKutusu(g, p, ozetOf(p), kutuW), p.optString("model_kodu"))
         }
+        izgara = g
+        fiyatListe.addView(g, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+    }
+
+    /** Ürünün listedeki güncel yeri (sıralama değişse de doğru ürün açılsın diye koda göre bulunur). */
+    private fun siraBul(kod: String): Int? {
+        val liste = urunDoc.optJSONArray("urunler") ?: return null
+        for (i in 0 until liste.length()) if (liste.getJSONObject(i).optString("model_kodu") == kod) return i
+        return null
+    }
+
+    // ------------------------------------------------------------------ Sıralama
+
+    private var siraKaydediliyor = 0
+    private var yerelSira: List<String>? = null
+    private var yerelSiraZamani = 0L
+    private val kaydedici = java.util.concurrent.Executors.newSingleThreadExecutor()
+
+    /** Sürükleyip bırakınca: yeni sırayı hemen uygular ve urunler.json'a yazar. */
+    private fun siralamaKaydet(kodlar: List<String>) {
+        val liste = urunDoc.optJSONArray("urunler") ?: return
+        val harita = HashMap<String, JSONObject>()
+        for (i in 0 until liste.length()) liste.getJSONObject(i).let { harita[it.optString("model_kodu")] = it }
+        val yeni = JSONArray()
+        kodlar.forEach { k -> harita.remove(k)?.let { yeni.put(it) } }
+        harita.values.forEach { yeni.put(it) }               // listede olup ızgarada olmayan (olmamalı)
+        urunDoc.put("urunler", yeni)
+        yerelSira = kodlar; yerelSiraZamani = System.currentTimeMillis()
+        siraKaydediliyor++
+        val doc = urunDoc
+        kaydedici.execute {
+            var hata: String? = null
+            for (deneme in 1..3) {
+                try {
+                    GitHub(ayar).yaz("urunler.json", doc.toString(1), "Telefondan: ürün sırası değişti")
+                    hata = null; break
+                } catch (e: Exception) {
+                    hata = e.message
+                    try { Thread.sleep(1500L * deneme) } catch (ie: InterruptedException) {}
+                }
+            }
+            runOnUiThread {
+                siraKaydediliyor--
+                if (hata != null) Toast.makeText(this, "Sıra kaydedilemedi: $hata", Toast.LENGTH_LONG).show()
+            }
+        }
+    }
+
+    /** GitHub'dan gelen liste, yeni kaydedilmiş sırayı birkaç dakika boyunca henüz yansıtmayabilir
+     *  (önbellek); bu sürede telefondaki sıra korunur. */
+    private fun yerelSirayiKoru(gelen: JSONObject): JSONObject {
+        val kodlar = yerelSira ?: return gelen
+        if (System.currentTimeMillis() - yerelSiraZamani > 5 * 60_000L) { yerelSira = null; return gelen }
+        val liste = gelen.optJSONArray("urunler") ?: return gelen
+        val harita = LinkedHashMap<String, JSONObject>()
+        for (i in 0 until liste.length()) liste.getJSONObject(i).let { harita[it.optString("model_kodu")] = it }
+        val yeni = JSONArray()
+        kodlar.forEach { k -> harita.remove(k)?.let { yeni.put(it) } }
+        harita.values.forEach { yeni.put(it) }               // telefonda sonradan eklenenler sona
+        return gelen.put("urunler", yeni)
+    }
+
+    // ------------------------------------------------------------------ Aşağı çekip yenileme
+
+    /** Fiyatları hemen yeniden tarar: telefonun turunu beklemeden başlatır. Tur bitince bir sonraki
+     *  tur, ayarlardaki aralık kadar sonra başlar (aralık yenilemeden itibaren yeniden sayılır). */
+    private fun yenile(bitti: () -> Unit) {
+        if (!ayar.hazir) {
+            Toast.makeText(this, "Önce Ayarlar'dan erişim anahtarını gir.", Toast.LENGTH_LONG).show()
+            bitti(); return
+        }
+        if (TakipServisi.turSuruyorMu) {
+            Toast.makeText(this, "Tarama zaten sürüyor: ${TakipServisi.turDurumu}", Toast.LENGTH_SHORT).show()
+            fiyatlariYukle()
+            h.postDelayed({ bitti() }, 700)
+            return
+        }
+        try {
+            val i = Intent(this, TakipServisi::class.java).setAction(TakipServisi.YENILE)
+            if (Build.VERSION.SDK_INT >= 26) startForegroundService(i) else startService(i)
+            TakipServisi.kayit("Elle yenileme: tarama hemen başlatıldı.")
+            Toast.makeText(this, "Tarama başladı. Fiyatlar okundukça güncellenir.", Toast.LENGTH_SHORT).show()
+        } catch (e: Exception) {
+            Toast.makeText(this, "Tarama başlatılamadı: ${e.message}", Toast.LENGTH_LONG).show()
+        }
+        fiyatlariYukle()
+        h.postDelayed({ bitti() }, 1200)
+    }
+
+    private var oncekiTurSuruyor = false
+
+    /** Ürünler ekranının üstündeki "tarama sürüyor" satırı. */
+    private fun taramaDurumuYaz() {
+        if (!::taramaDurum.isInitialized) return
+        val suruyor = TakipServisi.turSuruyorMu
+        taramaDurum.visibility = if (suruyor) android.view.View.VISIBLE else android.view.View.GONE
+        if (suruyor) taramaDurum.text = "● Tarama sürüyor · ${TakipServisi.turDurumu}"
+        // Tur bitince en güncel özet gelsin
+        if (oncekiTurSuruyor && !suruyor && sayfa == 0 && detay == null && !pencereAcik) fiyatlariYukle()
+        oncekiTurSuruyor = suruyor
     }
 
     /** Fotoğraf alanı: ürün fotoğrafı ya da (yoksa) adın ilk harfi. */
@@ -401,13 +512,26 @@ class MainActivity : Activity() {
         return etiket(if (u.optString("durum") == "turkiyede_yok") "⚠ $uyari" else uyari, boy, renk, true)
     }
 
-    private fun urunKutusu(i: Int, p: JSONObject, u: JSONObject, kutuW: Int): LinearLayout {
+    private fun urunKutusu(g: Izgara, p: JSONObject, u: JSONObject, kutuW: Int): LinearLayout {
+        val kod = p.optString("model_kodu")
+        var rawX = 0f; var rawY = 0f
         val k = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             background = yuvarlak(CARD, null, 16)
             setPadding(dp(8), dp(8), dp(8), dp(12))
             isClickable = true
-            setOnClickListener { detayAc(i) }
+            setOnClickListener { siraBul(kod)?.let { detayAc(it) } }
+            // Basılı tutunca sürükleme başlar; bırakınca yeni sıra kaydedilir
+            setOnLongClickListener { v -> g.baslat(v, rawX, rawY); true }
+            setOnTouchListener { v, e ->
+                rawX = e.rawX; rawY = e.rawY
+                if (!g.tasiyorMu(v)) return@setOnTouchListener false
+                when (e.actionMasked) {
+                    android.view.MotionEvent.ACTION_MOVE -> g.hareket(e.rawX, e.rawY)
+                    android.view.MotionEvent.ACTION_UP, android.view.MotionEvent.ACTION_CANCEL -> g.birak()
+                }
+                true
+            }
         }
         val ad = p.optString("ad").ifBlank { p.optString("model_kodu") }
         k.addView(fotograf(u, ad, kutuW - dp(16), 12))
@@ -710,7 +834,7 @@ class MainActivity : Activity() {
         // Uygulama öne geldiğinde ve açık kaldığı sürece dakikada bir fiyatları yenile
         h.post(object : Runnable {
             override fun run() {
-                if (fiyatGorunumu?.parent != null && ayar.hazir && !pencereAcik) fiyatlariYukle()
+                if (fiyatGorunumu?.parent != null && ayar.hazir && !pencereAcik && detay == null) fiyatlariYukle()
                 h.postDelayed(this, 60_000)
             }
         })
@@ -720,6 +844,7 @@ class MainActivity : Activity() {
                     gunluk.text = TakipServisi.gunlukMetni().ifEmpty { "Henüz işlem yok." }
                     durumYaz()
                 }
+                if (fiyatGorunumu != null) taramaDurumuYaz()
                 h.postDelayed(this, 2000)
             }
         })

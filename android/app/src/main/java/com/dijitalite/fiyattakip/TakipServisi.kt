@@ -46,10 +46,14 @@ class TakipServisi : Service() {
     companion object {
         const val KANAL = "takip"
         const val TUR = "com.dijitalite.fiyattakip.TUR"
+        const val YENILE = "com.dijitalite.fiyattakip.YENILE"
         const val HEDEF_KANAL = "hedef_fiyat"
         const val BILDIRIM_NO = 7
         private val gunluk = ArrayDeque<String>()
         var sonTur: String = "henüz yok"
+        /** Ekranda gösterilen tarama durumu */
+        @Volatile var turSuruyorMu = false
+        @Volatile var turDurumu: String = ""
 
         fun kayit(msg: String) {
             val z = SimpleDateFormat("HH:mm:ss", Locale("tr")).format(Date())
@@ -116,13 +120,17 @@ class TakipServisi : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         calisiyor = true
-        // İlk başlatma ya da alarmın tetiklediği tur
+        // Elle yenileme: bekleyen alarmı iptal edip turu hemen başlat; sonraki tur bu turdan
+        // itibaren ayarlardaki aralık kadar sonra kurulur.
+        if (intent?.action == YENILE && !turSuruyor) alarmIptal()
+        // İlk başlatma, elle yenileme ya da alarmın tetiklediği tur
         if (!turSuruyor) ana.post { tur() }
         return START_STICKY
     }
 
     override fun onDestroy() {
         calisiyor = false
+        turSuruyorMu = false
         alarmIptal()
         ana.removeCallbacksAndMessages(null)
         web?.destroy()
@@ -225,7 +233,14 @@ class TakipServisi : Service() {
     /** Bir sonraki turu Android'in alarm servisiyle kurar: telefon derin uykudayken de çalışır. */
     private fun sonrakiTur() {
         turSuruyor = false
+        turSuruyorMu = false
         if (!calisiyor) return
+        if (!ayar.calissin) {
+            // Takip kapalıyken elle başlatılan tek seferlik tarama: bitince servis durur
+            kilit?.let { if (it.isHeld) it.release() }
+            stopSelf()
+            return
+        }
         val am = getSystemService(Context.ALARM_SERVICE) as AlarmManager
         val zaman = SystemClock.elapsedRealtime() + ayar.aralikDk * 60_000L
         // Tam zamanlı alarm izni varsa telefon uykudayken de tur zamanında başlar;
@@ -241,6 +256,8 @@ class TakipServisi : Service() {
     private fun tur() {
         if (!calisiyor || turSuruyor) return
         turSuruyor = true
+        turSuruyorMu = true
+        turDurumu = "görevler alınıyor"
         if (!ayar.hazir) {
             kayit("Ayarlar eksik: erişim anahtarını gir.")
             sonrakiTur()
@@ -258,6 +275,7 @@ class TakipServisi : Service() {
                     kuyruk.clear(); kuyruk.addAll(gorevler)
                     yapilan.clear(); sayac.clear()
                     toplam = gorevler.size
+                    turDurumu = "0/$toplam sayfa"
                     kayit("Tur başladı: $toplam sayfa okunacak. Sonuçlar 10 sayfada bir gönderilir.")
                     sonraki(JSONObject())
                 }
@@ -305,6 +323,7 @@ class TakipServisi : Service() {
             }
             sayac[tur] = (sayac[tur] ?: 0) + 1
             bildirimGuncelle("Okunuyor ${yapilan.size}/$toplam")
+            turDurumu = "${yapilan.size}/$toplam sayfa"
             if (yapilan.size % PARCA == 0 && kuyruk.isNotEmpty()) araGonder(sonuc)
             else ana.postDelayed({ sonraki(sonuc) }, 800L + (0..1200).random())
         }
@@ -339,6 +358,7 @@ class TakipServisi : Service() {
 
     private fun bitir(sonuc: JSONObject) {
         val metin = if (sonuc.length() > 0) belge(sonuc) else null
+        turDurumu = "okuma bitti, sunucu fiyatları işliyor"
         thread {
             try {
                 if (metin != null) gh.yaz("data/ev_okumalar.json", metin, "telefon: ${sonuc.length()} okuma")
