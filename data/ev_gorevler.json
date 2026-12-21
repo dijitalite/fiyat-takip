@@ -332,16 +332,16 @@
    "magaza": "mediamarkt.com.tr"
   },
   {
-   "id": "d20bae478a",
-   "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951?magaza=lacasedegrup",
+   "id": "40fb2758bc",
+   "url": "https://www.trendyol.com/fully/philips-55oled810-12-4k-android-tv-kumandasi-p-1120817874",
    "urun": "55OLED810",
-   "magaza": "n11.com"
+   "magaza": "trendyol.com"
   },
   {
-   "id": "d824de1092",
-   "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
+   "id": "7d348ac9b7",
+   "url": "https://www.trendyol.com/philips/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-1223660753",
    "urun": "55OLED810",
-   "magaza": "pttavm.com"
+   "magaza": "trendyol.com"
   },
   {
    "id": "18f49981e7",
@@ -362,10 +362,35 @@
    "magaza": "sinansaat.com"
   },
   {
-   "id": "yon|8222bcf939",
-   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1905226422",
+   "id": "kaysf|MSM6M974|cimri",
+   "url": "https://www.cimri.com/blenderler/en-ucuz-bosch-msm6m974-serie-6-ergomaster-el-blenderi-fiyatlari,2590353906",
    "urun": "MSM6M974",
-   "magaza": "Trendyol"
+   "magaza": "cimri"
+  },
+  {
+   "id": "kaysf|A700W-1ADF|cimri",
+   "url": "https://www.cimri.com/kol-saatleri/en-ucuz-casio-a700w-1adf-kol-saati-fiyatlari,272206299",
+   "urun": "A700W-1ADF",
+   "magaza": "cimri"
+  },
+  {
+   "id": "kara|55OLED810|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+55OLED810",
+   "urun": "55OLED810",
+   "magaza": "cimri",
+   "aranan": [
+    "55oled810"
+   ]
+  },
+  {
+   "id": "kara|910-007562|cimri",
+   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+910-007562",
+   "urun": "910-007562",
+   "magaza": "cimri",
+   "aranan": [
+    "007562",
+    "910007562"
+   ]
   },
   {
    "id": "yon|12af6bd617",
@@ -374,16 +399,22 @@
    "magaza": "n11"
   },
   {
-   "id": "yon|d6d85a62e9",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1904715015",
-   "urun": "910-007562",
-   "magaza": "Trendyol"
-  },
-  {
    "id": "yon|4704028cc4",
    "url": "https://www.akakce.com/r/?pr=1302319509&vd=13275&pg=1885306084",
    "urun": "910-007562",
    "magaza": "idefix"
+  },
+  {
+   "id": "yon|8222bcf939",
+   "url": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1905226422",
+   "urun": "MSM6M974",
+   "magaza": "Trendyol"
+  },
+  {
+   "id": "yon|d6d85a62e9",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1904715015",
+   "urun": "910-007562",
+   "magaza": "Trendyol"
   }
  ]
 }

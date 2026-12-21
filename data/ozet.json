@@ -1,32 +1,17 @@
 {
- "guncelleme": "2026-12-21T20:28+03:00",
+ "guncelleme": "2026-12-22T02:45+03:00",
  "ev_ts": "2026-12-21T12:46:01+03:00",
  "urunler": [
   {
    "kod": "~FELES TOZSUZ KEDI KUMU",
    "ad": "feles tozsuz kedi kumu",
    "hedef": null,
-   "en_dusuk": 490.0,
-   "en_dusuk_magaza": "amazon.com.tr",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://cdn.dsmcdn.com/ty1711/prod/QC_PREP/20250717/13/b5832491-105d-3e80-84b0-899f0fe51b58/1_org_zoom.jpg",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 490.0,
-    "ilk_ts": "2026-12-21T07:32",
-    "simdi": 490.0,
-    "en_dusuk": 490.0,
-    "en_dusuk_ts": "2026-12-21T07:32",
-    "en_yuksek": 490.0,
-    "dun": null,
-    "degisim_sayisi": 0,
-    "seri": [
-     [
-      "2026-12-21T07:32",
-      490.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
     {
      "magaza": "amazon.com.tr",
@@ -35,10 +20,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.amazon.com.tr/FELES-Ultra-Hafif-Tozsuz-Kedi/dp/B07XQ7WJKY",
-     "durum": "izleniyor",
-     "en_ucuz": true,
+     "durum": "eski veri",
+     "en_ucuz": false,
      "onceki": null,
-     "fark": 0.0
+     "fark": null
     },
     {
      "magaza": "hepsiburada.com",
@@ -47,10 +32,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.hepsiburada.com/feles-100-tozsuz-kedi-kumu-10-litre-pm-HBC000038RO8K",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 2.7
+     "fark": null
     },
     {
      "magaza": "trendyol.com",
@@ -59,10 +44,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.trendyol.com/feles/aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-385586610",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.2
+     "fark": null
     },
     {
      "magaza": "idefix.com",
@@ -71,10 +56,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 12.0
+     "fark": null
     },
     {
      "magaza": "n11.com",
@@ -83,10 +68,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.n11.com/urun/feles-aktif-karbonlu-tozsuz-topaklanan-bentonit-kedi-kumu-10-lt-113323081",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 33.4
+     "fark": null
     },
     {
      "magaza": "pttavm.com",
@@ -95,10 +80,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.pttavm.com/feles-aktif-karbonlu-tozsuz-topaklanan-kedi-kumu-10-lt-p-1402650980",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 33.8
+     "fark": null
     }
    ]
   },
@@ -106,105 +91,13 @@
    "kod": "MSM6M974",
    "ad": "Bosch Serie 6 ErgoMaster El Blenderı",
    "hedef": null,
-   "en_dusuk": 8660.0,
-   "en_dusuk_magaza": "memicioglu.com",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/77236/uploads/urunresimleri/buyuk/bosch-serie-6-ergomaster-msm6m974-1600-67-403.jpg",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 8544.9,
-    "ilk_ts": "2026-12-12T22:35",
-    "simdi": 8660.0,
-    "en_dusuk": 8544.9,
-    "en_dusuk_ts": "2026-12-12T22:35",
-    "en_yuksek": 8999.0,
-    "dun": 8660.0,
-    "degisim_sayisi": 2,
-    "seri": [
-     [
-      "2026-12-12T22:35",
-      8544.9
-     ],
-     [
-      "2026-12-13T16:25",
-      8999.0
-     ],
-     [
-      "2026-12-13T16:31",
-      8660.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
-    {
-     "magaza": "memicioglu.com",
-     "satici": "sayfa metni",
-     "fiyat": 8660.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 9300.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 9249.0,
-      "ts": "2026-12-18T18:40"
-     },
-     "fark": 7.4
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 10150.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 8544.9,
-      "ts": "2026-12-12T22:35"
-     },
-     "fark": 17.2
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "AYMETDTM",
-     "fiyat": 10299.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 9475.08,
-      "ts": "2026-12-19T17:10"
-     },
-     "fark": 18.9
-    },
-    {
-     "magaza": "teknosa.com",
-     "satici": "Blacktech",
-     "fiyat": 13500.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 55.9
-    },
     {
      "magaza": "pazarama.com",
      "satici": "",
@@ -242,6 +135,66 @@
      "fark": null
     },
     {
+     "magaza": "memicioglu.com",
+     "satici": "sayfa metni",
+     "fiyat": 8660.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://memicioglu.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 9300.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 10150.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.hepsiburada.com/bosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "pttavm.com",
+     "satici": "AYMETDTM",
+     "fiyat": 10299.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.pttavm.com/bosch-serie-6-ergomaster-msm6m974-1600-w-el-blender-seti-p-1440276377",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "teknosa.com",
+     "satici": "Blacktech",
+     "fiyat": 13500.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
      "magaza": "bosch-home.com.tr",
      "satici": "BSH",
      "fiyat": 6990.0,
@@ -251,7 +204,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -19.3
+     "fark": null
     },
     {
      "magaza": "hepsify.com",
@@ -271,145 +224,13 @@
    "kod": "A700W-1ADF",
    "ad": "casio A700W-1ADF",
    "hedef": null,
-   "en_dusuk": 2754.19,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 3033.31,
-    "ilk_ts": "2026-12-13T18:25",
-    "simdi": 2754.19,
-    "en_dusuk": 2754.19,
-    "en_dusuk_ts": "2026-12-21T12:13",
-    "en_yuksek": 3033.31,
-    "dun": 2754.2,
-    "degisim_sayisi": 9,
-    "seri": [
-     [
-      "2026-12-13T18:25",
-      3033.31
-     ],
-     [
-      "2026-12-14T15:30",
-      2866.71
-     ],
-     [
-      "2026-12-16T14:23",
-      2802.74
-     ],
-     [
-      "2026-12-17T23:29",
-      2798.0
-     ],
-     [
-      "2026-12-18T12:46",
-      2770.88
-     ],
-     [
-      "2026-12-18T12:47",
-      2768.11
-     ],
-     [
-      "2026-12-19T01:31",
-      2774.29
-     ],
-     [
-      "2026-12-19T14:52",
-      2756.95
-     ],
-     [
-      "2026-12-19T14:55",
-      2754.2
-     ],
-     [
-      "2026-12-21T12:13",
-      2754.19
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 2754.19,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 2756.95,
-      "ts": "2026-12-20T14:56"
-     },
-     "fark": 0.0
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": 2754.2,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 2774.29,
-      "ts": "2026-12-19T01:31"
-     },
-     "fark": 0.0
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 2975.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 8.0
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 3449.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 3399.63,
-      "ts": "2026-12-21T09:29"
-     },
-     "fark": 25.2
-    },
-    {
-     "magaza": "ersasaat.com.tr",
-     "satici": "Ersa Saat Mağazacılık A.Ş",
-     "fiyat": 3723.05,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 35.2
-    },
-    {
-     "magaza": "sonmezsaat.com",
-     "satici": "Sönmez Saat",
-     "fiyat": 3919.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": 42.3
-    },
     {
      "magaza": "amazon.com.tr",
      "satici": "",
@@ -459,6 +280,78 @@
      "fark": null
     },
     {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 175.0,
+     "stokta": true,
+     "son": "2026-12-15T13:33+03:00",
+     "url": "https://www.hepsiburada.com/casio-a700w-1adf-erkek-kol-saati-p-HBCV0000QCOD3C",
+     "durum": "okunamıyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 2754.19,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=megasaat",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 2754.2,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": 2975.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.trendyol.com/casio/a700w-1adf-kol-saati-p-263246860",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "ersasaat.com.tr",
+     "satici": "Ersa Saat Mağazacılık A.Ş",
+     "fiyat": 3723.05,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.ersasaat.com.tr/casio-retro-a700w-1adf-kol-saati-d36",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "sonmezsaat.com",
+     "satici": "Sönmez Saat",
+     "fiyat": 3919.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.sonmezsaat.com/casio-a700w-1adf-kol-saati-d101",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
      "magaza": "tisaati.com",
      "satici": "Tisaati",
      "fiyat": 32980.0,
@@ -468,7 +361,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 1097.4
+     "fark": null
     },
     {
      "magaza": "boyner.com.tr",
@@ -480,7 +373,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 35.2
+     "fark": null
     }
    ]
   },
@@ -488,48 +381,25 @@
    "kod": "55OLED810",
    "ad": "philips 4k 55 ince tv",
    "hedef": 75000.0,
-   "en_dusuk": 110400.0,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://urunai.com/api/og?type=product&title=55OLED810+Ultra+HD+4K+TV&image=https%3A%2F%2Fimage.urunai.com%2Fimages%2F30396640-ec9c-48d8-a717-6743616e9031&price=110.400&brandName=Philips&categoryName=Televizyon",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 96234.0,
-    "ilk_ts": "2026-12-13T19:30",
-    "simdi": 110400.0,
-    "en_dusuk": 94465.6,
-    "en_dusuk_ts": "2026-12-15T13:40",
-    "en_yuksek": 110400.0,
-    "dun": 110400.0,
-    "degisim_sayisi": 5,
-    "seri": [
-     [
-      "2026-12-13T19:30",
-      96234.0
-     ],
-     [
-      "2026-12-14T09:56",
-      95271.66
-     ],
-     [
-      "2026-12-15T00:37",
-      96234.0
-     ],
-     [
-      "2026-12-15T10:18",
-      94790.49
-     ],
-     [
-      "2026-12-15T13:40",
-      94465.6
-     ],
-     [
-      "2026-12-19T02:41",
-      110400.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
+    {
+     "magaza": "pttavm.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-21T06:30+03:00",
+     "url": "https://www.pttavm.com/77oled910-12-65oled910-12-55oled910-12-42oled810-12-48oled810-12-55oled810-12-mikrofonlu-google-smart-tv-kumanda-p-2002391225",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
     {
      "magaza": "n11.com",
      "satici": "",
@@ -537,13 +407,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.n11.com/urun/philips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 94465.6,
-      "ts": "2026-12-18T15:00"
-     },
-     "fark": 0.0
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "urunai.com",
@@ -552,25 +419,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://urunai.com/televizyon/philips/55oled810-ultra-hd-4k-tv",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "pttavm.com",
-     "satici": "La casede tasarım",
-     "fiyat": 115800.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.pttavm.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-2005748074",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
-     "onceki": {
-      "fiyat": 120000.0,
-      "ts": "2026-12-16T22:04"
-     },
-     "fark": 4.9
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "trendyol.com",
@@ -579,10 +431,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.trendyol.com/philips/ambilight-tv-55oled810-12-4k-uhd-oled-139cm-55-smart-dolby-atmos-google-tv-p-1070982668",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 19.1
+     "fark": null
     },
     {
      "magaza": "hepsiburada.com",
@@ -591,10 +443,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.hepsiburada.com/philips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-pm-HBC0000BHGKLQ",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 25.4
+     "fark": null
     },
     {
      "magaza": "teknosa.com",
@@ -603,13 +455,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.teknosa.com/philips-55oled81012-55-139-ekran-4k-uhd-google-ambilight-tv-p-100000060451",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
-     "onceki": {
-      "fiyat": 148046.34,
-      "ts": "2026-12-18T20:56"
-     },
-     "fark": 38.0
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -641,64 +490,37 @@
    "kod": "910-007562",
    "ad": "Logitech Mx Master 4",
    "hedef": 4000.0,
-   "en_dusuk": 6146.0,
-   "en_dusuk_magaza": "n11.com",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://www.ucuzbudur.com/include/resize.php?path=images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 6258.0,
-    "ilk_ts": "2026-12-13T22:02",
-    "simdi": 6146.0,
-    "en_dusuk": 5699.0,
-    "en_dusuk_ts": "2026-12-16T00:19",
-    "en_yuksek": 6281.0,
-    "dun": 6146.0,
-    "degisim_sayisi": 9,
-    "seri": [
-     [
-      "2026-12-13T22:02",
-      6258.0
-     ],
-     [
-      "2026-12-14T09:54",
-      6261.0
-     ],
-     [
-      "2026-12-14T11:04",
-      6265.0
-     ],
-     [
-      "2026-12-15T09:16",
-      6268.0
-     ],
-     [
-      "2026-12-16T00:19",
-      5699.0
-     ],
-     [
-      "2026-12-16T01:32",
-      6268.0
-     ],
-     [
-      "2026-12-16T09:05",
-      6269.0
-     ],
-     [
-      "2026-12-17T10:10",
-      6274.0
-     ],
-     [
-      "2026-12-18T09:21",
-      6281.0
-     ],
-     [
-      "2026-12-18T19:51",
-      6146.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
+    {
+     "magaza": "hepsiburada.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-21T06:28+03:00",
+     "url": "https://www.hepsiburada.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-pm-HBC0000U1EUY6",
+     "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "trendyol.com",
+     "satici": "",
+     "fiyat": null,
+     "stokta": null,
+     "son": "2026-12-21T10:28+03:00",
+     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
+     "durum": "bekliyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
     {
      "magaza": "n11.com",
      "satici": "",
@@ -706,13 +528,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": {
-      "fiyat": 6323.07,
-      "ts": "2026-12-18T12:46"
-     },
-     "fark": 0.0
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "bizdehesapli.com",
@@ -721,13 +540,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.bizdehesapli.com/logitech-910-007562-mx-master-4-siyah-bluetooth-8000dpi-lazer-8-tuslu-usb-c-den-sarj-edilebilir-mouse-urun-910-007562",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6281.0,
-      "ts": "2026-12-20T11:08"
-     },
-     "fark": 2.3
+     "onceki": null,
+     "fark": null
     },
     {
      "magaza": "amazon.com.tr",
@@ -736,40 +552,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-     "durum": "izleniyor",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 4.2
-    },
-    {
-     "magaza": "trendyol.com",
-     "satici": "",
-     "fiyat": 6440.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6449.79,
-      "ts": "2026-12-20T20:30"
-     },
-     "fark": 4.8
-    },
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 6579.06,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
-     "durum": "izleniyor",
-     "en_ucuz": false,
-     "onceki": {
-      "fiyat": 6368.5,
-      "ts": "2026-12-20T00:50"
-     },
-     "fark": 7.0
+     "fark": null
     },
     {
      "magaza": "gamemar.com",
@@ -781,7 +567,7 @@
      "durum": "okunamıyor",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 6.5
+     "fark": null
     },
     {
      "magaza": "724alsak.com",
@@ -793,7 +579,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 8.5
+     "fark": null
     },
     {
      "magaza": "nevaelektronik.net",
@@ -805,7 +591,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.7
+     "fark": null
     },
     {
      "magaza": "xaser.com.tr",
@@ -817,7 +603,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 10.9
+     "fark": null
     },
     {
      "magaza": "pazarama.com",
@@ -829,7 +615,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 11.1
+     "fark": null
     },
     {
      "magaza": "sinerji.gen.tr",
@@ -841,7 +627,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 13.0
+     "fark": null
     },
     {
      "magaza": "pttavm.com",
@@ -853,7 +639,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 14.5
+     "fark": null
     },
     {
      "magaza": "idefix.com",
@@ -865,7 +651,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 17.1
+     "fark": null
     },
     {
      "magaza": "beymen.com",
@@ -877,7 +663,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 22.0
+     "fark": null
     },
     {
      "magaza": "vatanbilgisayar.com",
@@ -889,7 +675,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 28.8
+     "fark": null
     },
     {
      "magaza": "istshop.com.tr",
@@ -901,7 +687,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 30.3
+     "fark": null
     },
     {
      "magaza": "ucuzbudur.com",
@@ -913,7 +699,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": -3.2
+     "fark": null
     },
     {
      "magaza": "exbilisim.com",
@@ -945,100 +731,13 @@
    "kod": "MLE.41910.LBV",
    "ad": "mondaine solar",
    "hedef": 21000.0,
-   "en_dusuk": 23550.0,
-   "en_dusuk_magaza": "hepsiburada.com",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/MLE.41910.LBV_3025_0_20260123152222962.jpg?v=1769409108",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 23550.0,
-    "ilk_ts": "2026-12-14T02:42",
-    "simdi": 23550.0,
-    "en_dusuk": 23550.0,
-    "en_dusuk_ts": "2026-12-14T02:42",
-    "en_yuksek": 23550.0,
-    "dun": 23550.0,
-    "degisim_sayisi": 0,
-    "seri": [
-     [
-      "2026-12-14T02:42",
-      23550.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
-    {
-     "magaza": "hepsiburada.com",
-     "satici": "öne çıkan satıcı",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "n11.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "boyner.com.tr",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "kronossaat.com",
-     "satici": "sayfa metni",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "beymen.com",
-     "satici": "",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "amazon.com.tr",
-     "satici": "en düşük (2 satıcı)",
-     "fiyat": 23550.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
     {
      "magaza": "teksaat.com",
      "satici": "",
@@ -1064,6 +763,78 @@
      "fark": null
     },
     {
+     "magaza": "hepsiburada.com",
+     "satici": "öne çıkan satıcı",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "n11.com",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "boyner.com.tr",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "kronossaat.com",
+     "satici": "sayfa metni",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "beymen.com",
+     "satici": "",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.beymen.com/tr/p_mondaine-doppio-mle41910lbv-siyah-deri-erkek-kol-saati_2044659",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "amazon.com.tr",
+     "satici": "en düşük (2 satıcı)",
+     "fiyat": 23550.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.amazon.com.tr/MLE-41910-LBV-Mondaine-Doppio-Solar-Erkek/dp/B0FLF4FYL9",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
      "magaza": "trendyol.com",
      "satici": "",
      "fiyat": 23550.0,
@@ -1073,7 +844,7 @@
      "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
-     "fark": 0.0
+     "fark": null
     },
     {
      "magaza": "chrono24.com.tr",
@@ -1093,52 +864,13 @@
    "kod": "T151.422.11.351.00",
    "ad": "tissot solar",
    "hedef": null,
-   "en_dusuk": 28920.0,
-   "en_dusuk_magaza": "marmarisgoldcenter.com.tr",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/8454/uploads/urunresimleri/buyuk/tissot-prc-100-solar-39mm-erkek-saati--75be16.jpg",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 28920.0,
-    "ilk_ts": "2026-12-20T15:08",
-    "simdi": 28920.0,
-    "en_dusuk": 28920.0,
-    "en_dusuk_ts": "2026-12-20T15:08",
-    "en_yuksek": 28920.0,
-    "dun": 28920.0,
-    "degisim_sayisi": 0,
-    "seri": [
-     [
-      "2026-12-20T15:08",
-      28920.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
-    {
-     "magaza": "marmarisgoldcenter.com.tr",
-     "satici": "Marmaris Gold Center / CNM Kuyumculuk Ticaret Turizm A.Ş.",
-     "fiyat": 28920.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
-    {
-     "magaza": "samiwatches.com",
-     "satici": "Sami Saat",
-     "fiyat": 28920.0,
-     "stokta": true,
-     "son": "2026-12-21T12:46+03:00",
-     "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
-     "durum": "izleniyor",
-     "en_ucuz": true,
-     "onceki": null,
-     "fark": 0.0
-    },
     {
      "magaza": "sinansaat.com",
      "satici": "",
@@ -1147,6 +879,30 @@
      "son": "2026-12-21T11:15+03:00",
      "url": "https://sinansaat.com/tissot-prc-100-solar-t1514221135100-erkek-kol-saati-t151.422.11.351.00",
      "durum": "ev cihazı bekleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "marmarisgoldcenter.com.tr",
+     "satici": "Marmaris Gold Center / CNM Kuyumculuk Ticaret Turizm A.Ş.",
+     "fiyat": 28920.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://www.marmarisgoldcenter.com.tr/tissot-prc-100-solar-39mm-erkek-saati-t151.422.11.351.00",
+     "durum": "eski veri",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": null
+    },
+    {
+     "magaza": "samiwatches.com",
+     "satici": "Sami Saat",
+     "fiyat": 28920.0,
+     "stokta": true,
+     "son": "2026-12-21T12:46+03:00",
+     "url": "https://samiwatches.com/urun/prc-100-t151-422-11-351-00/",
+     "durum": "eski veri",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
@@ -1217,27 +973,12 @@
    "kod": "~STERILISA AIR",
    "ad": "Sterilisa Air",
    "hedef": null,
-   "en_dusuk": 38799.0,
-   "en_dusuk_magaza": "sterilisa.com.tr",
+   "en_dusuk": null,
+   "en_dusuk_magaza": "",
    "resim": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830",
-   "durum": "var",
-   "uyari": "",
-   "gecmis": {
-    "ilk": 38799.0,
-    "ilk_ts": "2026-12-21T10:12",
-    "simdi": 38799.0,
-    "en_dusuk": 38799.0,
-    "en_dusuk_ts": "2026-12-21T10:12",
-    "en_yuksek": 38799.0,
-    "dun": null,
-    "degisim_sayisi": 0,
-    "seri": [
-     [
-      "2026-12-21T10:12",
-      38799.0
-     ]
-    ]
-   },
+   "durum": "stokta_yok",
+   "uyari": "Türkiye'de şu an stokta yok",
+   "gecmis": null,
    "magazalar": [
     {
      "magaza": "sterilisa.com.tr",
@@ -1246,10 +987,10 @@
      "stokta": true,
      "son": "2026-12-21T12:46+03:00",
      "url": "https://sterilisa.com.tr/products/sterilisa-air",
-     "durum": "izleniyor",
-     "en_ucuz": true,
+     "durum": "eski veri",
+     "en_ucuz": false,
      "onceki": null,
-     "fark": 0.0
+     "fark": null
     },
     {
      "magaza": "beymen.com",
