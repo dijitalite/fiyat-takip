@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T08:33:38+03:00",
+ "ev_ajan_son": "2026-12-21T08:34:53+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1874,7 +1874,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T08:34+03:00",
+ "last_check": "2026-12-21T08:35+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -3606,12 +3606,12 @@
      "zaman": "2026-12-20T23:05+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:28+03:00",
+   "home_ts": "2026-12-21T08:34:04+03:00",
    "id": "2dd64b97e7",
    "image": "https://image03.idefix.com/resize/1000/0/product/34953190/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-6afbf792c5d5d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3715,12 +3715,12 @@
      "zaman": "2026-12-17T13:23+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:35+03:00",
+   "home_ts": "2026-12-21T08:34:11+03:00",
    "id": "325390d69c",
    "in_stock": false,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -3747,12 +3747,12 @@
      "zaman": "2026-12-20T18:10+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:42+03:00",
+   "home_ts": "2026-12-21T08:34:18+03:00",
    "id": "3453b68a72",
    "image": "https://cdn.beymen.com/productimages/xhhmv442_MP_cca9891e-cc06-4825-9362-70f1a0b7e7aa_88423457114075033319232723515_342.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3771,8 +3771,10 @@
   },
   "351a1c5b33": {
    "added": "2026-12-21T07:30+03:00",
-   "cand_count": 1,
-   "cand_price": 682.45,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 682.45,
+   "confirmed_seller": "Mamacı Teyze",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -3782,12 +3784,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:32:29+03:00",
+   "home_ts": "2026-12-21T08:34:25+03:00",
    "id": "351a1c5b33",
    "image": "https://cdn-s3.pttavm.com/pimages/592/140/265/40c04cf0-6301-4469-8328-d83fd8ec18a2.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:34+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -3857,12 +3859,12 @@
      "zaman": "2026-12-20T20:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:53+03:00",
+   "home_ts": "2026-12-21T08:34:39+03:00",
    "id": "35b39ec4eb",
    "image": "https://www.sonmezsaat.com.tr/Templates/Temp13/content/assets/img/logov2.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:39+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3955,8 +3957,10 @@
   },
   "36ec042c1a": {
    "added": "2026-12-21T07:30+03:00",
-   "cand_count": 1,
-   "cand_price": 540.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 540.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -3966,12 +3970,13 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:31:43+03:00",
+   "home_ts": "2026-12-21T08:34:46+03:00",
    "id": "36ec042c1a",
    "image": "https://cdn.dsmcdn.com/ty1711/prod/QC_PREP/20250717/13/b5832491-105d-3e80-84b0-899f0fe51b58/1_org_zoom.jpg",
    "in_stock": true,
+   "last_alert_price": 540.0,
    "last_error": "",
-   "last_seen": "2026-12-21T07:32+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -4805,8 +4810,10 @@
   },
   "45c36a6644": {
    "added": "2026-12-21T07:30+03:00",
-   "cand_count": 1,
-   "cand_price": 1315.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 1315.0,
+   "confirmed_seller": "Mamacı Teyze",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -4816,12 +4823,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:32:35+03:00",
+   "home_ts": "2026-12-21T08:34:31+03:00",
    "id": "45c36a6644",
    "image": "https://cdn-s3.pttavm.com/pimages/592/141/379/d088c0ce-f4dc-4b6a-9262-23410b761d95.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:34+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -5504,8 +5511,10 @@
   },
   "5c536ce0ba": {
    "added": "2026-12-21T07:30+03:00",
-   "cand_count": 1,
-   "cand_price": 2999.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 2999.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -5515,12 +5524,12 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:31:20+03:00",
+   "home_ts": "2026-12-21T08:34:53+03:00",
    "id": "5c536ce0ba",
    "image": "https://cdn.dsmcdn.com/ty1274/product/media/images/prod/SPM/PIM/20240424/16/1a6984b1-3527-3f21-99cd-5f4642f25977/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:32+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -7464,12 +7473,12 @@
      "zaman": "2026-12-21T01:30+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:21+03:00",
+   "home_ts": "2026-12-21T08:33:57+03:00",
    "id": "93cff73fb2",
    "image": "https://image03.idefix.com/resize/1000/0/product/33190436/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-6ad8d66a72c19.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9195,12 +9204,12 @@
      "zaman": "2026-12-21T03:58+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:13+03:00",
+   "home_ts": "2026-12-21T08:33:49+03:00",
    "id": "b4db90a3a7",
    "image": "https://cdn-s3.pttavm.com/pimages/592/201/788/d0fc32d5-0faa-41d5-b8be-14308ce4ea36.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
