@@ -1,24 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "gorsel|~STERILISA AIR",
-   "url": "https://sterilisa.com.tr/products/sterilisa-air",
-   "urun": "~STERILISA AIR",
-   "magaza": "fotoğraf"
-  },
-  {
-   "id": "41de784695",
-   "url": "https://www.beymen.com/tr/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831",
-   "urun": "~STERILISA AIR",
-   "magaza": "beymen.com"
-  },
-  {
-   "id": "576b96e226",
-   "url": "https://sterilisa.com.tr/products/sterilisa-air",
-   "urun": "~STERILISA AIR",
-   "magaza": "sterilisa.com.tr"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -461,6 +443,12 @@
    "url": "https://www.kronossaat.com/urun/mle-41910-lbv-mondaine-doppio-solar-erkek-kol-saati",
    "urun": "MLE.41910.LBV",
    "magaza": "kronossaat.com"
+  },
+  {
+   "id": "576b96e226",
+   "url": "https://sterilisa.com.tr/products/sterilisa-air",
+   "urun": "~STERILISA AIR",
+   "magaza": "sterilisa.com.tr"
   },
   {
    "id": "6185136818",

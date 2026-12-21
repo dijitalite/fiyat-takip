@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T10:06+03:00",
+ "guncelleme": "2026-12-21T10:12+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -1224,13 +1224,40 @@
    "kod": "~STERILISA AIR",
    "ad": "Sterilisa Air",
    "hedef": null,
-   "en_dusuk": null,
-   "en_dusuk_magaza": "",
-   "resim": "",
-   "durum": "araniyor",
-   "uyari": "Bulunan sayfalar okunuyor",
-   "gecmis": null,
+   "en_dusuk": 38799.0,
+   "en_dusuk_magaza": "sterilisa.com.tr",
+   "resim": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830",
+   "durum": "var",
+   "uyari": "",
+   "gecmis": {
+    "ilk": 38799.0,
+    "ilk_ts": "2026-12-21T10:12",
+    "simdi": 38799.0,
+    "en_dusuk": 38799.0,
+    "en_dusuk_ts": "2026-12-21T10:12",
+    "en_yuksek": 38799.0,
+    "dun": null,
+    "degisim_sayisi": 0,
+    "seri": [
+     [
+      "2026-12-21T10:12",
+      38799.0
+     ]
+    ]
+   },
    "magazalar": [
+    {
+     "magaza": "sterilisa.com.tr",
+     "satici": "",
+     "fiyat": 38799.0,
+     "stokta": true,
+     "son": "2026-12-21T10:12+03:00",
+     "url": "https://sterilisa.com.tr/products/sterilisa-air",
+     "durum": "izleniyor",
+     "en_ucuz": true,
+     "onceki": null,
+     "fark": 0.0
+    },
     {
      "magaza": "beymen.com",
      "satici": "",
@@ -1238,19 +1265,7 @@
      "stokta": null,
      "son": "",
      "url": "https://www.beymen.com/tr/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
-    },
-    {
-     "magaza": "sterilisa.com.tr",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://sterilisa.com.tr/products/sterilisa-air",
-     "durum": "ev cihazı bekleniyor",
+     "durum": "eşleşmiyor",
      "en_ucuz": false,
      "onceki": null,
      "fark": null
