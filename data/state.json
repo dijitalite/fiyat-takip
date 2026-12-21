@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T12:45:13+03:00",
+ "ev_ajan_son": "2026-12-21T12:45:38+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1893,7 +1893,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T12:45+03:00",
+ "last_check": "2026-12-21T12:46+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -1915,7 +1915,7 @@
    "id": "0011d570f4",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2051,13 +2051,13 @@
      "zaman": "2026-12-21T00:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:38+03:00",
+   "home_ts": "2026-12-21T12:45:22+03:00",
    "id": "0191036907",
    "image": "https://cdn.dsmcdn.com/ty1000409/product/media/images/prod/PIM/20260618/13/a48c4362-d595-40a1-aa39-77380536fa95/1_org_zoom.jpg",
    "in_stock": true,
    "last_alert_price": 6431.49,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2834,7 +2834,7 @@
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3319,13 +3319,13 @@
      "zaman": "2026-12-20T18:09+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:46+03:00",
+   "home_ts": "2026-12-21T12:45:28+03:00",
    "id": "2799314dc3",
    "image": "https://cdn-s3.pttavm.com/pimages/592/144/027/b07da134-369f-4b16-afda-5bd89bab9a67.webp",
    "in_stock": true,
    "last_alert_price": 9107.08,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3878,12 +3878,12 @@
      "zaman": "2026-12-20T20:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:56+03:00",
+   "home_ts": "2026-12-21T12:45:37+03:00",
    "id": "35b39ec4eb",
    "image": "https://www.sonmezsaat.com.tr/Templates/Temp13/content/assets/img/logov2.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3995,7 +3995,7 @@
    "in_stock": true,
    "last_alert_price": 540.0,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -4337,12 +4337,12 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:33+03:00",
+   "home_ts": "2026-12-21T12:45:14+03:00",
    "id": "3e1e4e307f",
    "in_stock": true,
    "last_alert_price": 503.38,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -4492,7 +4492,7 @@
    "cand_price": null,
    "confirmed_price": 6524.99,
    "confirmed_seller": "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası",
-   "fail_count": 39,
+   "fail_count": 40,
    "hist_last": {
     "Oyuncu Ekipmanları Satış Merkezi | Gamemar.com | Bir Oyuncu Mağazası": {
      "fiyat": 6544.98,
@@ -4500,7 +4500,7 @@
      "zaman": "2026-12-19T11:26+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:40+03:00",
+   "home_ts": "2026-12-21T12:45:25+03:00",
    "id": "40ce036388",
    "image": "https://platincdn.com/3393/pictures/UDYHC2306_logitech-910-007562-mx-master-4-siyah-bl.png",
    "in_stock": true,
@@ -4711,7 +4711,7 @@
    "image": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/MLE.41910.LBV_3025_0_20260123152222962.jpg?v=1769409108",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -4964,12 +4964,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:56+03:00",
+   "home_ts": "2026-12-21T12:45:38+03:00",
    "id": "4a564f7423",
    "image": "https://www.ersasaat.com.tr/Templates/Temp6/content/assets/img/logo.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5132,12 +5132,12 @@
      "zaman": "2026-12-20T19:22+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:45+03:00",
+   "home_ts": "2026-12-21T12:45:27+03:00",
    "id": "4f376642f9",
    "image": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/77236/uploads/urunresimleri/buyuk/bosch-serie-6-ergomaster-msm6m974-1600-67-403.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5401,7 +5401,7 @@
    "image": "https://www.kronossaat.com/idea/ko/15/myassets/products/788/mle-41910-lbv.jpg?revision=1782719622",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5525,13 +5525,13 @@
      "zaman": "2026-12-20T20:30+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:44+03:00",
+   "home_ts": "2026-12-21T12:45:19+03:00",
    "id": "58927545f4",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
-   "match": "model kodu eşleşti",
+   "last_seen": "2026-12-21T12:46+03:00",
+   "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
     {
@@ -5562,12 +5562,12 @@
      "zaman": "2026-12-21T10:15+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:53+03:00",
+   "home_ts": "2026-12-21T12:45:36+03:00",
    "id": "5aafe210d7",
    "in_stock": true,
    "last_alert_price": 3295.0,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6512,12 +6512,12 @@
      "zaman": "2026-12-20T15:00+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:49+03:00",
+   "home_ts": "2026-12-21T12:45:31+03:00",
    "id": "78fe8fbef3",
    "image": "https://image03.idefix.com/resize/944/0/product/1441550/casio-unisex-retro-kol-saati-a700w-1adf-66c4b8e6baf0d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7106,12 +7106,12 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:53+03:00",
+   "home_ts": "2026-12-21T12:45:33+03:00",
    "id": "84d82518bd",
    "image": "https://cdn.dsmcdn.com/ty1814/prod/QC_ENRICHMENT/20260116/23/1d12376f-a791-3ae7-9374-e5fda0429383/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7816,11 +7816,11 @@
      "zaman": "2026-12-20T19:23+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:46+03:00",
+   "home_ts": "2026-12-21T12:45:31+03:00",
    "id": "9c9c227d4a",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
@@ -7857,12 +7857,12 @@
      "zaman": "2026-12-15T10:17+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:44+03:00",
+   "home_ts": "2026-12-21T12:45:28+03:00",
    "id": "9cbdd448fc",
    "image": "https://cdn.dsmcdn.com/ty1813/prod/QC_PREP/20260122/14/d6ac48ef-3280-3a9b-829f-d820d76ad470/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7893,13 +7893,13 @@
      "zaman": "2026-12-21T12:13+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:51+03:00",
+   "home_ts": "2026-12-21T12:45:34+03:00",
    "id": "9d2e747509",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_alert_price": 2866.71,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8108,11 +8108,11 @@
      "zaman": "2026-12-21T06:19+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:42+03:00",
+   "home_ts": "2026-12-21T12:45:26+03:00",
    "id": "a646d4dd10",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -8156,12 +8156,12 @@
      "zaman": "2026-12-21T11:22+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:49+03:00",
+   "home_ts": "2026-12-21T12:45:34+03:00",
    "id": "a9823cc324",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/786709555/786709555_0_MC/1663f924bae94fa8a9af55db74a64a22.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8221,7 +8221,7 @@
    "image": "https://cdn.beymen.com/productimages/xsue3msl_MP_808c0a14-5f4e-4ba7-992e-9b8c683217c7_40469152054242117783201028172_415.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9126,7 +9126,7 @@
    "id": "b17f8080eb",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -9584,7 +9584,7 @@
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -9772,12 +9772,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:20+03:00",
+   "home_ts": "2026-12-21T12:45:16+03:00",
    "id": "c3a9d32090",
    "image": "https://cdn-s3.pttavm.com/pimages/592/140/265/d3ca4880-fa6d-40e2-b45b-fd8808f9dddf.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -10462,12 +10462,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:18+03:00",
+   "home_ts": "2026-12-21T12:45:14+03:00",
    "id": "d2bb290969",
    "in_stock": true,
    "last_alert_price": 490.0,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -10638,11 +10638,11 @@
      "zaman": "2026-12-20T18:16+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:41+03:00",
+   "home_ts": "2026-12-21T12:45:19+03:00",
    "id": "d85c73b48f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -12078,7 +12078,7 @@
    "image": "https://image03.idefix.com/resize/1200/0/product/29210208/feles-kedi-kumu-100-tozsuz-10-lt-6a759a8cdb2bd.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:45+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -12150,13 +12150,13 @@
      "zaman": "2026-12-21T09:40+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:36+03:00",
+   "home_ts": "2026-12-21T12:45:22+03:00",
    "id": "fd53dfc64f",
    "image": "http://www.bizdehesapli.com/urun/3209/910-007562_5.png",
    "in_stock": true,
    "last_alert_price": 6268.0,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:46+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -12259,9 +12259,9 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2026-12-21T12:45:54+03:00",
+  "son_hatasiz_tur": "2026-12-21T12:46:28+03:00",
   "son_komut": "check",
-  "son_tur": "2026-12-21T12:45:54+03:00",
+  "son_tur": "2026-12-21T12:46:28+03:00",
   "son_tur_hatalari": [],
   "sure_sn": 1
  },
