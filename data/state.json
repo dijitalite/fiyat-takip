@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T07:33:39+03:00",
+ "ev_ajan_son": "2026-12-21T07:35:01+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1874,7 +1874,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T07:34+03:00",
+ "last_check": "2026-12-21T07:35+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2342,12 +2342,12 @@
      "zaman": "2026-12-20T14:51+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:15:10+03:00",
+   "home_ts": "2026-12-21T07:34:35+03:00",
    "id": "0a6c5e8f84",
    "image": "https://img.pzrmcdn.com/mnresize/512/512/asset/icons/pwa.png",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
+   "last_seen": "2026-12-21T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2832,12 +2832,37 @@
   },
   "1ac24a0541": {
    "added": "2026-12-21T07:31+03:00",
+   "cand_count": 1,
+   "cand_price": 1100.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1100.0,
+     "stokta": true,
+     "zaman": "2026-12-21T07:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-21T07:33:51+03:00",
    "id": "1ac24a0541",
+   "image": "https://image03.idefix.com/resize/1200/0/product/29210196/feles-100-tozsuz-kedi-kumu-20-litre-6a759a8a91401.jpg",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "ürün adı sözcükleri başlıkta eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1100.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "~FELES TOZSUZ KEDI KUMU",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Feles %100 Tozsuz Kedi Kumu 20 Litre",
    "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196"
   },
   "1b98b0f2ac": {
@@ -5413,13 +5438,13 @@
      "zaman": "2026-12-20T20:30+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:15:20+03:00",
+   "home_ts": "2026-12-21T07:34:44+03:00",
    "id": "58927545f4",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
-   "match": "model kodu eşleşti",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
     {
@@ -5438,9 +5463,9 @@
   },
   "5aafe210d7": {
    "added": "2026-12-13T18:03+03:00",
-   "cand_count": 1,
-   "cand_price": 3449.0,
-   "confirmed_price": 3399.71,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 3449.0,
    "confirmed_seller": "öne çıkan satıcı",
    "fail_count": 0,
    "hist_last": {
@@ -5450,12 +5475,12 @@
      "zaman": "2026-12-21T06:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:15:42+03:00",
+   "home_ts": "2026-12-21T07:35:01+03:00",
    "id": "5aafe210d7",
    "in_stock": true,
    "last_alert_price": 3295.0,
    "last_error": "",
-   "last_seen": "2026-12-21T06:18+03:00",
+   "last_seen": "2026-12-21T07:35+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6319,13 +6344,13 @@
      "zaman": "2026-12-20T19:42+03:00"
     }
    },
-   "home_ts": "2026-12-21T06:15:32+03:00",
+   "home_ts": "2026-12-21T07:34:53+03:00",
    "id": "7600c54cca",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T06:16+03:00",
-   "match": "model kodu eşleşti",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
     {
@@ -7598,12 +7623,37 @@
   },
   "97ea939338": {
    "added": "2026-12-21T07:31+03:00",
+   "cand_count": 1,
+   "cand_price": 995.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 995.0,
+     "stokta": true,
+     "zaman": "2026-12-21T07:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-21T07:33:58+03:00",
    "id": "97ea939338",
+   "image": "https://image03.idefix.com/resize/1200/0/product/21251481/aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-69aaedda9557a.jpg",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "ürün adı sözcükleri başlıkta eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 995.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "~FELES TOZSUZ KEDI KUMU",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Feles Aktif Karbonlu %100 Tozsuz Kedi Kumu 10 lt x 2 adet",
    "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481"
   },
   "9ac608dc14": {
@@ -9498,12 +9548,37 @@
   },
   "c2de89cf35": {
    "added": "2026-12-21T07:31+03:00",
+   "cand_count": 1,
+   "cand_price": 1100.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 1100.0,
+     "stokta": true,
+     "zaman": "2026-12-21T07:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-21T07:34:05+03:00",
    "id": "c2de89cf35",
+   "image": "https://image03.idefix.com/resize/1000/0/product/3382395/feles-100-tozsuz-kedi-kumu-10-10-20-lt-66bafbb13b8fc.jpg",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "ürün adı sözcükleri başlıkta eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 1100.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "~FELES TOZSUZ KEDI KUMU",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Feles %100 Tozsuz Kedi Kumu 10 10 20 Lt.",
    "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-10-10-20-lt-p-3382395"
   },
   "c340afd2d0": {
@@ -10644,12 +10719,37 @@
   },
   "dd0b3afaa7": {
    "added": "2026-12-21T07:30+03:00",
+   "cand_count": 1,
+   "cand_price": 880.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "PETCANLAR": {
+     "fiyat": 880.0,
+     "stokta": true,
+     "zaman": "2026-12-21T07:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-21T07:34:12+03:00",
    "id": "dd0b3afaa7",
+   "image": "https://cdn-s3.pttavm.com/pimages/592/140/898/8fea1cbd-8ba2-4216-a5a0-20e278684fe3.webp",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "ürün adı sözcükleri başlıkta eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 880.0,
+     "satici": "PETCANLAR",
+     "stokta": true
+    }
+   ],
    "product": "~FELES TOZSUZ KEDI KUMU",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "pttavm.com",
+   "title": "Feles Aktif Karbon Kedi Kumu %100 Tozsuz 10 Litre",
    "url": "https://www.pttavm.com/feles-aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-1408985043"
   },
   "dd125d4097": {
@@ -10996,12 +11096,36 @@
   },
   "ea3270f242": {
    "added": "2026-12-21T07:30+03:00",
+   "cand_count": 1,
+   "cand_price": 549.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 549.0,
+     "stokta": true,
+     "zaman": "2026-12-21T07:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-21T07:34:20+03:00",
    "id": "ea3270f242",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "ürün adı sözcükleri başlıkta eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 549.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "~FELES TOZSUZ KEDI KUMU",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "amazon.com.tr",
+   "title": "Feles Kedi Kumu,%100 Tozsuz, 10 Lt : Amazon.com.tr: Evcil Hayvan Ürünleri",
    "url": "https://www.amazon.com.tr/Feles-Kedi-Kumu-100-Tozsuz/dp/B0HR9RWP6C"
   },
   "eab0c61d15": {
@@ -11817,12 +11941,37 @@
   },
   "fd2ed0a577": {
    "added": "2026-12-21T07:31+03:00",
+   "cand_count": 1,
+   "cand_price": 549.0,
    "ev": true,
+   "fail_count": 0,
+   "hist_last": {
+    "-": {
+     "fiyat": 549.0,
+     "stokta": true,
+     "zaman": "2026-12-21T07:35+03:00"
+    }
+   },
+   "home_ts": "2026-12-21T07:34:27+03:00",
    "id": "fd2ed0a577",
+   "image": "https://image03.idefix.com/resize/1200/0/product/29210208/feles-kedi-kumu-100-tozsuz-10-lt-6a759a8cdb2bd.jpg",
+   "in_stock": true,
+   "last_error": "",
+   "last_seen": "2026-12-21T07:35+03:00",
+   "match": "ürün adı sözcükleri başlıkta eşleşti",
+   "mismatch": false,
+   "offers": [
+    {
+     "fiyat": 549.0,
+     "satici": "",
+     "stokta": true
+    }
+   ],
    "product": "~FELES TOZSUZ KEDI KUMU",
    "source": "pazaryeri arama",
    "status": "approved",
    "store": "idefix.com",
+   "title": "Feles Kedi Kumu %100 Tozsuz 10 Lt",
    "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208"
   },
   "fd4afb17d0": {

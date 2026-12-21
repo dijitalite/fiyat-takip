@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T07:34+03:00",
+ "guncelleme": "2026-12-21T07:35+03:00",
  "urunler": [
   {
    "kod": "MSM6M974",
@@ -283,7 +283,7 @@
      "satici": "öne çıkan satıcı",
      "fiyat": 3449.0,
      "stokta": true,
-     "son": "2026-12-21T06:18+03:00",
+     "son": "2026-12-21T07:35+03:00",
      "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -593,7 +593,7 @@
      "satici": "",
      "fiyat": 6146.0,
      "stokta": true,
-     "son": "2026-12-21T06:16+03:00",
+     "son": "2026-12-21T07:35+03:00",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=nefesbilgisayar",
      "durum": "izleniyor",
      "en_ucuz": true,
@@ -689,7 +689,7 @@
      "satici": "",
      "fiyat": 6827.83,
      "stokta": true,
-     "son": "2026-12-21T06:16+03:00",
+     "son": "2026-12-21T07:35+03:00",
      "url": "https://www.pazarama.com/logitech-mx-master-4-kablosuz-mouse-siyah-910-007562-p-5099206133082",
      "durum": "izleniyor",
      "en_ucuz": false,
@@ -1108,7 +1108,7 @@
    "hedef": null,
    "en_dusuk": 490.0,
    "en_dusuk_magaza": "amazon.com.tr",
-   "resim": "https://cdn-s3.pttavm.com/pimages/592/140/265/40c04cf0-6301-4469-8328-d83fd8ec18a2.webp",
+   "resim": "https://image03.idefix.com/resize/1200/0/product/29210196/feles-100-tozsuz-kedi-kumu-20-litre-6a759a8a91401.jpg",
    "durum": "var",
    "uyari": "",
    "gecmis": {
@@ -1165,6 +1165,18 @@
      "fark": 10.2
     },
     {
+     "magaza": "idefix.com",
+     "satici": "",
+     "fiyat": 549.0,
+     "stokta": true,
+     "son": "2026-12-21T07:35+03:00",
+     "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
+     "durum": "izleniyor",
+     "en_ucuz": false,
+     "onceki": null,
+     "fark": 12.0
+    },
+    {
      "magaza": "n11.com",
      "satici": "",
      "fiyat": 653.64,
@@ -1187,18 +1199,6 @@
      "en_ucuz": false,
      "onceki": null,
      "fark": 33.8
-    },
-    {
-     "magaza": "idefix.com",
-     "satici": "",
-     "fiyat": null,
-     "stokta": null,
-     "son": "",
-     "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196",
-     "durum": "ev cihazı bekleniyor",
-     "en_ucuz": false,
-     "onceki": null,
-     "fark": null
     }
    ]
   }

@@ -1,42 +1,6 @@
 {
  "gorevler": [
   {
-   "id": "1ac24a0541",
-   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "97ea939338",
-   "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "c2de89cf35",
-   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-10-10-20-lt-p-3382395",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "idefix.com"
-  },
-  {
-   "id": "dd0b3afaa7",
-   "url": "https://www.pttavm.com/feles-aktif-karbon-kedi-kumu-100-tozsuz-10-litre-p-1408985043",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "pttavm.com"
-  },
-  {
-   "id": "ea3270f242",
-   "url": "https://www.amazon.com.tr/Feles-Kedi-Kumu-100-Tozsuz/dp/B0HR9RWP6C",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "amazon.com.tr"
-  },
-  {
-   "id": "fd2ed0a577",
-   "url": "https://www.idefix.com/feles-kedi-kumu-100-tozsuz-10-lt-p-29210208",
-   "urun": "~FELES TOZSUZ KEDI KUMU",
-   "magaza": "idefix.com"
-  },
-  {
    "id": "yon|5a43aa9eba",
    "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
    "urun": "55OLED810",
@@ -229,14 +193,14 @@
    "magaza": "n11.com"
   },
   {
-   "id": "5aafe210d7",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
+   "id": "9af3de1141",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
    "urun": "A700W-1ADF",
    "magaza": "hepsiburada.com"
   },
   {
-   "id": "9af3de1141",
-   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-pm-HB00000QLE4S",
+   "id": "5aafe210d7",
+   "url": "https://www.hepsiburada.com/casio-a700w-1adf-unisex-kol-saati-p-HBV00000QLE4T",
    "urun": "A700W-1ADF",
    "magaza": "hepsiburada.com"
   },
@@ -269,6 +233,18 @@
    "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat",
    "urun": "MLE.41910.LBV",
    "magaza": "n11.com"
+  },
+  {
+   "id": "1ac24a0541",
+   "url": "https://www.idefix.com/feles-100-tozsuz-kedi-kumu-20-litre-p-29210196",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "idefix.com"
+  },
+  {
+   "id": "97ea939338",
+   "url": "https://www.idefix.com/feles-aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-p-21251481",
+   "urun": "~FELES TOZSUZ KEDI KUMU",
+   "magaza": "idefix.com"
   },
   {
    "id": "1f87f4fd03",
