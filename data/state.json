@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T08:32:11+03:00",
+ "ev_ajan_son": "2026-12-21T08:33:38+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1874,7 +1874,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T08:32+03:00",
+ "last_check": "2026-12-21T08:34+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -3000,8 +3000,8 @@
   "1f87f4fd03": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 15,
-   "home_ts": "2026-12-21T07:35:58+03:00",
+   "fail_count": 16,
+   "home_ts": "2026-12-21T08:32:30+03:00",
    "id": "1f87f4fd03",
    "last_error": "fiyat bulunamadı",
    "product": "T151.422.11.351.00",
@@ -3157,12 +3157,12 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T07:36:43+03:00",
+   "home_ts": "2026-12-21T08:33:13+03:00",
    "id": "21b3a3059f",
    "image": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/52411/uploads/urunresimleri/buyuk/tissot-t1514221135100-45-ec5.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -3236,12 +3236,12 @@
      "zaman": "2026-12-21T03:58+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:36:52+03:00",
+   "home_ts": "2026-12-21T08:33:22+03:00",
    "id": "26876c932d",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3300,13 +3300,13 @@
      "zaman": "2026-12-20T18:09+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:07+03:00",
+   "home_ts": "2026-12-21T08:33:38+03:00",
    "id": "2799314dc3",
    "image": "https://cdn-s3.pttavm.com/pimages/592/144/027/b07da134-369f-4b16-afda-5bd89bab9a67.webp",
    "in_stock": true,
    "last_alert_price": 9107.08,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3388,12 +3388,12 @@
      "zaman": "2026-12-21T03:58+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:36:35+03:00",
+   "home_ts": "2026-12-21T08:33:04+03:00",
    "id": "2a09763820",
    "in_stock": true,
    "last_alert_price": 7998.0,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7217,12 +7217,12 @@
      "zaman": "2026-12-21T02:41+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:37:00+03:00",
+   "home_ts": "2026-12-21T08:33:31+03:00",
    "id": "8f69d591cc",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:38+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7627,8 +7627,10 @@
   },
   "97ea939338": {
    "added": "2026-12-21T07:31+03:00",
-   "cand_count": 1,
-   "cand_price": 995.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 995.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -7638,12 +7640,12 @@
      "zaman": "2026-12-21T07:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:33:58+03:00",
+   "home_ts": "2026-12-21T08:32:21+03:00",
    "id": "97ea939338",
    "image": "https://image03.idefix.com/resize/1200/0/product/21251481/aktif-karbonlu-100-tozsuz-kedi-kumu-10-lt-x-2-adet-69aaedda9557a.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:35+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -7800,13 +7802,13 @@
      "zaman": "2026-12-20T14:56+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:36:09+03:00",
+   "home_ts": "2026-12-21T08:32:39+03:00",
    "id": "9d2e747509",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_alert_price": 2866.71,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -8015,11 +8017,11 @@
      "zaman": "2026-12-21T06:19+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:36:25+03:00",
+   "home_ts": "2026-12-21T08:32:56+03:00",
    "id": "a646d4dd10",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -8991,12 +8993,12 @@
      "zaman": "2026-12-20T14:56+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:36:17+03:00",
+   "home_ts": "2026-12-21T08:32:48+03:00",
    "id": "b0a6d1290d",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:34+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
