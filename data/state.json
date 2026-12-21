@@ -86,7 +86,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T12:13:12+03:00",
+ "ev_ajan_son": "2026-12-21T12:13:54+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1893,7 +1893,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T12:13+03:00",
+ "last_check": "2026-12-21T12:14+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2292,11 +2292,11 @@
      "zaman": "2026-12-20T15:11+03:00"
     }
    },
-   "home_ts": "2026-12-21T11:11:52+03:00",
+   "home_ts": "2026-12-21T12:13:16+03:00",
    "id": "08a4944b89",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:12+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -5453,12 +5453,12 @@
      "zaman": "2026-12-21T10:12+03:00"
     }
    },
-   "home_ts": "2026-12-21T11:18:19+03:00",
+   "home_ts": "2026-12-21T12:13:12+03:00",
    "id": "576b96e226",
    "image": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T11:19+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -6126,12 +6126,12 @@
      "zaman": "2026-12-21T07:34+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:05+03:00",
+   "home_ts": "2026-12-21T12:13:54+03:00",
    "id": "6c2bf5e043",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -6296,11 +6296,11 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:59+03:00",
+   "home_ts": "2026-12-21T12:13:50+03:00",
    "id": "73dcc6fd98",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -9357,12 +9357,12 @@
      "zaman": "2026-12-21T07:32+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:59+03:00",
+   "home_ts": "2026-12-21T12:13:50+03:00",
    "id": "b5a28a8cd3",
    "image": "https://cdn.dsmcdn.com/ty1274/product/media/images/prod/SPM/PIM/20240424/16/dc8bb015-54a5-3a45-afbb-d0c5e8f7dd14/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -9662,12 +9662,12 @@
      "zaman": "2026-12-21T07:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:13:01+03:00",
+   "home_ts": "2026-12-21T12:13:53+03:00",
    "id": "c2de89cf35",
    "image": "https://image03.idefix.com/resize/1000/0/product/3382395/feles-100-tozsuz-kedi-kumu-10-10-20-lt-66bafbb13b8fc.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -10845,12 +10845,12 @@
      "zaman": "2026-12-21T07:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T12:12:58+03:00",
+   "home_ts": "2026-12-21T12:13:47+03:00",
    "id": "dd0b3afaa7",
    "image": "https://cdn-s3.pttavm.com/pimages/592/140/898/8fea1cbd-8ba2-4216-a5a0-20e278684fe3.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T12:13+03:00",
+   "last_seen": "2026-12-21T12:14+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -12259,11 +12259,11 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2026-12-21T12:13:41+03:00",
+  "son_hatasiz_tur": "2026-12-21T12:14:13+03:00",
   "son_komut": "check",
-  "son_tur": "2026-12-21T12:13:41+03:00",
+  "son_tur": "2026-12-21T12:14:13+03:00",
   "son_tur_hatalari": [],
-  "sure_sn": 1
+  "sure_sn": 0
  },
  "search_usage": {
   "count": 0,
@@ -12333,7 +12333,10 @@
   "yon|8dc942a17b": "2026-12-21T12:06:27+03:00",
   "yon|957581d5da": "2026-12-21T12:07:09+03:00",
   "yon|9fd23f2c31": "2026-12-21T12:07:50+03:00",
-  "yon|a1f2439dff": "2026-12-21T12:08:31+03:00"
+  "yon|a1f2439dff": "2026-12-21T12:08:31+03:00",
+  "yon|a64e648b6a": "2026-12-21T12:13:45+03:00",
+  "yon|b88c82944b": "2026-12-21T12:13:47+03:00",
+  "yon|bc011d0ca7": "2026-12-21T12:13:51+03:00"
  },
  "yon_gorevleri": {
   "yon|045905e38a": {
