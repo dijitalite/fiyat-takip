@@ -14,9 +14,13 @@ import java.util.regex.Pattern
 object Metin {
 
     // ------------------------------------------------------------------ düzenli ifadeler
-    // Python 3'te \s, \d, \w Unicode'a göre çalışır; aynısı için UNICODE_CHARACTER_CLASS.
-    const val U = Pattern.UNICODE_CHARACTER_CLASS
-    const val I = Pattern.CASE_INSENSITIVE or Pattern.UNICODE_CASE
+    // Python 3'te \s, \d, \w Unicode'a göre çalışır. Android'in düzenli ifade motoru (ICU) bunu zaten
+    // böyle yapar ve UNICODE_CHARACTER_CLASS bayrağını KABUL ETMEZ (hata fırlatır); bilgisayardaki Java'da
+    // (sınamalarda) aynı davranış için bayrak gerekir.
+    val ANDROID: Boolean = (System.getProperty("java.vm.name") ?: "").contains("Dalvik", ignoreCase = true) ||
+        (System.getProperty("java.vendor") ?: "").contains("Android", ignoreCase = true)
+    val U: Int = if (ANDROID) 0 else Pattern.UNICODE_CHARACTER_CLASS
+    val I: Int = if (ANDROID) Pattern.CASE_INSENSITIVE else (Pattern.CASE_INSENSITIVE or Pattern.UNICODE_CASE)
     const val S = Pattern.DOTALL
 
     fun rx(p: String, bayrak: Int = 0): Pattern = Pattern.compile(p, U or bayrak)

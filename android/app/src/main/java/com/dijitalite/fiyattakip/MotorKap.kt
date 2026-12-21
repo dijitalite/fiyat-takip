@@ -36,7 +36,11 @@ object MotorKap {
     fun calistir(ctx: Context, isle: (Motor) -> Unit) {
         val c = ctx.applicationContext
         is_.execute {
-            try { isle(hazirla(c)) } catch (e: Throwable) { TakipServisi.kayit("Motor hatası: ${e.javaClass.simpleName}: ${e.message}") }
+            try { isle(hazirla(c)) } catch (e: Throwable) {
+                val neden = generateSequence(e.cause) { it.cause }.lastOrNull()
+                TakipServisi.kayit("Motor hatası: ${e.javaClass.simpleName}: ${e.message}" +
+                    (neden?.let { " · neden: ${it.javaClass.simpleName}: ${it.message}" } ?: ""))
+            }
         }
     }
 
