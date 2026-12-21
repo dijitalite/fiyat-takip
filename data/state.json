@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T05:09:19+03:00",
+ "ev_ajan_son": "2026-12-21T05:11:09+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-21T05:10+03:00",
+ "last_check": "2026-12-21T05:12+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -9213,8 +9213,8 @@
   "c864af3af8": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 10,
-   "home_ts": "2026-12-21T03:57:44+03:00",
+   "fail_count": 11,
+   "home_ts": "2026-12-21T05:09:31+03:00",
    "id": "c864af3af8",
    "last_error": "fiyat bulunamadı",
    "product": "55OLED810",
@@ -9306,12 +9306,12 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T03:57:51+03:00",
+   "home_ts": "2026-12-21T05:09:38+03:00",
    "id": "c9a3a05ba9",
    "image": "https://be.edipsaat.com/media/catalog/product/cache/34e5c7d0782f54562d19a9a577645e65/i/m/img-p-1-2-2-0-8-12208.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "ürün satışta değil ('gelince haber ver')",
    "mismatch": false,
    "offers": [],
@@ -9756,11 +9756,11 @@
      "zaman": "2026-12-20T18:16+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:57:58+03:00",
+   "home_ts": "2026-12-21T05:09:45+03:00",
    "id": "d85c73b48f",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -9819,11 +9819,11 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T03:58:05+03:00",
+   "home_ts": "2026-12-21T05:09:51+03:00",
    "id": "da0a912948",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -9840,11 +9840,11 @@
    "cand_price": null,
    "confirmed_price": null,
    "ev": true,
-   "fail_count": 0,
-   "home_ts": "2026-12-21T03:58:12+03:00",
+   "fail_count": 1,
+   "home_ts": "2026-12-21T05:10:28+03:00",
    "id": "da9b0a5886",
    "in_stock": false,
-   "last_error": "",
+   "last_error": "fiyat bulunamadı",
    "last_seen": "2026-12-21T03:59+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
@@ -10072,12 +10072,12 @@
      "zaman": "2026-12-20T18:16+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:58:22+03:00",
+   "home_ts": "2026-12-21T05:10:36+03:00",
    "id": "e343b736d4",
    "image": "https://www.ucuzbudur.com/include/resize.php?path=images/urunler/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse-resim-345838.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -10110,12 +10110,12 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:58:31+03:00",
+   "home_ts": "2026-12-21T05:10:45+03:00",
    "id": "e3de7d02a5",
    "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/780177979/780177979_0_MC/675f6f7287c9426587e10cf88c3f9de1.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "ürün satışta değil (fiyat gösterilmiyor)",
    "mismatch": false,
    "offers": [],
@@ -10178,12 +10178,12 @@
      "zaman": "2026-12-20T15:08+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:58:40+03:00",
+   "home_ts": "2026-12-21T05:10:53+03:00",
    "id": "e6524a726d",
    "image": "https://samiwatches.com/wp-content/uploads/2026/01/T151.422.11.351.00-scaled.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -10457,12 +10457,12 @@
      "zaman": "2026-12-20T11:08+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:58:48+03:00",
+   "home_ts": "2026-12-21T05:11:02+03:00",
    "id": "edf6f49b14",
    "image": "https://cdn.dsmcdn.com/ty1816/prod/QC_PREP/20260123/12/0e74bc1f-c79a-3fdf-b9f0-ea6bb7bbb2f3/1_org_zoom.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -10637,12 +10637,12 @@
      "zaman": "2026-12-20T15:08+03:00"
     }
    },
-   "home_ts": "2026-12-21T03:58:55+03:00",
+   "home_ts": "2026-12-21T05:11:09+03:00",
    "id": "f32f464461",
    "image": "https://media3.bsh-group.com/Product_Shots/27409733_BSH-EN_BO_FP_U14_MSM6M974_General_SecImg-01_plain_3200x1800px_def.webp",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T03:59+03:00",
+   "last_seen": "2026-12-21T05:12+03:00",
    "match": "barkod eşleşti",
    "mismatch": false,
    "offers": [
