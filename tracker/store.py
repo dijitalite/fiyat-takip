@@ -23,11 +23,37 @@ def listing_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:10]
 
 
+def _from_git_history(path: str) -> dict | None:
+    """state.json bozuksa depo geçmişindeki son sağlam sürümü bulur."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "log", "-n", "30", "--format=%H", "--", path],
+                             capture_output=True, text=True, timeout=30).stdout.split()
+        for h in out:
+            r = subprocess.run(["git", "show", f"{h}:{path}"], capture_output=True, text=True, timeout=30)
+            try:
+                st = json.loads(r.stdout)
+            except ValueError:
+                continue
+            if isinstance(st, dict):
+                print(f"[uyarı] state.json bozuktu, {h[:7]} sürümünden devam ediliyor")
+                return st
+    except Exception as e:
+        print(f"[uyarı] depo geçmişi okunamadı: {e}")
+    return None
+
+
 def load_state() -> dict:
+    """Durumu okur. state.json bozuksa depo geçmişindeki son sağlam sürüm, o da yoksa boş durum kullanılır."""
+    st = {}
     if os.path.exists(STATE_PATH):
-        with open(STATE_PATH, encoding="utf-8") as f:
-            st = json.load(f)
-    else:
+        try:
+            with open(STATE_PATH, encoding="utf-8") as f:
+                st = json.load(f)
+        except Exception as e:
+            print(f"[uyarı] state.json okunamadı: {e}")
+            st = _from_git_history(STATE_PATH) or {}
+    if not isinstance(st, dict):
         st = {}
     st.setdefault("listings", {})
     st.setdefault("tg_offset", 0)
@@ -41,7 +67,7 @@ def save_state(st: dict) -> None:
     os.makedirs(DATA_DIR, exist_ok=True)
     tmp = STATE_PATH + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(st, f, ensure_ascii=False, indent=1, sort_keys=True)
+        json.dump(st, f, ensure_ascii=False, indent=1, sort_keys=True, default=str)
     os.replace(tmp, STATE_PATH)
 
 

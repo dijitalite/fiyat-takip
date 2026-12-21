@@ -27,6 +27,7 @@ from .discover import find_candidate_urls
 from . import akakce
 from .okuma import best_offer, make_pass, error_pass
 from .prices import clean_url, domain_of, norm_code
+from .guvenlik import HATALAR, korumali
 from .store import append_history, listing_id, load_state, now_tr, save_state
 
 DISCOVER_EVERY_H = 48
@@ -60,6 +61,7 @@ def load_config(path="products.yaml", urun_yolu="urunler.json"):
         cfg = yaml.safe_load(f) or {}
     urunler = cfg.get("urunler") or []
     if _os.path.exists(urun_yolu):
+        # Dosya bozuksa (ör. yarım yazılmış) hata fırlatır; main() son geçerli listeyle devam eder
         with open(urun_yolu, encoding="utf-8") as f:
             urunler = (_json.load(f) or {}).get("urunler") or []
     products = {}
@@ -157,22 +159,23 @@ def process_updates(st, products) -> bool:
     """Komutları işler. /tara istendiyse True döner."""
     want_discover = False
     for u in tg.get_updates(st["tg_offset"]):
-        st["tg_offset"] = u["update_id"] + 1
-        if not tg.is_owner(u) or "message" not in u:
-            continue
-        text = (u["message"].get("text") or "").strip().lower()
-        if text.startswith("/durum"):
-            send_summary(st, products, title="📊 Güncel durum")
-        elif text.startswith("/tara"):
-            tg.send("🔎 Yeni mağaza taraması bu çalıştırmada yapılacak.", silent=True)
-            want_discover = True
-        elif text.startswith(("/yardim", "/start", "/help")):
-            tg.send(
-                "<b>Komutlar</b>\n/durum — her ürünün en düşük fiyatı\n"
-                "/tara — yeni mağaza taramasını hemen başlat\n\n"
-                "Ürün ekleme, hedef ve hariç tutma işlemleri masaüstü panelden yapılır.\n"
-                "Komutlar en geç 15 dakika içinde işlenir."
-            )
+        with korumali("telegram komutu"):
+            st["tg_offset"] = u["update_id"] + 1
+            if not tg.is_owner(u) or "message" not in u:
+                continue
+            text = (u["message"].get("text") or "").strip().lower()
+            if text.startswith("/durum"):
+                send_summary(st, products, title="📊 Güncel durum")
+            elif text.startswith("/tara"):
+                tg.send("🔎 Yeni mağaza taraması bu çalıştırmada yapılacak.", silent=True)
+                want_discover = True
+            elif text.startswith(("/yardim", "/start", "/help")):
+                tg.send(
+                    "<b>Komutlar</b>\n/durum — her ürünün en düşük fiyatı\n"
+                    "/tara — yeni mağaza taramasını hemen başlat\n\n"
+                    "Ürün ekleme, hedef ve hariç tutma işlemleri masaüstü panelden yapılır.\n"
+                    "Komutlar en geç 15 dakika içinde işlenir."
+                )
     return want_discover
 
 
@@ -357,7 +360,39 @@ def send_event(st, l, p, ev, med):
                      "Satıcıyı, varyantı ve stok durumunu kontrol et.")
     lines.append("Tüm mağazalarda en düşük: " + best_line(st, l["product"]))
     lines.append(f'<a href="{esc(l["url"])}">Ürüne git</a>')
-    tg.send("\n".join(lines))
+    return deliver(st, "\n".join(lines))
+
+
+PENDING_MAX_H = 48
+
+
+def deliver(st, text: str) -> bool:
+    """Uyarıyı gönderir. Telegram'a ulaşılamazsa uyarı kuyruğa alınır ve sonraki turlarda yeniden
+    denenir; böylece bir ağ kesintisi yüzünden fiyat uyarısı kaybolmaz."""
+    if tg.send(text):
+        return True
+    if tg.enabled():
+        st.setdefault("bekleyen_uyarilar", []).append({"ts": now_tr().isoformat(timespec="minutes"),
+                                                        "metin": text})
+        print("uyarı gönderilemedi, kuyruğa alındı (sonraki turda yeniden denenecek)")
+    return False
+
+
+def flush_pending(st) -> None:
+    """Önceki turlarda gönderilemeyen uyarıları yeniden gönderir (48 saatten eskileri atılır)."""
+    queue = st.get("bekleyen_uyarilar") or []
+    if not queue:
+        return
+    keep = []
+    for item in queue:
+        with korumali("bekleyen uyarı"):
+            age = (now_tr() - datetime.fromisoformat(item["ts"])).total_seconds() / 3600
+            if age > PENDING_MAX_H:
+                print(f"bekleyen uyarı çok eski, atıldı ({item['ts']})")
+                continue
+            if not tg.send(f"⏱ <i>Gecikmeli uyarı ({item['ts'][11:16]})</i>\n" + item["metin"]):
+                keep.append(item)
+    st["bekleyen_uyarilar"] = keep
 
 
 def load_home() -> dict:
@@ -683,18 +718,19 @@ def process_seller_links(st, products, readings: dict) -> int:
     """Pazaryeri ürün sayfalarındaki diğer satıcıları ayrı ilan olarak takibe alır."""
     added = 0
     for lid, r in readings.items():
-        l = st["listings"].get(lid)
-        if not l or l.get("status") != "approved" or l["product"] not in products:
-            continue
-        raw = (r.get("passes") or [{}])[0].get("raw") or {}
-        for url, name in seller_links(raw, l):
-            nid = listing_id(url)
-            if nid in st["listings"] or is_excluded(products[l["product"]], url):
+        with korumali(f"diğer satıcı {lid}"):
+            l = st["listings"].get(lid)
+            if not l or l.get("status") != "approved" or l["product"] not in products:
                 continue
-            st["listings"][nid] = {"id": nid, "product": l["product"], "url": url, "store": l["store"],
-                                   "status": "approved", "source": "diğer satıcı", "ev": True,
-                                   "satici_adi": name, "added": now_tr().isoformat(timespec="minutes")}
-            added += 1
+            raw = (r.get("passes") or [{}])[0].get("raw") or {}
+            for url, name in seller_links(raw, l):
+                nid = listing_id(url)
+                if nid in st["listings"] or is_excluded(products[l["product"]], url):
+                    continue
+                st["listings"][nid] = {"id": nid, "product": l["product"], "url": url, "store": l["store"],
+                                       "status": "approved", "source": "diğer satıcı", "ev": True,
+                                       "satici_adi": name, "added": now_tr().isoformat(timespec="minutes")}
+                added += 1
     return added
 
 
@@ -772,61 +808,62 @@ def process_sources(st, products, readings: dict) -> int:
     added = 0
     done = st.setdefault("kaynak_islenen", {})
     for rid, r in readings.items():
-        if rid.startswith("gorsel|"):
-            if r.get("ts", "") > done.get(rid, ""):
-                done[rid] = r["ts"]
-                img = image_of((r.get("passes") or [{}])[0].get("raw") or {})
-                if img:
-                    st.setdefault("resimler", {})[rid.split("|", 1)[1]] = img
-            continue
-        if not rid.startswith(("kara|", "kaysf|", "yon|")) or r.get("ts", "") <= done.get(rid, ""):
-            continue
-        raw = (r.get("passes") or [{}])[0].get("raw") or {}
-        if raw.get("hata"):
-            continue
-        done[rid] = r["ts"]
-        if rid.startswith("kara|"):
-            _, code, site = rid.split("|", 2)
-            rx = _re.compile(KAYNAK_SITELERI[site][1])
-            hits = [u.split("?")[0] for u in _ddg_targets(raw) if rx.search(u.split("?")[0])
-                    and code_regex(code).search(u.upper().replace("-", " "))]
-            if hits:
-                st.setdefault("kaynak_sayfa", {}).setdefault(code, {})[site] = hits[0]
-                print(f"kaynak sayfası bulundu {code} {site}: {hits[0]}")
-            continue
-        if rid.startswith("kaysf|"):
-            _, code, site = rid.split("|", 2)
-            st.setdefault("kaynak_sayfa_okundu", {})[f"{code}|{site}"] = r["ts"]
-            st.setdefault("kaynak_ham", {})[f"{code}|{site}"] = {"git": raw.get("git") or [],
-                                                                "text": (raw.get("text") or "")[:6000]}
-            for g in raw.get("git") or []:
-                cand = [g.get("a", "")] + [v for k, v in (g.get("at") or {}).items()
-                                           if k in ("href", "data-url", "data-href", "data-link")]
-                for c in cand:
-                    if c.startswith("http") and not c.startswith(("https://www.cimri.com/#", "https://www.epey.com/#")):
-                        tid = "yon|" + listing_id(c)
-                        st.setdefault("yon_gorevleri", {}).setdefault(
-                            tid, {"link": c, "urun": code, "magaza": site, "satici": g.get("kap", "")[:60]})
-                        break
-            continue
-        # yon|: telefon yönlendirmeyi izledi; raw.url mağazanın sayfası
-        t = (st.get("yon_gorevleri") or {}).pop(rid, None)
-        final = raw.get("url") or ""
-        if not t or not final.startswith("http") or _is_aggregator(final):
-            continue
-        url = keep_seller(final)
-        code = t["urun"]
-        if code not in products or is_excluded(products[code], url):
-            continue
-        lid = listing_id(url)
-        st.setdefault("kaynak", {}).setdefault(code, {}).setdefault("cozulen", {})[t["link"]] = url
-        if lid in st["listings"]:
-            continue
-        st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
-                               "status": "approved", "source": "kaynak sitesi", "satici_adi": t.get("satici", ""),
-                               "added": now_tr().isoformat(timespec="minutes")}
-        added += 1
-        print(f"kaynaktan yeni mağaza sayfası: {t['magaza']} {t.get('satici','')} -> {url}")
+        with korumali(f"kaynak okuması {rid}"):
+            if rid.startswith("gorsel|"):
+                if r.get("ts", "") > done.get(rid, ""):
+                    done[rid] = r["ts"]
+                    img = image_of((r.get("passes") or [{}])[0].get("raw") or {})
+                    if img:
+                        st.setdefault("resimler", {})[rid.split("|", 1)[1]] = img
+                continue
+            if not rid.startswith(("kara|", "kaysf|", "yon|")) or r.get("ts", "") <= done.get(rid, ""):
+                continue
+            raw = (r.get("passes") or [{}])[0].get("raw") or {}
+            if raw.get("hata"):
+                continue
+            done[rid] = r["ts"]
+            if rid.startswith("kara|"):
+                _, code, site = rid.split("|", 2)
+                rx = _re.compile(KAYNAK_SITELERI[site][1])
+                hits = [u.split("?")[0] for u in _ddg_targets(raw) if rx.search(u.split("?")[0])
+                        and code_regex(code).search(u.upper().replace("-", " "))]
+                if hits:
+                    st.setdefault("kaynak_sayfa", {}).setdefault(code, {})[site] = hits[0]
+                    print(f"kaynak sayfası bulundu {code} {site}: {hits[0]}")
+                continue
+            if rid.startswith("kaysf|"):
+                _, code, site = rid.split("|", 2)
+                st.setdefault("kaynak_sayfa_okundu", {})[f"{code}|{site}"] = r["ts"]
+                st.setdefault("kaynak_ham", {})[f"{code}|{site}"] = {"git": raw.get("git") or [],
+                                                                    "text": (raw.get("text") or "")[:6000]}
+                for g in raw.get("git") or []:
+                    cand = [g.get("a", "")] + [v for k, v in (g.get("at") or {}).items()
+                                               if k in ("href", "data-url", "data-href", "data-link")]
+                    for c in cand:
+                        if c.startswith("http") and not c.startswith(("https://www.cimri.com/#", "https://www.epey.com/#")):
+                            tid = "yon|" + listing_id(c)
+                            st.setdefault("yon_gorevleri", {}).setdefault(
+                                tid, {"link": c, "urun": code, "magaza": site, "satici": g.get("kap", "")[:60]})
+                            break
+                continue
+            # yon|: telefon yönlendirmeyi izledi; raw.url mağazanın sayfası
+            t = (st.get("yon_gorevleri") or {}).pop(rid, None)
+            final = raw.get("url") or ""
+            if not t or not final.startswith("http") or _is_aggregator(final):
+                continue
+            url = keep_seller(final)
+            code = t["urun"]
+            if code not in products or is_excluded(products[code], url):
+                continue
+            lid = listing_id(url)
+            st.setdefault("kaynak", {}).setdefault(code, {}).setdefault("cozulen", {})[t["link"]] = url
+            if lid in st["listings"]:
+                continue
+            st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
+                                   "status": "approved", "source": "kaynak sitesi", "satici_adi": t.get("satici", ""),
+                                   "added": now_tr().isoformat(timespec="minutes")}
+            added += 1
+            print(f"kaynaktan yeni mağaza sayfası: {t['magaza']} {t.get('satici','')} -> {url}")
     return added
 
 
@@ -835,40 +872,41 @@ def process_searches(st, products, readings: dict) -> int:
     added = 0
     finished = set()
     for rid, r in readings.items():
-        if not rid.startswith(("ara|", "aran|", "arak|", "web|", "bing|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
-            continue
-        st["ev_arama_islenen"][rid] = r["ts"]
-        if rid.startswith(("web|", "bing|")):
-            code, store = rid.split("|", 1)[1], "web"
-        else:
-            _, code, store = rid.split("|", 2)
-        if code not in products or (store not in PAZARYERLERI and store != "web"):
-            continue
-        raw = (r.get("passes") or [{}])[0].get("raw") or {}
-        if raw.get("hata") or "links" not in raw:
-            continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
-        finished.add(code)
-        if rid.startswith(("web|", "bing|")):
-            found = links_from_web(raw, products[code])
-            if not (st.get("gorsel_aday") or {}).get(code):
-                fa = links_from_web(raw, products[code], limit=1, foreign_ok=True)
-                if fa:
-                    st.setdefault("gorsel_aday", {})[code] = fa[0]
-        elif rid.startswith(("ara|", "arak|")):
-            found = links_from_search(raw, store, code)
-        else:
-            found = links_by_name(raw, store, products[code])
-        for url in found:
-            if is_excluded(products[code], url):
+        with korumali(f"arama okuması {rid}"):
+            if not rid.startswith(("ara|", "aran|", "arak|", "web|", "bing|")) or r.get("ts", "") <= st.setdefault("ev_arama_islenen", {}).get(rid, ""):
                 continue
-            lid = listing_id(url)
-            if lid in st["listings"]:
+            st["ev_arama_islenen"][rid] = r["ts"]
+            if rid.startswith(("web|", "bing|")):
+                code, store = rid.split("|", 1)[1], "web"
+            else:
+                _, code, store = rid.split("|", 2)
+            if code not in products or (store not in PAZARYERLERI and store != "web"):
                 continue
-            st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
-                                   "status": "approved", "ev": True,
-                                   "source": {"aran": "ad ile arama", "web": "web araması", "bing": "web araması"}.get(rid.split("|")[0], "pazaryeri arama"),
-                                   "added": now_tr().isoformat(timespec="minutes")}
-            added += 1
+            raw = (r.get("passes") or [{}])[0].get("raw") or {}
+            if raw.get("hata") or "links" not in raw:
+                continue  # bağlantı listesi yoksa (eski sürüm/hata) arama yapılmamış sayılır
+            finished.add(code)
+            if rid.startswith(("web|", "bing|")):
+                found = links_from_web(raw, products[code])
+                if not (st.get("gorsel_aday") or {}).get(code):
+                    fa = links_from_web(raw, products[code], limit=1, foreign_ok=True)
+                    if fa:
+                        st.setdefault("gorsel_aday", {})[code] = fa[0]
+            elif rid.startswith(("ara|", "arak|")):
+                found = links_from_search(raw, store, code)
+            else:
+                found = links_by_name(raw, store, products[code])
+            for url in found:
+                if is_excluded(products[code], url):
+                    continue
+                lid = listing_id(url)
+                if lid in st["listings"]:
+                    continue
+                st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
+                                       "status": "approved", "ev": True,
+                                       "source": {"aran": "ad ile arama", "web": "web araması", "bing": "web araması"}.get(rid.split("|")[0], "pazaryeri arama"),
+                                       "added": now_tr().isoformat(timespec="minutes")}
+                added += 1
     for code in finished:
         st.setdefault("ev_arama", {})[code] = now_tr().isoformat(timespec="minutes")
     return added
@@ -1087,66 +1125,69 @@ def run_akakce(st, products, cfg, history, events):
     now = now_tr()
     read = 0
     for code, p in products.items():
-        pages = p.get("akakce")
-        if isinstance(pages, str):
-            pages = [pages]
-        if not pages:
-            c = pages_cache.get(code) or {}
-            fresh = c.get("pages") and c.get("ts") and \
-                (now - datetime.fromisoformat(c["ts"])).total_seconds() < AKAKCE_FIND_EVERY_H * 3600
-            if not fresh:
-                try:
-                    c = {"ts": now.isoformat(timespec="minutes"),
-                         "pages": akakce.find_pages(code, sess, name=str(p.get("ad") or ""))}
-                except Exception as e:
-                    print(f"akakçe arama hatası {code}: {e}")
-                    c = {"ts": now.isoformat(timespec="minutes"), "pages": c.get("pages") or []}
-                pages_cache[code] = c
-            pages = c.get("pages") or []
-        seen = set()
-        for url in pages:
-            try:
-                status, page = akakce.fetch(url, sess)
-            except Exception as e:
-                print(f"akakçe okunamadı {url}: {e}")
-                continue
-            if status != 200:
-                print(f"akakçe HTTP {status}: {url}")
-                continue
-            parsed = akakce.parse_product(page)
-            offers = akakce.usable_offers(parsed["offers"], code, p.get("haric_kodlar"),
-                                          require_code=not akakce.page_is_exact(url, code))
-            print(f"akakçe {code}: {len(parsed['offers'])} ilan, {len(offers)} uygun ({url[-60:]})")
-            read += 1
-            for o in offers:
-                lid = akakce_listing_id(code, o["magaza"], o["satici"])
-                if lid in seen:  # aynı satıcının ikinci ilanı: ucuz olanı kalsın
-                    continue
-                same = [x for x in offers if x["magaza"] == o["magaza"] and x["satici"] == o["satici"]]
-                o = min(same, key=lambda x: (not x["stokta"], x["fiyat"]))
-                seen.add(lid)
-                l = st["listings"].get(lid)
-                if not l:
-                    l = st["listings"][lid] = {
-                        "id": lid, "product": code, "store": o["magaza"], "status": "approved",
-                        "source": "akakce", "added": now.isoformat(timespec="minutes"),
-                    }
-                l["url"] = o["link"]
-                l["akakce_sayfa"] = url
-                l["kaynak_guncelleme"] = o["guncelleme"]
-                if is_excluded(p, o["link"]) or l["status"] == "excluded":
-                    continue
-                ps = {"ok": True, "error": "", "title": o["baslik"][:150],
-                      "offers": [{"satici": o["satici"], "fiyat": o["fiyat"], "stokta": o["stokta"]}],
-                      "match_ok": True, "match_why": "akakçe ilanı, başlıkta tam model kodu", "currency_ok": True}
-                apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
-        # Bu okumada görünmeyen akakçe ilanları artık satışta sayılmaz
-        for l in st["listings"].values():
-            if l.get("source") == "akakce" and l["product"] == code and l["id"] not in seen and pages:
-                l["in_stock"] = False
-                l["cand_price"], l["cand_count"] = None, 0
-                if l.get("offers"):
-                    l["offers"] = [dict(o, stokta=False) for o in l["offers"]]
+        with korumali(f"akakçe {code}"):
+            pages = p.get("akakce")
+            if isinstance(pages, str):
+                pages = [pages]
+            if not pages:
+                c = pages_cache.get(code) or {}
+                fresh = c.get("pages") and c.get("ts") and \
+                    (now - datetime.fromisoformat(c["ts"])).total_seconds() < AKAKCE_FIND_EVERY_H * 3600
+                if not fresh:
+                    try:
+                        c = {"ts": now.isoformat(timespec="minutes"),
+                             "pages": akakce.find_pages(code, sess, name=str(p.get("ad") or ""))}
+                    except Exception as e:
+                        print(f"akakçe arama hatası {code}: {e}")
+                        c = {"ts": now.isoformat(timespec="minutes"), "pages": c.get("pages") or []}
+                    pages_cache[code] = c
+                pages = c.get("pages") or []
+            seen = set()
+            for url in pages:
+                with korumali(f"akakçe sayfası {url}"):
+                    try:
+                        status, page = akakce.fetch(url, sess)
+                    except Exception as e:
+                        print(f"akakçe okunamadı {url}: {e}")
+                        continue
+                    if status != 200:
+                        print(f"akakçe HTTP {status}: {url}")
+                        continue
+                    parsed = akakce.parse_product(page)
+                    offers = akakce.usable_offers(parsed["offers"], code, p.get("haric_kodlar"),
+                                                  require_code=not akakce.page_is_exact(url, code))
+                    print(f"akakçe {code}: {len(parsed['offers'])} ilan, {len(offers)} uygun ({url[-60:]})")
+                    read += 1
+                    for o in offers:
+                        with korumali(f"akakçe ilanı {code}"):
+                            lid = akakce_listing_id(code, o["magaza"], o["satici"])
+                            if lid in seen:  # aynı satıcının ikinci ilanı: ucuz olanı kalsın
+                                continue
+                            same = [x for x in offers if x["magaza"] == o["magaza"] and x["satici"] == o["satici"]]
+                            o = min(same, key=lambda x: (not x["stokta"], x["fiyat"]))
+                            seen.add(lid)
+                            l = st["listings"].get(lid)
+                            if not l:
+                                l = st["listings"][lid] = {
+                                    "id": lid, "product": code, "store": o["magaza"], "status": "approved",
+                                    "source": "akakce", "added": now.isoformat(timespec="minutes"),
+                                }
+                            l["url"] = o["link"]
+                            l["akakce_sayfa"] = url
+                            l["kaynak_guncelleme"] = o["guncelleme"]
+                            if is_excluded(p, o["link"]) or l["status"] == "excluded":
+                                continue
+                            ps = {"ok": True, "error": "", "title": o["baslik"][:150],
+                                  "offers": [{"satici": o["satici"], "fiyat": o["fiyat"], "stokta": o["stokta"]}],
+                                  "match_ok": True, "match_why": "akakçe ilanı, başlıkta tam model kodu", "currency_ok": True}
+                            apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
+            # Bu okumada görünmeyen akakçe ilanları artık satışta sayılmaz
+            for l in st["listings"].values():
+                if l.get("source") == "akakce" and l["product"] == code and l["id"] not in seen and pages:
+                    l["in_stock"] = False
+                    l["cand_price"], l["cand_count"] = None, 0
+                    if l.get("offers"):
+                        l["offers"] = [dict(o, stokta=False) for o in l["offers"]]
     return read
 
 
@@ -1157,77 +1198,94 @@ def run_checks(st, products, cfg):
     homes = [l for l in listings if is_home(l, cfg)]
     history, events = [], []
 
+    # Her aşama ayrı korunur: birinde çıkan hata diğerlerini ve uyarıları durdurmaz.
     # 0) Akakçe: Hepsiburada, Trendyol, PttAVM ve diğer mağazaların satıcı fiyatları
-    ak = run_akakce(st, products, cfg, history, events) if cfg.get("akakce_kaynak") else 0
+    ak = 0
+    if cfg.get("akakce_kaynak"):
+        with korumali("akakçe aşaması"):
+            ak = run_akakce(st, products, cfg, history, events)
 
-    # 1) Evdeki ajanın gönderdiği okumalar
+    # 1) Evdeki ajanın (telefonun) gönderdiği okumalar
     home = load_home()
     readings = home.get("okumalar") or {}
-    if any(k.startswith("test_") for k in readings):
+    if not isinstance(readings, dict):
+        readings = {}
+    if any(str(k).startswith("test_") for k in readings):
         st["erisim_testi_bitti"] = True
-    found = process_searches(st, products, readings)
-    if found:
-        print(f"Pazaryeri aramalarından {found} yeni ürün sayfası takibe alındı.")
-    try:
+    with korumali("pazaryeri aramaları"):
+        found = process_searches(st, products, readings)
+        if found:
+            print(f"Pazaryeri aramalarından {found} yeni ürün sayfası takibe alındı.")
+    with korumali("karşılaştırma sitesi okumaları"):
         src = process_sources(st, products, readings)
         if src:
             print(f"Karşılaştırma sitelerinden {src} yeni mağaza sayfası takibe alındı.")
-    except Exception as e:
-        print(f"kaynak okumaları işlenemedi: {e}")
-    sellers = process_seller_links(st, products, readings)
-    if sellers:
-        print(f"Ürün sayfalarından {sellers} diğer satıcı takibe alındı.")
+    with korumali("diğer satıcılar"):
+        sellers = process_seller_links(st, products, readings)
+        if sellers:
+            print(f"Ürün sayfalarından {sellers} diğer satıcı takibe alındı.")
     homes = [l for l in st["listings"].values()
              if l["status"] == "approved" and l["product"] in products and is_home(l, cfg)
              and l.get("source") != "akakce"]
     used = 0
     for l in homes:
-        r = readings.get(l["id"])
-        if not r or r.get("ts", "") <= l.get("home_ts", ""):
-            continue
-        for ps in r.get("passes") or []:
-            if "raw" in ps:
-                ps = raw_to_pass(ps["raw"], l, products)
-            apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
-        l["home_ts"] = r["ts"]
-        used += 1
-    check_home_agent(st, home, bool(homes))
+        with korumali(f"ev okuması {l.get('id')}"):
+            r = readings.get(l["id"])
+            if not r or r.get("ts", "") <= l.get("home_ts", ""):
+                continue
+            for ps in r.get("passes") or []:
+                if "raw" in ps:
+                    ps = raw_to_pass(ps["raw"], l, products)
+                apply_pass(st, products, cfg, l, ps, history, events, notify_fail=False)
+            l["home_ts"] = r["ts"]
+            used += 1
+    with korumali("telefon bağlantı denetimi"):
+        check_home_agent(st, home, bool(homes))
 
-    # 2) GitHub'dan doğrudan okunabilen mağazalar
+    # 2) GitHub'dan doğrudan okunabilen mağazalar (fetch_pages hiçbir zaman hata fırlatmaz)
     results = fetch_pages([l["url"] for l in web])
     for l in web:
-        f = results[l["url"]]
-        if not f.ok and "403" in (f.error or ""):
-            l["ev"] = True  # site bizi engelliyor: bundan sonra evdeki ajan okusun
-            l["last_error"] = "veri merkezi engeli, ev cihazına devredildi"
-            continue
-        apply_pass(st, products, cfg, l, fetch_pass(f, l, products), history, events)
+        with korumali(f"mağaza okuması {l.get('url')}"):
+            f = results[l["url"]]
+            if not f.ok and "403" in (f.error or ""):
+                l["ev"] = True  # site bizi engelliyor: bundan sonra evdeki ajan okusun
+                l["last_error"] = "veri merkezi engeli, ev cihazına devredildi"
+                continue
+            apply_pass(st, products, cfg, l, fetch_pass(f, l, products), history, events)
 
     # Onay bekleyen fiyatları 60 sn sonra yeniden oku (hızlı ama doğrulanmış uyarı)
-    recheck = [l for l in web if needs_recheck(l) and not l.get("ev")]
-    for _ in range(int(cfg.get("onay_okuma_sayisi", 2)) - 1):
-        if not recheck:
-            break
-        time.sleep(60)
-        results = fetch_pages([l["url"] for l in recheck])
-        for l in recheck:
-            apply_pass(st, products, cfg, l, fetch_pass(results[l["url"]], l, products), history, events)
-        recheck = [l for l in recheck if needs_recheck(l)]
+    with korumali("doğrulama okuması"):
+        recheck = [l for l in web if needs_recheck(l) and not l.get("ev")]
+        for _ in range(int(cfg.get("onay_okuma_sayisi", 2)) - 1):
+            if not recheck:
+                break
+            time.sleep(60)
+            results = fetch_pages([l["url"] for l in recheck])
+            for l in recheck:
+                with korumali(f"yeniden okuma {l.get('url')}"):
+                    apply_pass(st, products, cfg, l, fetch_pass(results[l["url"]], l, products), history, events)
+            recheck = [l for l in recheck if needs_recheck(l)]
 
-    append_history(history)
+    with korumali("fiyat geçmişi"):
+        append_history(history)
+
+    # 3) Uyarılar: her biri ayrı gönderilir; gönderilemeyen kuyruğa alınır, sonraki turda yeniden denenir
+    sent = 0
     for l, p, ev, med in events:
-        why = alert_blocked(st, l, p, ev)
-        if why:
-            print(f"uyarı gönderilmedi ({why}): {l['store']} {ev.kind} {ev.new}")
-            continue
-        send_event(st, l, p, ev, med)
-    write_home_tasks(st, products, cfg)
-    try:
+        with korumali(f"uyarı {l.get('store')}"):
+            why = alert_blocked(st, l, p, ev)
+            if why:
+                print(f"uyarı gönderilmedi ({why}): {l['store']} {ev.kind} {ev.new}")
+                continue
+            if send_event(st, l, p, ev, med):
+                sent += 1
+    with korumali("telefon görev listesi"):
+        write_home_tasks(st, products, cfg)
+    with korumali("özet dosyası"):
         write_summary(st, products)
-    except Exception as e:  # özet yazılamasa da takip sürsün
-        print(f"özet yazılamadı: {e}")
     st["last_check"] = now_tr().isoformat(timespec="minutes")
-    print(f"{ak} akakçe sayfası, {len(web)} mağaza sayfası, {used} ev okuması işlendi; {len(events)} uyarı gönderildi.")
+    print(f"{ak} akakçe sayfası, {len(web)} mağaza sayfası, {used} ev okuması işlendi; "
+          f"{len(events)} olay, {sent} uyarı gönderildi.")
 
 
 # ---------------------------------------------------------------- keşif
@@ -1242,47 +1300,49 @@ def run_discovery(st, products, cfg, force=False):
     cap = int(cfg.get("aylik_arama_siniri", 800))
     now = now_tr()
     for code, p in products.items():
-        last = st["last_discover"].get(code)
-        if not force and last and (now - datetime.fromisoformat(last)).total_seconds() < DISCOVER_EVERY_H * 3600:
-            continue
-        known = {l["url"] for l in st["listings"].values()}
-        urls, used = find_candidate_urls(p, known, st["search_usage"], cap)
-        urls = [u for u in urls if not is_excluded(p, u)]
-        st["search_usage"]["count"] += used
-        st["last_discover"][code] = now.isoformat(timespec="minutes")
-        if not urls:
-            continue
-        stamp = now.isoformat(timespec="minutes")
-        added = []
-        hd = home_domains(cfg)
-        home_urls = [u for u in urls if any(domain_of(u) == x or domain_of(u).endswith("." + x) for x in hd)]
-        for u in (home_urls if ev_enabled(cfg) else []):
-            # Bu siteleri GitHub okuyamaz; ev cihazı okuyup eşleşmeyi doğrulayacak.
-            lid = listing_id(u)
-            st["listings"][lid] = {"id": lid, "product": code, "url": u, "store": domain_of(u),
-                                   "status": "approved", "source": "arama", "added": stamp, "ev": True}
-        urls = [u for u in urls if u not in home_urls]
-        results = fetch_pages(urls)
-        for u in urls:
-            f = results[u]
-            if not f.ok:
+        with korumali(f"keşif {code}"):
+            last = st["last_discover"].get(code)
+            if not force and last and (now - datetime.fromisoformat(last)).total_seconds() < DISCOVER_EVERY_H * 3600:
                 continue
-            ps = make_pass(f.html, u, p)
-            if not ps["ok"] or not ps["currency_ok"] or not ps["match_ok"]:
+            known = {l["url"] for l in st["listings"].values()}
+            urls, used = find_candidate_urls(p, known, st["search_usage"], cap)
+            urls = [u for u in urls if not is_excluded(p, u)]
+            st["search_usage"]["count"] += used
+            st["last_discover"][code] = now.isoformat(timespec="minutes")
+            if not urls:
                 continue
-            best = best_offer(ps["offers"])
-            lid = listing_id(u)
-            # Onay yok: doğrudan takibe girer. İlk okuma aday fiyat olarak yazılır;
-            # bir sonraki kontrolde doğrulanır, en ucuzdan ucuzsa uyarı gelir.
-            st["listings"][lid] = {
-                "id": lid, "product": code, "url": u, "store": domain_of(u), "status": "approved",
-                "source": "arama", "added": stamp, "title": ps["title"], "match": ps["match_why"],
-                "cand_price": best["fiyat"] if best["stokta"] else None,
-                "cand_count": 1 if best["stokta"] else 0,
-                "in_stock": best["stokta"], "last_seen": stamp, "offers": ps["offers"],
-            }
-            added.append((u, best))
-        print(f"{code}: {len(urls)} aday, {len(added)} eşleşen yeni mağaza, {len(home_urls)} ev cihazına")
+            stamp = now.isoformat(timespec="minutes")
+            added = []
+            hd = home_domains(cfg)
+            home_urls = [u for u in urls if any(domain_of(u) == x or domain_of(u).endswith("." + x) for x in hd)]
+            for u in (home_urls if ev_enabled(cfg) else []):
+                # Bu siteleri GitHub okuyamaz; ev cihazı okuyup eşleşmeyi doğrulayacak.
+                lid = listing_id(u)
+                st["listings"][lid] = {"id": lid, "product": code, "url": u, "store": domain_of(u),
+                                       "status": "approved", "source": "arama", "added": stamp, "ev": True}
+            urls = [u for u in urls if u not in home_urls]
+            results = fetch_pages(urls)
+            for u in urls:
+                with korumali(f"keşif sayfası {u}"):
+                    f = results[u]
+                    if not f.ok:
+                        continue
+                    ps = make_pass(f.html, u, p)
+                    if not ps["ok"] or not ps["currency_ok"] or not ps["match_ok"]:
+                        continue
+                    best = best_offer(ps["offers"])
+                    lid = listing_id(u)
+                    # Onay yok: doğrudan takibe girer. İlk okuma aday fiyat olarak yazılır;
+                    # bir sonraki kontrolde doğrulanır, en ucuzdan ucuzsa uyarı gelir.
+                    st["listings"][lid] = {
+                        "id": lid, "product": code, "url": u, "store": domain_of(u), "status": "approved",
+                        "source": "arama", "added": stamp, "title": ps["title"], "match": ps["match_why"],
+                        "cand_price": best["fiyat"] if best["stokta"] else None,
+                        "cand_count": 1 if best["stokta"] else 0,
+                        "in_stock": best["stokta"], "last_seen": stamp, "offers": ps["offers"],
+                    }
+                    added.append((u, best))
+            print(f"{code}: {len(urls)} aday, {len(added)} eşleşen yeni mağaza, {len(home_urls)} ev cihazına")
 
 
 # ---------------------------------------------------------------- kaynak keşfi (akakçe vb.)
@@ -1300,87 +1360,139 @@ def run_kaynak(st, products, cfg, force=False):
     info = st.setdefault("kaynak", {})
     pages_cache = st.setdefault("akakce_sayfalar", {})
     for code, p in products.items():
-        k = info.get(code) or {}
-        if not force and k.get("ts") and (now - datetime.fromisoformat(k["ts"])).total_seconds() < KAYNAK_EVERY_H * 3600:
-            continue
-        pages = p.get("akakce")
-        if isinstance(pages, str):
-            pages = [pages]
-        if not pages:
-            c = pages_cache.get(code) or {}
-            if not c.get("pages"):
-                try:
-                    c = {"ts": now.isoformat(timespec="minutes"),
-                         "pages": akakce.find_pages(code, sess, name=str(p.get("ad") or ""))}
-                except Exception as e:
-                    print(f"akakçe arama hatası {code}: {e}")
-                    c = {}
-                pages_cache[code] = c
-            pages = c.get("pages") or []
-        try:
-            offers = kaynak.akakce_offers(code, p, sess, pages)
-        except Exception as e:
-            print(f"kaynak okunamadı {code}: {e}")
-            continue
-        known = {l["url"] for l in st["listings"].values()}
-        resolved_cache = k.get("cozulen") or {}
-        added, rows = 0, []
-        for o in offers:
-            url = resolved_cache.get(o["link"])
-            if url is None or url == "":
-                try:
-                    url = kaynak.store_url(o["link"], sess) or ""
-                except Exception as e:
-                    print(f"  yönlendirme hatası: {e}")
-                    url = ""
-                resolved_cache[o["link"]] = url
-                time.sleep(1)
-            rows.append({**o, "url": url})
-            print(f"  {o['magaza']:<18} {o['satici'][:20]:<20} {o['fiyat']:>10.2f}  {url[:90]}")
-            if not url:
-                # Sunucudan çözülemedi: telefon bağlantıyı açıp mağazanın sayfasına varsın
-                tid = "yon|" + listing_id(o["link"])
-                st.setdefault("yon_gorevleri", {})[tid] = {"link": o["link"], "urun": code,
-                                                           "magaza": o["magaza"], "satici": o["satici"]}
+        with korumali(f"kaynak {code}"):
+            k = info.get(code) or {}
+            if not force and k.get("ts") and (now - datetime.fromisoformat(k["ts"])).total_seconds() < KAYNAK_EVERY_H * 3600:
                 continue
-            if is_excluded(p, url):
+            pages = p.get("akakce")
+            if isinstance(pages, str):
+                pages = [pages]
+            if not pages:
+                c = pages_cache.get(code) or {}
+                if not c.get("pages"):
+                    try:
+                        c = {"ts": now.isoformat(timespec="minutes"),
+                             "pages": akakce.find_pages(code, sess, name=str(p.get("ad") or ""))}
+                    except Exception as e:
+                        print(f"akakçe arama hatası {code}: {e}")
+                        c = {}
+                    pages_cache[code] = c
+                pages = c.get("pages") or []
+            try:
+                offers = kaynak.akakce_offers(code, p, sess, pages)
+            except Exception as e:
+                print(f"kaynak okunamadı {code}: {e}")
                 continue
-            lid = listing_id(url)
-            if lid in st["listings"] or url in known:
-                continue
-            st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
-                                   "status": "approved", "source": f"{o['kaynak']} kaynağı",
-                                   "satici_adi": o["satici"], "added": now.isoformat(timespec="minutes")}
-            known.add(url)
-            added += 1
-        info[code] = {"ts": now.isoformat(timespec="minutes"), "ilanlar": rows, "cozulen": resolved_cache}
-        print(f"kaynak {code}: {len(offers)} ilan, {added} yeni mağaza sayfası takibe alındı")
+            known = {l["url"] for l in st["listings"].values()}
+            resolved_cache = k.get("cozulen") or {}
+            added, rows = 0, []
+            for o in offers:
+                with korumali(f"kaynak ilanı {code}"):
+                    url = resolved_cache.get(o["link"])
+                    if url is None or url == "":
+                        try:
+                            url = kaynak.store_url(o["link"], sess) or ""
+                        except Exception as e:
+                            print(f"  yönlendirme hatası: {e}")
+                            url = ""
+                        resolved_cache[o["link"]] = url
+                        time.sleep(1)
+                    rows.append({**o, "url": url})
+                    print(f"  {o['magaza']:<18} {o['satici'][:20]:<20} {o['fiyat']:>10.2f}  {url[:90]}")
+                    if not url:
+                        # Sunucudan çözülemedi: telefon bağlantıyı açıp mağazanın sayfasına varsın
+                        tid = "yon|" + listing_id(o["link"])
+                        st.setdefault("yon_gorevleri", {})[tid] = {"link": o["link"], "urun": code,
+                                                                   "magaza": o["magaza"], "satici": o["satici"]}
+                        continue
+                    if is_excluded(p, url):
+                        continue
+                    lid = listing_id(url)
+                    if lid in st["listings"] or url in known:
+                        continue
+                    st["listings"][lid] = {"id": lid, "product": code, "url": url, "store": domain_of(url),
+                                           "status": "approved", "source": f"{o['kaynak']} kaynağı",
+                                           "satici_adi": o["satici"], "added": now.isoformat(timespec="minutes")}
+                    known.add(url)
+                    added += 1
+            info[code] = {"ts": now.isoformat(timespec="minutes"), "ilanlar": rows, "cozulen": resolved_cache}
+            print(f"kaynak {code}: {len(offers)} ilan, {added} yeni mağaza sayfası takibe alındı")
 
 
 # ---------------------------------------------------------------- giriş
 
-def main():
-    cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
-    products, cfg = load_config()
-    st = load_state()
-    sync_products(st, products, cfg)
+def load_products_safely(st):
+    """Ürünleri ve ayarları okur. urunler.json okunamazsa son geçerli liste kullanılır;
+    böylece bozuk bir dosya bütün ürünleri takipten düşürmez."""
+    import copy
     try:
-        want_discover = process_updates(st, products)
+        products, cfg = load_config()
+        st["son_gecerli_urunler"] = {"urunler": copy.deepcopy(products), "ayarlar": cfg}
+        return products, cfg
+    except Exception as e:
+        HATALAR.append(f"ürün listesi okunamadı: {type(e).__name__}: {str(e)[:150]}")
+        print(f"[hata] ürün listesi okunamadı, son geçerli liste kullanılıyor: {e}")
+        yedek = st.get("son_gecerli_urunler") or {}
+        return yedek.get("urunler") or {}, yedek.get("ayarlar") or {}
+
+
+def record_health(st, cmd: str, started) -> None:
+    """Turun sağlık kaydı (state.json → saglik). Telegram'a mesaj gitmez; sorun incelemesi içindir."""
+    now = now_tr()
+    h = st.setdefault("saglik", {})
+    h["son_tur"] = now.isoformat(timespec="seconds")
+    h["son_komut"] = cmd
+    h["sure_sn"] = round((now - started).total_seconds())
+    h["son_tur_hatalari"] = HATALAR[-20:]
+    if not HATALAR:
+        h["son_hatasiz_tur"] = h["son_tur"]
+    if HATALAR:
+        h["son_hatalar"] = ([{"ts": h["son_tur"], "hata": x} for x in HATALAR] + (h.get("son_hatalar") or []))[:50]
+
+
+def main():
+    """Her aşama birbirinden yalıtılmıştır. Bir mağaza, ürün ya da aşama hata verirse yazılır ve
+    tur devam eder; durum her koşulda kaydedilir. Program yalnızca durum dosyası hiç
+    kaydedilemezse başarısız biter."""
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
+    started = now_tr()
+    st = load_state()
+    products, cfg = load_products_safely(st)
+    try:
+        with korumali("ürün eşitleme"):
+            sync_products(st, products, cfg)
+        with korumali("bekleyen uyarılar"):
+            flush_pending(st)
+        want_discover = False
+        with korumali("telegram komutları"):
+            want_discover = process_updates(st, products)
         if cmd == "check":
-            try:
+            with korumali("kaynak keşfi"):
                 run_kaynak(st, products, cfg)
-            except Exception as e:
-                print(f"kaynak keşfi hatası: {e}")
-            run_checks(st, products, cfg)
-            run_discovery(st, products, cfg, force=want_discover)
+            with korumali("fiyat kontrolü"):
+                run_checks(st, products, cfg)
+            with korumali("mağaza keşfi"):
+                run_discovery(st, products, cfg, force=want_discover)
         elif cmd == "discover":
-            run_kaynak(st, products, cfg, force=True)
-            run_discovery(st, products, cfg, force=True)
+            with korumali("kaynak keşfi"):
+                run_kaynak(st, products, cfg, force=True)
+            with korumali("mağaza keşfi"):
+                run_discovery(st, products, cfg, force=True)
         elif cmd == "kaynak":
-            run_kaynak(st, products, cfg, force=True)
-            write_home_tasks(st, products, cfg)
+            with korumali("kaynak keşfi"):
+                run_kaynak(st, products, cfg, force=True)
+            with korumali("telefon görev listesi"):
+                write_home_tasks(st, products, cfg)
     finally:
+        with korumali("sağlık kaydı"):
+            record_health(st, cmd, started)
         save_state(st)
+    if HATALAR:
+        print(f"Tur tamamlandı; {len(HATALAR)} yerel hata yakalandı ve atlandı:")
+        for x in HATALAR:
+            print("  - " + x)
+    else:
+        print("Tur hatasız tamamlandı.")
 
 
 if __name__ == "__main__":

@@ -56,7 +56,11 @@ def find_candidate_urls(product: dict, known_urls: set[str], usage: dict, monthl
         if usage["count"] + used >= monthly_cap:
             print("[arama] aylık sınıra ulaşıldı")
             break
-        urls = brave_search(q)
+        try:
+            urls = brave_search(q)
+        except Exception as e:  # tek aramanın ağ hatası diğer aramaları durdurmasın
+            print(f"[arama hata] {q}: {e}")
+            urls = []
         used += 1
         for u in urls:
             cu = clean_url(u)

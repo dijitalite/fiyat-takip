@@ -21,17 +21,43 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
 
-      - name: Paketleri kur
+      # Chromium bir kez indirilir, sonraki çalıştırmalarda önbellekten gelir
+      - name: Tarayıcı önbelleği
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Python paketlerini kur
         run: |
-          pip install -r requirements.txt
-          python -m playwright install --with-deps chromium
+          for i in 1 2 3; do
+            pip install -r requirements.txt && exit 0
+            echo "pip kurulumu başarısız, $((i*15)) sn sonra yeniden denenecek"; sleep $((i*15))
+          done
+          exit 1
+
+      # Bu adım hiçbir zaman işi durdurmaz. Tarayıcı kurulamazsa program sayfaları
+      # düz HTTP ile okur; fiyat takibi ve uyarılar yine çalışır.
+      - name: Tarayıcıyı kur (hata verirse yedek yol kullanılır)
+        continue-on-error: true
+        run: |
+          set +e
+          python -m playwright install chromium || { sleep 10; python -m playwright install chromium; }
+          # Sistem kütüphaneleri: GitHub sunucusundaki bozuk bir ek paket deposu (ör. Microsoft)
+          # apt-get'i durdurabiliyor. Önce normal dene, olmazsa ek depoları devre dışı bırakıp yeniden dene.
+          if ! python -m playwright install-deps chromium; then
+            echo "Ek paket depoları devre dışı bırakılıp yeniden deneniyor"
+            sudo find /etc/apt/sources.list.d -type f ! -name 'ubuntu*' -exec mv {} {}.devre-disi \;
+            python -m playwright install-deps chromium || echo "::warning::Tarayıcı kütüphaneleri kurulamadı; düz HTTP okumasına geçilecek"
+          fi
+          exit 0
 
       - name: Fiyatları kontrol et
         env:
@@ -48,7 +74,10 @@ jobs:
           git add data/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "veri: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             git pull --rebase -X theirs && git push && exit 0
-            sleep 5
+            git rebase --abort 2>/dev/null
+            sleep $((i*5))
           done
+          echo "::error::Veri 5 denemede gönderilemedi"
+          exit 1

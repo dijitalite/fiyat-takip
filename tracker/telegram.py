@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import os
+import re
+import time
 
 import requests
 
@@ -15,19 +17,31 @@ def enabled() -> bool:
 
 
 def _call(method: str, **payload):
+    """Telegram API çağrısı. Geçici hatalarda (ağ, zaman aşımı, 429, 5xx) birkaç kez yeniden dener."""
     if not enabled():
         print(f"[telegram kapalı] {method}: {payload.get('text', '')[:200]}")
         return None
-    try:
-        r = requests.post(f"{API}/{method}", json=payload, timeout=20)
-        data = r.json()
-        if not data.get("ok"):
+    for deneme in range(4):
+        try:
+            r = requests.post(f"{API}/{method}", json=payload, timeout=20)
+            try:
+                data = r.json()
+            except ValueError:
+                data = {"ok": False, "error_code": r.status_code, "description": r.text[:200]}
+            if data.get("ok"):
+                return data.get("result")
+            code = data.get("error_code") or r.status_code
+            if code == 429 or (isinstance(code, int) and code >= 500):
+                bekle = (data.get("parameters") or {}).get("retry_after") or 3 * (deneme + 1)
+                print(f"[telegram geçici hata {code}] {method}: {bekle} sn sonra yeniden denenecek")
+                time.sleep(min(float(bekle), 30))
+                continue
             print(f"[telegram hata] {method}: {data}")
-            return None
-        return data.get("result")
-    except Exception as e:
-        print(f"[telegram hata] {method}: {e}")
-        return None
+            return {"_hata": data}  # kalıcı hata (ör. biçim): yeniden denemek işe yaramaz
+        except Exception as e:
+            print(f"[telegram bağlantı hatası] {method}: {e}")
+            time.sleep(3 * (deneme + 1))
+    return None
 
 
 def send(text: str, buttons: list[list[tuple[str, str]]] | None = None, silent: bool = False):
@@ -43,7 +57,14 @@ def send(text: str, buttons: list[list[tuple[str, str]]] | None = None, silent: 
             "inline_keyboard": [[{"text": t, "callback_data": d} for t, d in row] for row in buttons]
         }
     res = _call("sendMessage", **payload)
-    return res.get("message_id") if res else None
+    if isinstance(res, dict) and "_hata" in res:
+        # HTML biçimi reddedildiyse uyarı kaybolmasın: etiketsiz düz metin olarak gönder
+        payload.pop("parse_mode", None)
+        payload["text"] = re.sub(r"<[^>]+>", "", text)[:4000]
+        res = _call("sendMessage", **payload)
+    if not res or (isinstance(res, dict) and "_hata" in res):
+        return None
+    return res.get("message_id") or True
 
 
 def edit(message_id: int, text: str):
@@ -57,7 +78,7 @@ def answer_callback(callback_id: str, text: str = ""):
 
 def get_updates(offset: int) -> list[dict]:
     res = _call("getUpdates", offset=offset, timeout=0, allowed_updates=["message", "callback_query"])
-    return res or []
+    return res if isinstance(res, list) else []
 
 
 def is_owner(update: dict) -> bool:
