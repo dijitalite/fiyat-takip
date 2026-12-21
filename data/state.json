@@ -75,7 +75,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T03:50:27+03:00",
+ "ev_ajan_son": "2026-12-21T03:51:50+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1798,7 +1798,7 @@
   "MSM6M974|epey": "2026-12-19T20:20:48+03:00",
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00"
  },
- "last_check": "2026-12-21T03:51+03:00",
+ "last_check": "2026-12-21T03:57+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -3008,12 +3008,12 @@
    "confirmed_price": null,
    "ev": true,
    "fail_count": 0,
-   "home_ts": "2026-12-21T02:40:14+03:00",
+   "home_ts": "2026-12-21T03:50:55+03:00",
    "id": "21b3a3059f",
    "image": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/52411/uploads/urunresimleri/buyuk/tissot-t1514221135100-45-ec5.jpg",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "ürün satışta değil ('tükendi')",
    "mismatch": false,
    "offers": [],
@@ -3084,15 +3084,15 @@
     "-": {
      "fiyat": 110400.0,
      "stokta": true,
-     "zaman": "2026-12-20T03:04+03:00"
+     "zaman": "2026-12-21T03:57+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:21+03:00",
+   "home_ts": "2026-12-21T03:51:04+03:00",
    "id": "26876c932d",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3151,13 +3151,13 @@
      "zaman": "2026-12-20T18:09+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:37+03:00",
+   "home_ts": "2026-12-21T03:51:22+03:00",
    "id": "2799314dc3",
    "image": "https://cdn-s3.pttavm.com/pimages/592/144/027/b07da134-369f-4b16-afda-5bd89bab9a67.webp",
    "in_stock": true,
    "last_alert_price": 9107.08,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3236,15 +3236,15 @@
     "öne çıkan satıcı": {
      "fiyat": 8483.79,
      "stokta": true,
-     "zaman": "2026-12-20T03:04+03:00"
+     "zaman": "2026-12-21T03:57+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:04+03:00",
+   "home_ts": "2026-12-21T03:50:46+03:00",
    "id": "2a09763820",
    "in_stock": true,
    "last_alert_price": 7998.0,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3457,12 +3457,12 @@
      "zaman": "2026-12-20T23:05+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:57+03:00",
+   "home_ts": "2026-12-21T03:51:43+03:00",
    "id": "2dd64b97e7",
    "image": "https://image03.idefix.com/resize/1000/0/product/34953190/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-6afbf792c5d5d.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -3566,12 +3566,12 @@
      "zaman": "2026-12-17T13:23+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:41:06+03:00",
+   "home_ts": "2026-12-21T03:51:50+03:00",
    "id": "325390d69c",
    "in_stock": false,
    "last_alert_price": 8499.0,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "ürün satışta değil (sayfa kaldırılmış)",
    "mismatch": false,
    "offers": [],
@@ -6721,12 +6721,12 @@
      "zaman": "2026-12-21T02:41+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:30+03:00",
+   "home_ts": "2026-12-21T03:51:14+03:00",
    "id": "8f69d591cc",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6968,12 +6968,12 @@
      "zaman": "2026-12-21T01:30+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:50+03:00",
+   "home_ts": "2026-12-21T03:51:36+03:00",
    "id": "93cff73fb2",
    "image": "https://image03.idefix.com/resize/1000/0/product/33190436/logitech-mx-master-4-kablosuz-performans-mouse-siyah-910-007562-6ad8d66a72c19.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -7484,11 +7484,11 @@
      "zaman": "2026-12-20T05:19+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:39:56+03:00",
+   "home_ts": "2026-12-21T03:50:39+03:00",
    "id": "a646d4dd10",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -8659,15 +8659,15 @@
     "Bizegel": {
      "fiyat": 16191.71,
      "stokta": true,
-     "zaman": "2026-12-20T03:04+03:00"
+     "zaman": "2026-12-21T03:57+03:00"
     }
    },
-   "home_ts": "2026-12-21T02:40:43+03:00",
+   "home_ts": "2026-12-21T03:51:28+03:00",
    "id": "b4db90a3a7",
    "image": "https://cdn-s3.pttavm.com/pimages/592/201/788/d0fc32d5-0faa-41d5-b8be-14308ce4ea36.webp",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T02:41+03:00",
+   "last_seen": "2026-12-21T03:57+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
