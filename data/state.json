@@ -79,7 +79,7 @@
   }
  },
  "erisim_testi_bitti": true,
- "ev_ajan_son": "2026-12-21T08:30:43+03:00",
+ "ev_ajan_son": "2026-12-21T08:32:11+03:00",
  "ev_arama": {
   "55OLED810": "2026-12-20T15:06+03:00",
   "910-007562": "2026-12-20T15:06+03:00",
@@ -1874,7 +1874,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-21T08:31+03:00",
+ "last_check": "2026-12-21T08:32+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -2706,11 +2706,11 @@
      "zaman": "2026-12-13T18:57+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:35:26+03:00",
+   "home_ts": "2026-12-21T08:31:35+03:00",
    "id": "181fe1cc75",
    "in_stock": false,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "ürün satışta değil ('öne çıkan teklif yok')",
    "mismatch": false,
    "offers": [],
@@ -2762,8 +2762,8 @@
   "18f49981e7": {
    "added": "2026-12-20T15:05+03:00",
    "ev": true,
-   "fail_count": 15,
-   "home_ts": "2026-12-21T07:35:33+03:00",
+   "fail_count": 16,
+   "home_ts": "2026-12-21T08:31:42+03:00",
    "id": "18f49981e7",
    "last_error": "HTTP 403",
    "product": "T151.422.11.351.00",
@@ -2810,12 +2810,12 @@
      "zaman": "2026-12-20T11:02+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:35:42+03:00",
+   "home_ts": "2026-12-21T08:31:55+03:00",
    "id": "1a8cba0279",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -2834,8 +2834,10 @@
   },
   "1ac24a0541": {
    "added": "2026-12-21T07:31+03:00",
-   "cand_count": 1,
-   "cand_price": 1100.0,
+   "cand_count": 0,
+   "cand_price": null,
+   "confirmed_price": 1100.0,
+   "confirmed_seller": "",
    "ev": true,
    "fail_count": 0,
    "hist_last": {
@@ -2845,12 +2847,12 @@
      "zaman": "2026-12-21T07:35+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:33:51+03:00",
+   "home_ts": "2026-12-21T08:32:11+03:00",
    "id": "1ac24a0541",
    "image": "https://image03.idefix.com/resize/1200/0/product/29210196/feles-100-tozsuz-kedi-kumu-20-litre-6a759a8a91401.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:35+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "ürün adı sözcükleri başlıkta eşleşti",
    "mismatch": false,
    "offers": [
@@ -5440,12 +5442,12 @@
      "zaman": "2026-12-20T20:30+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:34:44+03:00",
+   "home_ts": "2026-12-21T08:30:57+03:00",
    "id": "58927545f4",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:35+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -5477,12 +5479,12 @@
      "zaman": "2026-12-21T06:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:35:01+03:00",
+   "home_ts": "2026-12-21T08:31:13+03:00",
    "id": "5aafe210d7",
    "in_stock": true,
    "last_alert_price": 3295.0,
    "last_error": "",
-   "last_seen": "2026-12-21T07:35+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6130,12 +6132,12 @@
      "zaman": "2026-12-20T11:02+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:35:50+03:00",
+   "home_ts": "2026-12-21T08:32:03+03:00",
    "id": "719f93c5e5",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -6346,12 +6348,12 @@
      "zaman": "2026-12-20T19:42+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:34:53+03:00",
+   "home_ts": "2026-12-21T08:31:05+03:00",
    "id": "7600c54cca",
    "image": "https://n11scdn2-im.akamaized.net/a1/640/20/09/21/84/44/56/86/11/27/49/86/67/01624004745729654692.jpg",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:35+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
@@ -7686,11 +7688,11 @@
      "zaman": "2026-12-21T06:18+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:35:11+03:00",
+   "home_ts": "2026-12-21T08:31:21+03:00",
    "id": "9af3de1141",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "model kodu eşleşti",
    "mismatch": false,
    "offers": [
@@ -11998,11 +12000,11 @@
      "zaman": "2026-12-13T18:25+03:00"
     }
    },
-   "home_ts": "2026-12-21T07:35:19+03:00",
+   "home_ts": "2026-12-21T08:31:28+03:00",
    "id": "fd4afb17d0",
    "in_stock": true,
    "last_error": "",
-   "last_seen": "2026-12-21T07:36+03:00",
+   "last_seen": "2026-12-21T08:32+03:00",
    "match": "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)",
    "mismatch": false,
    "offers": [
