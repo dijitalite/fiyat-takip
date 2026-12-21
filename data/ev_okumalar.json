@@ -1,8 +1,8 @@
 {
  "ajan": {
-  "ts": "2026-12-21T10:06:12+03:00",
+  "ts": "2026-12-21T10:11:27+03:00",
   "cihaz": "android SM-S926B",
-  "okunan": 20
+  "okunan": 30
  },
  "okumalar": {
   "web|~STERILISA AIR": {
@@ -1845,6 +1845,2205 @@
   "yon|8dc942a17b": {
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Devimmm",
    "ts": "2026-12-21T10:06:12+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "gorsel|~STERILISA AIR": {
+   "url": "https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+   "ts": "2026-12-21T10:06:23+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Sterilisa Air",
+      "ld": [
+       "\n  {\n    \"@context\": \"http:\/\/schema.org\",\n    \"@type\": \"Organization\",\n    \"name\": \"Sterilisa\",\n    \n      \"logo\": \"https:\\\/\\\/sterilisa.com.tr\\\/cdn\\\/shop\\\/files\\\/logo-Group_1.svg?v=1735308218\\u0026width=128\",\n    \n    \"sameAs\": [\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\"\n    ],\n    \"url\": \"https:\\\/\\\/sterilisa.com.tr\"\n  }\n",
+       "\n  {\"@context\":\"http:\\\/\\\/schema.org\\\/\",\"@id\":\"\\\/products\\\/sterilisa-air#product\",\"@type\":\"Product\",\"brand\":{\"@type\":\"Brand\",\"name\":\"STERILISA\"},\"category\":\"Hava Arıtıcılar\",\"description\":\"HAVA TEMİZLEME CİHAZIKimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava.Tek bir filtre kartuşunda birleşen HEPA ve aktif karbon katmanları ile patentli Darbeli Işık Teknolojisi (Pulsed Light Technology) birlikte çalışır: fizikokimyasal filtrasyon havadaki partikül ve gaz yükünü kontrol altına alırken, darbeli ışık modülü filtreden çıkan havaya ek bir hijyen katmanı kazandırır.Birleşik filtrenin HEPA katmanı ince partikülleri (PM2.5), tozu, dumanı, poleni ve evcil hayvan tüyü gibi alerjenleri tutarken; aktif karbon katmanı uçucu organik bileşikleri (VOC), zararlı gazları ve kötü kokuları adsorbe eder.Mekanik ve kimyasal tutma aşamalarını tamamlayan hava, Sterilisa’nın patentli Darbeli Işık Teknolojisi ile desteklenerek ortama geri verilir. Süreç boyunca kimyasal aktif madde kullanılmaz, ozon üretilmez ve ardında hiçbir kalıntı bırakılmaz.Akredite Laboratuvarlarda Test Edilmiş Etkinlik ve GüvenlikSterilisa Air’in patentli darbeli ışık modülü, uluslararası akreditasyona sahip bağımsız mikrobiyoloji laboratuvarında yürütülen standardize kapalı oda test protokollerinde; zarflı ve zarfsız virüsler ile spor oluşturan, Gram-pozitif ve Gram-negatif bakterileri temsil eden referans mikroorganizma paneli (SARS-CoV-2, Adenovirus Tip 5, Vaccinia (MVA), Bacillus subtilis, Serratia marcescens ve Staphylococcus albus) üzerinde %99,99 oranında bakteri ve virüs yükü azaltımı (inaktivasyon) sağlamıştır.*Yüksek enerjili ve geniş spektrumlu kısa ışık darbeleriyle çalışan modül, havadaki mikroorganizma yükünü fiziksel ışık enerjisiyle kontrol altına alır.Cihazın elektriksel ve kullanıcı güvenliği Almanya’daki akredite laboratuvarda gerçekleştirilen LVD (Alçak Gerilim Direktifi) testleri ile doğrulanmış olup, ürün akredite CE uygunluk belgelerine sahiptir.Çift Katmanlı Birleşik HEPA ve Aktif Karbon FiltreTek bir gövdede bütünleştirilen yüksek yüzey alanlı HEPA ve aktif karbon katmanları, hem mikro düzeydeki fiziksel partikülleri hem de gaz formundaki kirleticileri aynı anda yakalayacak şekilde tasarlanmıştır. Modüler kartuş yapısı sayesinde kullanıcı tarafından ek bir alete gerek duyulmadan pratik biçimde değiştirilebilir.Gece Modu ve Işıklı Kontrol PaneliDüşük ses seviyesinde kesintisiz çalışmaya uygun akustik tasarımı ve göz yormayan özel gece ışıklı kontrol paneli ile uyku ortamında konforu bölmeden temiz hava akışı sağlar.\",\"gtin\":\"8684382191260\",\"image\":\"https:\\\/\\\/sterilisa.com.tr\\\/cdn\\\/shop\\\/files\\\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830\\u0026width=1920\",\"name\":\"Sterilisa Air\",\"offers\":{\"@id\":\"\\\/products\\\/sterilisa-air?variant=49760155959584#offer\",\"@type\":\"Offer\",\"availability\":\"http:\\\/\\\/schema.org\\\/InStock\",\"price\":\"38799.00\",\"priceCurrency\":\"TRY\",\"url\":\"https:\\\/\\\/sterilisa.com.tr\\\/products\\\/sterilisa-air?variant=49760155959584\"},\"sku\":\"STR-33\",\"url\":\"https:\\\/\\\/sterilisa.com.tr\\\/products\\\/sterilisa-air\"}\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "İçeriğe atla\nKargo Bedava • Vade Farksız 9 Taksit\n0\nAna Sayfa\n\/\nSterilisa Air\n\nSTERILISA\n\nSterilisa Air\n38,799TL\nÜcretsiz kargo.\nAdet\n\nSİPARİŞLERİNİZİN KARGOYA TESLİM SÜRESİ 1-5 İŞ GÜNÜ OLARAK PLANLANMIŞTIR.\n\nSepete ekle\nHemen satın alın\n\nHAVA TEMİZLEME CİHAZI\n\nKimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava.\n\nTek bir filtre kartuşunda birleşen HEPA ve aktif karbon katmanları ile patentli Darbeli Işık Teknolojisi (Pulsed Light Technology) birlikte çalışır: fizikokimyasal filtrasyon havadaki partikül ve gaz yükünü kontrol altına alırken, darbeli ışık modülü filtreden çıkan havaya ek bir hijyen katmanı kazandırır.\n\nBirleşik filtrenin HEPA katmanı ince partikülleri (PM2.5), tozu, dumanı, poleni ve evcil hayvan tüyü gibi alerjenleri tutarken; aktif karbon katmanı uçucu organik bileşikleri (VOC), zararlı gazları ve kötü kokuları adsorbe eder.\n\nMekanik ve kimyasal tutma aşamalarını tamamlayan hava, Sterilisa’nın patentli Darbeli Işık Teknolojisi ile desteklenerek ortama geri verilir. Süreç boyunca kimyasal aktif madde kullanılmaz, ozon üretilmez ve ardında hiçbir kalıntı bırakılmaz.\n\nAkredite Laboratuvarlarda Test Edilmiş Etkinlik ve Güvenlik\n\nSterilisa Air’in patentli darbeli ışık modülü, uluslararası akreditasyona sahip bağımsız mikrobiyoloji laboratuvarında yürütülen standardize kapalı oda test protokollerinde; zarflı ve zarfsız virüsler ile spor oluşturan, Gram-pozitif ve Gram-negatif bakterileri temsil eden referans mikroorganizma paneli (SARS-CoV-2, Adenovirus Tip 5, Vaccinia (MVA), Bacillus subtilis, Serratia marcescens ve Staphylococcus albus) üzerinde %99,99 oranında bakteri ve virüs yükü azaltımı (inaktivasyon) sağlamıştır.*\n\nYüksek enerjili ve geniş spektrumlu kısa ışık darbeleriyle çalışan modül, havadaki mikroorganizma yükünü fiziksel ışık enerjisiyle kontrol altına alır.\n\nCihazın elektriksel ve kullanıcı güvenliği Almanya’daki akredite laboratuvarda gerçekleştirilen LVD (Alçak Gerilim Direktifi) testleri ile doğrulanmış olup, ürün akredite CE uygunluk belgelerine sahiptir.\n\nÇift Katmanlı Birleşik HEPA ve Aktif Karbon Filtre\n\nTek bir gövdede bütünleştirilen yüksek yüzey alanlı HEPA ve aktif karbon katmanları, hem mikro düzeydeki fiziksel partikülleri hem de gaz formundaki kirleticileri aynı anda yakalayacak şekilde tasarlanmıştır. Modüler kartuş yapısı sayesinde kullanıcı tarafından ek bir alete gerek duyulmadan pratik biçimde değiştirilebilir.\n\nGece Modu ve Işıklı Kontrol Paneli\n\nDüşük ses seviyesinde kesintisiz çalışmaya uygun akustik tasarımı ve göz yormayan özel gece ışıklı kontrol paneli ile uyku ortamında konforu bölmeden temiz hava akışı sağlar.\n\nRead more\nTeknik Özellikler\nKutu İçeriği\nTeslimat Yönetimi\nÖdeme Yöntemi\nKullanım Kılavuzu\nPaylaş:\nPanoya kopyalandı\nSterilisa Air\n38,799TL\nKimyasal yok, ozon yok; gerçek anlamda temiz hava.\n\nSTERILISA AIR\n\nYüksek Teknolojili Hava Temizleme Cihazı\nUluslararası akredite mikrobiyoloji laboratuvarında etkinlik, Almanya’nın akredite edilmiş laboratuvarlarında elektriksel güvenlik testleri yapılmış ve akredite CE standartlarına uygunluğu doğrulanmıştır.\nTek bir filtre kartuşunda birleşen HEPA ve aktif karbon katmanları ile patentli Darbeli Işık Teknolojisi (Pulsed Light Technology) bir arada sunulur.\nSessiz çalışma performansı ve dakikada 1.500 litre (90 m³\/saat) hava işleme kapasitesiyle 37,5 m²’ye kadar olan alanlarda havayı sürekli arındırarak ek hijyen sağlar.\n\nSTERILISA AIR\n\nHer Ortam İçin Temiz Hava Çözümü\n\nSterilisa Air; evlerde, ofislerde, kreş ve okullarda iç ortam hava kalitesini artırmak için tasarlandı. HEPA ve aktif karbon filtre katmanlarını patentli darbeli ışık teknolojisiyle tek cihazda birleştirmesi, kimyasal aktif madde kullanmadan ve ozon üretmeden sürekli temiz hava sağlamasını mümkün kılıyor. Yaşam alanlarında temiz hava bir tercih değil, bir standarttır.\n\nProf. Dr. Süleyman Övez\nİstanbul Teknik Üniversitesi Öğretim Üyesi\n\nPatentli Teknoloji, Onaylı Güvenlik\n\nSterilisa teknolojisi, kimyasal kullanmadan ve beklemeden hijyen sağlar.\n\nHijyenin Geleceği\n\nSterilisa Air, havayı tek kartuşta birleşen HEPA ve aktif karbon katmanlarından geçirir; patentli Darbeli Işık Teknolojisi ile aynı hava akışında ek bir hijyen katmanı uygular.\n\nKendini Kanıtlamış Teknoloji\n\nMikrosaniyeler süren ışık darbeleriyle çalışan patentli Sterilisa teknolojisi, akredite laboratuvarlarda test edilmiştir.\n\nUluslararası Güvenlik Standartları\n\nCihazın elektriksel güvenliği Almanya’nın akredite laboratuvarlarında gerçekleştirilen testlerle doğrulanmıştır.\n\n15 dB Ultra Sessiz Çalışma\n\n15 dB’den başlayan ses seviyesiyle uyku ve çalışma konforunuzu bölmeden 7\/24 temiz hava sağlar.\n\nABD PATENTİ\nSterilisa Teknolojisi ABD Patentiyle Tescillendi\n\nABD Patent Ofisi’nin \"250 Yıllık İnovasyon Arayışı\" özel mührüyle, “Yeni ve Faydalı Bir Buluş” olarak tescillenen Sterilisa teknolojisi, Amerika Birleşik Devletleri’nde resmî patent koruması altındadır.\n\nSterilisa’nın geliştirdiği elektronik filtre sistemi, ABD Patent ve Marka Ofisi (USPTO) tarafından incelenerek patent almaya hak kazandı.\n\nPATENT NO\nUS 12,821,992 B2\nTESCİL TARİHİ\n8 Aralık 2026\nPATENT SAHİBİ\nSterilisa Teknoloji A.Ş.\nVEREN KURUM\nUSPTO · ABD\n\nBelgeyi büyütmek için üzerine tıklayın.\n\n+\n\nSTERILISA AIR\n\nGeleneksel Yöntemlerin Ötesinde, Kimyasalsız Hijyen\n\nGeleneksel dezenfeksiyon yöntemlerinde uzun temas süreleri gerekmekte, bu da birçok sektörde ve günlük hayatta hem ekonomik kayıplara hem de ciddi iş yüküne yol açmaktadır. Sterilisa, kimyasal kullanmadan ve bekleme süresi gerektirmeden çalışan ışık teknolojisiyle bu dezavantajı ortadan kaldırır. Ayrıca cihazın güvenlik sensörleri ve mühendislik tasarımı, kullanıcı güvenliğini ön planda tutar. Bu nedenle Sterilisa, hijyen süreçlerini hızlandıran, ekonomik ve yenilikçi bir sistemdir.\n\nProf. Dr. Filiz Lokumcu Altay\nİstanbul Teknik Üniversitesi Öğretim Üyesi\n\nTemiz Hava Çözümleri!\nYaşam Kalitenizi Arttırın!\nEvinize Nefes Aldırın!\nTemiz Hava Çözümleri!\nYaşam Kalitenizi Arttırın!\nEvinize Nefes Aldırın!\nTemiz Hava Çözümleri!\nYaşam Kalitenizi Arttırın!\nEvinize Nefes Aldırın!\n\nSTERILISA AIR\n\nBilimsel Temeli Güçlü, Geleceğe Yön Veren Bir Teknoloji\n\nSterilisa, üniversitemizin farklı disiplinlerinden akademisyenlerin katkısıyla ortaya çıkan, bilimsel temeli sağlam bir teknolojidir. Kimyasal kullanmayan ışık teknolojisi, kullanıcı güvenliği için geliştirilen özel sensör sistemleriyle birleştiğinde günlük yaşamda önemli bir fark yaratıyor. Bu nedenle Sterilisa’yı, geleceğin hijyen standartlarını bugünden tanımlayan bir inovasyon olarak değerlendiriyoruz.\n\nProf. Dr. Ali Fuat Aydın\nİstanbul Teknik Üniversitesi Öğretim Üyesi\n\nSTERILISA AIR\nSiz ve Sevdikleriniz İçin...\n\nSterilisa, sizi ve sevdiklerinizi özenle korumak için ileri seviye güvenlik önlemleri ile donatılmıştır.\n\nÜrün Hakkında Sıkça Sorulan Sorular\n\nDaha fazla bilgi edinmek için lütfen sıkça sorulan sorularımızı okuyun.\n\nSterilisa’da bulunan teknoloji gerçekten etkili mi?\nDiğer hava temizleyicilerden farkı nedir?\nKaç m² alan için etkilidir?\nFiltresi nedir ve ne kadar sürede değişmelidir?\nEvcil hayvan tüyü ve alerjenleri temizler mi?\nBebek ve çocuk odasında kullanıma uygun mu?\nAğırlığı ne kadar, başka odalara taşınabilir mi?\nTürkçe kullanım kılavuzu var mı?\nTeknik servis var mı?\nKullanıcı Deneyimleri\n\nSterilisa Air Satın Alan Kullanıcılar\n\nİlgili bir firma. Tüm sorularıma tatmin edici cevaplar verdiler. Ürünleri kaliteli ve garanti hizmetlerinden memnunum.\n\nA*** T*********\n\nHızlı ve sağlam kargo. Tasarımı şık ve kaliteli.\n\nY**** S**\n\nEvde kedisi köpeği olan herkese tavsiye ederim. Evin kokusu değişti resmen.\n\nÖ*** B********\n\nKreşimize bir velimizin tavsiyesi ile aldık. Firma satış yetkilisi ile görüştük sağ olsunlar kreş için uygun konumlandırmayı birlikte yaptık. Bizim kreşte 6 tane sınıf olduğu için ve sınıf boyutları küçük olduğu için 6 adet yeterli oldu. Kapsama alanına dikkat ederek almanız önemli.\n\nC**** O***\n\nİTÜ’den mühendis satış yetkilisi ile görüşüp şirketimizin ofislerine birer tane aldık. Havalandırması zayıf bir bina olduğu için koku problemi yaşıyorduk. Ekip arkadaşlarımız memnun oldu.\n\nS**** S*****\nİlginizi Çekecek Diğer Ürünler\n\nSterilisa Ailesi\n\nHızlı görünüm\nSTERILISA\nSterilisa Water\n15,899TL\nHızlı görünüm\nSTERILISA\nYüksek Düzeyde PM2.5 Partikül Tutucu H.E.P.A. Filtre\n1,799TL\nHızlı görünüm\nSTERILISA\nSterilisa Water Filtresi\n989TL\n\n*30 m³ hacimde 60 dakika çalıştırıldığında SarsCov-2 (COVID-19), Adenovirus Tip 5, Vaccinia (MVA), Bacillus subtilis, Serratia marcescens ve Staphylococcus albus mikroorganizmalarını %99.99 düzeyinde azaltır.\n\nÜrünler\nDestek\nBizi Takip Edin!\nPolitikalar\nBültenimize abone olun\n\nSterilisa ile ilgili yeniliklerden haberdar olun!\n\nE-posta\nTürkçe\n Türkiye (TRY ₺)\n\n© 2026 Sterilisa, Tüm Hakları Saklıdır. | ETBİS'e Kayıtlıdır. Shopify tarafından desteklenmektedir\n\nSepet 0\n\nSepetiniz şu anda boş.\n\nAlışverişe Başla\nTrending Now\nHızlı görünüm\nSTERILISA\nSterilisa Air\n38,799TL\nHızlı görünüm\nSTERILISA\nSterilisa Water\n15,899TL\nHızlı görünüm\nSTERILISA\nSterilisa Water Filtresi\n989TL\n09:00 - 18:00",
+      "url": "https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+      "links": [
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-air#main-content",
+        "İçeriğe atla"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/",
+        "Ana Sayfa"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/hava",
+        "Hava Temizleme Cihazı"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/su",
+        "Su Arıtma Cihazı"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/sterilisa-ailesi",
+        "Sterilisa Ailesi"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/hakkimizda",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/patentli-teknoloji",
+        "Patentli Teknoloji"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/sertifikalar",
+        "Sertifikalarımız"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/sikca-sorulan-sorular",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/contact",
+        "İletişim"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/blogs\/haberler",
+        "Blog"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/customer_authentication\/redirect?locale=tr&region_country=TR",
+        "Giriş yap"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/all",
+        "Mağaza"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/search",
+        "Arama"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cart",
+        "0"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-14_at_11.35.50.jpg?v=1797243063",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-14_at_12.22.01.jpg?v=1797243370",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-10_at_02.34.11.jpg?v=1796859489",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.54.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.55.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.54_1.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.55_1.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.54_2.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-14_at_12.20.42.jpg?v=1797244526",
+        "Zoom"
+       ],
+       [
+        "https:\/\/cdn.shopify.com\/s\/files\/1\/0920\/6241\/7184\/files\/STERILISA_AIR_KULLANMA_TALIMATI_2026-12.pdf",
+        "https:\/\/cdn.shopify.com\/s\/files\/1\/0920\/6241\/7184\/files\/STERILISA_AIR_KULLANMA_TALIMATI_2026-12.pdf"
+       ],
+       [
+        "http:\/\/www.facebook.com\/sharer.php?u=https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "Facebook"
+       ],
+       [
+        "https:\/\/twitter.com\/intent\/tweet?text=Sterilisa%20Air&url=https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "X"
+       ],
+       [
+        "http:\/\/pinterest.com\/pin\/create\/link\/?url=https:\/\/sterilisa.com.tr\/products\/sterilisa-air&media=\/\/sterilisa.com.tr\/cdn\/shop\/files\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?crop=center&height=1024&v=1797318830&width=1024&description=Sterilisa%20Air",
+        "Pinterest"
+       ],
+       [
+        "whatsapp:\/\/send?text=Sterilisa%20Air,%20https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "WhatsApp"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-air#",
+        ""
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-suda?pr_prod_strat=similar&pr_rec_id=baaea2afe&pr_rec_pid=9794024243488&pr_ref_pid=9794023719200&pr_request_id=501ac279-64ae-43e8-84e2-9df173ee0af1-1797836777&pr_seq=uniform",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/vendors?q=STERILISA",
+        "STERILISA"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/yuksek-duzeyde-pm2-5-partikul-tutucu-h-e-p-a-filtre?pr_prod_strat=similar&pr_rec_id=baaea2afe&pr_rec_pid=9822652203296&pr_ref_pid=9794023719200&pr_request_id=501ac279-64ae-43e8-84e2-9df173ee0af1-1797836777&pr_seq=uniform",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-su-aritma-cihazi-filtresi?pr_prod_strat=similar&pr_rec_id=baaea2afe&pr_rec_pid=10157203980576&pr_ref_pid=9794023719200&pr_request_id=501ac279-64ae-43e8-84e2-9df173ee0af1-1797836777&pr_seq=uniform",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/www.instagram.com\/sterilisa.tr\/",
+        "Instagram"
+       ],
+       [
+        "https:\/\/www.facebook.com\/sterilisa.tr\/",
+        "Facebook"
+       ],
+       [
+        "https:\/\/www.youtube.com\/@sterilisatr",
+        "Youtube"
+       ],
+       [
+        "https:\/\/x.com\/Sterilisacom",
+        "X"
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/sterilisa\/?originalSubdomain=tr",
+        "Linkedin"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/privacy-policy",
+        "Gizlilik Politikası"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/refund-policy",
+        "Geri Ödeme Politikası"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/shipping-policy",
+        "Kargo ve İade Politikası"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/terms-of-service",
+        "Hizmet Şartları"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/kvkk-aydinlatma-metni",
+        "KVKK Aydınlatma Metni"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/on-bilgilendirme-formu",
+        "Ön Bilgilendirme Formu"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-suda",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-su-aritma-cihazi-filtresi",
+        "Hızlı görünüm"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Hemen satın alın",
+        "at": {
+         "type": "button",
+         "class": "shopify-payment-button__button shopify-payment-button__button--unbranded"
+        },
+        "a": "",
+        "kap": "STERILISA Sterilisa Air 38,799TL Ücretsiz kargo. Adet SİPARİŞLERİNİZİN KARGOYA TESLİM SÜRESİ 1-5 İŞ GÜNÜ OLARAK PLANLANMIŞTIR. Sepete ekle Hemen satın alın HAVA TEMİZLEME CİHAZI Kimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava. Tek bir filtr",
+        "html": "<div class=\"row\">\n\t\t<div class=\"small-12 columns\">\n\t\t\t<div class=\"product-grid-container\">\n\t\t\t\t<div class=\"product-gallery-sticky\">\n\t\t\t    <div class=\"product-gallery-container thumbnails-bottom\" id=\"MediaGallery-template--24085216723232__main-product\">\n\t\t\t\t\t\t<div class=\"product-image-container\">\n\t\t\t        <product-slider id=\"Product-Slider\" class=\"product-images static-dots product-images--fullwidth-mobile-true product-images--prevnext-mobile-true flickity-resize flickity-enabled is-draggable\" data-captions=\"true\" data-hide-variants=\"false\" tabindex=\"0\">\n<div class=\"flickity-viewport\" style=\"height: 345.6px; touch-action: pan-y;\"><div class=\"flickity-slider\" style=\"left: 0px; transform: tr"
+       },
+       {
+        "m": "",
+        "at": {
+         "class": "complementary-products no-js-hidden product-recommendations--loaded",
+         "data-url": "\/recommendations\/products?section_id=template--24085216723232__main-product&product_id=9794023719200&limit=6&intent=complementary"
+        },
+        "a": "",
+        "kap": "STERILISA Sterilisa Air 38,799TL Ücretsiz kargo. Adet SİPARİŞLERİNİZİN KARGOYA TESLİM SÜRESİ 1-5 İŞ GÜNÜ OLARAK PLANLANMIŞTIR. Sepete ekle Hemen satın alın HAVA TEMİZLEME CİHAZI Kimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava. Tek bir filtr",
+        "html": "<div class=\"row\">\n\t\t<div class=\"small-12 columns\">\n\t\t\t<div class=\"product-grid-container\">\n\t\t\t\t<div class=\"product-gallery-sticky\">\n\t\t\t    <div class=\"product-gallery-container thumbnails-bottom\" id=\"MediaGallery-template--24085216723232__main-product\">\n\t\t\t\t\t\t<div class=\"product-image-container\">\n\t\t\t        <product-slider id=\"Product-Slider\" class=\"product-images static-dots product-images--fullwidth-mobile-true product-images--prevnext-mobile-true flickity-resize flickity-enabled is-draggable\" data-captions=\"true\" data-hide-variants=\"false\" tabindex=\"0\">\n<div class=\"flickity-viewport\" style=\"height: 345.6px; touch-action: pan-y;\"><div class=\"flickity-slider\" style=\"left: 0px; transform: tr"
+       },
+       {
+        "m": "İlginizi Çekecek Diğer Ürünler Sterilisa Ailesi Hızlı görünü",
+        "at": {
+         "class": "product-recommendations swipe-on-mobile section-spacing-padding section-spacing--disable-top section-spacing--disable-bottom product-recommendations--loaded",
+         "data-url": "\/recommendations\/products?section_id=template--24085216723232__product-recommendations&product_id=9794023719200&limit=4"
+        },
+        "a": "",
+        "kap": "İlginizi Çekecek Diğer Ürünler Sterilisa Ailesi Hızlı görünüm STERILISA Sterilisa Water 15,899TL Hızlı görünüm STERILISA Yüksek Düzeyde PM2.5 Partikül Tutucu H.E.P.A. Filtre 1,799TL Hızlı görünüm STERILISA Sterilisa Water Filtresi 989TL",
+        "html": "<div class=\"row\">\n\t<div class=\"small-12 columns\">\n\t\t<product-recommendations class=\"product-recommendations swipe-on-mobile section-spacing-padding section-spacing--disable-top section-spacing--disable-bottom product-recommendations--loaded\" data-url=\"\/recommendations\/products?section_id=template--24085216723232__product-recommendations&amp;product_id=9794023719200&amp;limit=4\">\n\t\t\t\n\t\t\t\t<div class=\"section-header\">\n\t<div class=\"section-header--content\"><h3 class=\"section-header--title\">\n\t\t\t\tİlginizi Çekecek Diğer Ürünler\n\n\t\t\t<\/h3><div class=\"section-header--description rte\">\n\t\t\t\t<p>Sterilisa Ailesi<\/p>\n\t\t\t<\/div><\/div><\/div>\n\t\t\t\t<ul class=\"products row no-padding\">\n\t\t\t\t\t\n\t\t\t\t\t\t<li class=\"smal"
+       }
+      ],
+      "img": "http:\/\/sterilisa.com.tr\/cdn\/shop\/files\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
+     }
+    }
+   ]
+  },
+  "576b96e226": {
+   "url": "https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+   "ts": "2026-12-21T10:06:30+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Sterilisa Air",
+      "ld": [
+       "\n  {\n    \"@context\": \"http:\/\/schema.org\",\n    \"@type\": \"Organization\",\n    \"name\": \"Sterilisa\",\n    \n      \"logo\": \"https:\\\/\\\/sterilisa.com.tr\\\/cdn\\\/shop\\\/files\\\/logo-Group_1.svg?v=1735308218\\u0026width=128\",\n    \n    \"sameAs\": [\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\",\n      \"\"\n    ],\n    \"url\": \"https:\\\/\\\/sterilisa.com.tr\"\n  }\n",
+       "\n  {\"@context\":\"http:\\\/\\\/schema.org\\\/\",\"@id\":\"\\\/products\\\/sterilisa-air#product\",\"@type\":\"Product\",\"brand\":{\"@type\":\"Brand\",\"name\":\"STERILISA\"},\"category\":\"Hava Arıtıcılar\",\"description\":\"HAVA TEMİZLEME CİHAZIKimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava.Tek bir filtre kartuşunda birleşen HEPA ve aktif karbon katmanları ile patentli Darbeli Işık Teknolojisi (Pulsed Light Technology) birlikte çalışır: fizikokimyasal filtrasyon havadaki partikül ve gaz yükünü kontrol altına alırken, darbeli ışık modülü filtreden çıkan havaya ek bir hijyen katmanı kazandırır.Birleşik filtrenin HEPA katmanı ince partikülleri (PM2.5), tozu, dumanı, poleni ve evcil hayvan tüyü gibi alerjenleri tutarken; aktif karbon katmanı uçucu organik bileşikleri (VOC), zararlı gazları ve kötü kokuları adsorbe eder.Mekanik ve kimyasal tutma aşamalarını tamamlayan hava, Sterilisa’nın patentli Darbeli Işık Teknolojisi ile desteklenerek ortama geri verilir. Süreç boyunca kimyasal aktif madde kullanılmaz, ozon üretilmez ve ardında hiçbir kalıntı bırakılmaz.Akredite Laboratuvarlarda Test Edilmiş Etkinlik ve GüvenlikSterilisa Air’in patentli darbeli ışık modülü, uluslararası akreditasyona sahip bağımsız mikrobiyoloji laboratuvarında yürütülen standardize kapalı oda test protokollerinde; zarflı ve zarfsız virüsler ile spor oluşturan, Gram-pozitif ve Gram-negatif bakterileri temsil eden referans mikroorganizma paneli (SARS-CoV-2, Adenovirus Tip 5, Vaccinia (MVA), Bacillus subtilis, Serratia marcescens ve Staphylococcus albus) üzerinde %99,99 oranında bakteri ve virüs yükü azaltımı (inaktivasyon) sağlamıştır.*Yüksek enerjili ve geniş spektrumlu kısa ışık darbeleriyle çalışan modül, havadaki mikroorganizma yükünü fiziksel ışık enerjisiyle kontrol altına alır.Cihazın elektriksel ve kullanıcı güvenliği Almanya’daki akredite laboratuvarda gerçekleştirilen LVD (Alçak Gerilim Direktifi) testleri ile doğrulanmış olup, ürün akredite CE uygunluk belgelerine sahiptir.Çift Katmanlı Birleşik HEPA ve Aktif Karbon FiltreTek bir gövdede bütünleştirilen yüksek yüzey alanlı HEPA ve aktif karbon katmanları, hem mikro düzeydeki fiziksel partikülleri hem de gaz formundaki kirleticileri aynı anda yakalayacak şekilde tasarlanmıştır. Modüler kartuş yapısı sayesinde kullanıcı tarafından ek bir alete gerek duyulmadan pratik biçimde değiştirilebilir.Gece Modu ve Işıklı Kontrol PaneliDüşük ses seviyesinde kesintisiz çalışmaya uygun akustik tasarımı ve göz yormayan özel gece ışıklı kontrol paneli ile uyku ortamında konforu bölmeden temiz hava akışı sağlar.\",\"gtin\":\"8684382191260\",\"image\":\"https:\\\/\\\/sterilisa.com.tr\\\/cdn\\\/shop\\\/files\\\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830\\u0026width=1920\",\"name\":\"Sterilisa Air\",\"offers\":{\"@id\":\"\\\/products\\\/sterilisa-air?variant=49760155959584#offer\",\"@type\":\"Offer\",\"availability\":\"http:\\\/\\\/schema.org\\\/InStock\",\"price\":\"38799.00\",\"priceCurrency\":\"TRY\",\"url\":\"https:\\\/\\\/sterilisa.com.tr\\\/products\\\/sterilisa-air?variant=49760155959584\"},\"sku\":\"STR-33\",\"url\":\"https:\\\/\\\/sterilisa.com.tr\\\/products\\\/sterilisa-air\"}\n"
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "İçeriğe atla\nKargo Bedava • Vade Farksız 9 Taksit\n0\nAna Sayfa\n\/\nSterilisa Air\n\nSTERILISA\n\nSterilisa Air\n38,799TL\nÜcretsiz kargo.\nAdet\n\nSİPARİŞLERİNİZİN KARGOYA TESLİM SÜRESİ 1-5 İŞ GÜNÜ OLARAK PLANLANMIŞTIR.\n\nSepete ekle\nHemen satın alın\n\nHAVA TEMİZLEME CİHAZI\n\nKimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava.\n\nTek bir filtre kartuşunda birleşen HEPA ve aktif karbon katmanları ile patentli Darbeli Işık Teknolojisi (Pulsed Light Technology) birlikte çalışır: fizikokimyasal filtrasyon havadaki partikül ve gaz yükünü kontrol altına alırken, darbeli ışık modülü filtreden çıkan havaya ek bir hijyen katmanı kazandırır.\n\nBirleşik filtrenin HEPA katmanı ince partikülleri (PM2.5), tozu, dumanı, poleni ve evcil hayvan tüyü gibi alerjenleri tutarken; aktif karbon katmanı uçucu organik bileşikleri (VOC), zararlı gazları ve kötü kokuları adsorbe eder.\n\nMekanik ve kimyasal tutma aşamalarını tamamlayan hava, Sterilisa’nın patentli Darbeli Işık Teknolojisi ile desteklenerek ortama geri verilir. Süreç boyunca kimyasal aktif madde kullanılmaz, ozon üretilmez ve ardında hiçbir kalıntı bırakılmaz.\n\nAkredite Laboratuvarlarda Test Edilmiş Etkinlik ve Güvenlik\n\nSterilisa Air’in patentli darbeli ışık modülü, uluslararası akreditasyona sahip bağımsız mikrobiyoloji laboratuvarında yürütülen standardize kapalı oda test protokollerinde; zarflı ve zarfsız virüsler ile spor oluşturan, Gram-pozitif ve Gram-negatif bakterileri temsil eden referans mikroorganizma paneli (SARS-CoV-2, Adenovirus Tip 5, Vaccinia (MVA), Bacillus subtilis, Serratia marcescens ve Staphylococcus albus) üzerinde %99,99 oranında bakteri ve virüs yükü azaltımı (inaktivasyon) sağlamıştır.*\n\nYüksek enerjili ve geniş spektrumlu kısa ışık darbeleriyle çalışan modül, havadaki mikroorganizma yükünü fiziksel ışık enerjisiyle kontrol altına alır.\n\nCihazın elektriksel ve kullanıcı güvenliği Almanya’daki akredite laboratuvarda gerçekleştirilen LVD (Alçak Gerilim Direktifi) testleri ile doğrulanmış olup, ürün akredite CE uygunluk belgelerine sahiptir.\n\nÇift Katmanlı Birleşik HEPA ve Aktif Karbon Filtre\n\nTek bir gövdede bütünleştirilen yüksek yüzey alanlı HEPA ve aktif karbon katmanları, hem mikro düzeydeki fiziksel partikülleri hem de gaz formundaki kirleticileri aynı anda yakalayacak şekilde tasarlanmıştır. Modüler kartuş yapısı sayesinde kullanıcı tarafından ek bir alete gerek duyulmadan pratik biçimde değiştirilebilir.\n\nGece Modu ve Işıklı Kontrol Paneli\n\nDüşük ses seviyesinde kesintisiz çalışmaya uygun akustik tasarımı ve göz yormayan özel gece ışıklı kontrol paneli ile uyku ortamında konforu bölmeden temiz hava akışı sağlar.\n\nRead more\nTeknik Özellikler\nKutu İçeriği\nTeslimat Yönetimi\nÖdeme Yöntemi\nKullanım Kılavuzu\nPaylaş:\nPanoya kopyalandı\nSterilisa Air\n38,799TL\nKimyasal yok, ozon yok; gerçek anlamda temiz hava.\n\nSTERILISA AIR\n\nYüksek Teknolojili Hava Temizleme Cihazı\nUluslararası akredite mikrobiyoloji laboratuvarında etkinlik, Almanya’nın akredite edilmiş laboratuvarlarında elektriksel güvenlik testleri yapılmış ve akredite CE standartlarına uygunluğu doğrulanmıştır.\nTek bir filtre kartuşunda birleşen HEPA ve aktif karbon katmanları ile patentli Darbeli Işık Teknolojisi (Pulsed Light Technology) bir arada sunulur.\nSessiz çalışma performansı ve dakikada 1.500 litre (90 m³\/saat) hava işleme kapasitesiyle 37,5 m²’ye kadar olan alanlarda havayı sürekli arındırarak ek hijyen sağlar.\n\nSTERILISA AIR\n\nHer Ortam İçin Temiz Hava Çözümü\n\nSterilisa Air; evlerde, ofislerde, kreş ve okullarda iç ortam hava kalitesini artırmak için tasarlandı. HEPA ve aktif karbon filtre katmanlarını patentli darbeli ışık teknolojisiyle tek cihazda birleştirmesi, kimyasal aktif madde kullanmadan ve ozon üretmeden sürekli temiz hava sağlamasını mümkün kılıyor. Yaşam alanlarında temiz hava bir tercih değil, bir standarttır.\n\nProf. Dr. Süleyman Övez\nİstanbul Teknik Üniversitesi Öğretim Üyesi\n\nPatentli Teknoloji, Onaylı Güvenlik\n\nSterilisa teknolojisi, kimyasal kullanmadan ve beklemeden hijyen sağlar.\n\nHijyenin Geleceği\n\nSterilisa Air, havayı tek kartuşta birleşen HEPA ve aktif karbon katmanlarından geçirir; patentli Darbeli Işık Teknolojisi ile aynı hava akışında ek bir hijyen katmanı uygular.\n\nKendini Kanıtlamış Teknoloji\n\nMikrosaniyeler süren ışık darbeleriyle çalışan patentli Sterilisa teknolojisi, akredite laboratuvarlarda test edilmiştir.\n\nUluslararası Güvenlik Standartları\n\nCihazın elektriksel güvenliği Almanya’nın akredite laboratuvarlarında gerçekleştirilen testlerle doğrulanmıştır.\n\n15 dB Ultra Sessiz Çalışma\n\n15 dB’den başlayan ses seviyesiyle uyku ve çalışma konforunuzu bölmeden 7\/24 temiz hava sağlar.\n\nABD PATENTİ\nSterilisa Teknolojisi ABD Patentiyle Tescillendi\n\nABD Patent Ofisi’nin \"250 Yıllık İnovasyon Arayışı\" özel mührüyle, “Yeni ve Faydalı Bir Buluş” olarak tescillenen Sterilisa teknolojisi, Amerika Birleşik Devletleri’nde resmî patent koruması altındadır.\n\nSterilisa’nın geliştirdiği elektronik filtre sistemi, ABD Patent ve Marka Ofisi (USPTO) tarafından incelenerek patent almaya hak kazandı.\n\nPATENT NO\nUS 12,821,992 B2\nTESCİL TARİHİ\n8 Aralık 2026\nPATENT SAHİBİ\nSterilisa Teknoloji A.Ş.\nVEREN KURUM\nUSPTO · ABD\n\nBelgeyi büyütmek için üzerine tıklayın.\n\n+\n\nSTERILISA AIR\n\nGeleneksel Yöntemlerin Ötesinde, Kimyasalsız Hijyen\n\nGeleneksel dezenfeksiyon yöntemlerinde uzun temas süreleri gerekmekte, bu da birçok sektörde ve günlük hayatta hem ekonomik kayıplara hem de ciddi iş yüküne yol açmaktadır. Sterilisa, kimyasal kullanmadan ve bekleme süresi gerektirmeden çalışan ışık teknolojisiyle bu dezavantajı ortadan kaldırır. Ayrıca cihazın güvenlik sensörleri ve mühendislik tasarımı, kullanıcı güvenliğini ön planda tutar. Bu nedenle Sterilisa, hijyen süreçlerini hızlandıran, ekonomik ve yenilikçi bir sistemdir.\n\nProf. Dr. Filiz Lokumcu Altay\nİstanbul Teknik Üniversitesi Öğretim Üyesi\n\nTemiz Hava Çözümleri!\nYaşam Kalitenizi Arttırın!\nEvinize Nefes Aldırın!\nTemiz Hava Çözümleri!\nYaşam Kalitenizi Arttırın!\nEvinize Nefes Aldırın!\nTemiz Hava Çözümleri!\nYaşam Kalitenizi Arttırın!\nEvinize Nefes Aldırın!\n\nSTERILISA AIR\n\nBilimsel Temeli Güçlü, Geleceğe Yön Veren Bir Teknoloji\n\nSterilisa, üniversitemizin farklı disiplinlerinden akademisyenlerin katkısıyla ortaya çıkan, bilimsel temeli sağlam bir teknolojidir. Kimyasal kullanmayan ışık teknolojisi, kullanıcı güvenliği için geliştirilen özel sensör sistemleriyle birleştiğinde günlük yaşamda önemli bir fark yaratıyor. Bu nedenle Sterilisa’yı, geleceğin hijyen standartlarını bugünden tanımlayan bir inovasyon olarak değerlendiriyoruz.\n\nProf. Dr. Ali Fuat Aydın\nİstanbul Teknik Üniversitesi Öğretim Üyesi\n\nSTERILISA AIR\nSiz ve Sevdikleriniz İçin...\n\nSterilisa, sizi ve sevdiklerinizi özenle korumak için ileri seviye güvenlik önlemleri ile donatılmıştır.\n\nÜrün Hakkında Sıkça Sorulan Sorular\n\nDaha fazla bilgi edinmek için lütfen sıkça sorulan sorularımızı okuyun.\n\nSterilisa’da bulunan teknoloji gerçekten etkili mi?\nDiğer hava temizleyicilerden farkı nedir?\nKaç m² alan için etkilidir?\nFiltresi nedir ve ne kadar sürede değişmelidir?\nEvcil hayvan tüyü ve alerjenleri temizler mi?\nBebek ve çocuk odasında kullanıma uygun mu?\nAğırlığı ne kadar, başka odalara taşınabilir mi?\nTürkçe kullanım kılavuzu var mı?\nTeknik servis var mı?\nKullanıcı Deneyimleri\n\nSterilisa Air Satın Alan Kullanıcılar\n\nİlgili bir firma. Tüm sorularıma tatmin edici cevaplar verdiler. Ürünleri kaliteli ve garanti hizmetlerinden memnunum.\n\nA*** T*********\n\nHızlı ve sağlam kargo. Tasarımı şık ve kaliteli.\n\nY**** S**\n\nEvde kedisi köpeği olan herkese tavsiye ederim. Evin kokusu değişti resmen.\n\nÖ*** B********\n\nKreşimize bir velimizin tavsiyesi ile aldık. Firma satış yetkilisi ile görüştük sağ olsunlar kreş için uygun konumlandırmayı birlikte yaptık. Bizim kreşte 6 tane sınıf olduğu için ve sınıf boyutları küçük olduğu için 6 adet yeterli oldu. Kapsama alanına dikkat ederek almanız önemli.\n\nC**** O***\n\nİTÜ’den mühendis satış yetkilisi ile görüşüp şirketimizin ofislerine birer tane aldık. Havalandırması zayıf bir bina olduğu için koku problemi yaşıyorduk. Ekip arkadaşlarımız memnun oldu.\n\nS**** S*****\nİlginizi Çekecek Diğer Ürünler\n\nSterilisa Ailesi\n\nHızlı görünüm\nSTERILISA\nSterilisa Water\n15,899TL\nHızlı görünüm\nSTERILISA\nYüksek Düzeyde PM2.5 Partikül Tutucu H.E.P.A. Filtre\n1,799TL\nHızlı görünüm\nSTERILISA\nSterilisa Water Filtresi\n989TL\n\n*30 m³ hacimde 60 dakika çalıştırıldığında SarsCov-2 (COVID-19), Adenovirus Tip 5, Vaccinia (MVA), Bacillus subtilis, Serratia marcescens ve Staphylococcus albus mikroorganizmalarını %99.99 düzeyinde azaltır.\n\nÜrünler\nDestek\nBizi Takip Edin!\nPolitikalar\nBültenimize abone olun\n\nSterilisa ile ilgili yeniliklerden haberdar olun!\n\nE-posta\nTürkçe\n Türkiye (TRY ₺)\n\n© 2026 Sterilisa, Tüm Hakları Saklıdır. | ETBİS'e Kayıtlıdır. Shopify tarafından desteklenmektedir\n\nSepet 0\n\nSepetiniz şu anda boş.\n\nAlışverişe Başla\nTrending Now\nHızlı görünüm\nSTERILISA\nSterilisa Air\n38,799TL\nHızlı görünüm\nSTERILISA\nSterilisa Water\n15,899TL\nHızlı görünüm\nSTERILISA\nSterilisa Water Filtresi\n989TL\n09:00 - 18:00",
+      "url": "https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+      "links": [
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-air#main-content",
+        "İçeriğe atla"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/",
+        "Ana Sayfa"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/hava",
+        "Hava Temizleme Cihazı"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/su",
+        "Su Arıtma Cihazı"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/sterilisa-ailesi",
+        "Sterilisa Ailesi"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/hakkimizda",
+        "Hakkımızda"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/patentli-teknoloji",
+        "Patentli Teknoloji"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/sertifikalar",
+        "Sertifikalarımız"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/sikca-sorulan-sorular",
+        "Sıkça Sorulan Sorular"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/contact",
+        "İletişim"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/blogs\/haberler",
+        "Blog"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/customer_authentication\/redirect?locale=tr&region_country=TR",
+        "Giriş yap"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/all",
+        "Mağaza"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/search",
+        "Arama"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cart",
+        "0"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-14_at_11.35.50.jpg?v=1797243063",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-14_at_12.22.01.jpg?v=1797243370",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-10_at_02.34.11.jpg?v=1796859489",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.54.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.55.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.54_1.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.55_1.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-15_at_13.09.54_2.jpg?v=1797329593",
+        "Zoom"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/cdn\/shop\/files\/WhatsApp_Image_2026-12-14_at_12.20.42.jpg?v=1797244526",
+        "Zoom"
+       ],
+       [
+        "https:\/\/cdn.shopify.com\/s\/files\/1\/0920\/6241\/7184\/files\/STERILISA_AIR_KULLANMA_TALIMATI_2026-12.pdf",
+        "https:\/\/cdn.shopify.com\/s\/files\/1\/0920\/6241\/7184\/files\/STERILISA_AIR_KULLANMA_TALIMATI_2026-12.pdf"
+       ],
+       [
+        "http:\/\/www.facebook.com\/sharer.php?u=https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "Facebook"
+       ],
+       [
+        "https:\/\/twitter.com\/intent\/tweet?text=Sterilisa%20Air&url=https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "X"
+       ],
+       [
+        "http:\/\/pinterest.com\/pin\/create\/link\/?url=https:\/\/sterilisa.com.tr\/products\/sterilisa-air&media=\/\/sterilisa.com.tr\/cdn\/shop\/files\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?crop=center&height=1024&v=1797318830&width=1024&description=Sterilisa%20Air",
+        "Pinterest"
+       ],
+       [
+        "whatsapp:\/\/send?text=Sterilisa%20Air,%20https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "WhatsApp"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-air#",
+        ""
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-suda?pr_prod_strat=similar&pr_rec_id=baaea2afe&pr_rec_pid=9794024243488&pr_ref_pid=9794023719200&pr_request_id=a26e8b5a-5428-42b2-ae1f-ef902147cb5b-1797836785&pr_seq=uniform",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/collections\/vendors?q=STERILISA",
+        "STERILISA"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/yuksek-duzeyde-pm2-5-partikul-tutucu-h-e-p-a-filtre?pr_prod_strat=similar&pr_rec_id=baaea2afe&pr_rec_pid=9822652203296&pr_ref_pid=9794023719200&pr_request_id=a26e8b5a-5428-42b2-ae1f-ef902147cb5b-1797836785&pr_seq=uniform",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-su-aritma-cihazi-filtresi?pr_prod_strat=similar&pr_rec_id=baaea2afe&pr_rec_pid=10157203980576&pr_ref_pid=9794023719200&pr_request_id=a26e8b5a-5428-42b2-ae1f-ef902147cb5b-1797836785&pr_seq=uniform",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/www.instagram.com\/sterilisa.tr\/",
+        "Instagram"
+       ],
+       [
+        "https:\/\/www.facebook.com\/sterilisa.tr\/",
+        "Facebook"
+       ],
+       [
+        "https:\/\/www.youtube.com\/@sterilisatr",
+        "Youtube"
+       ],
+       [
+        "https:\/\/x.com\/Sterilisacom",
+        "X"
+       ],
+       [
+        "https:\/\/www.linkedin.com\/company\/sterilisa\/?originalSubdomain=tr",
+        "Linkedin"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/privacy-policy",
+        "Gizlilik Politikası"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/refund-policy",
+        "Geri Ödeme Politikası"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/shipping-policy",
+        "Kargo ve İade Politikası"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/policies\/terms-of-service",
+        "Hizmet Şartları"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/kvkk-aydinlatma-metni",
+        "KVKK Aydınlatma Metni"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/pages\/on-bilgilendirme-formu",
+        "Ön Bilgilendirme Formu"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-air",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-suda",
+        "Hızlı görünüm"
+       ],
+       [
+        "https:\/\/sterilisa.com.tr\/products\/sterilisa-su-aritma-cihazi-filtresi",
+        "Hızlı görünüm"
+       ]
+      ],
+      "git": [
+       {
+        "m": "Hemen satın alın",
+        "at": {
+         "type": "button",
+         "class": "shopify-payment-button__button shopify-payment-button__button--unbranded"
+        },
+        "a": "",
+        "kap": "STERILISA Sterilisa Air 38,799TL Ücretsiz kargo. Adet SİPARİŞLERİNİZİN KARGOYA TESLİM SÜRESİ 1-5 İŞ GÜNÜ OLARAK PLANLANMIŞTIR. Sepete ekle Hemen satın alın HAVA TEMİZLEME CİHAZI Kimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava. Tek bir filtr",
+        "html": "<div class=\"row\">\n\t\t<div class=\"small-12 columns\">\n\t\t\t<div class=\"product-grid-container\">\n\t\t\t\t<div class=\"product-gallery-sticky\">\n\t\t\t    <div class=\"product-gallery-container thumbnails-bottom\" id=\"MediaGallery-template--24085216723232__main-product\">\n\t\t\t\t\t\t<div class=\"product-image-container\">\n\t\t\t        <product-slider id=\"Product-Slider\" class=\"product-images static-dots product-images--fullwidth-mobile-true product-images--prevnext-mobile-true flickity-resize flickity-enabled is-draggable\" data-captions=\"true\" data-hide-variants=\"false\" tabindex=\"0\">\n<div class=\"flickity-viewport\" style=\"height: 345.6px; touch-action: pan-y;\"><div class=\"flickity-slider\" style=\"left: 0px; transform: tr"
+       },
+       {
+        "m": "",
+        "at": {
+         "class": "complementary-products no-js-hidden product-recommendations--loaded",
+         "data-url": "\/recommendations\/products?section_id=template--24085216723232__main-product&product_id=9794023719200&limit=6&intent=complementary"
+        },
+        "a": "",
+        "kap": "STERILISA Sterilisa Air 38,799TL Ücretsiz kargo. Adet SİPARİŞLERİNİZİN KARGOYA TESLİM SÜRESİ 1-5 İŞ GÜNÜ OLARAK PLANLANMIŞTIR. Sepete ekle Hemen satın alın HAVA TEMİZLEME CİHAZI Kimyasalsız, Ozonsuz, Gerçek Anlamda Temiz Hava. Tek bir filtr",
+        "html": "<div class=\"row\">\n\t\t<div class=\"small-12 columns\">\n\t\t\t<div class=\"product-grid-container\">\n\t\t\t\t<div class=\"product-gallery-sticky\">\n\t\t\t    <div class=\"product-gallery-container thumbnails-bottom\" id=\"MediaGallery-template--24085216723232__main-product\">\n\t\t\t\t\t\t<div class=\"product-image-container\">\n\t\t\t        <product-slider id=\"Product-Slider\" class=\"product-images static-dots product-images--fullwidth-mobile-true product-images--prevnext-mobile-true flickity-resize flickity-enabled is-draggable\" data-captions=\"true\" data-hide-variants=\"false\" tabindex=\"0\">\n<div class=\"flickity-viewport\" style=\"height: 345.6px; touch-action: pan-y;\"><div class=\"flickity-slider\" style=\"left: 0px; transform: tr"
+       },
+       {
+        "m": "İlginizi Çekecek Diğer Ürünler Sterilisa Ailesi Hızlı görünü",
+        "at": {
+         "class": "product-recommendations swipe-on-mobile section-spacing-padding section-spacing--disable-top section-spacing--disable-bottom product-recommendations--loaded",
+         "data-url": "\/recommendations\/products?section_id=template--24085216723232__product-recommendations&product_id=9794023719200&limit=4"
+        },
+        "a": "",
+        "kap": "İlginizi Çekecek Diğer Ürünler Sterilisa Ailesi Hızlı görünüm STERILISA Sterilisa Water 15,899TL Hızlı görünüm STERILISA Yüksek Düzeyde PM2.5 Partikül Tutucu H.E.P.A. Filtre 1,799TL Hızlı görünüm STERILISA Sterilisa Water Filtresi 989TL",
+        "html": "<div class=\"row\">\n\t<div class=\"small-12 columns\">\n\t\t<product-recommendations class=\"product-recommendations swipe-on-mobile section-spacing-padding section-spacing--disable-top section-spacing--disable-bottom product-recommendations--loaded\" data-url=\"\/recommendations\/products?section_id=template--24085216723232__product-recommendations&amp;product_id=9794023719200&amp;limit=4\">\n\t\t\t\n\t\t\t\t<div class=\"section-header\">\n\t<div class=\"section-header--content\"><h3 class=\"section-header--title\">\n\t\t\t\tİlginizi Çekecek Diğer Ürünler\n\n\t\t\t<\/h3><div class=\"section-header--description rte\">\n\t\t\t\t<p>Sterilisa Ailesi<\/p>\n\t\t\t<\/div><\/div><\/div>\n\t\t\t\t<ul class=\"products row no-padding\">\n\t\t\t\t\t\n\t\t\t\t\t\t<li class=\"smal"
+       }
+      ],
+      "img": "http:\/\/sterilisa.com.tr\/cdn\/shop\/files\/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
+     }
+    }
+   ]
+  },
+  "41de784695": {
+   "url": "https:\/\/www.beymen.com\/tr\/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831",
+   "ts": "2026-12-21T10:06:38+03:00",
+   "passes": [
+    {
+     "raw": {
+      "title": "Hava Temizleyici Modelleri | Beymen",
+      "ld": [
+       "\n            {\n                    \"@type\":\"ItemList\",\n                    \"@context\":\"http:\/\/schema.org\",\n                    \"name\":\"Hava Temizleyici\",\n                    \"url\":\"https:\/\/www.beymen.com\/tr\/hava-temizleyici-95986\",\n                    \"numberOfItems\":\"68\",\n                    \"itemListElement\" :\n                        [\n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":1,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_winix-zero-pro-hava-temizleme-cihazi_1348799\",\n                                        \"name\":\"Zero Pro Hava Temi̇zleme Ci̇hazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/2useknzs.sws_MP_d39e66e9-fab4-4223-8b7e-b164ae600bdc_1_75261332626354726412149653190_845.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":2,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-hushjet-siyah-koyu-gri-kompakt-hava-temizleyici_2140571\",\n                                        \"name\":\"HushJet™ Siyah Koyu Gri Kompakt Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/w5z1tnfm_MP_a221cc25-7c33-4f3b-a327-9c63c2f657ff_55122015419202040334123663233_155.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":3,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_xenon-smart-air-purifier-hepa13-filtreli-pembe-hava-temizleme-cihazi_1702281\",\n                                        \"name\":\"Air Purifier HEPA13 Filtreli Pembe Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/3xw5hru3.rnv_MP_f428ba8c-5194-40aa-80d3-d446590c9d5c_1_48491805839060331589731268144_311.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":4,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_xenon-smart-air-purifie-hepa13-filtreli-gri-akilli-hava-temizleyici_1702347\",\n                                        \"name\":\"Air Purifie HEPA13 Filtreli Gri Akıllı Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/f1xflsvf.txn_MP_70f52334-021c-4a31-aeff-1c60f09c5b20_1_19343190106125464011083543010_310.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":5,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-neverchange5-max-clean-sense-iq-129-m-hepa-filtreli-beyaz-hava-temizleyici_1742104\",\n                                        \"name\":\"NeverChange5 MAX Clean Sense IQ 129 m² HEPA Filtreli Beyaz Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/cl3he1st_MP_fc09f08d-ae78-4d5f-a15d-a78f7a394d69_21144040289122581003938362554_513.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":6,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_meaco-arete-one-12l-nem-alma-ve-hava-temizleme-cihazi_1595930\",\n                                        \"name\":\"Arete One 12L Nem Alma ve Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/rkisiebz.3wz_MP_68919843-b9ca-41be-ba49-403e9f6a8a10_1_44542930194522204445826023726_505.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":7,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dreame-pm20-hava-temizleyici_2151946\",\n                                        \"name\":\"PM20 Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/571\/795\/productimages\/ziugcjng_MP_c15b3db7-d510-465d-9a8b-66033d80d796_03411193202495352543400003431_075.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":8,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_xenon-smart-air-purifier-hepa13-filtreli-mavi-akilli-hava-temizleyici_1702285\",\n                                        \"name\":\"Air Purifier HEPA13 Filtreli Mavi Akıllı Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/5i4bejge.40v_MP_f5bcec53-f4d6-4037-96fc-991ff4e4ae91_1_66653971441440743141354073060_043.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":9,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_xenon-smart-x7421-ve-x7422-uyumlu-hava-temizleyici-on-filtre_1995734\",\n                                        \"name\":\"X7421 ve X7422 Uyumlu Hava Temizleyici Ön Filtre\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/4b1vao0g_MP_200a4cdc-4bec-4035-97c4-7c08ad8a425f_71227402415006711544313370431_367.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":10,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_levoit-core-300s-pro-akilli-hava-temizleme-cihazi_1364125\",\n                                        \"name\":\"Core 300S Pro Akıllı Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/yfxi43wh_MP_4e1fa6d8-c633-4b8f-9b08-8cb5236ecb6e_53027028203105637596129344810_081.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":11,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_philips-900-serisi-ac095113-hava-temizleyici_1988869\",\n                                        \"name\":\"900 Serisi AC0951\/13 Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/eqlykyr5_MP_7fb01e36-cfd6-4e23-9e94-de419894363a_83945716276035231310058340874_892.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":12,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-purifier-bigquiet-formaldehyde-prusya-mavisialtin_1740294\",\n                                        \"name\":\"Purifier Big+Quiet Formaldehyde (Prusya Mavisi\/Altın)\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/egazgwyo.aom_MP_2670082b-e5b7-4c95-95fd-2e2e96e4c8dd_1_32445000395363833422774111914_533.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":13,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_winix-t800-wifi-baglantili-hava-temizleyici_1611976\",\n                                        \"name\":\"T800 WiFi Bağlantılı Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/bwirrdsb.yqy_MP_623231b8-524d-4286-9cd4-3debe927fe1a_1_58311583275160741612349353603_855.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":14,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-humidifycool-ph2-de-nox-nemlendirme-ozellikli-hava-temizleyici-beyazaltin_1703182\",\n                                        \"name\":\"Humidify+Cool™ Ph2 De-Nox Nemlendirme Özellikli Hava Temizleyici (Beyaz\/altın)\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/571\/795\/productimages\/lv5i0i5g_MP_763db60e-f45c-4eb1-86ec-00ffc9552c9a_27562528122840554239037824533_945.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":15,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-hushjet-siyah-turkuaz-kompakt-hava-temizleyici-hj10_1910624\",\n                                        \"name\":\"HushJet™ Siyah Turkuaz Kompakt Hava Temizleyici HJ10\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/uujnbiuq_MP_de2366a9-5c02-4b4c-b347-6a8767b4a43f_11861798024565502233117400743_467.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":16,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-purifier-hotcool-hp2-de-nox-beyazaltin-hava-temizleyici_1711599\",\n                                        \"name\":\"Purifier Hot+Cool HP2 De-NOx Beyaz\/Altın Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/rhwai5gx.mw0_MP_8e61c80d-d613-4737-997e-3f924d34af64_1_85064327042511315422355044436_748.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":17,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_meaco-arete-two-nem-alma-ve-hava-temizleme-cihazi-12-lt_1666263\",\n                                        \"name\":\"Arete Two Nem Alma ve Hava Temizleme Cihazı 12 lt\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/ubjj14ld_MP_d035de98-6f2b-4d5a-8be9-7267fc4672cb_85728787453714185320424125495_551.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":18,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-hushjet-elektrostatik-ve-aktif-karbon-filtre-beyazgumus-kompakt-hava-temizleyici_1910623\",\n                                        \"name\":\"HushJet™ Elektrostatik ve Aktif Karbon Filtre Beyaz\/Gümüş Kompakt Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/gxjjazmx_MP_55cf79c8-8eb2-44e2-8b0f-10e264bb1124_67157138215040921394494789709_243.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":19,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_philips-ac342010-3400-serisi-pureprotect-water-2in1-hava-temizleyici-ve-nemlendirici_2043574\",\n                                        \"name\":\"AC3420\/10 3400 Serisi Pureprotect Water 2in1 Hava Temizleyici ve Nemlendirici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/vyhm3inz_MP_5b9ff8e7-e338-4619-8777-c3a8301a9acc_26521204011214467879501045008_341.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":20,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_philips-amf87015-air-performer-8000-serisi-70-m2-hepa-filtre-koyu-gri-gumus-3u-1-arada-hava-temizleyici_2042776\",\n                                        \"name\":\"AMF870\/15 Air Performer 8000 Serisi 70 M2 HEPA Filtre Koyu Gri Gümüş 3'ü 1 Arada Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/hiql55tr_MP_b7bf9ba0-3543-41dd-8c0c-3778fcea6a17_30255956130137346073699834806_754.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":21,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-neverchange5-clean-sense-iq-hp150eu-625-m-hepa-filtreli-beyaz-hava-temizleyici_1742107\",\n                                        \"name\":\"NeverChange5 Clean Sense IQ HP150EU 62.5 m² HEPA Filtreli Beyaz Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/571\/795\/productimages\/ztwcgx0g_MP_1709cef5-42bf-4845-a730-cec967a20723_53031405523163522135895948201_395.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":22,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-purifier-hotcool-hp1-beyaz-hava-temizleyici_1706738\",\n                                        \"name\":\"Purifier Hot+Cool HP1 Beyaz Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/klpzzjf3.030_MP_df1bff1a-97f3-4590-9da3-799d64850ccb_1_20056533521685184400395507144_241.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":23,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_winix-zero-hava-temizleyici_1348793\",\n                                        \"name\":\"Zero Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/odllynzj.xf3_MP_f2d6df97-8cb3-4c5b-b863-5b57c9112091_1_09651621251432244605325257159_631.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":24,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_meaco-arete-one-nem-alma-ve-hava-temizleme-cihazi-10-lt_1461070\",\n                                        \"name\":\"Arete One Nem Alma ve Hava Temizleme Cihazı 10 lt\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/brznaspv.anp_MP_a47fdc27-b643-43ab-a385-4e9a56bab747_1_15402372363159311037343745914_409.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":25,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_meaco-dry-arete-one-20l-nem-alma-ve-hava-temizleme-cihazi_1461069\",\n                                        \"name\":\"Dry Arete One 20L Nem Alma ve Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/dndiell3.45m_MP_5b778e0d-caab-4df2-adac-9b5180e09a0a_1_40718873242287569443532823414_584.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":26,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-purifier-cool-pc2-de-nox-beyazaltin-hava-temizleyici_1703195\",\n                                        \"name\":\"Purifier Cool™ PC2 De-NOx Beyaz\/Altın Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/bu1avvcb_MP_bc22e803-8f71-45fb-bd44-2f44ce66d05b_12550503566902871936640815554_802.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":27,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_panasonic-f-vxr90g-k-air-purifier-hava-temizleyici_1349335\",\n                                        \"name\":\"F-VXR90G-K Air Purifier Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/1oze3bmc.roq_MP_f2f44c45-80da-498a-955f-11d61b8a0478_1_73615109758295554263933503040_940.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":28,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-neverchange5-compact-pro-hepa-filtre-beyaz-hava-temizleyici_1900692\",\n                                        \"name\":\"NeverChange5 Compact Pro HEPA Filtre Beyaz Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/571\/795\/productimages\/hdjjappg_MP_0aa1220a-daa4-46e1-bac8-281f0ca6b175_49335402433130630786815446025_215.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":29,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_levoit-600s-core-148-m-etkili-menzil-hepa-filtre-beyaz-akilli-hava-temizleme-cihazi_1580841\",\n                                        \"name\":\"600S Core 148 m² Etkili Menzil HEPA Filtre Beyaz Akıllı Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/df2sebnz_MP_8e189b7a-8497-4d1a-8a49-279f6068ed70_01044091334302087659746172064_736.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":30,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_fakir-neutrowell-hava-temizleme-cihazi_1853187\",\n                                        \"name\":\"Neutrowell Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/oxwpbdmx_MP_2f162c19-8512-4023-9b35-301d279bbcb3_54343052655379325523661349432_006.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":31,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-neverchange5-compact-pro-hava-temizleyici_1861271\",\n                                        \"name\":\"NeverChange5 Compact Pro Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/mbwtqgp2_MP_48fcb40f-50cb-478c-bf2f-c0473a9f3e78_95368453545285485774221458573_256.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":32,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_meaco-dry-arete-one-6l-compact-nem-alma-ve-hava-temizleme-cihazi_1934055\",\n                                        \"name\":\"Dry Arete One 6L Compact Nem Alma ve Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/heawqujn_MP_fd2cbe9f-d6c6-4079-a540-5d1042de776f_70397433302322004073662140001_404.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":33,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_levoit-vital-200s-pro-94-m-etkili-alan-hepa-filtre-beyaz-hava-temizleme-cihazi_1364121\",\n                                        \"name\":\"Vital 200S Pro 94 M² Etkili Alan HEPA Filtre Beyaz Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/snydl5xs_MP_6469fce9-b7b0-4ab4-8552-bf1ce4daa541_76121937104044480473040820903_321.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":34,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-breatheclear-compact-pro-neverchange-hava-temizleyici_2187403\",\n                                        \"name\":\"BreatheClear™ Compact Pro NeverChange™ Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/k3yu0jpu_MP_5d14ca6c-eaa0-4fc7-96bd-1ed90b42add8_99433417191121746151862058031_212.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":35,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_winix-t500-compact-wi-fi-baglantili-hava-temizleyici_1966405\",\n                                        \"name\":\"T500 Compact  Wi-Fi Bağlantılı Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/571\/795\/productimages\/hlfppv05_MP_a569c40c-a401-4d0a-ac62-1a373af50de9_53544512035940739362041851025_121.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":36,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_electrolux-epo50351sw-pure-a9-hava-temizleme-cihazi_1906923\",\n                                        \"name\":\"EPO50351SW Pure A9 Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/dddjarws_MP_e56b2a17-f748-4f9b-b62c-a42650306bca_82801401640547117786706092396_628.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":37,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_levoit-core-400s-81-m-etki-alani-hepa-filtre-beyaz-hava-temizleyici_1818572\",\n                                        \"name\":\"Core 400s 81 M² Etki Alanı HEPA Filtre Beyaz Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/lrqghizl.gqq_MP_8caa96ae-c733-486c-af1d-6c93804d6b47_1_77308143323813092087426020391_349.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":38,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_karcher-af-30-hava-temizleme-makinesi_1225538\",\n                                        \"name\":\"AF 30 Hava Temizleme Makinesi\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/0zu32zop_MP_62daf817-da6f-40f2-bf49-ab41a9db092d_17647754329423050324643160275_229.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":39,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-neverchange5-lavanta-compact-pro-hava-temizleyici_1861274\",\n                                        \"name\":\"NeverChange5 Lavanta Compact Pro Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/d5ap1jaj_MP_a5e82884-5bb8-4edc-91a9-2362df1e7054_80001335429554549552742395507_903.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":40,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_shark-neverchange5-pembe-compact-pro-hava-temizleyici_1861275\",\n                                        \"name\":\"NeverChange5 Pembe Compact Pro Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/xycg2gyy_MP_51ee9cfa-4638-4b34-bbe2-11691ad89ae6_57008542014728171355011219826_100.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":41,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_karcher-af-50-signature-line-100-m-hepa-filtre-beyaz-hava-temizleyici_1612073\",\n                                        \"name\":\"AF 50 Signature Line 100 M² HEPA Filtre Beyaz Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/goa3spws_MP_9ac6af3e-da30-4345-bb18-95006ee75777_32242708633482820390944301882_075.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":42,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_fakir-vigor-plus-koku-duman-ve-tuy-giderici-iyonizer-hava-temizleyici_1750740\",\n                                        \"name\":\"Vigor Plus Koku Duman Ve Tüy Giderici İyonizer Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/571\/795\/productimages\/aw24pltk.ftz_MP_22eb9b1e-cddf-41ff-bc0b-003753f9c076_1_89790554228982352105786224443_736.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":43,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_falmec-bellaria-vetro-air-purifier-giallo-hava-temizleme-cihazi_1947412\",\n                                        \"name\":\"Bellaria Vetro Air Purifier Giallo Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/n0mrht53_MP_f07df96c-ce77-4854-ba33-d9e0d414f844_79202170493652463032229740726_066.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":44,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_beurer-lr-310-beyaz-hepa-filtre-aktif-karbon-hava-temizleyici_1224312\",\n                                        \"name\":\"Lr 310 Beyaz Hepa Filtre Aktif Karbon Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/sdmqlu1e.lkg_MP_e25f3146-69ff-4527-ae53-1dca687eca15_1_68704002156939809338229130467_147.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":45,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_bosch-air-4000-hava-temizleyici_1969956\",\n                                        \"name\":\"Air 4000 Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/ynkjtw1y_MP_35a6667b-0f38-4a10-9272-8a4dd710bb23_19903302428933270007237114042_350.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":46,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_dyson-hushjet-kompakt-360-elektrostatik-hava-temizleyici-filtresi_2149355\",\n                                        \"name\":\"Hushjet Kompakt 360° Elektrostatik Hava Temizleyici Filtresi\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/xprnnsim_MP_990190e7-eeb3-4c42-9f22-960e5fe285a3_54052014390323149203335859940_928.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":47,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_fakir-technosphere-smart-iyonizer-akilli-hava-temizleyici_1750732\",\n                                        \"name\":\"Technosphere Smart İyonizer Akıllı Hava Temizleyici\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/4hmxgrlj.n2l_MP_b51086ad-84e1-4614-8046-a830bd7a56b0_1_02413133873923506232751669045_053.jpg\",\n                                        \"description\":null\n                                     },\n                                   \n                                   \n                                     {\n                                        \"@type\":\"ListItem\",\n                                        \"position\":48,\n                                        \"url\":\"https:\/\/www.beymen.com\/tr\/p_falmec-bellaria-vetro-air-purifier-grigio-hava-temizleme-cihazi_1947414\",\n                                        \"name\":\"Bellaria Vetro Air Purifier Grigio Hava Temizleme Cihazı\",\n                                        \"image\":\"https:\/\/cdn.beymen.com\/mnresize\/404\/562\/productimages\/kirsxv0q_MP_d773f70c-6df3-496d-9609-2ae66604aaca_01459205335541391675812556150_461.jpg\",\n                                        \"description\":null\n                                     }\n                                   \n                       ]\n          }\n    "
+      ],
+      "mn": [],
+      "mp": [],
+      "text": "Daha iyi bir alışveriş deneyimi için uygulamasını kullanın\nUYGULAMADA AÇ\nAna Sayfa\nKategoriler\nSepet\nFavorilerim\nHesabım\nAna Sayfa Teknoloji Beyaz Eşya Hava Temizleyici\nHava Temizleyici\n( 48 \/ 68 Ürün )\nKlima & Isıtıcı\nBuzdolabı\nHava Temizleyici\nBulaşık Makinesi\nÇamaşır Makinesi\nKurutma Makinesi\nŞarap Dolabı\nFırın\nAnkastre\nOcak\nHava Nemlendirici\nDavlumbazlar\nMini & Midi Fırın\nSu Sebili\nDerin Dondurucu\nTümünü Gör\nSırala\nFiltrele\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nWinix\nZero Pro Hava Temi̇zleme Ci̇hazı\n25.636,90 TL\nSepette 17.945,83 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nHushJet™ Siyah Koyu Gri Kompakt Hava Temizleyici\n-%30\n22.999 TL\n15.999 TL\nSponsorlu\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nXenon Smart\nAir Purifier HEPA13 Filtreli Pembe Hava Temizleme Cihazı\n18.887,78 TL\nSepette 16.999,00 TL\nSponsorlu\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nXenon Smart\nAir Purifie HEPA13 Filtreli Gri Akıllı Hava Temizleyici\n18.887,78 TL\nSepette 16.999,00 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nShark\nNeverChange5 MAX Clean Sense IQ 129 m² HEPA Filtreli Beyaz Hava Temizleyici\n-%7\n13.999 TL\n12.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nMeaco\nArete One 12L Nem Alma ve Hava Temizleme Cihazı\n20.999,99 TL\nSepette 16.799,99 TL\nDreame\nPM20 Hava Temizleyici\n24.999 TL\nSponsorlu\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nXenon Smart\nAir Purifier HEPA13 Filtreli Mavi Akıllı Hava Temizleyici\n18.887,78 TL\nSepette 16.999,00 TL\nSponsorlu\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nXenon Smart\nX7421 ve X7422 Uyumlu Hava Temizleyici Ön Filtre\n554,44 TL\nSepette 499,00 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nLevoit\nCore 300S Pro Akıllı Hava Temizleme Cihazı\n-%10\n9.999 TL\n8.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nPhilips\n900 Serisi AC0951\/13 Hava Temizleyici\n-%54\n20.999 TL\n9.699 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nPurifier Big+Quiet Formaldehyde (Prusya Mavisi\/Altın)\n-%11\n52.999 TL\n46.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nWinix\nT800 WiFi Bağlantılı Hava Temizleyici\n25.199,99 TL\nSepette 18.899,99 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nHumidify+Cool™ Ph2 De-Nox Nemlendirme Özellikli Hava Temizleyici (Beyaz\/altın)\n-%21\n42.999 TL\n33.999 TL\nFİLTRE HEDİYE\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nHushJet™ Siyah Turkuaz Kompakt Hava Temizleyici HJ10\n-%29\n20.999 TL\n14.999 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nPurifier Hot+Cool HP2 De-NOx Beyaz\/Altın Hava Temizleyici\n-%12\n42.999 TL\n37.999 TL\nFİLTRE HEDİYE\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nMeaco\nArete Two Nem Alma ve Hava Temizleme Cihazı 12 lt\n26.999,99 TL\nSepette 21.599,99 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nHushJet™ Elektrostatik ve Aktif Karbon Filtre Beyaz\/Gümüş Kompakt Hava Temizleyici\n-%29\n20.999 TL\n14.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nPhilips\nAC3420\/10 3400 Serisi Pureprotect Water 2in1 Hava Temizleyici ve Nemlendirici\n30.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nPhilips\nAMF870\/15 Air Performer 8000 Serisi 70 M2 HEPA Filtre Koyu Gri Gümüş 3'ü 1 Arada Hava Temizleyici\n-%26\n34.999 TL\n25.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nShark\nNeverChange5 Clean Sense IQ HP150EU 62.5 m² HEPA Filtreli Beyaz Hava Temizleyici\n12.999 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nPurifier Hot+Cool HP1 Beyaz Hava Temizleyici\n34.999 TL\nFİLTRE HEDİYE\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nWinix\nZero Hava Temizleyici\n15.999,99 TL\nSepette 11.999,99 TL\nMeaco\nArete One Nem Alma ve Hava Temizleme Cihazı 10 lt\n18.999,99 TL\nSepette 15.199,99 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nMeaco\nDry Arete One 20L Nem Alma ve Hava Temizleme Cihazı\n27.999,99 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nPurifier Cool™ PC2 De-NOx Beyaz\/Altın Hava Temizleyici\n-%13\n37.999 TL\n32.999 TL\nFİLTRE HEDİYE\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nPanasonic\nF-VXR90G-K Air Purifier Hava Temizleyici\n-%3\n37.590 TL\n36.495 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nShark\nNeverChange5 Compact Pro HEPA Filtre Beyaz Hava Temizleyici\n-%13\n7.999 TL\n6.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nLevoit\n600S Core 148 m² Etkili Menzil HEPA Filtre Beyaz Akıllı Hava Temizleme Cihazı\n-%9\n21.999 TL\n19.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nFakir\nNeutrowell Hava Temizleme Cihazı\n35.999 TL\nSepette 30.599,15 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nShark\nNeverChange5 Compact Pro Hava Temizleyici\n-%13\n7.999 TL\n6.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nMeaco\nDry Arete One 6L Compact Nem Alma ve Hava Temizleme Cihazı\n15.499,99 TL\nSepette 12.399,99 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nLevoit\nVital 200S Pro 94 M² Etkili Alan HEPA Filtre Beyaz Hava Temizleme Cihazı\n-%30\n22.799 TL\n15.999 TL\nShark\nBreatheClear™ Compact Pro NeverChange™ Hava Temizleyici\n11.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nWinix\nT500 Compact Wi-Fi Bağlantılı Hava Temizleyici\n10.999,99 TL\nSepette 8.249,99 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nElectrolux\nEPO50351SW Pure A9 Hava Temizleme Cihazı\n9.699 TL\nLevoit\nCore 400s 81 M² Etki Alanı HEPA Filtre Beyaz Hava Temizleyici\n-%4\n13.499 TL\n12.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nKarcher\nAF 30 Hava Temizleme Makinesi\n13.999 TL\nSepette 11.899,15 TL\nShark\nNeverChange5 Lavanta Compact Pro Hava Temizleyici\n-%13\n7.999 TL\n6.999 TL\nShark\nNeverChange5 Pembe Compact Pro Hava Temizleyici\n-%13\n7.999 TL\n6.999 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nKarcher\nAF 50 Signature Line 100 M² HEPA Filtre Beyaz Hava Temizleyici\n29.999 TL\nSepette 22.499,25 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nFakir\nVigor Plus Koku Duman Ve Tüy Giderici İyonizer Hava Temizleyici\n28.999 TL\nSepette 24.649,15 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nFalmec\nBellaria Vetro Air Purifier Giallo Hava Temizleme Cihazı\n70.300 TL\n2.ÜRÜNE %6\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nBeurer\nLr 310 Beyaz Hepa Filtre Aktif Karbon Hava Temizleyici\n9.299 TL\nSepette 6.974,25 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nBosch\nAir 4000 Hava Temizleyici\n-%14\n18.000 TL\n15.490 TL\nGaranti BBVA’ya Özel\n9 Taksit Avantajı\nDyson\nHushjet Kompakt 360° Elektrostatik Hava Temizleyici Filtresi\n3.299 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nFakir\nTechnosphere Smart İyonizer Akıllı Hava Temizleyici\n62.000 TL\nSepette 52.700 TL\nGARANTİ BBVA\n6 TAKSİT AVANTAJI\nFalmec\nBellaria Vetro Air Purifier Grigio Hava Temizleme Cihazı\n70.300 TL\n2.ÜRÜNE %6\nDAHA FAZLA ÜRÜN GÖSTER\n\nSık vakit geçirdiğiniz kapalı mekanlarda maruz kaldığınız hava, günlük yaşam kalitenizi etkileyen faktörlerden biridir. Çünkü toz, polen, egzoz kaynaklı partiküller, mutfak buharı ve ev içi kimyasallar havada asılı kalır. Ardından solunum yoluyla vücuda taşınabilir. Hava temizleyici, bu partikülleri filtreleyerek ortam havasını daha temiz ve nefes alınabilir hale getiren bir cihazdır. Beymen’de birbirinden seçkin markaların imzasını taşıyan hava temizleyici modellerini inceleyebilir, farklı ihtiyaçlara yönelik seçenekleri keşfedebilirsiniz.\n\nHava Temizleyici Nedir, Nasıl Çalışır?\n\nHava temizleyici, iç ortamdaki hava kirliliğini azaltmak amacıyla kullanılır. Şehir merkezlerinde artan trafik yoğunluğu ve sanayi kaynaklı emisyonlar, kapalı mekanlara sızan hava kirliliğini de beraberinde getirir. Hava temizleyiciler, içlerindeki fan yardımıyla ortamdaki havayı emer ve bir dizi filtreden geçirir. Filtreleme işlemi sırasında toz, polen, evcil hayvan tüyü, küf sporları ve bazı bakteriler hava akımından ayrılır. Temizlenen hava, cihazın diğer ucundan tekrar odaya verilir ve bu döngü sürekli tekrarlanır.\n\nÇoğu hava temizleyici modeli, havayı ilk olarak kaba partikülleri tutan bir ön filtreden geçirir. Ardından, daha ince yapılı ana filtre katmanına yönlendirir ve burada da mikro boyutlu kirleticilerden arındırır. Bazı gelişmiş modeller, ortam havasını sürekli ölçen sensörlere sahiptir. Bu sayede kirlilik seviyesine göre fan hızını otomatik olarak ayarlar. Manuel müdahaleye gerek kalmadan sürekli temiz hava akışından faydalanmak için otomatik sensörlü modelleri tercih edebilirsiniz.\n\nAkıllı telefon uygulamasına bağlanabilen hava temizleyici modelleri, anlık hava kalitesi verisini kullanıcıyla paylaşır ve uzaktan kontrol imkanı sunar. Böylelikle kullanıcılar evden uzaktayken bile cihazı açıp kapatabilir ya da fan hızını ayarlayabilir. Bazı cihazlarda hafif bir hava akımı oluşturan salınım özelliği de mevcuttur.\n\nHEPA Filtre Teknolojisi\n\nHava temizleyici teknolojisinin en yaygın kullanılan bileşenlerinden biri olan HEPA filtre, havadaki 0,3 mikron büyüklüğündeki parçacıkların %99,97’sini yakalayacak şekilde tasarlanır. İnce lifli malzemelerden oluşan filtre yapısı ile cihazlar, partikülleri difüzyon, parçalama ve elekten geçirme gibi farklı mekanizmalarla tutar. HEPA filtreli hava temizleyici modelleri, özellikle toz, polen ve duman gibi mikro boyutlu kirleticilere karşı yüksek performans sunar. Filtrenin performansını korumak için düzenli aralıklarla kontrol edilmesi ve gerektiğinde değiştirilmesi gerekir.\n\nAktif Karbon Filtre ve Koku Giderme\n\nAktif karbon filtre, HEPA filtreden farklı bir işleve sahiptir ve genellikle iki filtre türü bir arada kullanılır. Aktif karbon filtreler, gaz halindeki molekülleri ve kokuları tutunma yöntemiyle hapseder. Sigara dumanı, yemek kokusu, evcil hayvan kokusu ve bazı kimyasal buharlar aktif karbon filtre sayesinde ortam havasından uzaklaştırılır.\n\nHEPA filtre partikülleri fiziksel olarak süzerken aktif karbon filtre moleküler düzeydeki kirleticileri içinde tutar. İki filtre türünün bir arada kullanıldığı cihazlar, hem hava kirliliğinden hem de kokudan arınmış bir ortam sağlayabilir. Aktif karbon filtrenin gözenekleri zamanla dolar ve tutma kapasitesi azalır. Bu nedenle cihazların kullanım kılavuzunda belirtilen değişim süresine uyulması, koku giderme performansını korumak açısından önem taşır.\n\nMutfağa yakın konumlandırılan cihazlarda aktif karbon filtrenin daha sık kontrol edilmesi gerekir. Çünkü yemek pişirme sırasında ortaya çıkan yoğun koku ve duman, filtrenin kullanım ömrünü kısaltabilir. Filtre değişim zamanı geldiğinde koku giderme etkisi belirgin şekilde azalır ve cihaz yalnızca partikül filtreleme görevini yerine getirmeye devam eder.\n\nHava Temizleyici Seçerken Dikkat Edilmesi Gerekenler\n\nHava temizleyici modelleri içinden doğru seçimi yapmak için cihazın teknik özelliklerinin dikkatlice incelenmesi gerekir. Ürünler karşılaştırılırken göz önünde bulundurulması gereken temel kriterleri aşağıda bulabilirsiniz.\n\nOda Büyüklüğüne Göre Kapasite Seçimi\n\nHer hava temizleyici, belirli bir metrekare aralığındaki odalar için etkili çalışacak şekilde tasarlanır. Cihazların kapasitesi genellikle CADR (Clean Air Delivery Rate) değeriyle belirtilir ve bu değer cihazın saatte temizleyebileceği hava miktarını gösterir. Büyük bir odaya düşük güçte bir cihaz yerleştirmek, istenen temizlik seviyesine ulaşmayı zorlaştırır. Cihaz sürekli maksimum hızda çalışsa dahi odanın tamamını yeterince temizleyemez. Fan sürekli yüksek devirde çalıştığı için gürültü seviyesi de artar.\n\nOda büyüklüğü ile cihaz kapasitesinin uyumlu olması hem enerji verimliliği hem de hava kalitesi açısından önemli bir kriterdir. Açık planlı, yani az kapısı ve duvarı bulunan evlerde birden fazla cihaz kullanmak ya da daha yüksek kapasiteli tek bir model tercih etmek gerekebilir. Tavan yüksekliği fazla olan mekanlarda da standart kapasite hesaplamasının üzerine belirli bir pay eklenmesi önerilir.\n\nGürültü Seviyesi ve Enerji Tüketimi\n\nÖzellikle yatak odası ve çalışma alanı gibi sessizlik gerektiren mekanlarda kullanılan hava temizleyicilerin gürültü seviyesi kullanıcılar açısından önemli bir kriterdir. Her cihazın desibel değeri ürün özelliklerinde belirtilir. Düşük hızlarda genellikle 20-30 desibel aralığında gürültü çıkaran cihazlar, sessiz çalışan modeller olarak nitelendirilebilir. Yüksek fan hızında çalışan cihazlar daha güçlü filtreleme sağlar ama gürültü seviyesi de buna paralel olarak artar.\n\nEnerji tüketimi, hava temizleyicilerin uzun vadeli kullanım maliyetini belirleyen temel faktördür. Cihazın günün büyük bölümünde açık kalması planlanıyorsa düşük güç tüketimine sahip modellere yönelmek daha bütçe dostu sonuçlar doğurur.\n\nFiltre Değişim Sıklığı\n\nHava temizleyicilerin performansı filtrelerin temizlik durumuna da bağlıdır. Zamanla dolan filtreler hava akışını kısıtlar ve cihazın filtreleme etkinliğini azaltır. Üründen ürüne ve kullanım yoğunluğuna göre değişiklik göstermekle birlikte, filtrelerin ömürleri genellikle 3 ay ile 1 yıl arasındadır. Bazı hava temizleyici modelleri, filtre değişim zamanını kullanıcıya bildiren göstergelere sahiptir.\n\nFiltre değişim maliyeti de cihaz seçiminde göz ardı edilmemesi gereken bir faktördür. Hava temizleyici fiyatları incelenirken bu maliyetin de değerlendirilmesi tavsiye edilir. Uzun vadede filtre maliyeti düşük olan bir model, başlangıçta daha uygun fiyatlı görünen ama filtresi sık değişecek bir cihazdan daha ekonomik bir tercih olabilir.\n\nKimler İçin Hava Temizleyici Önerilir?\n\nHava temizleyiciler oldukça geniş bir kullanıcı kitlesine hitap eder. Hava temizleyici önerileri incelenirken cihazların ana kullanım amacı ve yerleştirileceği ortam değerlendirilmelidir. Aşağıda hava temizleyicilerden özellikle fayda sağlanabilecek kullanım senaryolarını inceleyebilirsiniz.\n\nAlerjisi ve Astımı Olanlar\n\nPolen, toz akarı ve küf sporları gibi alerjenler alerji ve astım semptomlarını tetikleyen başlıca etkenler arasında yer alır. Alerji için hava temizleyici kullanımı, alerjenlerin ortam havasındaki yoğunluğunu azaltarak semptomların şiddetini hafifletmeye yardımcı olur. Cihaz tek başına alerjik reaksiyonları ortadan kaldırmaz ama düzenli temizlik ve sık havalandırma ile birlikte kullanıldığında iç ortam hava kalitesini önemli ölçüde iyileştirebilir.\n\nYüksek etkinlikli HEPA filtreye sahip modeller alerjiye yatkın kişiler için öncelikli tercih olmalıdır. Bahar aylarında, yani polen yoğunluğunun arttığı dönemlerde cihazın sürekli çalışır durumda tutulması, alerjik semptomların kontrol altında tutulmasına katkı sağlayabilir.\n\nEvcil Hayvan Sahipleri\n\nEvcil hayvan tüyü ve kokusu ev içi hava kalitesini olumsuz etkileyen faktörler arasındadır. Evcil hayvan sahipleri için tasarlanan hava temizleyiciler genellikle daha güçlü aktif karbon filtre katmanına ve tüy tutma konusunda optimize edilmiş bir ön filtreye sahiptir. Böylece hem görünür tüy birikimi hem de kalıcı koku sorunu azaltılabilir.\n\nÖn filtrenin kolay çıkarılabilir ve yıkanabilir olması, evcil hayvan tüyünün sık biriktiği hanelerde bakım sürecini kolaylaştırır. Cihazın hayvanın en çok vakit geçirdiği alana yakın konumlandırılması, filtreleme etkisini artıran pratik bir çözümdür.\n\nBebek Odaları İçin Hava Temizleyici\n\nBebeklerin bağışıklık sistemi gelişim aşamasında olduğu için solunum yolu tahrişine karşı yetişkinlere kıyasla daha savunmasız bir yapıya sahiptir. Bebek odaları için hava temizleyici seçimi yapılırken aşağıdaki kriterler göz önünde bulundurulabilir:\n\nCihazların düşük gürültü seviyesi ve gece modu gibi özelliklere sahip olması,\n\nSessiz çalışması ve kimyasal koku yaymaması,\n\nOzon üretmemesi ve filtreleme dışında kimyasal işlem uygulamaması,\n\nDüşük enerji tüketimi özelliğine sahip olması.\n\nBeymen'de Öne Çıkan Hava Temizleyici Markaları\n\nDünyaca ünlü markaların ev hava temizleyici modellerini aynı çatı altında buluşturan Beymen’de farklı ihtiyaçlara ve bütçe aralıklarına uygun cihazları inceleyebilirsiniz. Dyson, Winix, Meaco, Shark ve Xenon Smart gibi seçkin markalar kompakt tasarımlı ve sessiz çalışan model seçenekleri sunar.\n\nDyson hava temizleyici modelleri, aerodinamik tasarımlı ve çok katmanlı filtreleme sistemine sahip seçenekleriyle tüm dünyada popülerdir. Hava kalitesini gerçek zamanlı ölçen sensör teknolojisini cihazlarına entegre eden Dyson, kullanıcılarına anlık geri bildirimlerde bulunan cihazlar geliştirir.\n\nBeymen'in ürün seçkisinde hem Avrupa hem de Asya menşeli markaların ürünlerini bulabilirsiniz. Her markanın filtre teknolojisi, kapasite aralığı ve ek özellik seti birbirinden farklıdır. Bu sayede kendi yaşam alanlarınıza en uygun modelleri kolayca belirleyebilirsiniz.\n\nEn iyi hava temizleyici seçimini yaparken marka güvenilirliği kadar cihazın teknik uyumluluğu ve ek özellikleri de değerlendirilmelidir. Beymen'in sunduğu seçenekler arasında gezinerek ihtiyacınıza uygun modelleri karşılaştırabilir, hava temizleyici satın al adımına güvenle geçebilirsiniz. Hava temizleyicilerin yanı sıra ev konforunu tamamlayacak hava nemlendirici, vantilatör,klima vebeyaz eşya seçenekleri de Beymen’de sizi bekliyor.\n\nBeymen Hakkında\nMarkalar\nKoşulsuz Müşteri Mutluluğu\nThe One Card\nÖzel Dikim\nHesabım\nSiparişlerim\nAdreslerim\nÜyelik Bilgilerim\nMağazalar\nBeymen Magazine\nBeymen Promise\nFavori Rujunla Tanış\nInovatif Güzellik\nMüşteri Hizmetleri\nBize Sorun\nSıkça Sorulan Sorular\nİşlem Rehberi\nÜcretsiz Kargo ve İade\nMağazadan Teslim\nÜyelik Sözleşmesi\nSite Haritası\nKişisel Verilerin Korunması\nİletişim\nMesafeli Satış Sözleşmesi\nSatıcı Olmak İstiyorum\nKampanya Koşulları\nÖzel Sayfalar\nYılbaşı\nSevgililer Günü\nAnneler Günü\nBabalar Günü\nNişan ve Düğün Elbiseleri\nMezuniyet ve Balo Elbise\nDünya Kadınlar Günü\nBizi Takip Edin\nUygulamamızı İndirin\nÇerez Yönetim Paneli\nTR\n© 2026 Beymen Tüm Hakları Saklıdır\nİnternet sitemizde çerezler vasıtasıyla kişisel verileriniz işlenmektedir. Kişiselleştir butonu ile erişebileceğiniz Çerez Yönetim Paneli üzerinden her zaman tercihlerinizi belirleyebilirsiniz. Daha detaylı bilgi için Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni'ni inceleyiniz.Çerez ve Diğer Tanımlama Teknolojilerine Yönelik Aydınlatma Metni\nTÜM ÇEREZLERİ KABUL ET\nTÜM ÇEREZLERİ REDDET\nKİŞİSELLEŞTİR",
+      "url": "https:\/\/www.beymen.com\/tr\/hava-temizleyici-95986",
+      "links": [
+       [
+        "https:\/\/xzsp.adj.st\/?url=https%3A%2F%2Fwww.beymen.com%2Ftr%2Fhava-temizleyici-95986&adj_t=wm1w2f2",
+        "UYGULAMADA AÇ"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr",
+        "Beymen"
+       ],
+       [
+        "https:\/\/www.beymen.com\/",
+        "Ana Sayfa"
+       ],
+       [
+        "https:\/\/www.beymen.com\/categories",
+        "Kategoriler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/cart",
+        "Sepet"
+       ],
+       [
+        "https:\/\/www.beymen.com\/favorilerim",
+        "Favorilerim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/customer",
+        "Hesabım"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-10006",
+        "Kadın"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-10006?yenigelenler=evet",
+        "Kadın Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-10020",
+        "Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-10020?yenigelenler=evet",
+        "Giyim Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-t-shirt-10408",
+        "T-Shirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-sweatshirt-10407",
+        "Sweatshirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-takim-100529",
+        "Takım"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-elbise-10037",
+        "Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-jean-elbise-10383",
+        "Jean Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-elbise-tulum-10344",
+        "Tulum"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-elbise-abiye-elbise-10339",
+        "Abiye Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-10036",
+        "Dış Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-mont-10363",
+        "Mont"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-kaban-10362",
+        "Kaban"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-palto-10364",
+        "Palto"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-pardosu-10365",
+        "Pardösü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-yagmurluk-10366",
+        "Yağmurluk"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-dis-giyim-yelek-58901",
+        "Yelek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-ceket-10033",
+        "Ceket"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-ceket-blazer-10347",
+        "Blazer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-ceket-ceket-10349",
+        "Klasik Ceket"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-gomlek--bluz-10040",
+        "Gömlek & Bluz"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-gomlek-bluz-bluz-10377",
+        "Bluz"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-gomlek-bluz-bustier-10378",
+        "Büstiyer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-gomlek--bluz-jean-gomlek-10385",
+        "Jean Gömlek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-triko-kazak-10048",
+        "Triko & Kazak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-triko-kazak-kazak-97616",
+        "Kazak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-triko-suveter-97666",
+        "Süveter"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-pantolon-sort-10043",
+        "Pantolon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-pantolon-sort-legging-10394",
+        "Tayt & Legging"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-pantolon-sort-spor-pantolon-97653",
+        "Spor Pantolon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-jean-pantolon-10386",
+        "Jean Pantolon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-49500",
+        "Spor Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-elbise-59455",
+        "Spor Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-sweatshirt-97658",
+        "Spor Sweatshirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-tayt-59452",
+        "Spor Tayt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-pantolon-sort-esofman-10392",
+        "Eşofman"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-etek-97649",
+        "Spor Etek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-kayak-snowboard-mont-97650",
+        "Spor Kayak & Snowboard Mont"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-t-shirt-97659",
+        "Spor T-shirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-sporcu-sutyeni-59453",
+        "Sporcu Sütyeni"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-sort-97657",
+        "Spor Şort"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-spor-giyim-spor-termal-giyim-iclik-97661",
+        "Spor Termal Giyim & İçlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-giyim-10020?indirimliurunler=evet",
+        "Giyim İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-10018",
+        "Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-10018?yenigelenler=evet",
+        "Ayakkabı Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-sneakers-10135",
+        "Sneaker"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-sandalet-10133",
+        "Sandalet"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-babet-10127",
+        "Babet"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-espadril-10131",
+        "Espadril"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-loafer-16796",
+        "Loafer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-bot-10128",
+        "Bot"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-terlik-10136",
+        "Terlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-cizme-10129",
+        "Çizme"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-gece-ayakkabisi-10132",
+        "Gece Ayakkabısı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-kar-botu-53623",
+        "Kar Botu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-topuklu-ayakkabi-10125",
+        "Topuklu Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-ayakkabi-10018?indirimliurunler=evet",
+        "Ayakkabı İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-10019",
+        "Çanta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-10019?yenigelenler=evet",
+        "Çanta Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-omuz-cantasi-10139",
+        "Omuz Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-alisveris-cantasi-59332",
+        "Alışveriş Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-el-portfoyu-10142",
+        "El Portföyü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-el-cantasi-59330",
+        "El Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-sirt-cantasi-16696",
+        "Sırt Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-bavul-10138",
+        "Bavul & Seyahat Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-abiye-canta-10137",
+        "Abiye Çanta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-bel-cantasi-58393",
+        "Bel Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-torbabuzgulu-canta-59331",
+        "Torba\/Büzgülü Çanta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-laptop-cantasi-10146",
+        "Evrak Çantası & Laptop Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-canta-10019?indirimliurunler=evet",
+        "Çanta İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-10017",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-10017?yenigelenler=evet",
+        "Aksesuar Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-gozluk-10057",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-bijuteri-106085",
+        "Bijüteri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-bijuteri-bileklik-97538",
+        "Bijuteri Bileklik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-bijuteri-kolye-97541",
+        "Bijuteri Kolye"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-bijuteri-kupe-97542",
+        "Bijuteri Küpe"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-bijuteri-yuzuk-97545",
+        "Bijuteri Yüzük"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-gumus-kupe-97568",
+        "Gümüş Küpe"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-mucevher-gumus-yuzuk-97571",
+        "Gümüş Yüzük"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-bijuteri-inci-kolye-97612",
+        "İnci Kolye"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-inci-kupe-97613",
+        "İnci Küpe"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-gumus-kolye-97567",
+        "Gümüş Kolye"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-mucevher-106084",
+        "Mücevher"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-altin-yuzuk-97530",
+        "Altın Yüzük"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-altin-kolye-97522",
+        "Altın Kolye"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-altin-kupe-97524",
+        "Altın Küpe"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-altin-bileklik-97516",
+        "Altın Bileklik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-pirlanta-bileklik-97632",
+        "Pırlanta Bileklik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-pirlanta-kolye-97634",
+        "Pırlanta Kolye"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-pirlanta-kupe-97635",
+        "Pırlanta Küpe"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-taki-pirlanta-yuzuk-97637",
+        "Pırlanta Yüzük"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-cuzdan-10053",
+        "Cüzdan"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-kemer-10059",
+        "Kemer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-sapka-10063",
+        "Şapka"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-kartvizitlik-10145",
+        "Kartvizitlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-kol-saati-10060",
+        "Kol saati"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-esarp-fular-sal-10055",
+        "Eşarp \/ Fular \/ Şal"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-atki--bere--eldiven-10050",
+        "Atkı \/ Bere \/ Eldiven"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-charm-canta-aksesuari-10140",
+        "Charm-Çanta Aksesuarı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-giyim-disi-aksesuar-10056",
+        "Anahtarlık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-aksesuar-10017?indirimliurunler=evet",
+        "Aksesuar İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-trending-now-110346",
+        "Trending Now"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-athleisure-110462",
+        "Athleisure"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-98567?menu=evet",
+        "Öne Çıkan Markalar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-beymen-98577?menu=evet",
+        "Beymen"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-beymen-collection-98578?menu=evet",
+        "Beymen Collection"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-academia-98582?menu=evet",
+        "Academia"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-bottega-veneta-98739?menu=evet",
+        "Bottega Veneta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-valentino-garavani-98576?menu=evet",
+        "Valentino Garavani"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-prada-110886?menu=evet",
+        "Prada"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-polo-ralph-lauren-98736?menu=evet",
+        "Polo Ralph Lauren"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-allsaints-102297?menu=evet",
+        "AllSaints"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-beymen-club-98586?menu=evet",
+        "Beymen Club"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-golden-goose-98735?menu=evet",
+        "Golden Goose"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kadin-markalar-tory-burch-98570?menu=evet",
+        "Tory Burch"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-10004",
+        "Erkek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-10004?yenigelenler=evet",
+        "Erkek Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-10013",
+        "Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-10013?yenigelenler=evet",
+        "Giyim Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-sweatshirt-10331",
+        "Sweatshirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-10116",
+        "Dış Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-mont-10268",
+        "Mont"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-deri-mont-10266",
+        "Deri Mont"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-kaban-10267",
+        "Kaban"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-parka-59899",
+        "Parka"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-yelek-58902",
+        "Spor Yelek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-pardosu-10270",
+        "Pardösü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-palto-10269",
+        "Palto"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-dis-giyim-yagmurluk-10271",
+        "Yağmurluk"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-triko-10124",
+        "Triko & Kazak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-triko-triko-59919",
+        "Triko"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-triko-kazak-10336",
+        "Kazak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-triko-hirka-10335",
+        "Hırka"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-gomlek-10117",
+        "Gömlek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-gomlek-gomlek-10310",
+        "Jean Gömlek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-t-shirt-10122",
+        "T-Shirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-pantolon-10119",
+        "Pantolon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-ceket-10115",
+        "Ceket"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-ceket-klasik-ceket-10263",
+        "Klasik Ceket"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-ceket-blazer-59906",
+        "Blazer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-ceket-spor-ceket-59907",
+        "Spor Ceket"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-ceket-yelek-10265",
+        "Klasik Yelek"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-jean-pantolon-10311",
+        "Jean Pantolon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-polo-yaka-t-shirt-59879",
+        "Polo Yaka T-Shirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-takim-elbise-10123",
+        "Takım Elbise"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-spor-giyim-52414",
+        "Spor Giyim"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-spor-giyim-spor-t-shirt-59914",
+        "Spor T-shirt"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-spor-giyim-esofman-10315",
+        "Eşofman Altı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-giyim-10013?indirimliurunler=evet",
+        "Giyim İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-10011",
+        "Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-10011?yenigelenler=evet",
+        "Ayakkabı Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-bot-10097",
+        "Bot"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-sneakers-10104",
+        "Sneaker"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-loafer-16800",
+        "Loafer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-terlik-10105",
+        "Terlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-driver-10099",
+        "Driver"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-klasik-ayakkabi-10095",
+        "Klasik Ayakkabı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-smokin-ayakkabisi-10103",
+        "Smokin Ayakkabısı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-espadril-10100",
+        "Espadril"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-sandalet-10101",
+        "Sandalet"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-ayakkabi-10011?indirimliurunler=evet",
+        "Ayakkabı İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-10012",
+        "Çanta"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-10012?yenigelenler=evet",
+        "Çanta Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-sirt-cantasi-16699",
+        "Sırt Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-bavul-10106",
+        "Bavul"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-evrak-cantasi-10110",
+        "Evrak Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-bel-cantasi-60356",
+        "Bel Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-omuz-cantasi-10107",
+        "Omuz Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-tras-cantasi-10113",
+        "Tıraş Çantası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-el-portfoyu-10109",
+        "El Portföyü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-canta-10012?indirimliurunler=evet",
+        "Çanta İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-10010",
+        "Aksesuar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-10010?yenigelenler=evet",
+        "Aksesuar Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kol-saati-10086",
+        "Kol Saati"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-gozluk-10082",
+        "Güneş Gözlüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-sapka-10090",
+        "Şapka"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-cuzdan-50695",
+        "Cüzdan"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kemer-10084",
+        "Kemer"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kartlik-kartvizitlik-10083",
+        "Kartlık\/Kartvizitlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-atki-bere-eldiven-10077",
+        "Atkı & Bere & Eldiven"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-corap-10078",
+        "Çorap"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-taki-10093",
+        "Takı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kol-dugmesi-10085",
+        "Kol Düğmesi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-kravat-poset-mendil-10087",
+        "Kravat & Poşet Mendil"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-aksesuar-10010?indirimliurunler=evet",
+        "Aksesuar İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-98569?menu=evet",
+        "Öne Çıkan Markalar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-dolcegabbana-98599?menu=evet",
+        "Dolce&Gabbana"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-moncler-98746?menu=evet",
+        "Moncler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-prada-110887?menu=evet",
+        "Prada"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-boss-110889?menu=evet",
+        "Boss"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-valentino-garavani-98603?menu=evet",
+        "Valentino Garavani"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-alexander-mcqueen-98571?menu=evet",
+        "McQueen"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-ami-paris-110900?menu=evet",
+        "Ami Paris"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-etro-110901?menu=evet",
+        "Etro"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-academia-98686?menu=evet",
+        "Academia"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-beymen-collection-98742?menu=evet",
+        "Beymen Collection"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-markalar-network-106382?menu=evet",
+        "Network"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-trending-now-110347",
+        "Trending Now"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/erkek-athleisure-erkek-110463",
+        "Athleisure"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-30894",
+        "Kozmetik\/BBS"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-30894?yenigelenler=evet",
+        "Kozmetik\/BBS Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-30897",
+        "Parfüm"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-30897?yenigelenler=evet",
+        "Parfüm Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-erkek-parfum-55720",
+        "Erkek Parfüm"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-kadin-parfum-55721",
+        "Kadın Parfüm"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-parfum-setleri-55722",
+        "Parfüm Setleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-deodorant-30917",
+        "Deodorant"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-kolonya-30916",
+        "Kolonya"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-parfum-cok-satanlar-102650",
+        "ÇOK SATANLAR"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-30898",
+        "Makyaj"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-30898?yenigelenler=evet",
+        "Makyaj Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-55717",
+        "Yüz Makyajı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-allik-30936",
+        "Allık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-aydinlatici-55718",
+        "Aydınlatıcı \/ Highlighter"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-bbcc-krem-55719",
+        "BB\/CC Krem"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-fondoten-30932",
+        "Fondöten"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-kapatici-30929",
+        "Kapatıcı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-makyaj-bazi-30925",
+        "Makyaj Bazı \/ Sabitleyiciler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-yuz-makyaji-pudra-30920",
+        "Pudra"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-dudak-makyaji-55704",
+        "Dudak Makyajı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-dudak-makyaji-dudak-kalemi-30935",
+        "Dudak Kalemi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-dudak-makyaji-dudak-parlaticisi-30934",
+        "Dudak Parlatıcısı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-dudak-makyaji-ruj-30919",
+        "Ruj"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-55707",
+        "Göz Makyajı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-eyeliner-30933",
+        "Eyeliner"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-goz-fari-30931",
+        "Göz Farı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-goz-kalemi-30930",
+        "Göz Kalemi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-kas-kalemi-55708",
+        "Kaş Kalemi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-kas-maskarasi-55710",
+        "Kaş Maskarası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-goz-makyaji-maskara-30922",
+        "Maskara \/ Rimel"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-tirnak-makyaji-55715",
+        "Tırnak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-tirnak-makyaji-oje-30921",
+        "Oje"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-tirnak-makyaji-torpu-55716",
+        "Törpü \/ Manikür Aletleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-makyaj-aksesuari-30926",
+        "Makyaj Aksesuarı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-makyaj-aksesuari-gecici-dovme-98305",
+        "Geçici Dövme"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-makyaj-aksesuari-diger-makyaj-aksesuarlari-55712",
+        "Diğer Makyaj Aksesuarları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-makyaj-aksesuari-makyaj-cantalari-55713",
+        "Makyaj Çantaları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-makyaj-makyaj-aksesuari-makyaj-fircasi-30924",
+        "Makyaj Fırça \/ Sünger"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-30901",
+        "Cilt Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-30901?yenigelenler=evet",
+        "Cilt Bakımı Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-cilt-temizleme-bakim-cihazlari-55687",
+        "Cilt Temizleme & Bakım Cihazları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/cilt-bakim-cihazi-98308",
+        "Cilt Bakım Cihazı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/cilt-temizleme-cihazi-97834",
+        "Cilt Temizleme Cihaz"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-cilt-bakimi-cilt-bakim-setleri-55703",
+        "Cilt Bakım Setleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-temizleyiciler-55681",
+        "Temizleyiciler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-temizleyiciler-makyaj-temizleyiciler-55682",
+        "Makyaj Temizleyiciler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-temizleyiciler-yuz-yikama-ve-temizleyiciler-55684",
+        "Yüz Yıkama ve Temizleyiciler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-temizleyiciler-tonikler-55685",
+        "Tonikler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-temizleyiciler-peeling-55686",
+        "Peeling"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-yuz-kremi-30942",
+        "Yüz Kremi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-goz--dudak-bakimi-55695",
+        "Göz & Dudak Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-goz-alti-kremi-55696",
+        "Göz Kremi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kas-kirpik-bakimi-55697",
+        "Kaş Kirpik Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-dudak-bakimi-55698",
+        "Dudak Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-dudak-kremi-ve-peelingi-97809",
+        "Dudak Kremi ve Peelingi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-goz--dudak-bakimi-goz-serumu-97812",
+        "Göz Serumu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-bakim-urunleri-55689",
+        "Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-bakim-urunleri-antiaging-55690",
+        "Antiaging"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-bakim-urunleri-maskeler-55691",
+        "Yüz Maskeleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-bakim-urunleri-yuz-bakim-yagi-55693",
+        "Yüz Bakım Yağı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-bakim-urunleri-boyun-dekolte-kremi-55694",
+        "Boyun Dekolte Kremi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-cilt-bakim-yagi-97801",
+        "Cilt Bakım Yağı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-yuz-bakimi-cilt-serumu-97802",
+        "Cilt Serumu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-30896",
+        "Saç Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sampuan-30906",
+        "Şampuanlar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-kremi-30908",
+        "Saç Kremleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-sekillendiriciler-55724",
+        "Saç Şekillendiriciler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sekillendiriciler-jole-30911",
+        "Briyantin- Jöle"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sekillendiriciler-sac-spreyi-30907",
+        "Saç Spreyi \/Köpüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-fircasi-tarak-55729",
+        "Saç Fırça\/Tarak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-bakim-urunleri-55723",
+        "Saç Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-bakim-setleri-55726",
+        "Saç Bakım Setleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-maskesi-97829",
+        "Saç Maskesi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-sac-bakimi-sac-tonigi-97832",
+        "Saç Toniği"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-korean-beauty-104879",
+        "Korean Beauty"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-gunes-urunleri-55699",
+        "Güneş Ürünleri & Güneş Koruyucular"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-gunes-urunleri-gunes-kremi--losyonu-30938",
+        "Güneş Kremi Çeşitlleri ve SPF 50+ Koruyucular"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-gunes-urunleri-bronzlastiricilar-55700",
+        "Bronzlaştırıcı Yağ ve Krem ve Çeşitleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-gunes-urunleri-gunes-sonrasi-kremlosyon-55701",
+        "Güneş Sonrası Krem & After Sun Losyon Çeşitleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-95272",
+        "Kişisel Bakım"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-agiz-bakim-95266",
+        "Ağız Bakım"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-vucut-bakimi-55736",
+        "Vücut Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-vucut-bakimi-nemlendirici-kremlosyon-55737",
+        "Nemlendirici Krem\/Losyon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-vucut-bakimi-selulit-kremi-55738",
+        "Antiselülit"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-vucut-bakimi-sikilastirici-krem-55740",
+        "Sıkılaştırıcı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-vucut-bakimi-masaj-yaglari-kremleri-55741",
+        "Masaj Yağları\/Kremleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-vucut-bakimi-vucut-spreyi-55742",
+        "Vücut Spreyi\/Pudra"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-banyo-dus-55731",
+        "Banyo Duş"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-banyo-dus-dus-jeli-kopugu-55732",
+        "Duş Jeli-Köpüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-banyo-dus-peeling-55734",
+        "Peeling"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-banyo-dus-sabun-30914",
+        "Sabun"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-el--ayak-bakimi-55743",
+        "El & Ayak Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-el--ayak-bakimi-el-kremi-55744",
+        "El Kremi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-el--ayak-bakimi-ayak-kremi-55745",
+        "Ayak Kremi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-kisisel-bakim-el--ayak-bakimi-tirnak-bakimi-55746",
+        "Tırnak Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-51542",
+        "Erkek Bakım Ürünleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakim-seti-98904",
+        "Erkek Bakım Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-cilt-bakimi-55755",
+        "Erkek Cilt Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-vucut-banyo-55760",
+        "Vücut Banyo"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-erkek-sac-bakimi-55763",
+        "Erkek Saç Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-tiras-urunleri-55752",
+        "Tıraş Ürünleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-tiras-urunleri-tiras-kremi-kopugu-55753",
+        "Tıraş Kremi \/ Köpüğü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-tiras-urunleri-after-shave-30918",
+        "After Shave"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-erkek-bakimi-tiras-urunleri-tiras-takimfirca-55754",
+        "Tıraş Takım\/Fırça"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-hediyeler-104678",
+        "Hediyeli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-98688?menu=evet",
+        "Öne Çıkan Markalar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/brand-chanel-105155?menu=evet",
+        "CHANEL"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-mind-games-111086?menu=evet",
+        "Mind Games"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-charlotte-tilbury-104917?menu=evet",
+        "Charlotte Tilbury"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/brand-westman-atelier-112286",
+        "Westman Atelier"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-isamaya-112291?menu=evet",
+        "Isamaya"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-tom-ford-98692?menu=evet",
+        "Tom Ford"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-loewe-102832?menu=evet",
+        "Loewe"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-rabanne-109943",
+        "Rabanne"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-ysl---yves-saint-laurent-98689?menu=evet",
+        "YSL - Yves Saint Laurent"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-carolina-herrera-109933",
+        "Carolina Herrera"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-markalar-jean-paul-gaultier-109946",
+        "Jean Paul Gaultier"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-beymen-beauty-mini-103064",
+        "Beymen Beauty Mini"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-beymen-beauty-mini-parfum-103067",
+        "Mini Boy Parfüm"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-beymen-beauty-mini-makyaj-103068",
+        "Mini Boy Makyaj"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-beymen-beauty-mini-cilt-bakim-103069",
+        "Mini Boy Cilt Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-beymen-beauty-mini-sac-bakim-103070",
+        "Mini Boy Saç Bakımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kozmetik-30894?indirimliurunler=evet",
+        "Kozmetik\/BBS İndirimli Ürünler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/ev-mobilya-96069",
+        "Ev & Yaşam"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/ev-mobilya-yilbasi-ozel-112662",
+        "Yılbaşı Koleksiyonu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-mutfak-96073",
+        "Sofra & Mutfak"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-mutfak-96073?yenigelenler=evet",
+        "Sofra & Mutfak Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-grubu-96125",
+        "Sofra Grubu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/yemek-takimi-96393",
+        "Yemek Takımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/catal-bicak-kasik-seti-96152",
+        "Çatal & Bıçak & Kaşık Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/tabaklar-96354",
+        "Tabak & Tabak Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bardaklar-96126",
+        "Bardak & Bardak Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-grubu-kase-101349",
+        "Kase & Kase Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kupa-kupa-takimi-96261",
+        "Kupa & Kupa Takımı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/cay-bardagi-96153",
+        "Çay Bardağı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/surahi-karaf-96350",
+        "Sürahi & Karaf"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/cay-ve-kahve-demleme-96074",
+        "Çay ve Kahve Demleme"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/pisirme-96141",
+        "Pişirme"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/tencere-tencere-seti-96359",
+        "Tencere & Tencere Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/tava-tava-seti-96358",
+        "Tava & Tava Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/firin-kek-kalibi-96205",
+        "Fırın & Kek Kalıbı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-yemek-hazirlik-96138",
+        "Yemek Hazırlık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bicaklar-96139",
+        "Bıçaklar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/pratik-yemek-gerecleri-96316",
+        "Pratik Yemek Gereçleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-yemek-hazirlik-cirpici-96170",
+        "Çırpıcı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-yemek-hazirlik-meyve-ve-sebze-soyacaklari-110659",
+        "Meyve ve Sebze Soyacakları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/rende-96319",
+        "Rende"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-yemek-hazirlik-spatula-96348",
+        "Spatula"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/yaglik-ve-sirkelik-96377",
+        "Yağlık ve Sirkelik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-mutfak-icecek-hazirlik-110662",
+        "İçecek Hazırlık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-mutfak-icecek-hazirlik-shaker--kokteyl-seti-110664",
+        "Shaker & Kokteyl Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sofra-mutfak-icecek-hazirlik-icecek-sunum-ve-aksesuar-110665",
+        "İçecek Sunum ve Aksesuar"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-saklama-ve-duzenleme-96277",
+        "Mutfak Saklama ve Düzenleme"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-saklama-ve-duzenleme-baharatlik-96098",
+        "Baharatlık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-saklama-ve-duzenleme-kavanoz-96242",
+        "Kavanoz"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mutfak-saklama-ve-duzenleme-saklama-kaplari-96324",
+        "Saklama Kapları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/pastacilik-ekipmanlari-96169",
+        "Pastacılık Ekipmanları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-96342",
+        "Servis & Sunum Ürünleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-servis--masa-seti-96343",
+        "Servis & Maşa Seti"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/tepsi-96360",
+        "Tepsi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-cerezlik-96161",
+        "Çerezlik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-pecetelik-96307",
+        "Peçetelik"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-bardak-altligi-96124",
+        "Bardak Altlığı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-pasta-sunumu-96306",
+        "Pasta Sunumu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-pecete-108085",
+        "Peçete"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/servis-sunum-urunleri-peynir-sunumu-96310",
+        "Peynir Sunumu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/ev-mobilya-ev-dekorasyon-96096",
+        "Ev Dekorasyon"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/ev-mobilya-ev-dekorasyon-96096?yenigelenler=evet",
+        "Ev Dekorasyon Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/dekoratif-obje-ve-biblo-96178",
+        "Dekoratif Obje ve Biblo"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mum-kandil-koku-96275",
+        "Oda Kokusu & Mum"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/kirlent-kirlent-kilifi-96248",
+        "Kırlent & Kırlent Kılıfı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/tablo-96355",
+        "Tablo"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/vazo-96375",
+        "Vazo"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/runner-amerikan-servisi-96321",
+        "Runner & Amerikan Servisi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/dekoratif-tabak-kase-96180",
+        "Dekoratif Tabak & Kase"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/cerceve-fotograf-albumu-96160",
+        "Çerçeve & Fotoğraf Albümü"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/ev-mobilya-ev-dekorasyon-yilbasi-susleri-97102",
+        "Yılbaşı Süsleri"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/dekoratif-kutu-96177",
+        "Dekoratif Kutu"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/tutsu-ve-buhurdanlik-96366",
+        "Tütsü ve Buhurdanlık"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mobilya-96080",
+        "Mobilya"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/mobilya-96080?yenigelenler=evet",
+        "Mobilya Yeni Gelenler"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-mobilyalari-96101",
+        "Bahçe Mobilyaları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-takimlari-96109",
+        "Bahçe Takımları"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-sehpasi-98905",
+        "Bahçe Sehpası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-masasi-96106",
+        "Bahçe Masası"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-sandalyesi-96108",
+        "Bahçe Sandalyesi"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/bahce-aydinlatmasi-96100",
+        "Bahçe Aydınlatması"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/sezlong-96344",
+        "Şezlong"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/semsiye-tente-96338",
+        "Şemsiye & Tente"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/saksi-96326",
+        "Saksı"
+       ],
+       [
+        "https:\/\/www.beymen.com\/tr\/saksilik-96327",
+        "Saksılık"
+       ]
+      ],
+      "git": [],
+      "img": "https:\/\/cdn.beymen.com\/assets\/mobile\/img\/beymen-logo.svg"
+     }
+    }
+   ]
+  },
+  "yon|957581d5da": {
+   "url": "https%3A%2F%2Fwww.pttavm.com%2Fphilips-55oled810-4k-ultra-hd-55-127-ekran-uydu-alicili-google-smart-oled-tv-p-2016719083",
+   "ts": "2026-12-21T10:07:19+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|9fd23f2c31": {
+   "url": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fmsm6m974-bosch-uzun-mikser-p-1090218716%3FmerchantId%3D312016%26v%3Dtek-ebat",
+   "ts": "2026-12-21T10:08:00+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|a1f2439dff": {
+   "url": "https%3A%2F%2Fwww.pttavm.com%2Fuzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-2014696910",
+   "ts": "2026-12-21T10:08:42+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|a64e648b6a": {
+   "url": "https%3A%2F%2Fwww.pttavm.com%2Fbosch-ergomaster-serie-6-el-blender-seti-1600-w-cift-cirpici-1-25-l-mutfak-robotu-celik-bicak-kademesiz-hiz-msm6m974-p-2017887074",
+   "ts": "2026-12-21T10:09:23+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|b88c82944b": {
+   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fbosch-serie-6-el-blenderi-ergomaster-1600-w-paslanmaz-celik-msm6m974-p-HBCV0000CCKL36%3Fmagaza%3DYANARDA%C4%9E+AVM",
+   "ts": "2026-12-21T10:10:04+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|bc011d0ca7": {
+   "url": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3Dlacase+de",
+   "ts": "2026-12-21T10:10:45+03:00",
+   "passes": [
+    {
+     "raw": {
+      "hata": "zaman aşımı"
+     }
+    }
+   ]
+  },
+  "yon|e4b16f1751": {
+   "url": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fuzun-cirpici-aparati-blender-seti-siyah-msm6m974-p-1263748176%3FmerchantId%3D881452%26v%3Dtek-ebat",
+   "ts": "2026-12-21T10:11:27+03:00",
    "passes": [
     {
      "raw": {
