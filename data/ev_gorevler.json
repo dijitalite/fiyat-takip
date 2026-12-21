@@ -1,32 +1,22 @@
 {
  "gorevler": [
   {
-   "id": "kara|~STERILISA AIR|cimri",
-   "url": "https://html.duckduckgo.com/html/?q=site%3Acimri.com+~STERILISA%20AIR",
-   "urun": "~STERILISA AIR",
-   "magaza": "cimri",
-   "aranan": [
-    "air",
-    "sterilisa"
-   ]
-  },
-  {
    "id": "gorsel|~STERILISA AIR",
    "url": "https://sterilisa.com.tr/products/sterilisa-air",
    "urun": "~STERILISA AIR",
    "magaza": "fotoğraf"
   },
   {
-   "id": "576b96e226",
-   "url": "https://sterilisa.com.tr/products/sterilisa-air",
-   "urun": "~STERILISA AIR",
-   "magaza": "sterilisa.com.tr"
-  },
-  {
    "id": "41de784695",
    "url": "https://www.beymen.com/tr/p_sterilisa-air-hava-temizleyici-dezenfeksiyon-cihazi_2006831",
    "urun": "~STERILISA AIR",
    "magaza": "beymen.com"
+  },
+  {
+   "id": "576b96e226",
+   "url": "https://sterilisa.com.tr/products/sterilisa-air",
+   "urun": "~STERILISA AIR",
+   "magaza": "sterilisa.com.tr"
   },
   {
    "id": "yon|5a43aa9eba",
