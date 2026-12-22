@@ -971,6 +971,42 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
     private var csvOnbellek: Pair<Long, List<Map<String, String>>>? = null
 
+    /**
+     * Günde bir kez temizlik: silinen ürünlerin sayfaları ve geçmişi atılır; 60 günden eski geçmiş
+     * satırları sayfa başına günde tek satıra indirilir (grafik için yeterli). Böylece veri sınırsız büyümez.
+     */
+    fun temizlik(zorla: Boolean = false) {
+        if (!zorla && st.s("temizlik_son").isNotEmpty() && hoursSince(st.s("temizlik_son")) < 24) return
+        if (products.isEmpty()) return   // ürün listesi okunamadıysa hiçbir şey silinmez
+        st["temizlik_son"] = now()
+        val urunler = products.keys
+        val ls = listings()
+        val silinen = ls.entries.filter { (it.value.asObj()?.s("product") ?: "") !in urunler }.map { it.key }
+        silinen.forEach { ls.remove(it) }
+        for (ad in listOf("kaynak", "urun_taban", "arama")) st.o(ad)?.let { m -> m.keys.filter { it !in urunler }.forEach { m.remove(it) } }
+        st.o("yon_gorevleri")?.let { m -> m.entries.filter { (it.value.asObj()?.s("urun") ?: "") !in urunler }.map { it.key }.forEach { m.remove(it) } }
+        if (!gecmisDosyasi.exists()) return
+        val satirlar = csvOku(gecmisDosyasi.readText())
+        val sinir = Metin.saniye().take(10).let { bugun ->
+            java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.ROOT).let { f ->
+                f.format(java.util.Date((f.parse(bugun)?.time ?: 0L) - 60L * 86_400_000L)) } }
+        val tut = ArrayList<Map<String, String>>()
+        val gunSon = LinkedHashMap<String, Map<String, String>>()
+        for (r in satirlar) {
+            if ((r["urun"] ?: "") !in urunler) continue
+            val z = r["zaman"] ?: ""
+            if (z.take(10) >= sinir) tut.add(r)
+            else gunSon[z.take(10) + "|" + (r["url"] ?: "") + "|" + (r["satici"] ?: "")] = r
+        }
+        val yeni = (gunSon.values + tut).sortedBy { it["zaman"] ?: "" }
+        if (yeni.size == satirlar.size) return
+        val sb = StringBuilder("zaman,urun,magaza,satici,fiyat,stokta,url\r\n")
+        for (r in yeni) sb.append(listOf("zaman", "urun", "magaza", "satici", "fiyat", "stokta", "url")
+            .joinToString(",") { csvAlan(r[it] ?: "") }).append("\r\n")
+        yazAtomik(gecmisDosyasi, sb.toString())
+        csvOnbellek = null
+    }
+
     private fun gecmisSatirlari(): List<Map<String, String>> {
         if (!gecmisDosyasi.exists()) return emptyList()
         val boy = gecmisDosyasi.length()

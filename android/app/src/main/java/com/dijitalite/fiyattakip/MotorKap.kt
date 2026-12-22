@@ -22,6 +22,14 @@ object MotorKap {
     private lateinit var uyg: Context
     private val ana = Handler(Looper.getMainLooper())
 
+    /** Ürün fotoğrafı önbelleği: 30 günden eski ya da toplamı 30 MB'ı aşan dosyalar silinir. */
+    fun onbellekTemizle(ctx: Context) {
+        val d = File(ctx.cacheDir, "resim"); val dosyalar = d.listFiles()?.sortedByDescending { it.lastModified() } ?: return
+        val sinir = System.currentTimeMillis() - 30L * 86_400_000L
+        var toplam = 0L
+        for (f in dosyalar) { toplam += f.length(); if (f.lastModified() < sinir || toplam > 30L * 1024 * 1024) f.delete() }
+    }
+
     fun klasor(ctx: Context): File = File(ctx.applicationContext.filesDir, "veri")
 
     private fun hazirla(ctx: Context): Motor {

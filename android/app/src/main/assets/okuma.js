@@ -95,5 +95,14 @@
     if(img) return; var e=document.querySelector(s); if(e&&e.content) img=e.content;
   });
   if(img){ try{ img=new URL(img, location.href).href; }catch(e){} }
-  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
+  // Amazon: numara listesinin ham hali (tanılama ve numara sayfasını bulmak için)
+  var amz=null;
+  if(/amazon\./.test(location.hostname)){
+    try{ var hh=document.documentElement.innerHTML; amz={asin:(location.pathname.match(/\/dp\/([A-Z0-9]{10})/)||[])[1]||''};
+      ['dimensionValuesDisplayData','dimensionToAsinMap','dimensionValuesData','variationValues','dimensions'].forEach(function(k){
+        var i=hh.indexOf('"'+k+'"'); if(i>=0) amz[k]=hh.slice(i,i+2500); });
+      var tw=q('#twister,#twister_feature_div,#inline-twister-expander-content-size_name,[id*="size_name"]'); amz.twister=tw.slice(0,3).map(function(e){return e.outerHTML.slice(0,3000);});
+    }catch(e){}
+  }
+  return JSON.stringify({amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
 })

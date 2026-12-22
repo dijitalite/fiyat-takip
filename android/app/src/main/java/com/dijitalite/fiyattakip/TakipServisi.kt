@@ -92,6 +92,8 @@ class TakipServisi : Service() {
     private var turSuruyor = false
     private var okumaBetigi: String? = null
     private var zorlaKesif = false
+    private var varsayilanUA: String? = null
+    private val MASAUSTU_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -342,6 +344,8 @@ class TakipServisi : Service() {
             try { m.kaydet() } catch (e: Exception) { kayit("Kaydedilemedi: ${e.message}") }
             ana.post { turDurumu = "karşılaştırma sitelerinden mağaza aranıyor" }
             try { m.kaynakKesfi() } catch (e: Exception) { kayit("Mağaza keşfi yapılamadı: ${e.message}") }
+            try { m.temizlik() } catch (e: Exception) { kayit("Temizlik yapılamadı: ${e.message}") }
+            try { MotorKap.onbellekTemizle(this) } catch (e: Exception) { }
             try { m.kaydet() } catch (e: Exception) { kayit("Kaydedilemedi: ${e.message}") }
             if (m.hatalar.isNotEmpty()) {
                 m.hatalar.takeLast(3).forEach { kayit("Atlanan hata: $it") }
@@ -574,6 +578,12 @@ class TakipServisi : Service() {
             }
         }
 
+        // Amazon: masaüstü sayfası (numara listesi ve numara sayfaları masaüstünde belgelenmiş, kararlı yapıda)
+        val amazon = alanAdi(url).contains("amazon.")
+        if (varsayilanUA == null) varsayilanUA = w.settings.userAgentString
+        w.settings.userAgentString = if (amazon) MASAUSTU_UA else varsayilanUA
+        w.settings.useWideViewPort = amazon
+        w.settings.loadWithOverviewMode = amazon
         w.webViewClient = object : WebViewClient() {
             override fun shouldInterceptRequest(v: WebView, r: WebResourceRequest): WebResourceResponse? =
                 if (engellensinMi(r)) WebResourceResponse("text/plain", "utf-8", java.io.ByteArrayInputStream(ByteArray(0))) else null
