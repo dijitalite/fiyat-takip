@@ -350,6 +350,9 @@ object Fiyat {
 
     class GorunenFiyat(val fiyat: Double, val bas: Int, val son: Int)
 
+    /** Fiyatın hemen önündeki bu sözler fiyatın kazanç/kargo/taksit tutarı olduğunu gösterir */
+    private val KAZANC = rx("kazan|tasarruf|indirim tutar|kargo|taksit|ay\\b|puan|bonus|limit", Metin.I)
+
     fun visiblePrices(text: String): List<GorunenFiyat> {
         val out = ArrayList<GorunenFiyat>()
         val m = PRICE_RX.matcher(text)
@@ -376,7 +379,7 @@ object Fiyat {
         var best: Pair<Int, Double>? = null
         val m = CART_RX.matcher(text)
         while (m.find()) {
-            val cands = prices.filter { m.start() - it.son in 0..160 && it.fiyat > 20 }
+            val cands = prices.filter { m.start() - it.son in 0..160 && it.fiyat > 20 && !KAZANC.bulur(text.substring(maxOf(0, it.bas - 28), it.bas)) }
                 .map { (m.start() - it.son) to it.fiyat }
             if (cands.isNotEmpty()) {
                 val en = cands.minWith(compareBy<Pair<Int, Double>> { it.first }.thenBy { it.second })

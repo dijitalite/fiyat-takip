@@ -57,6 +57,8 @@ object Okuma {
     fun pageTitle(html: String): String = Fiyat.titleGroup(html)?.let { Metin.unescape(it.trim()) } ?: ""
 
     /** Yapısal veride birden çok ürün varsa yalnızca asıl ürünün tekliflerini bırakır. */
+    private val NUMARA_SECIM = Metin.rx("data-numara-secim=\"([a-z]+)\"")
+
     fun mainProductOffers(html: String, r: Fiyat.PageReading, code: String): Pair<List<Fiyat.Offer>, String> {
         val names = r.offers.filter { it.urun.isNotEmpty() }.map { it.urun }.toSet()
         if (names.size <= 1) return r.offers.toList() to ""
@@ -103,6 +105,22 @@ object Okuma {
             if (bu.isEmpty()) numaraYok = true
             else { r.offers.clear(); r.offers.addAll(bu); numaraDogru = true }
         }
+        // Telefon sayfada numarayı seçti (düğmeye bastı) ve fiyat ondan sonra okundu: numaranın kendi fiyatı
+        // sepete ekle düğmesinin yanındaki fiyattır (yapısal veri çoğu sitede ilk açılıştaki numaranınkidir).
+        val secim = NUMARA_SECIM.matcher(html).let { if (it.find()) it.group(1) else "" }
+        if (numara.isNotEmpty() && !numaraDogru && secim == "tukendi") {
+            return gecis(true, "", r.title.take(150).ifEmpty { pt.take(150) }, emptyList(), true,
+                "bu numara tükenmiş ($numara)", r.currencyOk, satistaDegil = true)
+        }
+        if (r.ok && numara.isNotEmpty() && !numaraDogru && !numaraYok && secim == "tiklandi") {
+            val vt = Fiyat.visibleText(html)
+            val cp = Fiyat.cartPrice(vt, Fiyat.visiblePrices(vt))
+            if (cp != null && cp > 0) {
+                val satici = r.offers.firstOrNull()?.seller ?: ""
+                r.offers.clear(); r.offers.add(Fiyat.Offer(cp, satici, true))
+                numaraDogru = true
+            }
+        }
         if (r.ok && !numaraDogru && !numaraYok) {
             val (offers, whyMulti) = mainProductOffers(html, r, code)
             val ilkSatici = offers.firstOrNull()?.seller ?: ""
@@ -136,7 +154,9 @@ object Okuma {
             if (!numaraYok && sec.isNotEmpty()) {
                 val bu = sec.firstOrNull { Numara.esit(it.first, numara) }
                 if (bu == null) numaraYok = true
-                else { if (bu.second) r.offers.forEach { it.inStock = false }; numaraDogru = true }
+                else if (bu.second) { r.offers.forEach { it.inStock = false }; numaraDogru = true }
+                // Düğme var ama numara seçilip fiyatı okunamadı: sayfadaki fiyat başka numaranın olabilir
+                else numaraDogru = false
             } else if (!numaraYok && (Numara.metindeVar(r.title + " " + pt, numara) || Numara.adresteVar(url, numara))) {
                 numaraDogru = true
             }
@@ -179,6 +199,7 @@ object Okuma {
             sb.append("<div data-test-id=\"merchant-name\">").append(Metin.escape(Fiyat.pyStr(mn[k]))).append("</div>")
             sb.append("<div data-test-id=\"price-current-price\">").append(Metin.escape(Fiyat.pyStr(mp[k]))).append("</div>")
         }
+        raw.s("numara_secim").takeIf { it.isNotEmpty() }?.let { sb.append("<div data-numara-secim=\"").append(Metin.escape(it)).append("\"></div>") }
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
         val ps = makePass(sb.toString(), url, product)
         ps["image"] = imageOf(raw)

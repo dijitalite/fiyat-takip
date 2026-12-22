@@ -836,6 +836,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val ls = allListings().filter { it.s("status") == "approved" && it.s("product") in products && it.s("source") != "akakce" }
         val priced = ls.filter { dogru(it["confirmed_price"]) && !dogru(it["mismatch"]) }.map { it.s("product") }.toSet()
         fun task(l: Map<String, Any?>, tekrar: Boolean = false) = obj("id" to l.s("id"), "url" to l.s("url"), "urun" to l.s("product"), "magaza" to l.s("store"))
+            .apply { products[l.s("product")]?.s("numara")?.takeIf { it.isNotEmpty() }?.let { this["numara"] = it } }
             .also { if (tekrar) it["tekrar"] = true }
 
         val recheck = ArrayList<Obj>(); val cheap = ArrayList<Obj>(); val fresh = ArrayList<Obj>(); val rotate = ArrayList<Obj>()

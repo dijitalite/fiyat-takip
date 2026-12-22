@@ -279,7 +279,7 @@ class TakipServisi : Service() {
         val alan = alanAdi(url)
         okunanAlan.add(alan)
         val aranan = (g["aranan"] as? List<*>)?.map { it.toString() } ?: emptyList()
-        sayfaOku(slot, url, aranan) { ham ->
+        sayfaOku(slot, url, aranan, g.s("numara")) { ham ->
             okunanAlan.remove(alan)
             alanBos[alan] = SystemClock.elapsedRealtime() + (900L..1800L).random()
             if (no != turNo) return@sayfaOku
@@ -429,7 +429,31 @@ class TakipServisi : Service() {
         return ENGELLI.any { host.contains(it) || u.contains(it) }
     }
 
-    private fun sayfaOku(slot: Int, url: String, aranan: List<String>, sonra: (Obj) -> Unit) {
+    /** Numara/beden düğmesini bulur ve seçer. Döner: "tiklandi", "tukendi" (düğme soluk) ya da "yok". */
+    private fun numaraSecJs(numara: String): String = """
+        (function(N){try{
+          function sade(x){return (x||'').replace(/\s+/g,'').replace(',','.').replace(/^(eu|tr)/i,'').toUpperCase();}
+          var hedef=sade(N);
+          var KAP='[class*="size"],[class*="Size"],[class*="beden"],[class*="Beden"],[class*="numara"],[class*="Numara"],[class*="variant"],[class*="Variant"],[data-size],[id*="size"],[id*="Size"],[id*="beden"]';
+          var sel=document.querySelectorAll('select');
+          for(var i=0;i<sel.length;i++){ var o=sel[i].options; for(var j=0;j<o.length;j++){ if(sade(o[j].text)===hedef){
+            if(o[j].disabled) return 'tukendi';
+            sel[i].value=o[j].value; sel[i].dispatchEvent(new Event('input',{bubbles:true})); sel[i].dispatchEvent(new Event('change',{bubbles:true})); return 'tiklandi'; } } }
+          var el=document.querySelectorAll('button,li,label,a,span,div,[role="radio"],[role="option"]');
+          for(var k=0;k<el.length;k++){ var e=el[k];
+            if(e.children.length>2) continue;
+            var t=(e.innerText||e.textContent||'').replace(/\s+/g,' ').trim();
+            if(!t||t.length>8||sade(t)!==hedef) continue;
+            if(!e.closest(KAP)) continue;
+            var c=String((e.className&&e.className.baseVal!==undefined)?e.className.baseVal:(e.className||''))+' '+String((e.parentElement&&e.parentElement.className)||'');
+            if(e.disabled||e.getAttribute('aria-disabled')==='true'||e.hasAttribute('disabled')||/disabled|passive|soldout|sold-out|out-of-stock|outofstock|unavailable|no-stock|nostock|t[uü]kendi|notavailable|inactive/i.test(c)) return 'tukendi';
+            var hedefEl=e.closest('button,a,label,[role="radio"],[role="option"]')||e;
+            hedefEl.scrollIntoView({block:'center'}); hedefEl.click(); return 'tiklandi'; }
+          return 'yok';
+        }catch(x){return 'yok';}})(${Json.yaz(numara)})
+    """
+
+    private fun sayfaOku(slot: Int, url: String, aranan: List<String>, numara: String = "", sonra: (Obj) -> Unit) {
         val w = webHazirla(slot)
         var bitti = false
         var basladi = false
@@ -445,6 +469,8 @@ class TakipServisi : Service() {
         val zamanAsimi = Runnable { tamamla(obj("hata" to "zaman aşımı")) }
         ana.postDelayed(zamanAsimi, 35_000L)
 
+        var numaraSecim = ""
+
         fun oku() {
             if (bitti) return
             w.evaluateJavascript(betik(aranan)) { sonuc ->
@@ -456,6 +482,7 @@ class TakipServisi : Service() {
                     obj("hata" to "sayfa okunamadı")
                 }
                 httpHata?.let { ham["hata"] = it }
+                if (numaraSecim.isNotEmpty()) ham["numara_secim"] = numaraSecim
                 tamamla(ham)
             }
         }
@@ -470,7 +497,17 @@ class TakipServisi : Service() {
                 if ((r?.contains("1") == true && gecen >= 700) || gecen >= 4500) {
                     w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
                     ana.postDelayed({ if (!bitti) w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null) }, 450L)
-                    ana.postDelayed({ oku() }, 1100L)
+                    ana.postDelayed({
+                        if (numara.isEmpty() || bitti) { oku(); return@postDelayed }
+                        // Numaralı ürün: önce numarayı seç, sayfanın fiyatı güncellemesini bekle, sonra oku
+                        w.evaluateJavascript(numaraSecJs(numara)) { r ->
+                            numaraSecim = (r ?: "").trim('"')
+                            if (numaraSecim == "tiklandi") {
+                                ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 20_000L)
+                                ana.postDelayed({ oku() }, 3000L)
+                            } else oku()
+                        }
+                    }, 1100L)
                 } else {
                     ana.postDelayed({ hazirMi(bas) }, 350L)
                 }
