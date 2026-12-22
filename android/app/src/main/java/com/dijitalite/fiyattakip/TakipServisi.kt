@@ -91,6 +91,7 @@ class TakipServisi : Service() {
     private var calisiyor = false
     private var turSuruyor = false
     private var okumaBetigi: String? = null
+    private var numaraBetigi: String? = null
     private var zorlaKesif = false
     private var varsayilanUA: String? = null
     private val MASAUSTU_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -104,6 +105,7 @@ class TakipServisi : Service() {
         val b = bildirim("Başlatılıyor…")
         if (Build.VERSION.SDK_INT >= 29) startForeground(BILDIRIM_NO, b, ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
         else startForeground(BILDIRIM_NO, b)
+        numaraBetigi = try { assets.open("numara.js").bufferedReader().use { it.readText() }.trim() } catch (e: Exception) { null }
         okumaBetigi = try { assets.open("okuma.js").bufferedReader().use { it.readText() }.trim() } catch (e: Exception) { null }
         kayit(if (ayar.calissin) "Servis başladı. Her ${ayar.aralikDk} dakikada bir tarama yapılacak." else "Tek seferlik tarama başladı.")
     }
@@ -281,7 +283,7 @@ class TakipServisi : Service() {
         val alan = alanAdi(url)
         okunanAlan.add(alan)
         val aranan = (g["aranan"] as? List<*>)?.map { it.toString() } ?: emptyList()
-        sayfaOku(slot, url, aranan, g.s("numara")) { ham ->
+        sayfaOku(slot, url, aranan, g.s("numara"), g.s("renk")) { ham ->
             okunanAlan.remove(alan)
             alanBos[alan] = SystemClock.elapsedRealtime() + (900L..1800L).random()
             if (no != turNo) return@sayfaOku
@@ -433,57 +435,9 @@ class TakipServisi : Service() {
         return ENGELLI.any { host.contains(it) || u.contains(it) }
     }
 
-    /** Numara/beden düğmesini bulur ve seçer. Döner: "tiklandi", "tukendi" (düğme soluk) ya da "yok". */
-    private fun numaraSecJs(numara: String): String = """
-        (function(N){try{
-          function sade(x){return (x||'').replace(/\s+/g,'').replace(',','.').replace(/^(eu|tr)/i,'').toUpperCase();}
-          var hedef=sade(N);
-          function esit(t){ var s=sade(t).replace(/(EU|TR|NUMARA|NO|BEDEN)/g,''); return s===hedef; }
-          // Amazon: her numara ayrı ürün sayfası (ASIN). Numaranın kendi sayfasına git.
-          if(/amazon\./.test(location.hostname)){
-            var bu=(location.pathname.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/)||[])[1];
-            function git(a){ if(a===bu) return 'sayfa'; location.href=location.origin+'/dp/'+a+'?th=1&psc=1'; return 'gidildi'; }
-            var h=document.documentElement.innerHTML;
-            // 1) dimensionValuesDisplayData: {"ASIN":["46","Renk"]}
-            var m=h.match(/"dimensionValuesDisplayData"\s*:\s*(\{[^}]*\})/);
-            if(m){ try{ var d=JSON.parse(m[1]); for(var a in d){ var v=d[a]; if(!Array.isArray(v)) v=[v];
-              for(var z=0;z<v.length;z++){ if(esit(String(v[z]))) return git(a); } } }catch(x){} }
-            // 2) dimensionToAsinMap + dimensionValuesData
-            var m2=h.match(/"dimensionToAsinMap"\s*:\s*(\{[^}]*\})/), m3=h.match(/"dimensionValuesData"\s*:\s*(\[\[[\s\S]*?\]\])/);
-            if(m2&&m3){ try{ var mp=JSON.parse(m2[1]), dv=JSON.parse(m3[1]);
-              for(var dim=0;dim<dv.length;dim++){ var ix=-1; for(var y=0;y<dv[dim].length;y++){ if(esit(String(dv[dim][y]))) ix=y; }
-                if(ix<0) continue;
-                for(var key in mp){ var parca=key.split('_'); if(String(parca[dim])===String(ix)){
-                  var digerAyni=true; var cur=null; for(var k2 in mp){ if(mp[k2]===bu) cur=k2.split('_'); }
-                  if(cur){ for(var q2=0;q2<parca.length;q2++){ if(q2!==dim&&parca[q2]!==cur[q2]) digerAyni=false; } }
-                  if(digerAyni) return git(mp[key]); } } } }catch(x){} }
-            // 3) Numara düğmesinin ya da seçeneğinin özniteliklerindeki ASIN
-            var el2=document.querySelectorAll('li,option,a,button,span,div,[role="radio"],[role="option"]');
-            for(var e2=0;e2<el2.length;e2++){ var ee=el2[e2]; if(ee.children.length>4) continue;
-              var tt=(ee.innerText||ee.textContent||'').replace(/\s+/g,' ').trim(); var ilk=tt.split(' ')[0];
-              if(!tt||tt.length>14||!(esit(tt)||esit(ilk))) continue;
-              var n=ee; for(var up=0;up<5&&n;up++,n=n.parentElement){
-                for(var at=0;at<n.attributes.length;at++){ var av=n.attributes[at].value||''; var mm=av.match(/(?:^|[^A-Z0-9])(B0[A-Z0-9]{8})(?![A-Z0-9])/);
-                  if(mm&&/asin|url|value|href|dp|item/i.test(n.attributes[at].name)) return git(mm[1]); } } }
-            return 'yok';
-          }
-          var sel=document.querySelectorAll('select');
-          for(var i=0;i<sel.length;i++){ var o=sel[i].options; for(var j=0;j<o.length;j++){ if(esit(o[j].text)){
-            if(o[j].disabled) return 'tukendi';
-            sel[i].value=o[j].value; sel[i].dispatchEvent(new Event('input',{bubbles:true})); sel[i].dispatchEvent(new Event('change',{bubbles:true})); return 'tiklandi'; } } }
-          var el=document.querySelectorAll('button,li,label,a,span,div,[role="radio"],[role="option"]');
-          for(var k=0;k<el.length;k++){ var e=el[k];
-            if(e.children.length>2) continue;
-            var t=(e.innerText||e.textContent||'').replace(/\s+/g,' ').trim();
-            if(!t||t.length>8||!esit(t)) continue;
-            if(!e.closest(KAP)) continue;
-            var c=String((e.className&&e.className.baseVal!==undefined)?e.className.baseVal:(e.className||''))+' '+String((e.parentElement&&e.parentElement.className)||'');
-            if(e.disabled||e.getAttribute('aria-disabled')==='true'||e.hasAttribute('disabled')||/disabled|passive|soldout|sold-out|out-of-stock|outofstock|unavailable|no-stock|nostock|t[uü]kendi|notavailable|inactive/i.test(c)) return 'tukendi';
-            var hedefEl=e.closest('button,a,label,[role="radio"],[role="option"]')||e;
-            hedefEl.scrollIntoView({block:'center'}); hedefEl.click(); return 'tiklandi'; }
-          return 'yok';
-        }catch(x){return 'yok';}})(${Json.yaz(numara)})
-    """
+    /** Numara/beden seçimi (assets/numara.js). */
+    private fun numaraSecJs(numara: String, renk: String): String =
+        "(${numaraBetigi ?: "(function(){return 'yok';})"})(${Json.yaz(numara)},${Json.yaz(renk)})"
 
     /** Numara seçildikten sonra: düğme seçili mi (1/0) */
     private fun numaraDogrulaJs(numara: String): String = """
@@ -493,6 +447,8 @@ class TakipServisi : Service() {
           function esit(t){ return sade(t).replace(/(EU|TR|NUMARA|NO|BEDEN)/g,'')===hedef; }
           var sel=document.querySelectorAll('select');
           for(var i=0;i<sel.length;i++){ var o=sel[i].options[sel[i].selectedIndex]; if(o&&esit(o.text)) return 1; }
+          var lb=(document.body.innerText||'').replace(/\s+/g,' ').match(/(?:numaras[ıi]|numara|beden)\s*:\s*(\d{2}(?:[.,]5)?)(?!\d)/i);
+          if(lb&&esit(lb[1])) return 1;
           var SECILI=/(^|[^a-z])(selected|active|checked|current|is-selected|isselected|chosen)([^a-z]|$)/i;
           var el=document.querySelectorAll('button,li,label,a,span,div,input,[role="radio"],[role="option"]');
           for(var k=0;k<el.length;k++){ var e=el[k]; if(e.children.length>2) continue;
@@ -506,7 +462,14 @@ class TakipServisi : Service() {
         }catch(x){return 0;}})(${Json.yaz(numara)})
     """
 
-    private fun sayfaOku(slot: Int, url: String, aranan: List<String>, numara: String = "", sonra: (Obj) -> Unit) {
+    private fun sayfaOku(slot: Int, url0: String, aranan: List<String>, numara: String = "", renk: String = "", sonra: (Obj) -> Unit) {
+        // n11: her numaranın fiyatı adresteki numara= ile açılır
+        val url = if (numara.isNotEmpty() && alanAdi(url0).contains("n11.com")) {
+            val u = android.net.Uri.parse(url0)
+            val b = u.buildUpon().clearQuery()
+            for (k in u.queryParameterNames) if (k != "numara") for (v in u.getQueryParameters(k)) b.appendQueryParameter(k, v)
+            b.appendQueryParameter("numara", numara).build().toString()
+        } else url0
         val w = webHazirla(slot)
         var bitti = false
         var basladi = false
@@ -552,24 +515,39 @@ class TakipServisi : Service() {
                     w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
                     ana.postDelayed({ if (!bitti) w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null) }, 450L)
                     ana.postDelayed({
-                        if (numara.isEmpty() || bitti || numaraGidildi) { oku(); return@postDelayed }
-                        // Numaralı ürün: önce numarayı seç, sayfanın fiyatı güncellemesini bekle, sonra oku
-                        w.evaluateJavascript(numaraSecJs(numara)) { r ->
-                            numaraSecim = (r ?: "").trim('"')
-                            if (numaraSecim == "gidildi") {
-                                // Numaranın kendi sayfası açılıyor: yüklenince (sayfaHazir) yeniden hazır mı diye bakılıp okunur
-                                numaraSecim = "sayfa"; numaraGidildi = true; basladi = false
-                                ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 30_000L)
-                            } else if (numaraSecim == "tiklandi") {
-                                ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 20_000L)
-                                ana.postDelayed({
-                                    // Seçim gerçekten oldu mu: numara düğmesi seçili görünüyor mu
-                                    w.evaluateJavascript(numaraDogrulaJs(numara)) { v ->
-                                        if ((v ?: "").trim('"') != "1") numaraSecim = "secilemedi"
-                                        oku()
+                        if (numara.isEmpty() || bitti) { oku(); return@postDelayed }
+                        // Numaralı ürün: önce numarayı seç (ya da numaranın sayfasına git), sonra oku
+                        w.evaluateJavascript(numaraSecJs(numara, renk)) { r ->
+                            val sonuc = (r ?: "").trim('"')
+                            when {
+                                sonuc == "gidildi" && !numaraGidildi -> {
+                                    // Numaranın kendi sayfası açılıyor: yüklenince bu adım bir kez daha çalışır
+                                    numaraGidildi = true; basladi = false
+                                    ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 35_000L)
+                                }
+                                sonuc == "aod" -> {
+                                    numaraSecim = if (numaraGidildi) "sayfa" else "sayfa"
+                                    ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 25_000L)
+                                    ana.postDelayed({ oku() }, 4000L)
+                                }
+                                sonuc == "tiklandi" -> {
+                                    numaraSecim = "tiklandi"
+                                    ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 20_000L)
+                                    ana.postDelayed({
+                                        w.evaluateJavascript(numaraDogrulaJs(numara)) { v ->
+                                            if ((v ?: "").trim('"') != "1") numaraSecim = "secilemedi"
+                                            oku()
+                                        }
+                                    }, 3000L)
+                                }
+                                else -> {
+                                    numaraSecim = when {
+                                        numaraGidildi && (sonuc == "sayfa" || sonuc == "yok" || sonuc == "gidildi") -> "sayfa"
+                                        else -> sonuc
                                     }
-                                }, 3000L)
-                            } else oku()
+                                    oku()
+                                }
+                            }
                         }
                     }, 1100L)
                 } else {

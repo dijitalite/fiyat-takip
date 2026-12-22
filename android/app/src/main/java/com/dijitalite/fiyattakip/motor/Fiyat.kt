@@ -216,7 +216,25 @@ object Fiyat {
     private val AMZ_KARSI = rx("karşılaştır\\s*\\((\\d+)\\)\\s*:\\s*([\\d.]+,\\d{2})\\s*TL")
     private val AMZ_CIFT = rx("(\\d{1,3}(?:\\.\\d{3})*),(\\d{2})\\s*TL\\s*\\1\\s*,\\s*\\2\\s*TL")
 
+    private val AMZ_AOD = rx("data-amz-aod=\"1\"")
+    private val AMZ_TEKLIF = rx("data-amz-teklif=\"([^\"]*)\" data-durum=\"([^\"]*)\" data-satici=\"([^\"]*)\"")
+
     fun readAmazon(html: String, r: PageReading) {
+        // Telefon "tüm teklifler" listesini yüklediyse: yalnızca yeni ürün teklifleri, en düşüğü
+        if (AMZ_AOD.bulur(html)) {
+            r.offers.clear()
+            val m = AMZ_TEKLIF.matcher(html)
+            val yeni = ArrayList<Offer>()
+            while (m.find()) {
+                val durum = Metin.kucuk(Metin.unescape(m.group(2)))
+                if (durum.isNotEmpty() && !durum.contains("yeni") && !durum.contains("new")) continue
+                val p = parseTrPrice(Metin.unescape(m.group(1)).replace("TL", "").trim()) ?: continue
+                if (p > 0) yeni.add(Offer(p, Metin.unescape(m.group(3))))
+            }
+            yeni.minByOrNull { it.price }?.let { r.offers.add(it) }
+            if (r.offers.isEmpty()) r.outOfStockHint = true
+            return
+        }
         val txt = visibleText(html)
         if (r.offers.isNotEmpty()) return
         AMZ_KARSI.ara(txt)?.let { m ->
@@ -226,7 +244,8 @@ object Fiyat {
         if (r.offers.isEmpty()) {
             var cut = txt.length
             for (stop in listOf("Müşteriler bu ürünleri", "Bu ürünü alan müşteriler", "Sponsorlu ürünler",
-                    "Benzer ürünler", "Bu ürünle ilgili ürünler")) {
+                    "Benzer ürünler", "Bu ürünle ilgili ürünler", "Bu Ürünü Görüntüleyen", "Görüntülediği Diğer Ürünler",
+                    "ilginizi çekebilir", "Önceki slayt seti", "Bu Ürünü Gördükten Sonra", "Daha fazla göster")) {
                 val i = txt.indexOf(stop)
                 if (i > 0) cut = minOf(cut, i)
             }

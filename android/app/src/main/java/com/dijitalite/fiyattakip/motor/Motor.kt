@@ -626,6 +626,21 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         q["uddg"]?.let { Metin.unquote(it[0]) } ?: h
     }
 
+    private val RENKLER = listOf("siyah", "beyaz", "lacivert", "gri", "kırmızı", "yeşil", "mavi", "bej", "kahverengi", "pembe", "mor", "turuncu", "sarı")
+
+    /** Ürünün rengi: ürün adında yazıyorsa o; yoksa model kodu eşleşen mağaza başlıklarında en sık geçen renk. */
+    fun urunRengi(code: String): String {
+        val p = products[code] ?: return ""
+        val ad = Metin.kucuk(p.s("ad"))
+        RENKLER.firstOrNull { ad.contains(it) }?.let { return it }
+        val say = HashMap<String, Int>()
+        for (l in productListings(code)) {
+            if (dogru(l["mismatch"]) || Fiyat.domainOf(l.s("url")).contains("amazon.")) continue
+            val t = Metin.kucuk(l.s("title")); RENKLER.firstOrNull { t.contains(it) }?.let { say[it] = (say[it] ?: 0) + 1 }
+        }
+        return say.maxByOrNull { it.value }?.key ?: ""
+    }
+
     /** Sayfanın son okunan (stoktaki) en düşük fiyatı; yoksa onaylı fiyat. */
     fun sonFiyat(l: Map<String, Any?>): Double? {
         val o = (l.l("offers") ?: emptyList()).mapNotNull { it.asObj() }.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.filter { it > 0 }
@@ -841,16 +856,16 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     fun gorevler(): List<Obj> {
         // Numara okuma yöntemi değişti (v2: sayfanın varyant listesi, Amazon numara sayfası, seçim doğrulama):
         // daha önce "numara doğrulanamadı" denen sayfalar ilk fırsatta yeniden okunur.
-        if (st.d("numara_motor") != 2.0) {
+        if ((st.d("numara_motor") ?: 0.0) < 3.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue
                 if (dogru(o["mismatch"]) && o.s("match").startsWith("numara")) o["oncelik"] = true }
-            st["numara_motor"] = 2.0
+            st["numara_motor"] = 3.0
         }
         syncProducts()
         val ls = allListings().filter { it.s("status") == "approved" && it.s("product") in products && it.s("source") != "akakce" }
         val priced = ls.filter { dogru(it["confirmed_price"]) && !dogru(it["mismatch"]) }.map { it.s("product") }.toSet()
         fun task(l: Map<String, Any?>, tekrar: Boolean = false) = obj("id" to l.s("id"), "url" to l.s("url"), "urun" to l.s("product"), "magaza" to l.s("store"))
-            .apply { products[l.s("product")]?.s("numara")?.takeIf { it.isNotEmpty() }?.let { this["numara"] = it } }
+            .apply { products[l.s("product")]?.s("numara")?.takeIf { it.isNotEmpty() }?.let { this["numara"] = it; this["renk"] = urunRengi(l.s("product")) } }
             .also { if (tekrar) it["tekrar"] = true }
 
         val recheck = ArrayList<Obj>(); val cheap = ArrayList<Obj>(); val fresh = ArrayList<Obj>(); val rotate = ArrayList<Obj>()
@@ -901,10 +916,13 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
     fun listingStatus(l: Map<String, Any?>, p: Map<String, Any?>): String = when {
         l.s("status") == "excluded" || isExcluded(p, l.s("url")) -> "hariç"
-        dogru(l["mismatch"]) -> if (l.s("match").startsWith("numara doğrulanamadı")) "numara doğrulanamadı" else "eşleşmiyor"
+        dogru(l["mismatch"]) -> if (l.s("match").startsWith("numara doğrulanamadı")) "${p.s("numara")} numaranın fiyatı okunamadı" else "farklı ürün"
+        l["in_stock"] == false && l.s("match").startsWith("bu numara satışta değil") -> "bu mağazada ${p.s("numara")} numara yok"
+        l["in_stock"] == false && l.s("match").startsWith("bu numara tükenmiş") -> "${p.s("numara")} numara tükenmiş"
+        l["in_stock"] == false && l.s("match").startsWith("ürün satışta değil") -> "ürün tükenmiş"
         l.i("fail_count") >= 1 -> "okunamıyor"
         dogru(l["offers"]) && hoursSince(l.s("last_seen")) > STALE_HOURS -> "eski veri"
-        !dogru(l["offers"]) -> if (dogru(l["ev"])) "ev cihazı bekleniyor" else "bekliyor"
+        !dogru(l["offers"]) -> if (dogru(l["ev"])) "henüz okunmadı" else "henüz okunmadı"
         else -> "izleniyor"
     }
 
@@ -932,7 +950,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             }
         }
         val order = mapOf("izleniyor" to 0, "çok ucuz (aksesuar olabilir)" to 1, "eski veri" to 2, "bekliyor" to 1,
-            "ev cihazı bekleniyor" to 1, "okunamıyor" to 2, "numara doğrulanamadı" to 3, "eşleşmiyor" to 3, "hariç" to 4)
+            "ev cihazı bekleniyor" to 1, "henüz okunmadı" to 1, "okunamıyor" to 2, "numara doğrulanamadı" to 3, "eşleşmiyor" to 3, "hariç" to 4)
         rows = ArrayList(rows.sortedWith(compareBy<Row>({ order[it.status] ?: 9 }, { it.inStock != true }, { if (it.price != null && it.price != 0.0) it.price else 1e18 })))
         if (tekil) {
             val seen = HashSet<Pair<String, Boolean>>(); val kept = ArrayList<Row>()

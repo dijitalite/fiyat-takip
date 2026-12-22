@@ -38,6 +38,10 @@
     var t=(e.innerText||e.textContent||'').replace(/\s+/g,' ').trim();
     if(!t||t.length>8||!BEDEN.test(t)) return;
     var kap=e.closest('[class*="size"],[class*="Size"],[class*="beden"],[class*="Beden"],[class*="numara"],[class*="Numara"],[class*="variant"],[class*="Variant"],[data-size],[id*="size"],[id*="Size"],[id*="beden"],select');
+    if(!kap){ // kutu adı yoksa: en az 3 numara kardeşi olan öğe (idefix gibi numara bağlantıları)
+      var say=function(c){ if(!c) return 0; var n=0; for(var i=0;i<c.children.length&&i<80;i++){ if(BEDEN.test((c.children[i].innerText||'').replace(/\s+/g,' ').trim())) n++; } return n; };
+      var p1=e.parentElement; if(say(p1)>=3||say(p1&&p1.parentElement)>=3||say(p1&&p1.parentElement&&p1.parentElement.parentElement)>=3) kap=p1;
+    }
     if(!kap||gor[t]) return; gor[t]=1;
     var c=String((e.className&&e.className.baseVal!==undefined)?e.className.baseVal:(e.className||''))+' '+String((e.parentElement&&e.parentElement.className)||'');
     var yok=!!(e.disabled||e.getAttribute('aria-disabled')==='true'||e.hasAttribute('disabled')||
@@ -104,5 +108,5 @@
       var tw=q('#twister,#twister_feature_div,#inline-twister-expander-content-size_name,[id*="size_name"]'); amz.twister=tw.slice(0,3).map(function(e){return e.outerHTML.slice(0,3000);});
     }catch(e){}
   }
-  return JSON.stringify({amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
+  return JSON.stringify({aod:window.__aod||null, amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
 })

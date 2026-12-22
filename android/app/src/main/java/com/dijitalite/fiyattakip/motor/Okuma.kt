@@ -58,6 +58,11 @@ object Okuma {
 
     /** Yapısal veride birden çok ürün varsa yalnızca asıl ürünün tekliflerini bırakır. */
     private val BF_RX = Metin.rx("data-bf=\"([^\"]*)\" data-bf-fiyat=\"([\\d.]+)\" data-bf-yok=\"([01])\"")
+    /** Sayfada seçili numara etiketi: "Ayakkabı Numarası: 39", "Numara: 46", "Beden: 42" */
+    private val SECILI_NUMARA = Metin.rx("(?:numaras[ıi]|numara|beden)\\s*:\\s*(\\d{2}(?:[.,]5)?)(?![\\d])", Metin.I)
+    /** n11 başlığı: "... 39745201 46 Fiyatları ve Özellikleri" */
+    private val N11_NUMARA = Metin.rx("\\s(\\d{2}(?:[.,]5)?)\\s+Fiyatlar[ıi]", Metin.I)
+    private fun seciliNumara(html: String): String? = SECILI_NUMARA.matcher(Fiyat.visibleText(html).take(20000)).let { if (it.find()) it.group(1) else null }
     private val NUMARA_SECIM = Metin.rx("data-numara-secim=\"([a-z]+)\"")
 
     fun mainProductOffers(html: String, r: Fiyat.PageReading, code: String): Pair<List<Fiyat.Offer>, String> {
@@ -128,6 +133,11 @@ object Okuma {
                 }
             }
         }
+        // n11: numara adresle açılır, başlıkta seçili numara yazar ("... 46 Fiyatları"); başka numara yazıyorsa bu numara yok
+        if (r.ok && numara.isNotEmpty() && !numaraDogru && !numaraYok && Fiyat.domainOf(url).contains("n11.com")) {
+            val mm = N11_NUMARA.matcher(r.title.ifEmpty { pt })
+            if (mm.find()) { if (Numara.esit(mm.group(1), numara)) numaraDogru = true else numaraYok = true }
+        }
         // Amazon'da her numaranın ayrı sayfası var ve başlıkta numara yazar: başlıkta istenen numara yoksa bu sayfa başka numaranındır
         val amazon = Fiyat.domainOf(url).contains("amazon.")
         var amazonNumaraTamam = false
@@ -150,7 +160,9 @@ object Okuma {
             val cp = Fiyat.cartPrice(vt, Fiyat.visiblePrices(vt))
             // Akıl sağlığı denetimi: numara seçilince fiyat sayfanın kendi fiyatının yarısından aşağı ya da 3 katından yukarı olamaz
             val taban = r.offers.map { it.price }.filter { it > 0 }.minOrNull()
-            val makul = cp != null && cp > 0 && (taban == null || (cp >= taban * 0.5 && cp <= taban * 3))
+            val etiket = seciliNumara(html)
+            val makul = cp != null && cp > 0 && (taban == null || (cp >= taban * 0.5 && cp <= taban * 3)) &&
+                (etiket == null || Numara.esit(etiket, numara))
             if (makul) {
                 val satici = r.offers.firstOrNull()?.seller ?: ""
                 r.offers.clear(); r.offers.add(Fiyat.Offer(cp!!, satici, true))
@@ -185,7 +197,12 @@ object Okuma {
             val other = siblingInTitle(r.title, code)
             if (other != null) { ok = false; why = "başlıkta başka model var ($other)" }
         }
-        if (ok && (numaraSayfasi || amazonNumaraTamam)) numaraDogru = true
+        if (ok && numaraSayfasi && !amazon) {
+            // Numaranın kendi sayfasına gidildi: sayfada seçili numara yazıyorsa o numara olmalı
+            val etiket = seciliNumara(html)
+            if (etiket == null || Numara.esit(etiket, numara)) numaraDogru = true
+        }
+        if (ok && amazonNumaraTamam) numaraDogru = true
         if (ok && numara.isNotEmpty() && !numaraDogru) {
             val sec = Numara.secenekler(html)
             if (!numaraYok && sec.isNotEmpty()) {
@@ -240,6 +257,15 @@ object Okuma {
             val b = x.asObj() ?: continue
             sb.append("<div data-bf=\"").append(Metin.escape(b.s("t"))).append("\" data-bf-fiyat=\"").append(b.d("fiyat") ?: 0.0)
                 .append("\" data-bf-yok=\"").append(if (b.b("yok")) "1" else "0").append("\"></div>")
+        }
+        raw.o("aod")?.let { a ->
+            val tk = a.l("teklifler")
+            if (tk != null) {
+                sb.append("<div data-amz-aod=\"1\"></div>")
+                for (x in tk) { val t = x.asObj() ?: continue
+                    sb.append("<div data-amz-teklif=\"").append(Metin.escape(t.s("fiyat"))).append("\" data-durum=\"")
+                        .append(Metin.escape(t.s("durum"))).append("\" data-satici=\"").append(Metin.escape(t.s("satici"))).append("\"></div>") }
+            }
         }
         raw.s("numara_secim").takeIf { it.isNotEmpty() }?.let { sb.append("<div data-numara-secim=\"").append(Metin.escape(it)).append("\"></div>") }
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
