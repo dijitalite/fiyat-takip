@@ -57,6 +57,7 @@ object Okuma {
     fun pageTitle(html: String): String = Fiyat.titleGroup(html)?.let { Metin.unescape(it.trim()) } ?: ""
 
     /** Yapısal veride birden çok ürün varsa yalnızca asıl ürünün tekliflerini bırakır. */
+    private val BF_RX = Metin.rx("data-bf=\"([^\"]*)\" data-bf-fiyat=\"([\\d.]+)\" data-bf-yok=\"([01])\"")
     private val NUMARA_SECIM = Metin.rx("data-numara-secim=\"([a-z]+)\"")
 
     fun mainProductOffers(html: String, r: Fiyat.PageReading, code: String): Pair<List<Fiyat.Offer>, String> {
@@ -108,12 +109,43 @@ object Okuma {
         // Telefon sayfada numarayı seçti (düğmeye bastı) ve fiyat ondan sonra okundu: numaranın kendi fiyatı
         // sepete ekle düğmesinin yanındaki fiyattır (yapısal veri çoğu sitede ilk açılıştaki numaranınkidir).
         val secim = NUMARA_SECIM.matcher(html).let { if (it.find()) it.group(1) else "" }
+        // Sayfanın kendi varyant listesi (numara başına fiyat/stok): en güvenilir kaynak
+        if (r.ok && numara.isNotEmpty() && !numaraDogru) {
+            val bf = ArrayList<Triple<String, Double, Boolean>>()
+            val mm = BF_RX.matcher(html)
+            while (mm.find()) bf.add(Triple(Metin.unescape(mm.group(1)), mm.group(2).toDoubleOrNull() ?: 0.0, mm.group(3) == "1"))
+            if (bf.size >= 2) {
+                val bu = bf.filter { Numara.esit(it.first, numara) }
+                if (bu.isEmpty()) numaraYok = true
+                else if (bu.all { it.third }) {
+                    return gecis(true, "", r.title.take(150).ifEmpty { pt.take(150) }, emptyList(), true,
+                        "bu numara tükenmiş ($numara)", r.currencyOk, satistaDegil = true)
+                } else {
+                    val f = bu.filter { !it.third && it.second > 0 }.minOf { it.second }
+                    val satici = r.offers.firstOrNull()?.seller ?: ""
+                    r.offers.clear(); r.offers.add(Fiyat.Offer(f, satici, true))
+                    numaraDogru = true
+                }
+            }
+        }
+        // Amazon'da her numaranın ayrı sayfası var ve başlıkta numara yazar: başlıkta istenen numara yoksa bu sayfa başka numaranındır
+        val amazon = Fiyat.domainOf(url).contains("amazon.")
+        var amazonNumaraTamam = false
+        if (r.ok && numara.isNotEmpty() && !numaraDogru && !numaraYok && amazon) {
+            val k = numara.trim().replace(',', '.').replace(".", "[.,]")
+            val baslik = r.title.ifEmpty { pt }
+            if (!Regex("(?<![\\d.,])$k(?![\\d]|[.,]\\d)").containsMatchIn(baslik)) {
+                return gecis(true, "", baslik.take(150), emptyList(), false, "numara doğrulanamadı ($numara): sayfa başka numaranın",
+                    r.currencyOk)
+            }
+            amazonNumaraTamam = true
+        }
         if (numara.isNotEmpty() && !numaraDogru && secim == "tukendi") {
             return gecis(true, "", r.title.take(150).ifEmpty { pt.take(150) }, emptyList(), true,
                 "bu numara tükenmiş ($numara)", r.currencyOk, satistaDegil = true)
         }
         val numaraSayfasi = numara.isNotEmpty() && !numaraDogru && !numaraYok && secim == "sayfa"
-        if (r.ok && numara.isNotEmpty() && !numaraDogru && !numaraYok && secim == "tiklandi") {
+        if (r.ok && numara.isNotEmpty() && !numaraDogru && !numaraYok && !amazon && secim == "tiklandi") {
             val vt = Fiyat.visibleText(html)
             val cp = Fiyat.cartPrice(vt, Fiyat.visiblePrices(vt))
             // Akıl sağlığı denetimi: numara seçilince fiyat sayfanın kendi fiyatının yarısından aşağı ya da 3 katından yukarı olamaz
@@ -153,7 +185,7 @@ object Okuma {
             val other = siblingInTitle(r.title, code)
             if (other != null) { ok = false; why = "başlıkta başka model var ($other)" }
         }
-        if (ok && numaraSayfasi) numaraDogru = true
+        if (ok && (numaraSayfasi || amazonNumaraTamam)) numaraDogru = true
         if (ok && numara.isNotEmpty() && !numaraDogru) {
             val sec = Numara.secenekler(html)
             if (!numaraYok && sec.isNotEmpty()) {
@@ -203,6 +235,11 @@ object Okuma {
         for (k in 0 until minOf(mn.size, mp.size)) {
             sb.append("<div data-test-id=\"merchant-name\">").append(Metin.escape(Fiyat.pyStr(mn[k]))).append("</div>")
             sb.append("<div data-test-id=\"price-current-price\">").append(Metin.escape(Fiyat.pyStr(mp[k]))).append("</div>")
+        }
+        for (x in raw.l("bedenFiyat") ?: emptyList()) {
+            val b = x.asObj() ?: continue
+            sb.append("<div data-bf=\"").append(Metin.escape(b.s("t"))).append("\" data-bf-fiyat=\"").append(b.d("fiyat") ?: 0.0)
+                .append("\" data-bf-yok=\"").append(if (b.b("yok")) "1" else "0").append("\"></div>")
         }
         raw.s("numara_secim").takeIf { it.isNotEmpty() }?.let { sb.append("<div data-numara-secim=\"").append(Metin.escape(it)).append("\"></div>") }
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")

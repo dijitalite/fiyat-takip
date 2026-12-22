@@ -437,17 +437,32 @@ class TakipServisi : Service() {
           function esit(t){ var s=sade(t).replace(/(EU|TR|NUMARA|NO|BEDEN)/g,''); return s===hedef; }
           // Amazon: her numara ayrı ürün sayfası (ASIN). Numaranın kendi sayfasına git.
           if(/amazon\./.test(location.hostname)){
+            var bu=(location.pathname.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/)||[])[1];
+            function git(a){ if(a===bu) return 'sayfa'; location.href=location.origin+'/dp/'+a+'?th=1&psc=1'; return 'gidildi'; }
             var h=document.documentElement.innerHTML;
+            // 1) dimensionValuesDisplayData: {"ASIN":["46","Renk"]}
             var m=h.match(/"dimensionValuesDisplayData"\s*:\s*(\{[^}]*\})/);
-            if(m){ try{ var d=JSON.parse(m[1]); var bu=(location.pathname.match(/\/dp\/([A-Z0-9]{10})/)||[])[1];
-              for(var a in d){ var v=d[a]; if(!Array.isArray(v)) v=[v];
-                for(var z=0;z<v.length;z++){ if(esit(String(v[z]))){
-                  if(a===bu) return 'sayfa';
-                  location.href=location.origin+'/dp/'+a+'?th=1&psc=1'; return 'gidildi'; } } }
-              return 'yok';
-            }catch(x){} }
+            if(m){ try{ var d=JSON.parse(m[1]); for(var a in d){ var v=d[a]; if(!Array.isArray(v)) v=[v];
+              for(var z=0;z<v.length;z++){ if(esit(String(v[z]))) return git(a); } } }catch(x){} }
+            // 2) dimensionToAsinMap + dimensionValuesData
+            var m2=h.match(/"dimensionToAsinMap"\s*:\s*(\{[^}]*\})/), m3=h.match(/"dimensionValuesData"\s*:\s*(\[\[[\s\S]*?\]\])/);
+            if(m2&&m3){ try{ var mp=JSON.parse(m2[1]), dv=JSON.parse(m3[1]);
+              for(var dim=0;dim<dv.length;dim++){ var ix=-1; for(var y=0;y<dv[dim].length;y++){ if(esit(String(dv[dim][y]))) ix=y; }
+                if(ix<0) continue;
+                for(var key in mp){ var parca=key.split('_'); if(String(parca[dim])===String(ix)){
+                  var digerAyni=true; var cur=null; for(var k2 in mp){ if(mp[k2]===bu) cur=k2.split('_'); }
+                  if(cur){ for(var q2=0;q2<parca.length;q2++){ if(q2!==dim&&parca[q2]!==cur[q2]) digerAyni=false; } }
+                  if(digerAyni) return git(mp[key]); } } } }catch(x){} }
+            // 3) Numara düğmesinin ya da seçeneğinin özniteliklerindeki ASIN
+            var el2=document.querySelectorAll('li,option,a,button,span,div,[role="radio"],[role="option"]');
+            for(var e2=0;e2<el2.length;e2++){ var ee=el2[e2]; if(ee.children.length>4) continue;
+              var tt=(ee.innerText||ee.textContent||'').replace(/\s+/g,' ').trim(); var ilk=tt.split(' ')[0];
+              if(!tt||tt.length>14||!(esit(tt)||esit(ilk))) continue;
+              var n=ee; for(var up=0;up<5&&n;up++,n=n.parentElement){
+                for(var at=0;at<n.attributes.length;at++){ var av=n.attributes[at].value||''; var mm=av.match(/(?:^|[^A-Z0-9])(B0[A-Z0-9]{8})(?![A-Z0-9])/);
+                  if(mm&&/asin|url|value|href|dp|item/i.test(n.attributes[at].name)) return git(mm[1]); } } }
+            return 'yok';
           }
-          var KAP='[class*="size"],[class*="Size"],[class*="beden"],[class*="Beden"],[class*="numara"],[class*="Numara"],[class*="variant"],[class*="Variant"],[data-size],[id*="size"],[id*="Size"],[id*="beden"]';
           var sel=document.querySelectorAll('select');
           for(var i=0;i<sel.length;i++){ var o=sel[i].options; for(var j=0;j<o.length;j++){ if(esit(o[j].text)){
             if(o[j].disabled) return 'tukendi';
@@ -464,6 +479,27 @@ class TakipServisi : Service() {
             hedefEl.scrollIntoView({block:'center'}); hedefEl.click(); return 'tiklandi'; }
           return 'yok';
         }catch(x){return 'yok';}})(${Json.yaz(numara)})
+    """
+
+    /** Numara seçildikten sonra: düğme seçili mi (1/0) */
+    private fun numaraDogrulaJs(numara: String): String = """
+        (function(N){try{
+          function sade(x){return (x||'').replace(/\s+/g,'').replace(',','.').replace(/^(eu|tr)/i,'').toUpperCase();}
+          var hedef=sade(N);
+          function esit(t){ return sade(t).replace(/(EU|TR|NUMARA|NO|BEDEN)/g,'')===hedef; }
+          var sel=document.querySelectorAll('select');
+          for(var i=0;i<sel.length;i++){ var o=sel[i].options[sel[i].selectedIndex]; if(o&&esit(o.text)) return 1; }
+          var SECILI=/(^|[^a-z])(selected|active|checked|current|is-selected|isselected|chosen)([^a-z]|$)/i;
+          var el=document.querySelectorAll('button,li,label,a,span,div,input,[role="radio"],[role="option"]');
+          for(var k=0;k<el.length;k++){ var e=el[k]; if(e.children.length>2) continue;
+            var t=(e.innerText||e.textContent||e.value||'').replace(/\s+/g,' ').trim(); if(!t||t.length>8||!esit(t)) continue;
+            var n=e; for(var up=0;up<3&&n;up++,n=n.parentElement){
+              if(n.getAttribute('aria-checked')==='true'||n.getAttribute('aria-selected')==='true'||n.getAttribute('aria-pressed')==='true'||n.checked) return 1;
+              var c=String((n.className&&n.className.baseVal!==undefined)?n.className.baseVal:(n.className||''));
+              if(SECILI.test(c)) return 1;
+              var inp=n.querySelector&&n.querySelector('input:checked'); if(inp) return 1; } }
+          return 0;
+        }catch(x){return 0;}})(${Json.yaz(numara)})
     """
 
     private fun sayfaOku(slot: Int, url: String, aranan: List<String>, numara: String = "", sonra: (Obj) -> Unit) {
@@ -522,7 +558,13 @@ class TakipServisi : Service() {
                                 ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 30_000L)
                             } else if (numaraSecim == "tiklandi") {
                                 ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 20_000L)
-                                ana.postDelayed({ oku() }, 3000L)
+                                ana.postDelayed({
+                                    // Seçim gerçekten oldu mu: numara düğmesi seçili görünüyor mu
+                                    w.evaluateJavascript(numaraDogrulaJs(numara)) { v ->
+                                        if ((v ?: "").trim('"') != "1") numaraSecim = "secilemedi"
+                                        oku()
+                                    }
+                                }, 3000L)
                             } else oku()
                         }
                     }, 1100L)

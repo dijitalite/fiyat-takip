@@ -45,11 +45,55 @@
     beden.push({t:t,yok:yok});
   });
   if(beden.length<3) beden=[];
+  // Numara başına fiyat ve stok: sayfanın kendi verisindeki varyant listesi (Trendyol, Hepsiburada ve benzerleri).
+  // Her numaranın fiyatı, numara seçilmeden de buradan okunur.
+  var bedenFiyat=[];
+  try{
+    var SAYI=/^\d{2}(?:[.,]5)?$|^\d{2}\s?[\/-]\s?\d{2}$|^(XXS|XS|S|M|L|XL|XXL|XXXL|2XL|3XL|4XL)$/i;
+    function num(x){ if(typeof x==='number') return x; if(typeof x==='string'){ var s=x.replace(/[^\d.,]/g,''); if(!s) return null;
+      if(s.indexOf(',')>=0){ s=s.replace(/\./g,'').replace(',','.'); } else if(/\.\d{3}$/.test(s)){ s=s.replace(/\./g,''); } var v=parseFloat(s); return isNaN(v)?null:v; } return null; }
+    function boy(o){
+      var c=[o.value,o.beautifiedValue,o.size,o.sizeName,o.beden,o.numara,o.attributeValue];
+      for(var i=0;i<c.length;i++){ if(typeof c[i]==='string'&&SAYI.test(c[i].trim().replace('-5',',5'))) return c[i].trim().replace(/-5$/,',5'); }
+      var p=o.properties||o.attributes||o.variantAttributes;
+      if(Array.isArray(p)) for(var j=0;j<p.length;j++){ var a=p[j]||{}; var ad=String(a.name||a.displayName||a.key||a.attributeName||'');
+        if(/numara|beden|size|ölçü/i.test(ad)){ var v=(a.valueObject&&a.valueObject.actualValue)||a.value||a.attributeValue||a.displayValue; if(typeof v==='string') return v.trim(); } }
+      return null;
+    }
+    function fyt(o){
+      var p=o.price; var c=[o.sellingPrice&&o.sellingPrice.value, o.discountedPrice&&o.discountedPrice.value, p&&p.sellingPrice&&p.sellingPrice.value,
+        p&&p.discountedPrice&&p.discountedPrice.value, p&&p.value, typeof p==='number'?p:null, typeof p==='string'?num(p):null, num(o.formattedPrice), o.finalPrice, o.salePrice];
+      for(var i=0;i<c.length;i++){ var v=num(c[i]); if(v&&v>1) return v; } return null;
+    }
+    function stok(o){ var v=[o.inStock,o.isInStock,o.available,o.isAvailable,o.hasStock]; for(var i=0;i<v.length;i++){ if(v[i]===false) return false; if(v[i]===true) return true; }
+      if(typeof o.stock==='number') return o.stock>0; if(typeof o.quantity==='number') return o.quantity>0; return true; }
+    var bulunan=null;
+    function gez(x,d){ if(bulunan||!x||d>9||typeof x!=='object') return;
+      if(Array.isArray(x)){
+        if(x.length>=2&&x.length<=80&&typeof x[0]==='object'&&x[0]){
+          var liste=[]; for(var i=0;i<x.length;i++){ var o=x[i]; if(!o||typeof o!=='object') {liste=null;break;} var b=boy(o), f=fyt(o); if(b&&f) liste.push({t:b,fiyat:f,yok:!stok(o)}); }
+          if(liste&&liste.length>=Math.max(2,x.length*0.6)){ bulunan=liste; return; }
+        }
+        for(var k=0;k<x.length&&k<400;k++) gez(x[k],d+1); return;
+      }
+      for(var key in x){ if(Object.prototype.hasOwnProperty.call(x,key)) gez(x[key],d+1); if(bulunan) return; }
+    }
+    q('script').forEach(function(s){
+      if(bulunan) return; var t=s.textContent||''; if(t.length<50||t.length>3000000) return;
+      if(!/numara|beden|"size|variant/i.test(t)) return;
+      var js=null;
+      var tt=t.trim();
+      if(/json/i.test(s.type||'')||/^[\[{]/.test(tt)) js=tt;
+      else { var m=t.match(/^\s*(?:window\s*(?:\[\s*["'][^"']+["']\s*\]|\.[\w$]+)|var\s+[\w$]+|[\w$.]+)\s*=\s*/); if(m){ var g=t.slice(m[0].length).replace(/;\s*$/,''); if(/^[\[{]/.test(g)) js=g; } }
+      if(!js) return; try{ gez(JSON.parse(js),0); }catch(e){}
+    });
+    if(bulunan) bedenFiyat=bulunan;
+  }catch(e){}
   // Ürün fotoğrafı (kartlarda küçük resim için): og:image / twitter:image
   var img='';
   ['meta[property="og:image"]','meta[name="og:image"]','meta[name="twitter:image"]','meta[property="og:image:secure_url"]'].forEach(function(s){
     if(img) return; var e=document.querySelector(s); if(e&&e.content) img=e.content;
   });
   if(img){ try{ img=new URL(img, location.href).href; }catch(e){} }
-  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden});
+  return JSON.stringify({title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
 })

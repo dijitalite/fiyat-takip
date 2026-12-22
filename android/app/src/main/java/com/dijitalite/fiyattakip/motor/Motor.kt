@@ -839,6 +839,13 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
      * kalan aramalar ve karşılaştırma sitesi yönlendirmeleri (günde bir).
      */
     fun gorevler(): List<Obj> {
+        // Numara okuma yöntemi değişti (v2: sayfanın varyant listesi, Amazon numara sayfası, seçim doğrulama):
+        // daha önce "numara doğrulanamadı" denen sayfalar ilk fırsatta yeniden okunur.
+        if (st.d("numara_motor") != 2.0) {
+            for (l in listings().values) { val o = l.asObj() ?: continue
+                if (dogru(o["mismatch"]) && o.s("match").startsWith("numara")) o["oncelik"] = true }
+            st["numara_motor"] = 2.0
+        }
         syncProducts()
         val ls = allListings().filter { it.s("status") == "approved" && it.s("product") in products && it.s("source") != "akakce" }
         val priced = ls.filter { dogru(it["confirmed_price"]) && !dogru(it["mismatch"]) }.map { it.s("product") }.toSet()
@@ -855,8 +862,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             lst.filter { Uyari.needsRecheck(it) && !dogru(it["mismatch"]) }.sortedBy { it.d("cand_price") ?: 1e18 }.take(URUN_EN_UCUZ)
                 .forEach { recheck.add(task(it, true)); picked.add(it.s("id")) }
             // Karşılaştırma sitesinin bizden ucuz gördüğü sayfalar: her turda, en başta
-            lst.filter { dogru(it["oncelik"]) && it.s("id") !in picked && !dogru(it["mismatch"]) }
-                .sortedBy { it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }.take(8)
+            lst.filter { dogru(it["oncelik"]) && it.s("id") !in picked && (!dogru(it["mismatch"]) || it.s("match").startsWith("numara")) }
+                .sortedBy { it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }.take(15)
                 .forEach { oncelikli.add(task(it)); picked.add(it.s("id")) }
             // En ucuz sayfalar: aynı mağazanın farklı satıcıları dahil, en düşük fiyata %10 yakın her sayfa (en çok 10)
             // + en ucuz 6 mağazanın en ucuz sayfası. Pazaryerinde öne çıkan satıcı değişebildiği için tek sayfa yetmez.
@@ -873,7 +880,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 .sortedWith(compareBy<Obj>({ it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }, { it.s("added") }))
             for (l in new.take(URUN_YENI)) { fresh.add(task(l)); picked.add(l.s("id")) }
             val rest = lst.filter { it.s("id") !in picked && (dogru(it["offers"]) || dogru(it["home_ts"])) &&
-                hoursSince(it.s("home_ts")) >= (if (dogru(it["mismatch"])) 24 else HOME_REREAD_H) }.sortedBy { it.s("home_ts") }
+                hoursSince(it.s("home_ts")) >= (if (dogru(it["mismatch"]) && !it.s("match").startsWith("numara")) 24 else HOME_REREAD_H) }.sortedBy { it.s("home_ts") }
             rest.take(URUN_DONGU).forEach { rotate.add(task(it)) }
         }
         val searches = searchTasks() + sourceTasks()
