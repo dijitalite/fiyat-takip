@@ -375,6 +375,13 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             return
         }
         if (low > oncekiFiyat - 0.99) { if (low < oncekiFiyat) taban[code] = kayit; return }
+        // Yarıdan fazla düşüş: büyük olasılıkla okuma hatası. Taban değişmez; aynı fiyat 30 dk sonra yine
+        // okunursa (ayrı bir turda) "şüpheli" etiketiyle uyarılır.
+        if (low < oncekiFiyat * 0.5) {
+            val bek = onceki!!.o("supheli")
+            if (bek == null || Math.abs((bek.d("fiyat") ?: 0.0) - low) > 0.01) { onceki!!["supheli"] = obj("fiyat" to low, "ts" to now()); return }
+            if (hoursSince(bek.s("ts")) < 0.5) return
+        }
         taban[code] = kayit
         val target = p.d("hedef_fiyat")?.takeIf { it != 0.0 }
         if (target != null && low > target) return

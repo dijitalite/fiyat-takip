@@ -434,16 +434,29 @@ class TakipServisi : Service() {
         (function(N){try{
           function sade(x){return (x||'').replace(/\s+/g,'').replace(',','.').replace(/^(eu|tr)/i,'').toUpperCase();}
           var hedef=sade(N);
+          function esit(t){ var s=sade(t).replace(/(EU|TR|NUMARA|NO|BEDEN)/g,''); return s===hedef; }
+          // Amazon: her numara ayrı ürün sayfası (ASIN). Numaranın kendi sayfasına git.
+          if(/amazon\./.test(location.hostname)){
+            var h=document.documentElement.innerHTML;
+            var m=h.match(/"dimensionValuesDisplayData"\s*:\s*(\{[^}]*\})/);
+            if(m){ try{ var d=JSON.parse(m[1]); var bu=(location.pathname.match(/\/dp\/([A-Z0-9]{10})/)||[])[1];
+              for(var a in d){ var v=d[a]; if(!Array.isArray(v)) v=[v];
+                for(var z=0;z<v.length;z++){ if(esit(String(v[z]))){
+                  if(a===bu) return 'sayfa';
+                  location.href=location.origin+'/dp/'+a+'?th=1&psc=1'; return 'gidildi'; } } }
+              return 'yok';
+            }catch(x){} }
+          }
           var KAP='[class*="size"],[class*="Size"],[class*="beden"],[class*="Beden"],[class*="numara"],[class*="Numara"],[class*="variant"],[class*="Variant"],[data-size],[id*="size"],[id*="Size"],[id*="beden"]';
           var sel=document.querySelectorAll('select');
-          for(var i=0;i<sel.length;i++){ var o=sel[i].options; for(var j=0;j<o.length;j++){ if(sade(o[j].text)===hedef){
+          for(var i=0;i<sel.length;i++){ var o=sel[i].options; for(var j=0;j<o.length;j++){ if(esit(o[j].text)){
             if(o[j].disabled) return 'tukendi';
             sel[i].value=o[j].value; sel[i].dispatchEvent(new Event('input',{bubbles:true})); sel[i].dispatchEvent(new Event('change',{bubbles:true})); return 'tiklandi'; } } }
           var el=document.querySelectorAll('button,li,label,a,span,div,[role="radio"],[role="option"]');
           for(var k=0;k<el.length;k++){ var e=el[k];
             if(e.children.length>2) continue;
             var t=(e.innerText||e.textContent||'').replace(/\s+/g,' ').trim();
-            if(!t||t.length>8||sade(t)!==hedef) continue;
+            if(!t||t.length>8||!esit(t)) continue;
             if(!e.closest(KAP)) continue;
             var c=String((e.className&&e.className.baseVal!==undefined)?e.className.baseVal:(e.className||''))+' '+String((e.parentElement&&e.parentElement.className)||'');
             if(e.disabled||e.getAttribute('aria-disabled')==='true'||e.hasAttribute('disabled')||/disabled|passive|soldout|sold-out|out-of-stock|outofstock|unavailable|no-stock|nostock|t[uü]kendi|notavailable|inactive/i.test(c)) return 'tukendi';
@@ -470,6 +483,7 @@ class TakipServisi : Service() {
         ana.postDelayed(zamanAsimi, 35_000L)
 
         var numaraSecim = ""
+        var numaraGidildi = false
 
         fun oku() {
             if (bitti) return
@@ -498,11 +512,15 @@ class TakipServisi : Service() {
                     w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight/2)", null)
                     ana.postDelayed({ if (!bitti) w.evaluateJavascript("window.scrollTo(0, document.body.scrollHeight)", null) }, 450L)
                     ana.postDelayed({
-                        if (numara.isEmpty() || bitti) { oku(); return@postDelayed }
+                        if (numara.isEmpty() || bitti || numaraGidildi) { oku(); return@postDelayed }
                         // Numaralı ürün: önce numarayı seç, sayfanın fiyatı güncellemesini bekle, sonra oku
                         w.evaluateJavascript(numaraSecJs(numara)) { r ->
                             numaraSecim = (r ?: "").trim('"')
-                            if (numaraSecim == "tiklandi") {
+                            if (numaraSecim == "gidildi") {
+                                // Numaranın kendi sayfası açılıyor: yüklenince (sayfaHazir) yeniden hazır mı diye bakılıp okunur
+                                numaraSecim = "sayfa"; numaraGidildi = true; basladi = false
+                                ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 30_000L)
+                            } else if (numaraSecim == "tiklandi") {
                                 ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 20_000L)
                                 ana.postDelayed({ oku() }, 3000L)
                             } else oku()

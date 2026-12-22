@@ -112,12 +112,16 @@ object Okuma {
             return gecis(true, "", r.title.take(150).ifEmpty { pt.take(150) }, emptyList(), true,
                 "bu numara tükenmiş ($numara)", r.currencyOk, satistaDegil = true)
         }
+        val numaraSayfasi = numara.isNotEmpty() && !numaraDogru && !numaraYok && secim == "sayfa"
         if (r.ok && numara.isNotEmpty() && !numaraDogru && !numaraYok && secim == "tiklandi") {
             val vt = Fiyat.visibleText(html)
             val cp = Fiyat.cartPrice(vt, Fiyat.visiblePrices(vt))
-            if (cp != null && cp > 0) {
+            // Akıl sağlığı denetimi: numara seçilince fiyat sayfanın kendi fiyatının yarısından aşağı ya da 3 katından yukarı olamaz
+            val taban = r.offers.map { it.price }.filter { it > 0 }.minOrNull()
+            val makul = cp != null && cp > 0 && (taban == null || (cp >= taban * 0.5 && cp <= taban * 3))
+            if (makul) {
                 val satici = r.offers.firstOrNull()?.seller ?: ""
-                r.offers.clear(); r.offers.add(Fiyat.Offer(cp, satici, true))
+                r.offers.clear(); r.offers.add(Fiyat.Offer(cp!!, satici, true))
                 numaraDogru = true
             }
         }
@@ -149,6 +153,7 @@ object Okuma {
             val other = siblingInTitle(r.title, code)
             if (other != null) { ok = false; why = "başlıkta başka model var ($other)" }
         }
+        if (ok && numaraSayfasi) numaraDogru = true
         if (ok && numara.isNotEmpty() && !numaraDogru) {
             val sec = Numara.secenekler(html)
             if (!numaraYok && sec.isNotEmpty()) {
