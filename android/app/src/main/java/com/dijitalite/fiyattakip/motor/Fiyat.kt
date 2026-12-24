@@ -228,16 +228,8 @@ object Fiyat {
         val kutu = AMZ_KUTU.matcher(html)
         val kutuVar = kutu.find()
         if (kutuVar) Metin.unescape(kutu.group(4)).takeIf { it.isNotBlank() }?.let { r.title = it }
-        // 1) Satın al kutusundaki fiyat (öneri, "kaldığın yerden devam et" şeritleri başka ürünlerin fiyatıdır: okunmaz)
-        if (kutuVar) {
-            val p = parseTrPrice(Metin.unescape(kutu.group(1)).replace("TL", "").replace("₺", "").trim())
-            if (p != null && p > 0) {
-                r.offers.clear(); r.offers.add(Offer(p, Metin.unescape(kutu.group(2)), kutu.group(3) == "1")); return
-            }
-        }
-        // 2) Satın al kutusu yoksa: tüm satıcı teklifleri, yalnızca yeni ürün, en düşüğü
+        // 1) Tüm satıcı teklifleri (öne çıkan teklif dahil): yalnızca yeni ürün, en düşüğü
         if (AMZ_AOD.bulur(html)) {
-            r.offers.clear()
             val m = AMZ_TEKLIF.matcher(html)
             val yeni = ArrayList<Offer>()
             while (m.find()) {
@@ -246,19 +238,15 @@ object Fiyat {
                 val p = parseTrPrice(Metin.unescape(m.group(1)).replace("TL", "").replace("₺", "").trim()) ?: continue
                 if (p > 0) yeni.add(Offer(p, Metin.unescape(m.group(3))))
             }
-            yeni.minByOrNull { it.price }?.let { r.offers.add(it) }
-            if (r.offers.isEmpty()) r.outOfStockHint = true
-            return
+            yeni.minByOrNull { it.price }?.let { r.offers.clear(); r.offers.add(it); return }
         }
-        // 3) Kutu okundu ama fiyat yok ve teklif listesi de yok: satışta değil
-        if (kutuVar) { r.offers.clear(); r.outOfStockHint = true; return }
-        // (eski okuma biçimi) — yalnızca kutu bilgisi gelmediyse
-        val txt = visibleText(html)
-        if (r.offers.isNotEmpty()) return
-        AMZ_KARSI.ara(txt)?.let { m ->
-            val p = parseTrPrice(m.group(2))
-            if (p != null && p != 0.0) r.offers.add(Offer(p, "en düşük (${m.group(1)} satıcı)"))
+        // 2) Satın al kutusundaki fiyat (öneri / "kaldığın yerden devam et" şeritleri başka ürünlerin fiyatıdır: okunmaz)
+        if (kutuVar) {
+            val p = parseTrPrice(Metin.unescape(kutu.group(1)).replace("TL", "").replace("₺", "").trim())
+            if (p != null && p > 0) { r.offers.clear(); r.offers.add(Offer(p, Metin.unescape(kutu.group(2)), kutu.group(3) == "1")); return }
         }
+        // 3) İkisi de yoksa satışta değil; sayfa metninden fiyat tahmini yapılmaz
+        if (kutuVar || AMZ_AOD.bulur(html)) { r.offers.clear(); r.outOfStockHint = true }
     }
 
     private val GIZLI = rx("<(script|style|noscript)[^>]*>.*?</\\1>", Metin.S or Metin.I)

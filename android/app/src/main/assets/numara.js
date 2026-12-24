@@ -38,12 +38,16 @@
       window.__aod={bekliyor:true};
       var adresler=[location.origin+'/gp/product/ajax/?asin='+bu+'&m=&smid=&sourcecustomerorglistid=&sourcecustomerorglistitemid=&sr=&pc=dp&experienceId=aodAjaxMain',
                     location.origin+'/gp/product/ajax/aodAjaxMain/?asin='+bu+'&pc=dp&experienceId=aodAjaxMain'];
+      function fiyatOf(o){
+        var w=o.querySelector('.a-price-whole'), fr=o.querySelector('.a-price-fraction');
+        if(w){ var a=(w.textContent||'').replace(/[^\d.]/g,''); var b=fr?(fr.textContent||'').replace(/\D/g,''):''; if(a) return a+','+(b||'00'); }
+        var p=o.querySelector('.a-price .a-offscreen'); var t=p?(p.textContent||'').trim():''; if(/\d/.test(t)) return t;
+        var mm=(o.textContent||'').replace(/\s+/g,'').match(/\d{1,3}(?:\.\d{3})*,\d{2}/); return mm?mm[0]:''; }
       function ayikla(x){
         var doc=new DOMParser().parseFromString(x,'text/html'); var list=[];
         var tek=doc.querySelectorAll('#aod-pinned-offer, #aod-offer');
         for(var q=0;q<tek.length;q++){ var o=tek[q];
-          var p=o.querySelector('.a-price .a-offscreen'); var pt=p?p.textContent:'';
-          if(!pt){ var mm=(o.textContent||'').match(/\d{1,3}(?:\.\d{3})*,\d{2}\s*TL/); pt=mm?mm[0]:''; }
+          var pt=fiyatOf(o);
           var hd=((o.querySelector('#aod-offer-heading')||{}).textContent||'').replace(/\s+/g,' ').trim();
           var sat=((o.querySelector('#aod-offer-soldBy a')||o.querySelector('#aod-offer-soldBy .a-color-base')||{}).textContent||'').replace(/\s+/g,' ').trim();
           if(pt) list.push({fiyat:pt.replace(/\s+/g,' ').trim(), durum:hd, satici:sat}); }
