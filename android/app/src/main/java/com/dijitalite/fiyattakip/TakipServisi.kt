@@ -92,6 +92,7 @@ class TakipServisi : Service() {
     private var turSuruyor = false
     private var okumaBetigi: String? = null
     private var numaraBetigi: String? = null
+    private var amazonBetigi: String? = null
     private var zorlaKesif = false
     private var varsayilanUA: String? = null
     private val MASAUSTU_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -105,6 +106,7 @@ class TakipServisi : Service() {
         val b = bildirim("Başlatılıyor…")
         if (Build.VERSION.SDK_INT >= 29) startForeground(BILDIRIM_NO, b, ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
         else startForeground(BILDIRIM_NO, b)
+        amazonBetigi = try { assets.open("amazon.js").bufferedReader().use { it.readText() }.trim() } catch (e: Exception) { null }
         numaraBetigi = try { assets.open("numara.js").bufferedReader().use { it.readText() }.trim() } catch (e: Exception) { null }
         okumaBetigi = try { assets.open("okuma.js").bufferedReader().use { it.readText() }.trim() } catch (e: Exception) { null }
         kayit(if (ayar.calissin) "Servis başladı. Her ${ayar.aralikDk} dakikada bir tarama yapılacak." else "Tek seferlik tarama başladı.")
@@ -486,10 +488,22 @@ class TakipServisi : Service() {
         ana.postDelayed(zamanAsimi, 35_000L)
 
         var numaraSecim = ""
+        var amazonHazir = false
         var numaraGidildi = false
 
         fun oku() {
             if (bitti) return
+            // Amazon: satın al kutusunda fiyat yoksa önce tüm satıcı teklifleri yüklensin
+            if (!amazonHazir && alanAdi(url).contains("amazon.")) {
+                amazonHazir = true
+                w.evaluateJavascript("(${amazonBetigi ?: "(function(){return 'tamam';})"})()") { r ->
+                    if ((r ?: "").trim('"') == "aod") {
+                        ana.removeCallbacks(zamanAsimi); ana.postDelayed(zamanAsimi, 25_000L)
+                        ana.postDelayed({ oku() }, 4500L)
+                    } else oku()
+                }
+                return
+            }
             w.evaluateJavascript(betik(aranan)) { sonuc ->
                 ana.removeCallbacks(zamanAsimi)
                 val ham: Obj = try {

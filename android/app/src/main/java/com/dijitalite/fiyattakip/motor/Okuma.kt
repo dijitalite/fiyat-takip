@@ -175,7 +175,8 @@ object Okuma {
                 numaraDogru = true
             }
         }
-        if (r.ok && !numaraDogru && !numaraYok) {
+        val amazonKesin = amazon && Fiyat.amazonKesin(html)
+        if (r.ok && !numaraDogru && !numaraYok && !amazonKesin) {
             val (offers, whyMulti) = mainProductOffers(html, r, code)
             val ilkSatici = offers.firstOrNull()?.seller ?: ""
             r.offers.clear(); r.offers.addAll(offers)
@@ -264,6 +265,11 @@ object Okuma {
             sb.append("<div data-bf=\"").append(Metin.escape(b.s("t"))).append("\" data-bf-fiyat=\"").append(b.d("fiyat") ?: 0.0)
                 .append("\" data-bf-yok=\"").append(if (b.b("yok")) "1" else "0")
                 .append("\" data-bf-renk=\"").append(Metin.escape(b.s("renk"))).append("\"></div>")
+        }
+        raw.o("amzKutu")?.let { k ->
+            sb.append("<div data-amz-kutu=\"").append(Metin.escape(k.s("fiyat"))).append("\" data-satici=\"")
+                .append(Metin.escape(k.s("satici"))).append("\" data-sepet=\"").append(if (k.b("sepet")) "1" else "0")
+                .append("\" data-baslik=\"").append(Metin.escape(k.s("baslik"))).append("\"></div>")
         }
         raw.o("aod")?.let { a ->
             val tk = a.l("teklifler")

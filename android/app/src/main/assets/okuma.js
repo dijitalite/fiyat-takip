@@ -111,5 +111,19 @@
       var tw=q('#twister,#twister_feature_div,#inline-twister-expander-content-size_name,[id*="size_name"]'); amz.twister=tw.slice(0,3).map(function(e){return e.outerHTML.slice(0,3000);});
     }catch(e){}
   }
-  return JSON.stringify({aod:window.__aod||null, amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
+  // Amazon: fiyat YALNIZCA satın al kutusundan (sayfadaki öneri/geçmiş şeritleri başka ürünlerin fiyatlarıdır)
+  var amzKutu=null;
+  if(/amazon\./.test(location.hostname)){
+    try{
+      var tx=function(s){ var e=document.querySelector(s); return e?(e.textContent||'').replace(/\s+/g,' ').trim():''; };
+      var fs=['#corePrice_feature_div .a-price .a-offscreen','#corePriceDisplay_desktop_feature_div .a-price .a-offscreen',
+              '#apex_desktop .a-price .a-offscreen','#apex_offerDisplay_desktop .a-price .a-offscreen','#price_inside_buybox',
+              '#newBuyBoxPrice','#tp_price_block_total_price_ww .a-offscreen','#corePrice_desktop .a-price .a-offscreen'];
+      var f=''; for(var i=0;i<fs.length&&!f;i++) f=tx(fs[i]);
+      amzKutu={fiyat:f, baslik:tx('#productTitle'), stok:tx('#availability'),
+        satici:tx('#sellerProfileTriggerId')||tx('#merchantInfoFeature_feature_div .offer-display-feature-text')||tx('#merchant-info'),
+        sepet:!!document.querySelector('#add-to-cart-button,#buy-now-button')};
+    }catch(e){}
+  }
+  return JSON.stringify({amzKutu:amzKutu, aod:window.__aod||null, amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
 })

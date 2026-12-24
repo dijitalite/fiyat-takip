@@ -219,8 +219,23 @@ object Fiyat {
     private val AMZ_AOD = rx("data-amz-aod=\"1\"")
     private val AMZ_TEKLIF = rx("data-amz-teklif=\"([^\"]*)\" data-durum=\"([^\"]*)\" data-satici=\"([^\"]*)\"")
 
+    private val AMZ_KUTU = rx("data-amz-kutu=\"([^\"]*)\" data-satici=\"([^\"]*)\" data-sepet=\"([01])\" data-baslik=\"([^\"]*)\"")
+
+    /** Telefon Amazon sayfasının satın al kutusunu ya da teklif listesini okuduysa fiyat yalnızca oradan gelir. */
+    fun amazonKesin(html: String) = AMZ_KUTU.bulur(html) || AMZ_AOD.bulur(html)
+
     fun readAmazon(html: String, r: PageReading) {
-        // Telefon "tüm teklifler" listesini yüklediyse: yalnızca yeni ürün teklifleri, en düşüğü
+        val kutu = AMZ_KUTU.matcher(html)
+        val kutuVar = kutu.find()
+        if (kutuVar) Metin.unescape(kutu.group(4)).takeIf { it.isNotBlank() }?.let { r.title = it }
+        // 1) Satın al kutusundaki fiyat (öneri, "kaldığın yerden devam et" şeritleri başka ürünlerin fiyatıdır: okunmaz)
+        if (kutuVar) {
+            val p = parseTrPrice(Metin.unescape(kutu.group(1)).replace("TL", "").replace("₺", "").trim())
+            if (p != null && p > 0) {
+                r.offers.clear(); r.offers.add(Offer(p, Metin.unescape(kutu.group(2)), kutu.group(3) == "1")); return
+            }
+        }
+        // 2) Satın al kutusu yoksa: tüm satıcı teklifleri, yalnızca yeni ürün, en düşüğü
         if (AMZ_AOD.bulur(html)) {
             r.offers.clear()
             val m = AMZ_TEKLIF.matcher(html)
@@ -228,31 +243,21 @@ object Fiyat {
             while (m.find()) {
                 val durum = Metin.kucuk(Metin.unescape(m.group(2)))
                 if (durum.isNotEmpty() && !durum.contains("yeni") && !durum.contains("new")) continue
-                val p = parseTrPrice(Metin.unescape(m.group(1)).replace("TL", "").trim()) ?: continue
+                val p = parseTrPrice(Metin.unescape(m.group(1)).replace("TL", "").replace("₺", "").trim()) ?: continue
                 if (p > 0) yeni.add(Offer(p, Metin.unescape(m.group(3))))
             }
             yeni.minByOrNull { it.price }?.let { r.offers.add(it) }
             if (r.offers.isEmpty()) r.outOfStockHint = true
             return
         }
+        // 3) Kutu okundu ama fiyat yok ve teklif listesi de yok: satışta değil
+        if (kutuVar) { r.offers.clear(); r.outOfStockHint = true; return }
+        // (eski okuma biçimi) — yalnızca kutu bilgisi gelmediyse
         val txt = visibleText(html)
         if (r.offers.isNotEmpty()) return
         AMZ_KARSI.ara(txt)?.let { m ->
             val p = parseTrPrice(m.group(2))
             if (p != null && p != 0.0) r.offers.add(Offer(p, "en düşük (${m.group(1)} satıcı)"))
-        }
-        if (r.offers.isEmpty()) {
-            var cut = txt.length
-            for (stop in listOf("Müşteriler bu ürünleri", "Bu ürünü alan müşteriler", "Sponsorlu ürünler",
-                    "Benzer ürünler", "Bu ürünle ilgili ürünler", "Bu Ürünü Görüntüleyen", "Görüntülediği Diğer Ürünler",
-                    "ilginizi çekebilir", "Önceki slayt seti", "Bu Ürünü Gördükten Sonra", "Daha fazla göster")) {
-                val i = txt.indexOf(stop)
-                if (i > 0) cut = minOf(cut, i)
-            }
-            AMZ_CIFT.ara(txt.substring(0, cut))?.let { m2 ->
-                val p = parseTrPrice("${m2.group(1)},${m2.group(2)}")
-                if (p != null && p != 0.0) r.offers.add(Offer(p))
-            }
         }
     }
 
