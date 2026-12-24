@@ -51,7 +51,7 @@ object Ozellik {
      * baslik: sayfa başlığı / ürün adı; govde: sayfanın görünen metninin başı (başlıkta yoksa bakılır).
      * renk: ürünün rengi (ürün adında yazan ya da kesin bilinen); boşsa renge bakılmaz.
      */
-    fun uyumsuz(urunAdi: String, renk: String, baslik: String, govde: String): String? {
+    fun uyumsuz(urunAdi: String, renk: String, baslik: String, govde: String, kod: String = ""): String? {
         // Miktar: ürün adında yazan her miktar türü için sayfa başlığında (yoksa sayfanın başında) aynı miktar olmalı
         val istenen = miktarlar(urunAdi)
         if (istenen.isNotEmpty()) {
@@ -68,7 +68,9 @@ object Ozellik {
             }
         }
         // Renk: başlıkta istenen renk yok ama başka renk(ler) yazıyorsa farklı renk
-        if (renk.isNotEmpty()) {
+        // Başlıkta tam model kodu geçiyorsa (renk kodu dahil) renk kelimesine bakılmaz: satıcılar rengi farklı adlandırabilir
+        val kodVar = kod.isNotEmpty() && !kod.startsWith("~") && Fiyat.codeRegex(kod).matcher(Metin.buyuk(baslik).replace("İ", "I")).find()
+        if (renk.isNotEmpty() && !kodVar) {
             val br = renkler(baslik)
             if (br.isNotEmpty() && renk !in br) return "farklı renk: ${br.joinToString("/")} (istenen $renk)"
         }

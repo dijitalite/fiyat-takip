@@ -278,7 +278,7 @@ object Okuma {
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
         val ps = makePass(sb.toString(), url, product)
         if (ps.b("ok") && ps.b("match_ok") && product != null) {
-            val neden = Ozellik.uyumsuz(product.s("ad"), product.s("_renk"), ps.s("title"), raw.s("text"))
+            val neden = Ozellik.uyumsuz(product.s("ad"), product.s("_renk"), ps.s("title"), raw.s("text"), product.s("model_kodu"))
             if (neden != null) { ps["match_ok"] = false; ps["match_why"] = neden }
         }
         ps["image"] = imageOf(raw)

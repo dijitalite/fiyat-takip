@@ -29,6 +29,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         /** Türkiye'ye satış yapmayan siteler (sınıf açılırken de kullanıldığı için burada) */
         val YASAK_SITELER = listOf("chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
         const val ARAMA_EVERY_H = 48
+        const val ARAMA_KOD_H = 6       // pazaryerinde model koduyla arama
+        const val ARAMA_GENIS_H = 24    // bitişik kodla, ürün adıyla ve web araması
         const val MAX_PER_STORE = 4
         const val HISTORY_KEEPALIVE_H = 24
         const val STALE_HOURS = 8
@@ -617,7 +619,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                     if (lid in listings()) continue
                     val kaynak = when (rid.substringBefore('|')) { "aran" -> "ad ile arama"; "web", "bing" -> "web araması"; else -> "pazaryeri arama" }
                     listings()[lid] = obj("id" to lid, "product" to code, "url" to url, "store" to Fiyat.domainOf(url),
-                        "status" to "approved", "ev" to true, "source" to kaynak, "added" to now())
+                        "status" to "approved", "ev" to true, "source" to kaynak, "added" to now(), "oncelik" to true)
                     added++
                 }
             } catch (e: Exception) { hatalar.add("arama $rid: ${e.message}") }
@@ -798,6 +800,11 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
     // ------------------------------------------------------------------ telefonun okuyacağı sayfalar
 
+    private fun vakti(rid: String, saat: Int): Boolean {
+        val t = st.o("ev_arama_islenen")?.s(rid) ?: ""
+        return t.isEmpty() || hoursSince(t) >= saat
+    }
+
     fun searchTasks(): List<Obj> {
         val done = st.alt("ev_arama")
         val tasks = ArrayList<Obj>()
@@ -808,21 +815,22 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             val bingQ = (if (!kod.startsWith("~")) "$q ${brandOf(p)} fiyat" else "$q fiyat").replace("  ", " ")
             for ((eng, url) in listOf("web" to "https://html.duckduckgo.com/html/?q=" + Metin.quote(webQ),
                                       "bing" to "https://www.bing.com/search?q=" + Metin.quote(bingQ) + "&setlang=tr&cc=TR&mkt=tr-TR")) {
-                val wts = st.o("ev_arama_islenen")?.s("$eng|$code") ?: ""
-                if (wts.isEmpty() || hoursSince(wts) >= ARAMA_EVERY_H)
+                if (vakti("$eng|$code", ARAMA_GENIS_H))
                     tasks.add(obj("id" to "$eng|$code", "url" to url, "urun" to code, "magaza" to eng, "aranan" to searchTokens(kod)))
             }
-            val ts = done.s(code)
-            if (ts.isNotEmpty() && hoursSince(ts) < ARAMA_EVERY_H) continue
+            // Pazaryerleri: model koduyla arama her 6 saatte bir (yeni satıcı/yeni ürün sayfası kaçmasın);
+            // kodun bitişik yazımı ve ürün adıyla arama günde bir. Her arama kendi zamanına bakar.
             for ((name, v) in PAZARYERLERI) {
                 val tpl = v.first
-                tasks.add(obj("id" to "ara|$code|$name", "url" to tpl.replace("{q}", Metin.quote(q)), "urun" to code, "magaza" to name, "aranan" to searchTokens(kod)))
-                if (kod.startsWith("~")) continue
-                val flat = Fiyat.normCode(kod)
-                if (flat != Metin.buyuk(kod).replace(" ", ""))
-                    tasks.add(obj("id" to "arak|$code|$name", "url" to tpl.replace("{q}", Metin.quote(flat)), "urun" to code, "magaza" to name, "aranan" to searchTokens(kod)))
+                if (vakti("ara|$code|$name", ARAMA_KOD_H))
+                    tasks.add(obj("id" to "ara|$code|$name", "url" to tpl.replace("{q}", Metin.quote(q)), "urun" to code, "magaza" to name, "aranan" to searchTokens(kod)))
+                if (!kod.startsWith("~")) {
+                    val flat = Fiyat.normCode(kod)
+                    if (flat != Metin.buyuk(kod).replace(" ", "") && vakti("arak|$code|$name", ARAMA_GENIS_H))
+                        tasks.add(obj("id" to "arak|$code|$name", "url" to tpl.replace("{q}", Metin.quote(flat)), "urun" to code, "magaza" to name, "aranan" to searchTokens(kod)))
+                }
                 val ad = nameQuery(p)
-                if (ad.isNotEmpty())
+                if (ad.isNotEmpty() && vakti("aran|$code|$name", ARAMA_GENIS_H))
                     tasks.add(obj("id" to "aran|$code|$name", "url" to tpl.replace("{q}", Metin.quote(ad)), "urun" to code, "magaza" to name, "aranan" to nameTokens(ad)))
             }
         }
