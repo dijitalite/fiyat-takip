@@ -57,7 +57,7 @@ object Okuma {
     fun pageTitle(html: String): String = Fiyat.titleGroup(html)?.let { Metin.unescape(it.trim()) } ?: ""
 
     /** Yapısal veride birden çok ürün varsa yalnızca asıl ürünün tekliflerini bırakır. */
-    private val BF_RX = Metin.rx("data-bf=\"([^\"]*)\" data-bf-fiyat=\"([\\d.]+)\" data-bf-yok=\"([01])\"")
+    private val BF_RX = Metin.rx("data-bf=\"([^\"]*)\" data-bf-fiyat=\"([\\d.]+)\" data-bf-yok=\"([01])\" data-bf-renk=\"([^\"]*)\"")
     /** Sayfada seçili numara etiketi: "Ayakkabı Numarası: 39", "Numara: 46", "Beden: 42" */
     private val SECILI_NUMARA = Metin.rx("(?:numaras[ıi]|numara|beden)\\s*:\\s*(\\d{2}(?:[.,]5)?)(?![\\d])", Metin.I)
     /** n11 başlığı: "... 39745201 46 Fiyatları ve Özellikleri" */
@@ -118,7 +118,13 @@ object Okuma {
         if (r.ok && numara.isNotEmpty() && !numaraDogru) {
             val bf = ArrayList<Triple<String, Double, Boolean>>()
             val mm = BF_RX.matcher(html)
-            while (mm.find()) bf.add(Triple(Metin.unescape(mm.group(1)), mm.group(2).toDoubleOrNull() ?: 0.0, mm.group(3) == "1"))
+            val urunRenk = product.s("_renk")
+            while (mm.find()) {
+                // Varyant listesinde başka renkler de varsa (Hepsiburada): yalnızca ürünün rengi
+                val vr = Ozellik.renkler(Metin.unescape(mm.group(4)))
+                if (urunRenk.isNotEmpty() && vr.isNotEmpty() && urunRenk !in vr) continue
+                bf.add(Triple(Metin.unescape(mm.group(1)), mm.group(2).toDoubleOrNull() ?: 0.0, mm.group(3) == "1"))
+            }
             if (bf.size >= 2) {
                 val bu = bf.filter { Numara.esit(it.first, numara) }
                 if (bu.isEmpty()) numaraYok = true
@@ -256,7 +262,8 @@ object Okuma {
         for (x in raw.l("bedenFiyat") ?: emptyList()) {
             val b = x.asObj() ?: continue
             sb.append("<div data-bf=\"").append(Metin.escape(b.s("t"))).append("\" data-bf-fiyat=\"").append(b.d("fiyat") ?: 0.0)
-                .append("\" data-bf-yok=\"").append(if (b.b("yok")) "1" else "0").append("\"></div>")
+                .append("\" data-bf-yok=\"").append(if (b.b("yok")) "1" else "0")
+                .append("\" data-bf-renk=\"").append(Metin.escape(b.s("renk"))).append("\"></div>")
         }
         raw.o("aod")?.let { a ->
             val tk = a.l("teklifler")
@@ -270,6 +277,10 @@ object Okuma {
         raw.s("numara_secim").takeIf { it.isNotEmpty() }?.let { sb.append("<div data-numara-secim=\"").append(Metin.escape(it)).append("\"></div>") }
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
         val ps = makePass(sb.toString(), url, product)
+        if (ps.b("ok") && ps.b("match_ok") && product != null) {
+            val neden = Ozellik.uyumsuz(product.s("ad"), product.s("_renk"), ps.s("title"), raw.s("text"))
+            if (neden != null) { ps["match_ok"] = false; ps["match_why"] = neden }
+        }
         ps["image"] = imageOf(raw)
         return ps
     }

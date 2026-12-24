@@ -57,7 +57,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val KAYNAK_SITELERI: Map<String, Pair<String, Pattern>> = mapOf(
             "cimri" to ("https://html.duckduckgo.com/html/?q=site%3Acimri.com+{q}" to rx("cimri\\.com/[^/]+/en-ucuz-[^?#]*,\\d+$")),
         )
-        val WEB_SKIP = listOf("duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
+        val WEB_SKIP = listOf("chrono24.", "ebay.", "etsy.", "duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
             "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
             "letgo.com", "dolap.com", "gittigidiyor.com", "eksisozluk.com", "reddit.com")
         val TR_WORDS = listOf("erkek", "kadın", "kadin", "kol saati", "fiyat", "fiyatı", "ürün", "urun", "satın", "indirim",
@@ -179,7 +179,13 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     /** Ürün kimliğinden (KOD@42) arama ve eşleştirmede kullanılan model kodu */
     fun kodOf(key: String): String = products[key]?.s("model_kodu") ?: key.substringBefore('@')
 
+    /** Türkiye'ye satış yapmayan ya da ürün satmayan siteler: hiçbir üründe listelenmez. */
+    val YASAK_SITELER = listOf("chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
+
+    fun yasakSite(url: String): Boolean { val u = Metin.kucuk(url); return YASAK_SITELER.any { u.contains(it) } }
+
     fun isExcluded(p: Map<String, Any?>, url: String): Boolean {
+        if (yasakSite(url)) return true
         for (x0 in p.l("haric_magazalar") ?: emptyList()) {
             var x = Metin.kucuk(Fiyat.pyStr(x0).trim())
             if (x.isEmpty()) continue
@@ -331,7 +337,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             val l = listings().o(id) ?: return false
             listings()[id] = l
             if (l.s("status") != "approved" || l.s("product") !in products) return false
-            val ps = Okuma.rawToPass(raw, l.s("url"), products[l.s("product")]!!)
+            val pr = HashMap(products[l.s("product")]!!); pr["_renk"] = urunRengi(l.s("product"))
+            val ps = Okuma.rawToPass(raw, l.s("url"), pr)
             val ev = applyPass(l, ps)
             l["home_ts"] = ts
             urunEnDusukDenetle(l.s("product"))
@@ -631,14 +638,17 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     /** Ürünün rengi: ürün adında yazıyorsa o; yoksa model kodu eşleşen mağaza başlıklarında en sık geçen renk. */
     fun urunRengi(code: String): String {
         val p = products[code] ?: return ""
-        val ad = Metin.kucuk(p.s("ad"))
-        RENKLER.firstOrNull { ad.contains(it) }?.let { return it }
+        Ozellik.renkler(p.s("ad")).firstOrNull()?.let { return it }
+        // Ürün adında renk yoksa: başlığında tam model kodu (renk kodu dahil) geçen sayfalarda en sık geçen tek renk
+        val rxk = Fiyat.codeRegex(p.s("model_kodu").ifEmpty { code.substringBefore("@") })
+        if (code.startsWith("~")) return ""
         val say = HashMap<String, Int>()
         for (l in productListings(code)) {
-            if (dogru(l["mismatch"]) || Fiyat.domainOf(l.s("url")).contains("amazon.")) continue
-            val t = Metin.kucuk(l.s("title")); RENKLER.firstOrNull { t.contains(it) }?.let { say[it] = (say[it] ?: 0) + 1 }
+            val t = l.s("title"); if (t.isEmpty() || !rxk.bulur(Metin.buyuk(t).replace("İ", "I"))) continue
+            val r = Ozellik.renkler(t); if (r.size == 1) say[r.first()] = (say[r.first()] ?: 0) + 1
         }
-        return say.maxByOrNull { it.value }?.key ?: ""
+        val en = say.maxByOrNull { it.value } ?: return ""
+        return if (en.value >= 2) en.key else ""
     }
 
     /** Sayfanın son okunan (stoktaki) en düşük fiyatı; yoksa onaylı fiyat. */
@@ -860,6 +870,12 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             for (l in listings().values) { val o = l.asObj() ?: continue
                 if (dogru(o["mismatch"]) && o.s("match").startsWith("numara")) o["oncelik"] = true }
             st["numara_motor"] = 3.0
+        }
+        // v5: miktar/renk denetimi ve yasak siteler: fiyatı olan sayfalar ilk fırsatta yeni kurallarla yeniden okunur
+        if ((st.d("ozellik_motor") ?: 0.0) < 1.0) {
+            for (l in listings().values) { val o = l.asObj() ?: continue
+                if (dogru(o["offers"]) && !dogru(o["mismatch"])) o["oncelik"] = true }
+            st["ozellik_motor"] = 1.0
         }
         syncProducts()
         val ls = allListings().filter { it.s("status") == "approved" && it.s("product") in products && it.s("source") != "akakce" }

@@ -69,13 +69,16 @@
         p&&p.discountedPrice&&p.discountedPrice.value, p&&p.value, typeof p==='number'?p:null, typeof p==='string'?num(p):null, num(o.formattedPrice), o.finalPrice, o.salePrice];
       for(var i=0;i<c.length;i++){ var v=num(c[i]); if(v&&v>1) return v; } return null;
     }
+    function rnk(o){ var p=o.properties||o.attributes||o.variantAttributes; if(Array.isArray(p)) for(var j=0;j<p.length;j++){ var a=p[j]||{}; var ad=String(a.name||a.displayName||a.key||a.attributeName||'');
+        if(/renk|color|colour/i.test(ad)){ var v=(a.valueObject&&a.valueObject.actualValue)||a.value||a.attributeValue||a.displayValue; if(typeof v==='string') return v; } }
+      return typeof o.color==='string'?o.color:(typeof o.renk==='string'?o.renk:''); }
     function stok(o){ var v=[o.inStock,o.isInStock,o.available,o.isAvailable,o.hasStock]; for(var i=0;i<v.length;i++){ if(v[i]===false) return false; if(v[i]===true) return true; }
       if(typeof o.stock==='number') return o.stock>0; if(typeof o.quantity==='number') return o.quantity>0; return true; }
     var bulunan=null;
     function gez(x,d){ if(bulunan||!x||d>9||typeof x!=='object') return;
       if(Array.isArray(x)){
         if(x.length>=2&&x.length<=80&&typeof x[0]==='object'&&x[0]){
-          var liste=[]; for(var i=0;i<x.length;i++){ var o=x[i]; if(!o||typeof o!=='object') {liste=null;break;} var b=boy(o), f=fyt(o); if(b&&f) liste.push({t:b,fiyat:f,yok:!stok(o)}); }
+          var liste=[]; for(var i=0;i<x.length;i++){ var o=x[i]; if(!o||typeof o!=='object') {liste=null;break;} var b=boy(o), f=fyt(o); if(b&&f) liste.push({t:b,fiyat:f,yok:!stok(o),renk:rnk(o)}); }
           if(liste&&liste.length>=Math.max(2,x.length*0.6)){ bulunan=liste; return; }
         }
         for(var k=0;k<x.length&&k<400;k++) gez(x[k],d+1); return;
