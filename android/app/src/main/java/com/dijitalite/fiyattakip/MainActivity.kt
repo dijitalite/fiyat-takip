@@ -181,7 +181,7 @@ class MainActivity : Activity() {
         if (ayar.calissin && !TakipServisi.turSuruyorMu && !servisCalisiyor()) TakipServisi.baslat(this)
         if (System.currentTimeMillis() - ayar.sonGuncellemeDenetimi > 3 * 3_600_000L) {
             ayar.sonGuncellemeDenetimi = System.currentTimeMillis()
-            thread { Guncelleme.denetleVeKur(this) }
+            // güncelleme denetimi onResume'da
         }
     }
 
@@ -1002,6 +1002,7 @@ class MainActivity : Activity() {
     override fun onResume() {
         super.onResume()
         onde = this
+        thread { try { Guncelleme.denetleVeKur(this) } catch (e: Exception) {} }
         // Uygulama öne geldiğinde ve açık kaldığı sürece dakikada bir fiyatları yenile
         h.post(object : Runnable {
             override fun run() {
