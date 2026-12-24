@@ -286,7 +286,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             return null
         }
         if (!ps.b("match_ok") && ps.s("match_why") == "model kodu sayfada yok" &&
-            (l.s("source").startsWith("kaynak") || l.s("source").startsWith("akakçe"))) {
+            (l.s("source").startsWith("kaynak") || l.s("source").startsWith("akakçe")) && baslikKodParcasi(ps.s("title"), l.s("product"))) {
             ps["match_ok"] = true; ps["match_why"] = "karşılaştırma sitesi eşleştirdi (başlıkta kod yok)"
         }
         l["match"] = ps.s("match_why")
@@ -654,6 +654,15 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         return if (en.value >= 2) en.key else ""
     }
 
+    /** Karşılaştırma sitesinin eşleştirdiği sayfa için: başlıkta modelin ayırt edici bir parçası (ör. "A700W") geçmeli.
+     *  Kategori/arama sayfaları ("Sayfa 2 – Erkek Kol Saatleri") böylece elenir. */
+    fun baslikKodParcasi(baslik: String, code: String): Boolean {
+        val kod = products[code]?.s("model_kodu") ?: code
+        if (kod.startsWith("~")) return false
+        val t = Metin.buyuk(baslik).replace("İ", "I").replace(Regex("[^A-Z0-9]"), "")
+        return rx("[A-Za-z0-9]+").hepsi(kod, 0).map { Metin.buyuk(it) }.filter { it.length >= 4 && it.any { c -> c.isDigit() } }.any { it in t }
+    }
+
     /** Sayfanın son okunan (stoktaki) en düşük fiyatı; yoksa onaylı fiyat. */
     fun sonFiyat(l: Map<String, Any?>): Double? {
         val o = (l.l("offers") ?: emptyList()).mapNotNull { it.asObj() }.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.filter { it > 0 }
@@ -887,6 +896,10 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             st["ozellik_motor"] = 1.0
         }
         // v5.3: Amazon fiyatı yalnızca satın al kutusundan / teklif listesinden: Amazon sayfaları hemen yeniden okunur
+        if ((st.d("eslesme_motor") ?: 0.0) < 1.0) {
+            for (l in listings().values) { val o = l.asObj() ?: continue; if (o.s("status") == "approved") o["oncelik"] = true }
+            st["eslesme_motor"] = 1.0
+        }
         if ((st.d("amazon_motor") ?: 0.0) < 2.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue
                 if (Fiyat.domainOf(o.s("url")).contains("amazon.")) o["oncelik"] = true }

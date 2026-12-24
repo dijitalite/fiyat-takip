@@ -242,6 +242,18 @@ object Okuma {
     }
 
     /** Telefonun tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin) okumaya çevirir. */
+    private val SEPETTE = Metin.rx("\\d[\\d.]*(?:,\\d{1,2})?\\s*TL\\s*SEPETTE\\s*(\\d{1,3}(?:\\.\\d{3})*(?:,\\d{1,2})?)\\s*TL", Metin.I)
+
+    fun sepetFiyati(text: String, title: String): Double? {
+        val t = text.replace(Regex("\\s+"), " ")
+        val bas = BASLIK_KES.split(title, 2)[0].trim().take(40)
+        val i = if (bas.length >= 10) t.indexOf(bas) else -1
+        if (i < 0) return null
+        val m = SEPETTE.matcher(t.substring(i, minOf(t.length, i + bas.length + 900)))
+        return if (m.find()) Fiyat.parseTrPrice(m.group(1)) else null
+    }
+    private val BASLIK_KES = Regex("\\s(?:Fiyatları|\\||-|–)\\s")
+
     fun rawToPass(raw: Map<String, Any?>?, url: String, product: Map<String, Any?>): Obj {
         val hata = raw?.s("hata") ?: ""
         if (raw != null && (hata.startsWith("HTTP 404") || hata.startsWith("HTTP 410"))) {
@@ -283,6 +295,12 @@ object Okuma {
         raw.s("numara_secim").takeIf { it.isNotEmpty() }?.let { sb.append("<div data-numara-secim=\"").append(Metin.escape(it)).append("\"></div>") }
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
         val ps = makePass(sb.toString(), url, product)
+        // "2.599 TL SEPETTE 2.469,05 TL": alıcının ödeyeceği sepet fiyatı (n11 vb.), ürünün başlığından hemen sonra
+        if (ps.b("ok") && ps.b("match_ok")) sepetFiyati(raw.s("text"), ps.s("title"))?.let { sp ->
+            val offs = ps.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()
+            val enAz = offs.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.minOrNull()
+            if (enAz != null && sp < enAz && sp >= enAz * 0.6) offs.filter { it.b("stokta") && it.d("fiyat") == enAz }.forEach { it["fiyat"] = sp }
+        }
         if (ps.b("ok") && ps.b("match_ok") && product != null) {
             val neden = Ozellik.uyumsuz(product.s("ad"), product.s("_renk"), ps.s("title"), raw.s("text"), product.s("model_kodu"))
             if (neden != null) { ps["match_ok"] = false; ps["match_why"] = neden }
