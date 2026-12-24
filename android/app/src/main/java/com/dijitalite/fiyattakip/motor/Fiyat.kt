@@ -286,7 +286,8 @@ object Fiyat {
             val txt = Metin.kucuk(visibleText(html))
             if (OUT_OF_STOCK_WORDS.any { it in txt } && "sepete ekle" !in txt) r.offers[0].inStock = false
         }
-        if (r.offers.isEmpty()) readTextPrice(html, r)
+        // Amazon'da sayfa metninden fiyat tahmini yapılmaz (öneri/geçmiş şeritleri başka ürünlerin fiyatlarıdır)
+        if (r.offers.isEmpty() && !domainOf(url).contains("amazon.")) readTextPrice(html, r)
         if (r.offers.isEmpty()) {
             r.ok = false
             r.error = if (r.outOfStockHint) "stokta yok (fiyat gösterilmiyor)" else "fiyat bulunamadı"

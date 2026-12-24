@@ -887,10 +887,10 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             st["ozellik_motor"] = 1.0
         }
         // v5.3: Amazon fiyatı yalnızca satın al kutusundan / teklif listesinden: Amazon sayfaları hemen yeniden okunur
-        if ((st.d("amazon_motor") ?: 0.0) < 1.0) {
+        if ((st.d("amazon_motor") ?: 0.0) < 2.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue
                 if (Fiyat.domainOf(o.s("url")).contains("amazon.")) o["oncelik"] = true }
-            st["amazon_motor"] = 1.0
+            st["amazon_motor"] = 2.0
         }
         syncProducts()
         val ls = allListings().filter { it.s("status") == "approved" && it.s("product") in products && it.s("source") != "akakce" }
