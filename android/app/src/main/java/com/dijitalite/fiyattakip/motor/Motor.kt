@@ -663,6 +663,10 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         return rx("[A-Za-z0-9]+").hepsi(kod, 0).map { Metin.buyuk(it) }.filter { it.length >= 4 && it.any { c -> c.isDigit() } }.any { it in t }
     }
 
+    /** Kuralı değişmeyecek uyumsuzluklar (sayfa gerçekten başka ürün): bunlar günde bir yeniden okunur; diğerleri 6 saatte bir. */
+    fun kaliciUyumsuz(m: String) = m.startsWith("model kodu sayfada yok") || m.startsWith("başlıkta başka model") ||
+        m.startsWith("aksesuar") || m.startsWith("farklı varyant") || m.startsWith("barkod farklı")
+
     /** Sayfanın son okunan (stoktaki) en düşük fiyatı; yoksa onaylı fiyat. */
     fun sonFiyat(l: Map<String, Any?>): Double? {
         val o = (l.l("offers") ?: emptyList()).mapNotNull { it.asObj() }.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.filter { it > 0 }
@@ -896,9 +900,9 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             st["ozellik_motor"] = 1.0
         }
         // v5.3: Amazon fiyatı yalnızca satın al kutusundan / teklif listesinden: Amazon sayfaları hemen yeniden okunur
-        if ((st.d("eslesme_motor") ?: 0.0) < 1.0) {
+        if ((st.d("eslesme_motor") ?: 0.0) < 2.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue; if (o.s("status") == "approved") o["oncelik"] = true }
-            st["eslesme_motor"] = 1.0
+            st["eslesme_motor"] = 2.0
         }
         if ((st.d("amazon_motor") ?: 0.0) < 2.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue
@@ -921,7 +925,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             lst.filter { Uyari.needsRecheck(it) && !dogru(it["mismatch"]) }.sortedBy { it.d("cand_price") ?: 1e18 }.take(URUN_EN_UCUZ)
                 .forEach { recheck.add(task(it, true)); picked.add(it.s("id")) }
             // Karşılaştırma sitesinin bizden ucuz gördüğü sayfalar: her turda, en başta
-            lst.filter { dogru(it["oncelik"]) && it.s("id") !in picked && (!dogru(it["mismatch"]) || it.s("match").startsWith("numara")) }
+            lst.filter { dogru(it["oncelik"]) && it.s("id") !in picked }
                 .sortedBy { it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }.take(15)
                 .forEach { oncelikli.add(task(it)); picked.add(it.s("id")) }
             // En ucuz sayfalar: aynı mağazanın farklı satıcıları dahil, en düşük fiyata %10 yakın her sayfa (en çok 10)
@@ -939,7 +943,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 .sortedWith(compareBy<Obj>({ it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }, { it.s("added") }))
             for (l in new.take(URUN_YENI)) { fresh.add(task(l)); picked.add(l.s("id")) }
             val rest = lst.filter { it.s("id") !in picked && (dogru(it["offers"]) || dogru(it["home_ts"])) &&
-                hoursSince(it.s("home_ts")) >= (if (dogru(it["mismatch"]) && !it.s("match").startsWith("numara")) 24 else HOME_REREAD_H) }.sortedBy { it.s("home_ts") }
+                hoursSince(it.s("home_ts")) >= (if (dogru(it["mismatch"]) && kaliciUyumsuz(it.s("match"))) 24 else HOME_REREAD_H) }.sortedBy { it.s("home_ts") }
             rest.take(URUN_DONGU).forEach { rotate.add(task(it)) }
         }
         val searches = searchTasks() + sourceTasks()
