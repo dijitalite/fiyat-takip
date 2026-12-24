@@ -26,6 +26,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                        val hedef: Double?, val magaza: String, val satici: String, val url: String, val supheli: Boolean)
 
     companion object {
+        /** Türkiye'ye satış yapmayan siteler (sınıf açılırken de kullanıldığı için burada) */
+        val YASAK_SITELER = listOf("chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
         const val ARAMA_EVERY_H = 48
         const val MAX_PER_STORE = 4
         const val HISTORY_KEEPALIVE_H = 24
@@ -180,7 +182,6 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     fun kodOf(key: String): String = products[key]?.s("model_kodu") ?: key.substringBefore('@')
 
     /** Türkiye'ye satış yapmayan ya da ürün satmayan siteler: hiçbir üründe listelenmez. */
-    val YASAK_SITELER = listOf("chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
 
     fun yasakSite(url: String): Boolean { val u = Metin.kucuk(url); return YASAK_SITELER.any { u.contains(it) } }
 

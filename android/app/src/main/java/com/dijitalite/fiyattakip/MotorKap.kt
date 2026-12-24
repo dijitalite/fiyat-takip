@@ -48,6 +48,20 @@ object MotorKap {
                 val neden = generateSequence(e.cause) { it.cause }.lastOrNull()
                 TakipServisi.kayit("Motor hatası: ${e.javaClass.simpleName}: ${e.message}" +
                     (neden?.let { " · neden: ${it.javaClass.simpleName}: ${it.message}" } ?: ""))
+                // Sessizce durmasın: hata bildirim olarak da görünsün (en çok 6 saatte bir)
+                try {
+                    val sp = c.getSharedPreferences("hata", Context.MODE_PRIVATE)
+                    if (System.currentTimeMillis() - sp.getLong("son", 0L) > 6 * 3600_000L) {
+                        sp.edit().putLong("son", System.currentTimeMillis()).apply()
+                        val nm = c.getSystemService(android.app.NotificationManager::class.java)
+                        hedefKanaliOlustur(c)
+                        val n = android.app.Notification.Builder(c, TakipServisi.HEDEF_KANAL)
+                            .setContentTitle("⚠ Fiyat takibi tarama yapamıyor")
+                            .setContentText("${e.javaClass.simpleName}: ${e.message ?: ""}".take(120))
+                            .setSmallIcon(android.R.drawable.stat_notify_error).setAutoCancel(true).build()
+                        nm.notify(7777, n)
+                    }
+                } catch (x: Exception) {}
             }
         }
     }
