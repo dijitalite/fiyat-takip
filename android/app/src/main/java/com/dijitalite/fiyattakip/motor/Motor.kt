@@ -29,8 +29,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         /** Türkiye'ye satış yapmayan siteler (sınıf açılırken de kullanıldığı için burada) */
         val YASAK_SITELER = listOf("chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
         const val ARAMA_EVERY_H = 48
-        const val ARAMA_KOD_H = 6       // pazaryerinde model koduyla arama
-        const val ARAMA_GENIS_H = 24    // bitişik kodla, ürün adıyla ve web araması
+        const val ARAMA_KOD_H = 0       // pazaryerinde model koduyla arama: her taramada
+        const val ARAMA_GENIS_H = 6     // bitişik kodla, ürün adıyla ve web araması
         const val MAX_PER_STORE = 4
         const val HISTORY_KEEPALIVE_H = 24
         const val STALE_HOURS = 8
@@ -818,8 +818,8 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 if (vakti("$eng|$code", ARAMA_GENIS_H))
                     tasks.add(obj("id" to "$eng|$code", "url" to url, "urun" to code, "magaza" to eng, "aranan" to searchTokens(kod)))
             }
-            // Pazaryerleri: model koduyla arama her 6 saatte bir (yeni satıcı/yeni ürün sayfası kaçmasın);
-            // kodun bitişik yazımı ve ürün adıyla arama günde bir. Her arama kendi zamanına bakar.
+            // Pazaryerleri: model koduyla arama her taramada (yeni satıcı/yeni ürün sayfası kaçmasın);
+            // kodun bitişik yazımı, ürün adıyla ve web araması 6 saatte bir. Her arama kendi zamanına bakar.
             for ((name, v) in PAZARYERLERI) {
                 val tpl = v.first
                 if (vakti("ara|$code|$name", ARAMA_KOD_H))
