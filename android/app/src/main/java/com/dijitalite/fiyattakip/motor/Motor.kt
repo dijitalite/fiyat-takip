@@ -27,7 +27,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
 
     companion object {
         /** Türkiye'ye satış yapmayan siteler (sınıf açılırken de kullanıldığı için burada) */
-        val YASAK_SITELER = listOf("chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
+        val YASAK_SITELER = listOf("teknoblog.com", "urunai.com", "chrono24.", "ebay.", "etsy.", "amazon.com/", "amazon.de", "amazon.co.uk", "watchcharts.", "pricespy.", "idealo.")
         const val ARAMA_EVERY_H = 48
         const val ARAMA_KOD_H = 0       // pazaryerinde model koduyla arama: her taramada
         const val ARAMA_GENIS_H = 6     // bitişik kodla, ürün adıyla ve web araması
@@ -61,7 +61,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val KAYNAK_SITELERI: Map<String, Pair<String, Pattern>> = mapOf(
             "cimri" to ("https://html.duckduckgo.com/html/?q=site%3Acimri.com+{q}" to rx("cimri\\.com/[^/]+/en-ucuz-[^?#]*,\\d+$")),
         )
-        val WEB_SKIP = listOf("chrono24.", "ebay.", "etsy.", "duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
+        val WEB_SKIP = listOf("teknoblog.com", "urunai.com", "chrono24.", "ebay.", "etsy.", "duckduckgo.", "bing.com", "microsoft.com", "msn.com", "akakce.com", "cimri.com", "epey.com", "google.", "youtube.com", "facebook.com",
             "instagram.com", "twitter.com", "x.com", "pinterest.", "wikipedia.", "sahibinden.com",
             "letgo.com", "dolap.com", "gittigidiyor.com", "eksisozluk.com", "reddit.com")
         val TR_WORDS = listOf("erkek", "kadın", "kadin", "kol saati", "fiyat", "fiyatı", "ürün", "urun", "satın", "indirim",

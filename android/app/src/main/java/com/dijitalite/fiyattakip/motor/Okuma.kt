@@ -242,6 +242,8 @@ object Okuma {
     }
 
     /** Telefonun tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin) okumaya çevirir. */
+    private val YONLENDIR = listOf("mağazaya git", "satıcıya git", "siteye git", "mağazada gör", "fiyatları karşılaştır", "en ucuz fiyatlar", "satın almak için tıklayın")
+    private val SATAR = listOf("sepete ekle", "sepete at", "sepete git", "hemen al", "satın al", "add to cart", "sepetim")
     private val SEPETTE = Metin.rx("\\d[\\d.]*(?:,\\d{1,2})?\\s*TL\\s*SEPETTE\\s*(\\d{1,3}(?:\\.\\d{3})*(?:,\\d{1,2})?)\\s*TL", Metin.I)
 
     fun sepetFiyati(text: String, title: String): Double? {
@@ -300,6 +302,13 @@ object Okuma {
             val offs = ps.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()
             val enAz = offs.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.minOrNull()
             if (enAz != null && sp < enAz && sp >= enAz * 0.6) offs.filter { it.b("stokta") && it.d("fiyat") == enAz }.forEach { it["fiyat"] = sp }
+        }
+        // Kendisi satmayıp başka mağazaya yönlendiren sayfalar (karşılaştırma/blog siteleri): mağaza sayılmaz
+        if (ps.b("ok") && ps.b("match_ok")) {
+            val t = Metin.kucuk(raw.s("text"))
+            val yonlendirir = YONLENDIR.any { it in t }
+            val satar = SATAR.any { it in t }
+            if (yonlendirir && !satar) { ps["match_ok"] = false; ps["match_why"] = "kendisi satmıyor (başka mağazaya yönlendiren sayfa)" }
         }
         if (ps.b("ok") && ps.b("match_ok") && product != null) {
             val neden = Ozellik.uyumsuz(product.s("ad"), product.s("_renk"), ps.s("title"), raw.s("text"), product.s("model_kodu"))
