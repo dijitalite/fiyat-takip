@@ -366,7 +366,7 @@ object Fiyat {
 
     // ------------------------------------------------------------------ görünür fiyat denetimi
 
-    private val PRICE_RX = rx("(?<![\\d.,])(\\d{1,3}(?:\\.\\d{3})+|\\d{1,3}(?:,\\d{3})+(?!,?\\d)|\\d+)(?:,(\\d{2}))?\\s*(?:TL|₺)(?!\\s*\\d{1,3}(?:\\.\\d{3})*,\\d{2})" +
+    private val PRICE_RX = rx("(?<![\\d.,])(\\d{1,3}(?:\\.\\d{3})+|\\d{1,3}(?:,\\d{3})+(?!,?\\d)|\\d+)(?:,(\\d{2}))?\\s*(?:TL|₺)(?!\\s*\\d{1,3}(?:\\.\\d{3})*,\\d{2}(?!\\s*(?:TL|₺)))" +
             "|₺\\s*(\\d{1,3}(?:\\.\\d{3})+|\\d+)(?:,(\\d{2}))?")
     private val CART_RX = rx("sepete ekle|hemen al|satın al|add to cart|buy now|sepete at", Metin.I)
     private val TAKSIT_ONCE = rx("\\d\\s*x\\s*$")

@@ -39,7 +39,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         const val URUN_YENI = 10
         const val URUN_DONGU = 40
         /** Okuma kuralları her değiştiğinde artırılır: tüm sayfalar ilk taramada yeni kurallarla baştan okunur */
-        const val KURAL_SURUMU = 4.0
+        const val KURAL_SURUMU = 5.0
         const val YON_EVERY_H = 24
         const val KAYNAK_EVERY_H = 1      // akakçe/cimri karşılaştırması: her turda (en çok saatte bir; elle yenilemede hemen)
         const val KAYNAK_SAYFA_EVERY_H = 24

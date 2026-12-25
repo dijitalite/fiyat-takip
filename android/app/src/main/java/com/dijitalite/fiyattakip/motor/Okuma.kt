@@ -184,7 +184,10 @@ object Okuma {
             val vp = Fiyat.visiblePrices(vt)
             // Fiyat sayfada açıkça yazmasa da taksit satırından doğrulanabilir ("3 x 887,04 TL" = 2.661,12 TL)
             val taksitler = TAKSIT_RX.hepsiEslesme(vt).mapNotNull { m -> val n = m.first.toIntOrNull(); val p = Fiyat.parseTrPrice(m.second); if (n != null && p != null && n in 2..36) n * p else null }
-            fun gorunur(f: Double) = Fiyat.priceIsVisible(f, vp) || taksitler.any { Math.abs(it - f) <= 1.0 }
+            // Sayfanın kendi fiyat öğesinde aynı tutar yazıyorsa (ekranda çizilmemiş olsa da) yapısal verideki fiyat doğrudur
+            val domFiyat = DOM_FIYAT.hepsiEslesme(html).mapNotNull { Fiyat.parseTrPrice(Metin.unescape(it.first)) }
+            fun gorunur(f: Double) = Fiyat.priceIsVisible(f, vp) || taksitler.any { Math.abs(it - f) <= 1.0 } ||
+                domFiyat.any { Math.abs(it - f) < 0.011 }
             var seen: List<Fiyat.Offer> = if (vp.isNotEmpty()) r.offers.filter { gorunur(it.price) } else r.offers.toList()
             if (vp.isNotEmpty() && (whyMulti.isNotEmpty() || seen.isEmpty())) {
                 val cp = Fiyat.cartPrice(vt, vp)
@@ -248,9 +251,10 @@ object Okuma {
     private val YONLENDIR = listOf("mağazaya git", "satıcıya git", "siteye git", "mağazada gör", "fiyatları karşılaştır", "en ucuz fiyatlar", "satın almak için tıklayın")
     private val SATAR = listOf("sepete ekle", "sepete at", "sepete git", "hemen al", "satın al", "add to cart", "sepetim")
     private val TAKSIT_RX = Metin.rx("(\\d{1,2})\\s*[x×]\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL", Metin.I)
+    private val DOM_FIYAT = Metin.rx("data-dom-fiyat=\"([^\"]*)\"()", 0)
     private fun java.util.regex.Pattern.hepsiEslesme(t: String): List<Pair<String, String>> {
         val m = matcher(t); val out = ArrayList<Pair<String, String>>()
-        while (m.find() && out.size < 20) out.add(m.group(1) to m.group(2))
+        while (m.find() && out.size < 80) out.add(m.group(1) to m.group(2))
         return out
     }
     private val SP_IDEFIX = Metin.rx("sepette\\s*(?:ind[iı]rim|indirimli fiyat)?\\s*[:]?\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL", Metin.I)
@@ -267,10 +271,45 @@ object Okuma {
         val son = if (dm.find()) dm.start() else return null
         if (son - i > 1500) return null
         val alan = t.substring(i, son)
-        SP_IDEFIX.matcher(alan).let { if (it.find()) return Fiyat.parseTrPrice(it.group(2)) }
+        return sepetFiyati(alan)
+    }
+
+    fun sepetFiyati(alan: String): Double? {
+        // İki tutardan hangisinin eski fiyat olduğu sayfanın düzenine göre değişir: sepet fiyatı küçük olandır
+        SP_IDEFIX.matcher(alan).let { if (it.find()) return listOfNotNull(Fiyat.parseTrPrice(it.group(1)), Fiyat.parseTrPrice(it.group(2))).minOrNull() }
         SP_N11.matcher(alan).let { if (it.find()) return Fiyat.parseTrPrice(it.group(1)) }
         SP_GENEL.matcher(alan).let { if (it.find()) return Fiyat.parseTrPrice(it.group(1)) }
         return null
+    }
+
+    /** DOM'daki sepet kutusundan sepet fiyatı: kutu ürünün kendi fiyatını (enAz) da göstermeli, yoksa başka ürünün kutusudur */
+    fun bloktanSepet(bloklar: List<String>, enAz: Double): Double? {
+        for (b in bloklar) {
+            val t = b.replace(Regex("\\s+"), " ")
+            val fiyatlar = Fiyat.visiblePrices(t).map { it.fiyat }
+            if (fiyatlar.none { Math.abs(it - enAz) < 0.011 }) continue
+            val sp = sepetFiyati(t) ?: continue
+            if (sp < enAz - 0.009 && sp >= enAz * 0.6) return sp
+        }
+        return null
+    }
+
+    private val KATEGORI_URL = Regex("-c-\\d+(?:[/?#]|$)|/sr\\?|/arama|/search|/kategori|/category|/c/\\d", RegexOption.IGNORE_CASE)
+    private val LISTE_METNI = Regex("\\d[\\d.]*\\+?\\s*ürün (?:var|bulundu|listeleniyor)|filtrele.{0,60}sırala", RegexOption.IGNORE_CASE)
+
+    private fun yol(u: String): String = try {
+        java.net.URLDecoder.decode(java.net.URI(u).rawPath ?: "", "UTF-8").trimEnd('/').lowercase()
+    } catch (e: Exception) { u.substringBefore('?').substringAfter("://").substringAfter('/').trimEnd('/').lowercase() }
+
+    /** İstenen ürün sayfası yerine başka bir yere (kategori, arama ya da ana sayfa) yönlendirildi mi? */
+    fun kategoriyeYonlendi(istenen: String, son: String, metin: String): Boolean {
+        if (son.isEmpty() || !son.startsWith("http")) return false
+        if (Fiyat.domainOf(son).removePrefix("m.") != Fiyat.domainOf(istenen).removePrefix("m.")) return false   // başka site: bu bir okuma hatasıdır, ayrıca ele alınır
+        val a = yol(istenen); val b = yol(son)
+        if (a == b || a.isEmpty()) return false
+        if (b.isEmpty()) return true                                  // ana sayfaya atıldı
+        if (KATEGORI_URL.containsMatchIn(son) && !KATEGORI_URL.containsMatchIn(istenen)) return true
+        return LISTE_METNI.containsMatchIn(metin.take(3000)) && !LISTE_METNI.containsMatchIn(istenen)
     }
 
     fun rawToPass(raw: Map<String, Any?>?, url: String, product: Map<String, Any?>): Obj {
@@ -279,7 +318,12 @@ object Okuma {
             return gecis(true, "", raw.s("title"), emptyList(), true, "ürün satışta değil (sayfa kaldırılmış)", true, satistaDegil = true)
         }
         if (raw.isNullOrEmpty() || dogru(raw["hata"])) return errorPass(hata.ifEmpty { "boş okuma" })
+        // Ürün kaldırılınca site kategori/arama sayfasına ya da ana sayfaya yönlendiriyor (Hepsiburada): bu, satışta değil demek
+        if (kategoriyeYonlendi(url, raw.s("url"), raw.s("text"))) {
+            return gecis(true, "", raw.s("title"), emptyList(), true, "ürün satışta değil (sayfa kaldırılmış)", true, satistaDegil = true)
+        }
         val sb = StringBuilder()
+        for (x in raw.l("domFiyat") ?: emptyList()) sb.append("<i data-dom-fiyat=\"").append(Metin.escape(Fiyat.pyStr(x))).append("\"></i>")
         sb.append("<title>").append(Metin.escape(raw.s("title"))).append("</title>")
         for (ld in raw.l("ld") ?: emptyList()) sb.append("<script type=\"application/ld+json\">").append(Fiyat.pyStr(ld)).append("</script>")
         val mn = raw.l("mn") ?: emptyList(); val mp = raw.l("mp") ?: emptyList()
@@ -316,7 +360,10 @@ object Okuma {
         val ps = makePass(sb.toString(), url, product)
         // Sepet indirimi: alıcının ödeyeceği fiyat. YALNIZCA ürünün kendi alanında aranır: sayfa başlığının
         // (ürün adının) geçtiği yerden ilk "Sepete Ekle" düğmesine kadar. Öneri/diğer satıcı bölümleri bunun dışında kalır.
-        if (ps.b("ok") && ps.b("match_ok")) sepetIndirimi(raw.s("text"), ps.s("title"))?.let { sp ->
+        if (ps.b("ok") && ps.b("match_ok")) (sepetIndirimi(raw.s("text"), ps.s("title")) ?: run {
+            val enAz = (ps.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()).filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.minOrNull()
+            if (enAz == null) null else bloktanSepet((raw.l("sepetBlok") ?: emptyList()).map { Fiyat.pyStr(it) }, enAz)
+        })?.let { sp ->
             val offs = ps.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()
             val enAz = offs.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.minOrNull()
             if (enAz != null && sp < enAz - 0.009 && sp >= enAz * 0.6) offs.filter { it.b("stokta") && it.d("fiyat") == enAz }.forEach { it["fiyat"] = sp }

@@ -125,5 +125,44 @@
         sepet:!!document.querySelector('#add-to-cart-button,#buy-now-button')};
     }catch(e){}
   }
-  return JSON.stringify({amzKutu:amzKutu, aod:window.__aod||null, amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
+  // Sayfanın fiyat öğeleri (ekranda çizilmemiş olsalar da): yalnızca yapısal verideki fiyatı DOĞRULAMAK için.
+  // Telefonda pencereye bağlı olmayan WebView, bazı sitelerin fiyat bloğunu metne katmıyor (Vatan, idefix).
+  var domFiyat=[];
+  try{
+    var KOT=/old|eski|strike|line-through|was-?price|prev|onceki|önceki|list-?price|liste|install|taksit|kargo|cargo|shipping|puan|point/i;
+    var TL=/^\s*(TL|₺)/, BICIM=/^\D{0,8}\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?\s*(TL|₺)?$/;
+    var adaylar=q('[itemprop="price"]').concat(q('body *'));
+    for(var i=0;i<adaylar.length&&domFiyat.length<120;i++){
+      var e=adaylar[i];
+      if(e.children.length>3) continue;
+      var t=(e.textContent||'').replace(/\s+/g,' ').trim();
+      if(e.getAttribute('itemprop')==='price' && e.getAttribute('content')){ var n=Number(e.getAttribute('content')); if(n>0) t=n.toFixed(2).replace('.',',')+' TL'; }
+      if(t.length>34 || !BICIM.test(t)) continue;
+      if(!/(TL|₺)/.test(t)){
+        var sib=e.nextElementSibling, pt=e.parentElement?(e.parentElement.textContent||'').replace(/\s+/g,' ').trim():'';
+        if(sib && TL.test(sib.textContent||'')) t+=' TL'; else if(pt.length<34 && /(TL|₺)/.test(pt) && BICIM.test(pt)) t=pt; else continue;
+      }
+      if(e.closest('del,s,strike,script,style,noscript,option')) continue;
+      var c='', cizik=false;
+      for(var x=e,k=0;x&&k<3;x=x.parentElement,k++){
+        c+=' '+(typeof x.className==='string'?x.className:'')+' '+(x.id||'');
+        try{ if(/line-through/.test(getComputedStyle(x).textDecorationLine||'')) cizik=true; }catch(_){}
+      }
+      if(cizik || KOT.test(c)) continue;
+      if(domFiyat.indexOf(t)<0) domFiyat.push(t);
+    }
+  }catch(e){}
+  // Sepet kutuları (telefonda çizilmemiş olabilir): yalnızca fiyat + düğme içeren küçük öğeler; ürün adı taşıyan öneri kartları değil
+  var sepetBlok=[];
+  try{
+    var SEPETRX=/sepete ekle|sepete at|hemen al/i, FRX=/\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?\s*(?:TL|₺)/;
+    var bosluklu=function(el){ var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null), p=[], n; while((n=w.nextNode())) { var v=n.nodeValue.trim(); if(v) p.push(v); } return p.join(' ').replace(/\s+/g,' '); };
+    var adaylar2=q('body *').filter(function(e){ var t=e.textContent||''; return t.length<=260 && SEPETRX.test(t) && FRX.test(t) && !e.closest('script,style,noscript'); });
+    adaylar2.filter(function(e){ return !adaylar2.some(function(o){ return o!==e && e.contains(o); }); }).forEach(function(e){
+      if(sepetBlok.length>=10) return;
+      var t=bosluklu(e), kalan=t.replace(/\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?\s*(?:TL|₺)/g,' ').replace(/sepette|sepete|ekle|indirim|indirimli|fiyat[ıi]?|hemen|al|at|kdv|dahil|%\s*\d+|\d+/gi,' ').replace(/[^a-zçğıöşü]/gi,'');
+      if(kalan.length<=12 && sepetBlok.indexOf(t)<0) sepetBlok.push(t);
+    });
+  }catch(e){}
+  return JSON.stringify({domFiyat:domFiyat, sepetBlok:sepetBlok, amzKutu:amzKutu, aod:window.__aod||null, amz:amz, title:document.title, ld:ld, mn:mn, mp:mp, text:t.slice(0,30000), url:location.href, links:links, git:git, img:img, beden:beden, bedenFiyat:bedenFiyat});
 })

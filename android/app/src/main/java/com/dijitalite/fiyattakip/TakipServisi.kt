@@ -197,7 +197,7 @@ class TakipServisi : Service() {
         turSuruyorMu = true
         turDurumu = "okunacak sayfalar hazırlanıyor"
         val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
-        kilit = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "fiyattakip:tur").apply { acquire(40 * 60_000L) }
+        kilit = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "fiyattakip:tur").apply { acquire(90 * 60_000L) }
         bildirimGuncelle("Fiyatlar okunuyor…")
         val zorla = zorlaKesif; zorlaKesif = false
         MotorKap.calistir(this) { m ->
@@ -222,7 +222,7 @@ class TakipServisi : Service() {
     }
 
     private val ISCI = 3                 // aynı anda okunan sayfa sayısı
-    private val TUR_SINIRI = 200         // bir turda en fazla okunacak farklı sayfa
+    private val TUR_SINIRI = 3000        // bir turda en fazla okunacak farklı sayfa (telefon yükü önemsiz: tüm sayfalar okunur)
     private val TEKRAR_ARASI = 45_000L   // değişen fiyatın yeniden okunması için en az bekleme
     private val webler = arrayOfNulls<WebView>(ISCI)
 
@@ -242,6 +242,13 @@ class TakipServisi : Service() {
         calisanIsci = ISCI
         val no = turNo
         for (s in 0 until ISCI) ana.postDelayed({ isle(s, no) }, s * 400L)
+    }
+
+    /** Sitenin kök alan adı (alt alan adları aynı site sayılır): urun.n11.com -> n11.com, www.x.com.tr -> x.com.tr */
+    private fun alanKok(url: String): String {
+        val h = alanAdi(url).lowercase().split('.')
+        val n = if (h.size >= 3 && h[h.size - 1] == "tr" && h[h.size - 2] in setOf("com", "net", "org", "gen", "web", "biz", "info", "av", "bel")) 3 else 2
+        return h.takeLast(n).joinToString(".")
     }
 
     private fun alanAdi(url: String): String = try {
@@ -481,6 +488,14 @@ class TakipServisi : Service() {
             if (bitti) return
             bitti = true
             w.stopLoading()
+            // Okunan belge istenen siteden değilse (önceki sayfa kalmış ya da başka siteye gidilmiş) okuma geçersizdir
+            val okunan = sonuc.s("url")
+            if (sonuc.s("hata").isEmpty() && okunan.startsWith("http") && alanKok(okunan) != alanKok(url)) {
+                sonra(obj("hata" to "sayfa yüklenemedi (başka siteye gitti: ${alanAdi(okunan)})")); return
+            }
+            if (sonuc.s("hata").isEmpty() && okunan.isNotEmpty() && !okunan.startsWith("http")) {
+                sonra(obj("hata" to "sayfa yüklenemedi")); return
+            }
             sonra(sonuc)
         }
 
@@ -591,10 +606,15 @@ class TakipServisi : Service() {
 
             override fun onPageFinished(v: WebView, u: String) {
                 if (bitti || basladi) return
+                // Önceki sayfanın geç gelen olayları ve boş sayfa sayılmaz: okuma yalnızca istenen sitenin sayfası yüklenince başlar
+                if (!u.startsWith("http") || alanKok(u) != alanKok(url)) return
                 basladi = true
                 hazirMi(SystemClock.elapsedRealtime())
             }
         }
+        // Önce belgeyi boşalt: bir önceki sayfanın içeriği bu okumaya karışamaz
+        w.stopLoading()
+        w.loadUrl("about:blank")
         w.loadUrl(url)
     }
 }
