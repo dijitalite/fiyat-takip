@@ -182,7 +182,10 @@ object Okuma {
             r.offers.clear(); r.offers.addAll(offers)
             val vt = Fiyat.visibleText(html)
             val vp = Fiyat.visiblePrices(vt)
-            var seen: List<Fiyat.Offer> = if (vp.isNotEmpty()) r.offers.filter { Fiyat.priceIsVisible(it.price, vp) } else r.offers.toList()
+            // Fiyat sayfada açıkça yazmasa da taksit satırından doğrulanabilir ("3 x 887,04 TL" = 2.661,12 TL)
+            val taksitler = TAKSIT_RX.hepsiEslesme(vt).mapNotNull { m -> val n = m.first.toIntOrNull(); val p = Fiyat.parseTrPrice(m.second); if (n != null && p != null && n in 2..36) n * p else null }
+            fun gorunur(f: Double) = Fiyat.priceIsVisible(f, vp) || taksitler.any { Math.abs(it - f) <= 1.0 }
+            var seen: List<Fiyat.Offer> = if (vp.isNotEmpty()) r.offers.filter { gorunur(it.price) } else r.offers.toList()
             if (vp.isNotEmpty() && (whyMulti.isNotEmpty() || seen.isEmpty())) {
                 val cp = Fiyat.cartPrice(vt, vp)
                 seen = if (cp != null && cp != 0.0) listOf(Fiyat.Offer(cp, ilkSatici, true)) else emptyList()
@@ -244,6 +247,12 @@ object Okuma {
     /** Telefonun tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin) okumaya çevirir. */
     private val YONLENDIR = listOf("mağazaya git", "satıcıya git", "siteye git", "mağazada gör", "fiyatları karşılaştır", "en ucuz fiyatlar", "satın almak için tıklayın")
     private val SATAR = listOf("sepete ekle", "sepete at", "sepete git", "hemen al", "satın al", "add to cart", "sepetim")
+    private val TAKSIT_RX = Metin.rx("(\\d{1,2})\\s*[x×]\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL", Metin.I)
+    private fun java.util.regex.Pattern.hepsiEslesme(t: String): List<Pair<String, String>> {
+        val m = matcher(t); val out = ArrayList<Pair<String, String>>()
+        while (m.find() && out.size < 20) out.add(m.group(1) to m.group(2))
+        return out
+    }
     private val SP_IDEFIX = Metin.rx("sepette\\s*(?:ind[iı]rim|indirimli fiyat)?\\s*[:]?\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL", Metin.I)
     private val SP_N11 = Metin.rx("TL\\s*SEPETTE\\s*(\\d{1,3}(?:\\.\\d{3})*(?:,\\d{1,2})?)\\s*TL", Metin.I)
     private val SP_GENEL = Metin.rx("sepette\\s*(?:ind[iı]rim)?\\s*[:]?\\s*(\\d{1,3}(?:\\.\\d{3})*(?:,\\d{2})?)\\s*TL", Metin.I)
