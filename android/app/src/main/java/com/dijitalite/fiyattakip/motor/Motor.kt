@@ -34,10 +34,12 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         const val MAX_PER_STORE = 4
         const val HISTORY_KEEPALIVE_H = 24
         const val STALE_HOURS = 8
-        const val HOME_REREAD_H = 6
+        const val HOME_REREAD_H = 1      // her sayfa en geç saatte bir yeniden okunur
         const val URUN_EN_UCUZ = 6
-        const val URUN_YENI = 3
-        const val URUN_DONGU = 3
+        const val URUN_YENI = 10
+        const val URUN_DONGU = 40
+        /** Okuma kuralları her değiştiğinde artırılır: tüm sayfalar ilk taramada yeni kurallarla baştan okunur */
+        const val KURAL_SURUMU = 4.0
         const val YON_EVERY_H = 24
         const val KAYNAK_EVERY_H = 1      // akakçe/cimri karşılaştırması: her turda (en çok saatte bir; elle yenilemede hemen)
         const val KAYNAK_SAYFA_EVERY_H = 24
@@ -909,6 +911,10 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             st["ozellik_motor"] = 1.0
         }
         // v5.3: Amazon fiyatı yalnızca satın al kutusundan / teklif listesinden: Amazon sayfaları hemen yeniden okunur
+        if ((st.d("kural_surumu") ?: 0.0) < KURAL_SURUMU) {
+            for (l in listings().values) { val o = l.asObj() ?: continue; if (o.s("status") == "approved") o["oncelik"] = true }
+            st["kural_surumu"] = KURAL_SURUMU
+        }
         if ((st.d("eslesme_motor") ?: 0.0) < 3.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue; if (o.s("status") == "approved") o["oncelik"] = true }
             st["eslesme_motor"] = 3.0
@@ -935,7 +941,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                 .forEach { recheck.add(task(it, true)); picked.add(it.s("id")) }
             // Karşılaştırma sitesinin bizden ucuz gördüğü sayfalar: her turda, en başta
             lst.filter { dogru(it["oncelik"]) && it.s("id") !in picked }
-                .sortedBy { it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }.take(15)
+                .sortedBy { it.d("akakce_fiyat")?.takeIf { f -> f > 0 } ?: 1e18 }.take(60)
                 .forEach { oncelikli.add(task(it)); picked.add(it.s("id")) }
             // En ucuz sayfalar: aynı mağazanın farklı satıcıları dahil, en düşük fiyata %10 yakın her sayfa (en çok 10)
             // + en ucuz 6 mağazanın en ucuz sayfası. Pazaryerinde öne çıkan satıcı değişebildiği için tek sayfa yetmez.
