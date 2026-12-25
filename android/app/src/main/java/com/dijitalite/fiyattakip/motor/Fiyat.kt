@@ -238,7 +238,9 @@ object Fiyat {
                 val p = parseTrPrice(Metin.unescape(m.group(1)).replace("TL", "").replace("₺", "").trim()) ?: continue
                 if (p > 0) yeni.add(Offer(p, Metin.unescape(m.group(3))))
             }
-            yeni.minByOrNull { it.price }?.let { r.offers.clear(); r.offers.add(it); return }
+            // Diğer tekliflerin çeyreğinden ucuz "fiyat" okuma hatasıdır (ör. 4,61 = puan), atılır
+            val enCok = yeni.maxOfOrNull { it.price } ?: 0.0
+            yeni.filter { yeni.size < 2 || it.price >= enCok * 0.25 }.minByOrNull { it.price }?.let { r.offers.clear(); r.offers.add(it); return }
         }
         // 2) Satın al kutusundaki fiyat (öneri / "kaldığın yerden devam et" şeritleri başka ürünlerin fiyatıdır: okunmaz)
         if (kutuVar) {
@@ -298,7 +300,7 @@ object Fiyat {
 
     // ------------------------------------------------------------------ eşleştirme
 
-    private val SPEC_KOD = rx("(?:model(?:\\s*(?:numarası|numarasi|no|kodu|adı))?|ürün kodu|üretici kodu|üretici parça numarası|stok kodu|mpn|parça numarası|referans(?: no)?)\\s*[:：]?\\s*([A-Za-z0-9][A-Za-z0-9.\\-_/]{3,30}(?: [A-Za-z0-9.\\-_/]{1,12}){0,2})", Metin.I)
+    private val SPEC_KOD = rx("(?:model(?:\\s*(?:numarası|numarasi|no|kodu|adı))?|ürün kodu|üretici kodu|üretici parça numarası|stok kodu|mpn|parça numarası|referans(?: no)?)[\\s:：\u200e\u200f]*([A-Za-z0-9][A-Za-z0-9.\\-_/]{3,30}(?: [A-Za-z0-9.\\-_/]{1,12}){0,2})", Metin.I)
 
     fun matchProduct(html: String, reading: PageReading, modelCode: String, gtin: String?,
                      excludeCodes: List<String>?, url: String = ""): Pair<Boolean, String> {

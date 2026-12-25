@@ -42,7 +42,7 @@
         var w=o.querySelector('.a-price-whole'), fr=o.querySelector('.a-price-fraction');
         if(w){ var a=(w.textContent||'').replace(/[^\d.]/g,''); var b=fr?(fr.textContent||'').replace(/\D/g,''):''; if(a) return a+','+(b||'00'); }
         var p=o.querySelector('.a-price .a-offscreen'); var t=p?(p.textContent||'').trim():''; if(/\d/.test(t)) return t;
-        var mm=(o.textContent||'').replace(/\s+/g,'').match(/\d{1,3}(?:\.\d{3})*,\d{2}/); return mm?mm[0]:''; }
+        var mm=(o.textContent||'').replace(/\s+/g,'').match(/(\d{1,3}(?:\.\d{3})*,\d{2})(?:TL|₺)/); return mm?mm[1]:''; }
       function ayikla(x){
         var doc=new DOMParser().parseFromString(x,'text/html'); var list=[];
         var tek=doc.querySelectorAll('#aod-pinned-offer, #aod-offer');
