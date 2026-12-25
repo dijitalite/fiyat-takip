@@ -301,7 +301,7 @@ object Fiyat {
     private val SPEC_KOD = rx("(?:model(?:\\s*(?:numarası|numarasi|no|kodu|adı))?|ürün kodu|üretici kodu|üretici parça numarası|stok kodu|mpn|parça numarası|referans(?: no)?)\\s*[:：]?\\s*([A-Za-z0-9][A-Za-z0-9.\\-_/]{3,30}(?: [A-Za-z0-9.\\-_/]{1,12}){0,2})", Metin.I)
 
     fun matchProduct(html: String, reading: PageReading, modelCode: String, gtin: String?,
-                     excludeCodes: List<String>?): Pair<Boolean, String> {
+                     excludeCodes: List<String>?, url: String = ""): Pair<Boolean, String> {
         if (!gtin.isNullOrEmpty() && reading.gtins.isNotEmpty() && gtin in reading.gtins) return true to "barkod eşleşti"
         val barkodFarkli = !gtin.isNullOrEmpty() && reading.gtins.isNotEmpty()
         // Kod YALNIZCA sayfanın kendi ürününü tanıtan yerlerde aranır: başlık, ürün adı, üretici kodu (mpn) ve
@@ -311,7 +311,10 @@ object Fiyat {
         var text = if (isCodeless(modelCode)) {
             reading.title + " " + (titleGroup(html) ?: "")
         } else {
-            reading.title + " " + (titleGroup(html) ?: "") + " " + reading.mpns.joinToString(" ") + " " + ozellik
+            // Sayfa adresindeki ürün adı da sayfanın kendi kimliğidir (ör. n11.com/urun/casio-a700w-1adf-...)
+            val yol = try { java.net.URI(url).path ?: "" } catch (e: Exception) { "" }
+            reading.title + " " + (titleGroup(html) ?: "") + " " + reading.mpns.joinToString(" ") + " " + ozellik + " " +
+                java.net.URLDecoder.decode(yol, "UTF-8").replace('/', ' ')
         }
         text = Metin.buyuk(text).replace("İ", "I").replace("ı", "I")
         val found = codeRegex(modelCode).bulur(text)

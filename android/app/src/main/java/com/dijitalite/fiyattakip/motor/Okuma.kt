@@ -195,7 +195,7 @@ object Okuma {
         }
         if (!r.ok) return gecis(false, r.error, r.title.take(150), emptyList(), false, "", r.currencyOk)
         var (ok, why) = Fiyat.matchProduct(html, r, code, product.s("barkod").ifEmpty { null },
-            product.l("haric_kodlar")?.map { Fiyat.pyStr(it) })
+            product.l("haric_kodlar")?.map { Fiyat.pyStr(it) }, url)
         if (ok) {
             val hit = Akakce.accessoryHit(r.title + " " + pt, product.s("ad"))
             if (hit != null) { ok = false; why = "aksesuar ilanı (başlıkta '$hit')" }

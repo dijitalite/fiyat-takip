@@ -294,7 +294,16 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             l["image"] = ps.s("image")
             st.alt("resimler").putIfAbsent(l.s("product"), ps.s("image"))
         }
-        if (!ps.b("match_ok")) { l["mismatch"] = true; return null }
+        if (!ps.b("match_ok")) {
+            l["mismatch_baslik"] = ps.s("title").take(160)
+            // Daha önce eşleşmiş sayfa tek bir okumayla elenmez: hemen bir kez daha okunur, ikinci kez de tutmazsa elenir
+            val eskidenTuttu = !dogru(l["mismatch"]) && dogru(l["confirmed_price"])
+            val sayac = (l.d("uyumsuz_sayac") ?: 0.0) + 1
+            l["uyumsuz_sayac"] = sayac
+            if (eskidenTuttu && sayac < 2) { l["oncelik"] = true; l["match"] = "doğrulanıyor"; return null }
+            l["mismatch"] = true; return null
+        }
+        l["uyumsuz_sayac"] = 0.0
         l["mismatch"] = false
         l["fail_count"] = 0
         l["last_error"] = ""
@@ -664,7 +673,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
     }
 
     /** Kuralı değişmeyecek uyumsuzluklar (sayfa gerçekten başka ürün): bunlar günde bir yeniden okunur; diğerleri 6 saatte bir. */
-    fun kaliciUyumsuz(m: String) = m.startsWith("model kodu sayfada yok") || m.startsWith("başlıkta başka model") ||
+    fun kaliciUyumsuz(m: String) = m.startsWith("başlıkta başka model") ||
         m.startsWith("aksesuar") || m.startsWith("farklı varyant") || m.startsWith("barkod farklı")
 
     /** Sayfanın son okunan (stoktaki) en düşük fiyatı; yoksa onaylı fiyat. */
@@ -900,9 +909,9 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
             st["ozellik_motor"] = 1.0
         }
         // v5.3: Amazon fiyatı yalnızca satın al kutusundan / teklif listesinden: Amazon sayfaları hemen yeniden okunur
-        if ((st.d("eslesme_motor") ?: 0.0) < 2.0) {
+        if ((st.d("eslesme_motor") ?: 0.0) < 3.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue; if (o.s("status") == "approved") o["oncelik"] = true }
-            st["eslesme_motor"] = 2.0
+            st["eslesme_motor"] = 3.0
         }
         if ((st.d("amazon_motor") ?: 0.0) < 2.0) {
             for (l in listings().values) { val o = l.asObj() ?: continue
