@@ -244,6 +244,26 @@ object Okuma {
     /** Telefonun tarayıcıdan aldığı ham veriyi (başlık, JSON-LD, satıcı listesi, metin) okumaya çevirir. */
     private val YONLENDIR = listOf("mağazaya git", "satıcıya git", "siteye git", "mağazada gör", "fiyatları karşılaştır", "en ucuz fiyatlar", "satın almak için tıklayın")
     private val SATAR = listOf("sepete ekle", "sepete at", "sepete git", "hemen al", "satın al", "add to cart", "sepetim")
+    private val SP_IDEFIX = Metin.rx("sepette\\s*(?:ind[iı]rim|indirimli fiyat)?\\s*[:]?\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2})\\s*TL", Metin.I)
+    private val SP_N11 = Metin.rx("TL\\s*SEPETTE\\s*(\\d{1,3}(?:\\.\\d{3})*(?:,\\d{1,2})?)\\s*TL", Metin.I)
+    private val SP_GENEL = Metin.rx("sepette\\s*(?:ind[iı]rim)?\\s*[:]?\\s*(\\d{1,3}(?:\\.\\d{3})*(?:,\\d{2})?)\\s*TL", Metin.I)
+    private val SEPET_DUGME = Metin.rx("(?:sepete ekle|sepete at|hemen al)(?![a-zçğıöşü])", Metin.I)
+
+    fun sepetIndirimi(text: String, title: String): Double? {
+        val t = text.replace(Regex("\\s+"), " ")
+        val ad = title.split(Regex("\\s(?:Fiyatları|Fiyatı|\\||-|–)\\s"), 2)[0].trim()
+        if (ad.length < 12) return null
+        val i = t.indexOf(ad.take(60)).takeIf { it >= 0 } ?: t.lowercase().indexOf(ad.take(60).lowercase()).takeIf { it >= 0 } ?: return null
+        val dm = SEPET_DUGME.matcher(t); dm.region(i, t.length)
+        val son = if (dm.find()) dm.start() else return null
+        if (son - i > 1500) return null
+        val alan = t.substring(i, son)
+        SP_IDEFIX.matcher(alan).let { if (it.find()) return Fiyat.parseTrPrice(it.group(2)) }
+        SP_N11.matcher(alan).let { if (it.find()) return Fiyat.parseTrPrice(it.group(1)) }
+        SP_GENEL.matcher(alan).let { if (it.find()) return Fiyat.parseTrPrice(it.group(1)) }
+        return null
+    }
+
     fun rawToPass(raw: Map<String, Any?>?, url: String, product: Map<String, Any?>): Obj {
         val hata = raw?.s("hata") ?: ""
         if (raw != null && (hata.startsWith("HTTP 404") || hata.startsWith("HTTP 410"))) {
@@ -285,6 +305,13 @@ object Okuma {
         raw.s("numara_secim").takeIf { it.isNotEmpty() }?.let { sb.append("<div data-numara-secim=\"").append(Metin.escape(it)).append("\"></div>") }
         sb.append("<body>").append(Metin.escape(raw.s("text"))).append("</body>")
         val ps = makePass(sb.toString(), url, product)
+        // Sepet indirimi: alıcının ödeyeceği fiyat. YALNIZCA ürünün kendi alanında aranır: sayfa başlığının
+        // (ürün adının) geçtiği yerden ilk "Sepete Ekle" düğmesine kadar. Öneri/diğer satıcı bölümleri bunun dışında kalır.
+        if (ps.b("ok") && ps.b("match_ok")) sepetIndirimi(raw.s("text"), ps.s("title"))?.let { sp ->
+            val offs = ps.l("offers")?.mapNotNull { it.asObj() } ?: emptyList()
+            val enAz = offs.filter { it.b("stokta") }.mapNotNull { it.d("fiyat") }.minOrNull()
+            if (enAz != null && sp < enAz - 0.009 && sp >= enAz * 0.6) offs.filter { it.b("stokta") && it.d("fiyat") == enAz }.forEach { it["fiyat"] = sp }
+        }
         // Kendisi satmayıp başka mağazaya yönlendiren sayfalar (karşılaştırma/blog siteleri): mağaza sayılmaz
         if (ps.b("ok") && ps.b("match_ok")) {
             val t = Metin.kucuk(raw.s("text"))

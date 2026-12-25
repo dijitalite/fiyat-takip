@@ -316,7 +316,7 @@ object Fiyat {
             // Sayfa adresindeki ürün adı da sayfanın kendi kimliğidir (ör. n11.com/urun/casio-a700w-1adf-...)
             val yol = try { java.net.URI(url).path ?: "" } catch (e: Exception) { "" }
             reading.title + " " + (titleGroup(html) ?: "") + " " + reading.mpns.joinToString(" ") + " " + ozellik + " " +
-                java.net.URLDecoder.decode(yol, "UTF-8").replace('/', ' ')
+                (try { java.net.URLDecoder.decode(yol, "UTF-8") } catch (e: Exception) { yol }).replace('/', ' ')
         }
         text = Metin.buyuk(text).replace("İ", "I").replace("ı", "I")
         val found = codeRegex(modelCode).bulur(text)
