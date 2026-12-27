@@ -63,7 +63,7 @@
   },
   "T151.422.11.351.00": {
    "pages": [],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "T1514221135100": {
    "pages": [],
@@ -361,7 +361,7 @@
     },
     {
      "baslik": "Philips 55Oled810 55\" 127 Ekran Uydu Alıcılı 4K Ultra Hd Google Smart Oled Tv",
-     "fiyat": 115800.0,
+     "fiyat": 115200.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1826786851",
      "magaza": "Pttavm",
@@ -388,7 +388,7 @@
     },
     {
      "baslik": "Philips 55Oled810 4K Ultra Hd 55\" 127 Ekran Uydu Alıcılı Google Smart Oled Tv",
-     "fiyat": 149312.47,
+     "fiyat": 148538.83,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1077509133&vd=11281&pg=1894813912",
      "magaza": "Pttavm",
@@ -405,7 +405,7 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
     }
    ],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -430,6 +430,7 @@
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1897703464": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1904597108": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY",
+    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1915937066": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=13275&pg=1885306084": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
     "https://www.akakce.com/r/?pr=1302319509&vd=2146&pg=1868990528": "",
@@ -508,7 +509,7 @@
     },
     {
      "baslik": "LOGITECH 910-007562, MX MASTER 4, Siyah, Bluetooth, 8000dpi, Lazer, 8 Tuşlu, USB-C den şarj edilebilir, Mouse",
-     "fiyat": 6435.0,
+     "fiyat": 6438.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=581&pg=1857373925",
      "magaza": "Bizdehesapli",
@@ -535,12 +536,30 @@
     },
     {
      "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
+     "fiyat": 6575.3,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1805293616",
+     "magaza": "Hepsiburada",
+     "satici": "muyubi",
+     "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
+    },
+    {
+     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
      "fiyat": 6579.06,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1889733190",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1848085380",
      "magaza": "Hepsiburada",
-     "satici": "TNG",
+     "satici": "Nefes Bilgisayar",
      "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
+    },
+    {
+     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
+     "fiyat": 6579.06,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1915937066",
+     "magaza": "Hepsiburada",
+     "satici": "Gürsoy Bilgisayar",
+     "url": ""
     },
     {
      "baslik": "Logitech Mx Master 4 Siyah Bluetooth 910-007562 Lazer Kablosuz Mouse",
@@ -550,15 +569,6 @@
      "magaza": "Gamemar.com",
      "satici": "",
      "url": "https://www.gamemar.com/logitech-mx-master-4-siyah-bluetooth-910-007562-lazer-kablosuz-mouse-pmu21245"
-    },
-    {
-     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
-     "fiyat": 6616.66,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1904597108",
-     "magaza": "Hepsiburada",
-     "satici": "exbilisim",
-     "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
     },
     {
      "baslik": "Logitech MX Master 4 Grafit Kablosu Mouse",
@@ -577,18 +587,9 @@
      "magaza": "Birdepo",
      "satici": "",
      "url": ""
-    },
-    {
-     "baslik": "Logitech 910-007562 MX Master 4 Kablosuz Mouse",
-     "fiyat": 6822.9,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=2146&pg=1868990528",
-     "magaza": "uzmanlarpc.com",
-     "satici": "",
-     "url": ""
     }
    ],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -668,15 +669,6 @@
      "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=22856"
     },
     {
-     "baslik": "Casio Unisex Retro Kol Saati A700W-1ADF",
-     "fiyat": 2661.12,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=13275&pg=1899891830",
-     "magaza": "idefix",
-     "satici": "Click Shop",
-     "url": "https://www.idefix.com/casio-unisex-retro-kol-saati-a700w-1adf-p-1441550?vendorId=13796"
-    },
-    {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
      "fiyat": 2688.0,
      "kaynak": "akakçe",
@@ -740,7 +732,7 @@
      "url": ""
     }
    ],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -1060,13 +1052,13 @@
    },
    "ilanlar": [
     {
-     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
+     "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
-     "magaza": "Hepsiburada",
-     "satici": "Günkut Saat",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
+     "magaza": "n11",
+     "satici": "gunkutsaat",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
     },
     {
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
@@ -1078,13 +1070,13 @@
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
     },
     {
-     "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
+     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
-     "magaza": "n11",
-     "satici": "gunkutsaat",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
+     "magaza": "Hepsiburada",
+     "satici": "Günkut Saat",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
     },
     {
      "baslik": "MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati",
@@ -1096,7 +1088,7 @@
      "url": "https://www.boyner.com.tr/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-p-15794332"
     }
    ],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -1128,7 +1120,7 @@
     },
     {
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
-     "fiyat": 9690.0,
+     "fiyat": 9800.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882",
      "magaza": "Trendyol",
@@ -1173,7 +1165,7 @@
     },
     {
      "baslik": "Bosch Ergomaster El Blender Seti 1600 W Mutfak Robotlu Çift Çırpıcılı MSM6M974 - Gümüş",
-     "fiyat": 22691.1,
+     "fiyat": 20421.99,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1835182532",
      "magaza": "Hepsiburada",
@@ -1181,7 +1173,7 @@
      "url": "https://www.hepsiburada.com/bosch-ergomaster-el-blender-seti-1600-w-mutfak-robotlu-cift-cirpicili-msm6m974-p-HBCV0000QP018A"
     }
    ],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -1353,7 +1345,7 @@
   "T151.422.11.351.00": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2026-12-26T09:47+03:00"
+   "ts": "2026-12-27T10:46+03:00"
   },
   "T1514221135100": {
    "cozulen": {},
@@ -1927,7 +1919,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2026-12-27T04:39+03:00",
+ "last_check": "2026-12-27T10:47+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -12293,11 +12285,11 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2026-12-27T04:39:12+03:00",
+  "son_hatasiz_tur": "2026-12-27T10:47:00+03:00",
   "son_komut": "check",
-  "son_tur": "2026-12-27T04:39:12+03:00",
+  "son_tur": "2026-12-27T10:47:00+03:00",
   "son_tur_hatalari": [],
-  "sure_sn": 2
+  "sure_sn": 51
  },
  "search_usage": {
   "count": 0,
@@ -12470,6 +12462,12 @@
    "magaza": "Hepsiburada",
    "satici": "DESİBELA",
    "urun": "CHROME"
+  },
+  "yon|576f14be73": {
+   "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1915937066",
+   "magaza": "Hepsiburada",
+   "satici": "Gürsoy Bilgisayar",
+   "urun": "910-007562"
   },
   "yon|5a43aa9eba": {
    "link": "https%3A%2F%2Fwww.hepsiburada.com%2Fphilips-55oled810-55-127-ekran-uydu-alicili-4k-ultra-hd-google-smart-oled-tv-p-HBCV0000BHGKLR%3Fmagaza%3DTekloji",
