@@ -675,10 +675,10 @@ class MainActivity : Activity() {
         if (g != null || ao != null) {
             val seri = g?.optJSONArray("seri") ?: JSONArray()
             val grafik = FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g?.optDouble("simdi") ?: ao!!.optDouble("son"), ao?.optJSONArray("seri"))
-            // Grafiğin üstünde aralık düğmeleri: Gün (7 gün) · Hafta (8 hafta) · Ay (12 ay) · Yıl
+            // Grafiğin üstünde aralık düğmeleri: Gün (7 gün) · Hafta (8 hafta) · Ay (12 ay)
             val secici = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
             val secenekler = listOf("Gün" to FiyatGrafigi.Aralik.GUN, "Hafta" to FiyatGrafigi.Aralik.HAFTA,
-                "Ay" to FiyatGrafigi.Aralik.AY, "Yıl" to FiyatGrafigi.Aralik.YIL)
+                "Ay" to FiyatGrafigi.Aralik.AY)
             val cipler = ArrayList<TextView>()
             fun boya() = cipler.forEachIndexed { k, t ->
                 val sec = secenekler[k].second == grafik.aralik
@@ -696,48 +696,6 @@ class MainActivity : Activity() {
             boya()
             ayrinti.ekle(secici, 12)
             ayrinti.addView(grafik, LinearLayout.LayoutParams(MATCH_PARENT, dp(200)).apply { topMargin = dp(8) })
-            if (ao != null) ayrinti.ekle(etiket("", 11f, MUTED).apply {
-                text = android.text.Html.fromHtml("<font color='#FF8A1F'>●</font> bu uygulamanın takibi &nbsp;&nbsp; " +
-                    "<font color='#6FA8DC'>●</font> eklenmeden önce (akakçe)", android.text.Html.FROM_HTML_MODE_LEGACY)
-            }, 4)
-            if (ao != null) {
-                // Eklenmeden önceki dönemin yorumu
-                val ob = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-                ob.addView(etiket("EKLENMEDEN ÖNCE (AKAKÇE)", 11f, MUTED, true))
-                val bas = ao.optDouble("bas"); val son = ao.optDouble("son")
-                ob.addView(etiket("${gunYil(ao.optString("bas_t"))}: ${para(bas)}  →  eklenmeden önce (${gunYil(ao.optString("son_t"))}): ${para(son)}", 13f, TEXT))
-                ob.addView(degisimEtiketi(bas, son, "dönem başına göre", 13f))
-                ob.addView(etiket("En düşük ${para(ao.optDouble("en_dusuk"))} (${gunYil(ao.optString("en_dusuk_t"))}), " +
-                    "en yüksek ${para(ao.optDouble("en_yuksek"))} (${gunYil(ao.optString("en_yuksek_t"))}).", 12f))
-                val simdiF = enDusuk0 ?: g?.optDouble("simdi")
-                if (simdiF != null && !simdiF.isNaN()) {
-                    val enAz = ao.optDouble("en_dusuk")
-                    ob.addView(etiket(when {
-                        simdiF <= enAz -> "Şimdiki fiyat bu dönemin en düşüğünden de düşük."
-                        else -> "Şimdiki fiyat bu dönemin en düşüğünün %${String.format(Locale("tr"), "%.1f", (simdiF - enAz) / enAz * 100)} üzerinde."
-                    }, 12f))
-                }
-                ob.addView(etiket("akakçe'nin tüm satıcılardaki en düşük fiyatıdır" +
-                    (if (ao.optBoolean("numarali")) ", numara ayrımı yoktur" else "") + "; uyarılarda kullanılmaz.", 11f, MUTED))
-                ayrinti.ekle(ob, 8)
-            }
-            if (g != null) {
-            val simdi = enDusuk0 ?: g.optDouble("simdi")
-            val bilgi = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-            bilgi.addView(etiket("EN DÜŞÜK FİYATIN SEYRİ", 11f, MUTED, true))
-            bilgi.addView(etiket("Eklendiğinde (${gun(g.optString("ilk_ts"))}): ${para(g.optDouble("ilk"))}", 13f, TEXT))
-            bilgi.addView(etiket("Şimdi: ${para(simdi)}", 13f, TEXT, true))
-            bilgi.addView(degisimEtiketi(g.optDouble("ilk"), simdi, "eklendiğine göre", 13f))
-            val n = seri.length()
-            if (n >= 2) {
-                val a2 = seri.getJSONArray(n - 2); val b2 = seri.getJSONArray(n - 1)
-                bilgi.addView(etiket("Son değişim ${gun(b2.getString(0))}: ${para(a2.getDouble(1))} → ${para(b2.getDouble(1))}", 12f))
-                bilgi.addView(etiket("Takip boyunca en düşük fiyat ${n - 1} kez değişti; en az ${para(g.optDouble("en_dusuk"))}, en çok ${para(g.optDouble("en_yuksek"))}.", 12f))
-            } else {
-                bilgi.addView(etiket("Eklendiğinden beri en düşük fiyat hiç değişmedi.", 12f))
-            }
-            ayrinti.ekle(bilgi, 8)
-            }
         }
         val mg = u.optJSONArray("magazalar")
         if (mg == null || mg.length() == 0) {

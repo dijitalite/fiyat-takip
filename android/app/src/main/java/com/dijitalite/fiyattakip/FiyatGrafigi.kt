@@ -57,7 +57,7 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
     fun uygunAralik(): Aralik {
         val ilk = listOfNotNull(zaman.firstOrNull(), oZaman.firstOrNull()).minOrNull() ?: return Aralik.GUN
         val gun = (System.currentTimeMillis() - ilk) / 86_400_000.0
-        return when { gun <= 7 -> Aralik.GUN; gun <= 56 -> Aralik.HAFTA; gun <= 365 -> Aralik.AY; else -> Aralik.YIL }
+        return when { gun <= 7 -> Aralik.GUN; gun <= 56 -> Aralik.HAFTA; else -> Aralik.AY }
     }
 
     private val cizgi = Paint(Paint.ANTI_ALIAS_FLAG).apply {
@@ -123,7 +123,7 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
                 while (c.get(Calendar.DAY_OF_WEEK) != Calendar.MONDAY) c.add(Calendar.DAY_OF_MONTH, -1)
                 c.add(Calendar.WEEK_OF_YEAR, -7)
                 val bas = c.timeInMillis
-                val f = SimpleDateFormat("d MMM", tr)
+                val f = SimpleDateFormat("d-M", tr)   // 9-11, 16-11: ay adı yazılmaz, sığar
                 repeat(8) { cizgiler.add(c.timeInMillis to f.format(Date(c.timeInMillis))); c.add(Calendar.WEEK_OF_YEAR, 1) }
                 return bas to cizgiler
             }
