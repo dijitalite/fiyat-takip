@@ -696,6 +696,10 @@ class MainActivity : Activity() {
             boya()
             ayrinti.ekle(secici, 12)
             ayrinti.addView(grafik, LinearLayout.LayoutParams(MATCH_PARENT, dp(200)).apply { topMargin = dp(8) })
+            if (ao != null) ayrinti.ekle(etiket("", 11f, MUTED).apply {
+                text = android.text.Html.fromHtml("<font color='#FF8A1F'>●</font> bu uygulamanın takibi &nbsp;&nbsp; " +
+                    "<font color='#6FA8DC'>●</font> eklenmeden önce (akakçe)", android.text.Html.FROM_HTML_MODE_LEGACY)
+            }, 4)
         }
         val mg = u.optJSONArray("magazalar")
         if (mg == null || mg.length() == 0) {

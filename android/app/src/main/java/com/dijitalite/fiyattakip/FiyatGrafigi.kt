@@ -16,11 +16,11 @@ import java.util.Locale
 
 /**
  * En düşük fiyatın zaman içindeki değişimi.
- * Aralık: GUN (son 7 gün, her gün bir dikey çizgi: Pzt, Sal…), HAFTA (son 8 hafta), AY (son 12 ay), YIL (tüm yıllar).
+ * Aralık: GUN (7 gün), HAFTA (8 hafta), AY (12 ay). Parmakla sağa sürükleyince geçmişe, sola sürükleyince bugüne doğru kayar.
  * Sağda fiyat ölçeği, altta tarihler, hedef fiyat kesikli yeşil çizgi. Parmakla dokunup kaydırınca o anki tarih ve fiyat yazılır.
  */
 class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, simdi: Double, onceki: JSONArray? = null) : View(ctx) {
-    enum class Aralik { GUN, HAFTA, AY, YIL }
+    enum class Aralik { GUN, HAFTA, AY }
 
     private val zaman = ArrayList<Long>()
     private val fiyat = ArrayList<Double>()
@@ -31,7 +31,10 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
     private val tr = Locale("tr")
 
     var aralik: Aralik = Aralik.GUN
-        set(v) { field = v; imlecX = null; invalidate() }
+        set(v) { field = v; imlecX = null; kaydir = 0; invalidate() }
+
+    /** Kaç birim geriye kaydırıldı (Gün: gün, Hafta: hafta, Ay: ay). 0 = bugüne kadar olan son pencere. */
+    private var kaydir = 0
 
     init {
         val f = SimpleDateFormat("yyyy-MM-dd'T'HH:mm", Locale.ROOT)
@@ -88,14 +91,47 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
 
     private var imlecX: Float? = null
 
+    // Dokunma: parmağı sağa-sola sürükleyince grafik geçmişe/bugüne kayar; parmağı basılı tutunca o anın tarihi ve fiyatı yazılır
+    private val esik = android.view.ViewConfiguration.get(ctx).scaledTouchSlop
+    private var basX = 0f; private var basKaydir = 0; private var surukleme = false
+    private val uzunBasma = Runnable { if (!surukleme) { imlecX = basX; invalidate() } }
+
+    private fun birimSayisi() = when (aralik) { Aralik.GUN -> 7; Aralik.HAFTA -> 8; Aralik.AY -> 12 }
+
+    /** En eski veriye kadar gidilebilecek en çok kaydırma */
+    private fun enCokKaydir(): Int {
+        val ilk = listOfNotNull(zaman.firstOrNull(), oZaman.firstOrNull()).minOrNull() ?: return 0
+        var k = 0
+        while (k < 600 && pencere(System.currentTimeMillis(), k).first > ilk) k++
+        return k
+    }
+
     override fun onTouchEvent(e: MotionEvent): Boolean {
         when (e.actionMasked) {
-            MotionEvent.ACTION_DOWN, MotionEvent.ACTION_MOVE -> {
+            MotionEvent.ACTION_DOWN -> {
                 parent?.requestDisallowInterceptTouchEvent(true)
-                imlecX = e.x; invalidate()
+                basX = e.x; basKaydir = kaydir; surukleme = false
+                postDelayed(uzunBasma, 300)
+            }
+            MotionEvent.ACTION_MOVE -> {
+                if (imlecX != null) { imlecX = e.x; invalidate() }
+                else {
+                    val dx = e.x - basX
+                    if (!surukleme && Math.abs(dx) > esik) { surukleme = true; removeCallbacks(uzunBasma) }
+                    if (surukleme) {
+                        val birimW = (width * 0.8f) / birimSayisi()
+                        val yeni = (basKaydir + Math.round(dx / birimW)).coerceIn(0, enCokKaydir())
+                        if (yeni != kaydir) { kaydir = yeni; invalidate() }
+                    }
+                }
             }
             MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
+                removeCallbacks(uzunBasma)
                 parent?.requestDisallowInterceptTouchEvent(false)
+                if (!surukleme && imlecX == null && e.actionMasked == MotionEvent.ACTION_UP) {
+                    // Kısa dokunuş: o noktanın değeri bir an görünsün
+                    imlecX = e.x; invalidate(); postDelayed({ imlecX = null; invalidate() }, 1500); return true
+                }
                 imlecX = null; invalidate()
             }
         }
@@ -106,29 +142,29 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
         timeInMillis = t; set(Calendar.HOUR_OF_DAY, 0); set(Calendar.MINUTE, 0); set(Calendar.SECOND, 0); set(Calendar.MILLISECOND, 0)
     }
 
-    /** Görünen aralığın başı ve dikey çizgilerin (zaman, etiket) listesi */
-    private fun pencere(simdi: Long): Pair<Long, List<Pair<Long, String>>> {
+    /** k birim geriye kaydırılmış pencerenin başı, doğal sonu ve dikey çizgileri (zaman, etiket) */
+    private fun pencere(simdi: Long, k: Int = kaydir): Triple<Long, Long, List<Pair<Long, String>>> {
         val cizgiler = ArrayList<Pair<Long, String>>()
-        return when (aralik) {
+        when (aralik) {
             Aralik.GUN -> {
-                val c = gunBasi(simdi); c.add(Calendar.DAY_OF_MONTH, -6)
+                val c = gunBasi(simdi); c.add(Calendar.DAY_OF_MONTH, -k - 6)
                 val bas = c.timeInMillis
-                val f = SimpleDateFormat("EEE", tr)
-                repeat(7) { cizgiler.add(c.timeInMillis to f.format(Date(c.timeInMillis)).take(3)); c.add(Calendar.DAY_OF_MONTH, 1) }
-                return bas to cizgiler
+                val f = SimpleDateFormat("EEE", tr); val f2 = SimpleDateFormat("d-M", tr)
+                repeat(7) { cizgiler.add(c.timeInMillis to (if (k == 0) f.format(Date(c.timeInMillis)).take(3) else f2.format(Date(c.timeInMillis)))); c.add(Calendar.DAY_OF_MONTH, 1) }
+                return Triple(bas, c.timeInMillis, cizgiler)
             }
             Aralik.HAFTA -> {
                 val c = gunBasi(simdi)
                 c.firstDayOfWeek = Calendar.MONDAY
                 while (c.get(Calendar.DAY_OF_WEEK) != Calendar.MONDAY) c.add(Calendar.DAY_OF_MONTH, -1)
-                c.add(Calendar.WEEK_OF_YEAR, -7)
+                c.add(Calendar.WEEK_OF_YEAR, -7 - k)
                 val bas = c.timeInMillis
                 val f = SimpleDateFormat("d-M", tr)   // 9-11, 16-11: ay adı yazılmaz, sığar
                 repeat(8) { cizgiler.add(c.timeInMillis to f.format(Date(c.timeInMillis))); c.add(Calendar.WEEK_OF_YEAR, 1) }
-                return bas to cizgiler
+                return Triple(bas, c.timeInMillis, cizgiler)
             }
             Aralik.AY -> {
-                val c = gunBasi(simdi); c.set(Calendar.DAY_OF_MONTH, 1); c.add(Calendar.MONTH, -11)
+                val c = gunBasi(simdi); c.set(Calendar.DAY_OF_MONTH, 1); c.add(Calendar.MONTH, -11 - k)
                 val bas = c.timeInMillis
                 val f = SimpleDateFormat("MMM", tr)
                 repeat(12) {
@@ -136,15 +172,7 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
                     cizgiler.add(c.timeInMillis to (if (c.get(Calendar.MONTH) == 0) c.get(Calendar.YEAR).toString() else ad))
                     c.add(Calendar.MONTH, 1)
                 }
-                return bas to cizgiler
-            }
-            Aralik.YIL -> {
-                val ilkYil = Calendar.getInstance(tr).apply { timeInMillis = listOfNotNull(zaman.firstOrNull(), oZaman.firstOrNull()).minOrNull() ?: simdi }.get(Calendar.YEAR)
-                val buYil = Calendar.getInstance(tr).apply { timeInMillis = simdi }.get(Calendar.YEAR)
-                val c = gunBasi(simdi); c.set(Calendar.DAY_OF_YEAR, 1); c.set(Calendar.YEAR, minOf(ilkYil, buYil - 1))
-                val bas = c.timeInMillis
-                while (c.timeInMillis <= simdi) { cizgiler.add(c.timeInMillis to c.get(Calendar.YEAR).toString()); c.add(Calendar.YEAR, 1) }
-                return bas to cizgiler
+                return Triple(bas, c.timeInMillis, cizgiler)
             }
         }
     }
@@ -175,8 +203,8 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
             c.drawText("Henüz yeterli fiyat geçmişi yok", 12 * d, h / 2, yazi); return
         }
         val simdi = System.currentTimeMillis()
-        val (bas, cizgiler) = pencere(simdi)
-        val bit = simdi
+        val (bas, dogalSon, cizgiler) = pencere(simdi)
+        val bit = if (kaydir == 0) simdi else minOf(dogalSon, simdi)
 
         // Pencerede görünen noktalar (pencere başındaki fiyat dahil)
         val tx = ArrayList<Long>(); val ty = ArrayList<Double>()
@@ -248,6 +276,11 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
         c.drawText(ozet, sol, pad + 6 * d, yazi)
         }
 
+        // Kaydırılabilecek yön işaretleri: solda daha eski veri, sağda bugüne doğru
+        val ok = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#FF8A1F"); textSize = 18 * d; isFakeBoldText = true }
+        if (kaydir < enCokKaydir()) c.drawText("‹", sol + 2 * d, (ust + alt) / 2 + 6 * d, ok)
+        if (kaydir > 0) c.drawText("›", sag - 10 * d, (ust + alt) / 2 + 6 * d, ok)
+
         // Dokunulan yer: tarih ve fiyat
         imlecX?.let { ix0 ->
             val ix = ix0.coerceIn(sol, sag)
@@ -257,7 +290,7 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
             val v = bizim ?: akakce ?: return@let
             c.drawLine(ix, ust, ix, alt, imlecP)
             c.drawCircle(ix, y(v), 4 * d, if (akakce != null) onceNokta else nokta)
-            val ytarih = SimpleDateFormat(if (akakce != null || aralik == Aralik.YIL || aralik == Aralik.AY) "d MMM yyyy" else "d MMM EEE HH:mm", tr).format(Date(t))
+            val ytarih = SimpleDateFormat(if (akakce != null || aralik == Aralik.AY) "d MMM yyyy" else "d MMM EEE HH:mm", tr).format(Date(t))
             val metin = "$ytarih  ·  ${tl(v)}" + (if (akakce != null) "  (akakçe)" else "")
             val bw = yaziAcik.measureText(metin) + 12 * d
             val bx = (ix - bw / 2).coerceIn(2 * d, w - bw - 2 * d)
