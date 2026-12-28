@@ -671,9 +671,10 @@ class MainActivity : Activity() {
         val g = u.optJSONObject("gecmis")
         val hedef = if (u.isNull("hedef")) null else u.optDouble("hedef")
         ayrinti.ekle(etiket((p.optString("model_kodu").let { k -> if (k.startsWith("~")) "Kodsuz ürün · başlıkta aranan: ${k.drop(1).lowercase(Locale("tr"))}" else "Model $k" }) + (if (hedef != null) "   ·   Hedef ${para(hedef)}" else ""), 12f), 8)
-        if (g != null) {
-            val seri = g.optJSONArray("seri") ?: JSONArray()
-            val grafik = FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g.optDouble("simdi"))
+        val ao = u.optJSONObject("akakce_once")
+        if (g != null || ao != null) {
+            val seri = g?.optJSONArray("seri") ?: JSONArray()
+            val grafik = FiyatGrafigi(this, seri, hedef, enDusuk0 ?: g?.optDouble("simdi") ?: ao!!.optDouble("son"), ao?.optJSONArray("seri"))
             // Grafiğin üstünde aralık düğmeleri: Gün (7 gün) · Hafta (8 hafta) · Ay (12 ay) · Yıl
             val secici = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
             val secenekler = listOf("Gün" to FiyatGrafigi.Aralik.GUN, "Hafta" to FiyatGrafigi.Aralik.HAFTA,
@@ -695,6 +696,32 @@ class MainActivity : Activity() {
             boya()
             ayrinti.ekle(secici, 12)
             ayrinti.addView(grafik, LinearLayout.LayoutParams(MATCH_PARENT, dp(200)).apply { topMargin = dp(8) })
+            if (ao != null) ayrinti.ekle(etiket("", 11f, MUTED).apply {
+                text = android.text.Html.fromHtml("<font color='#FF8A1F'>●</font> bu uygulamanın takibi &nbsp;&nbsp; " +
+                    "<font color='#6FA8DC'>●</font> eklenmeden önce (akakçe)", android.text.Html.FROM_HTML_MODE_LEGACY)
+            }, 4)
+            if (ao != null) {
+                // Eklenmeden önceki dönemin yorumu
+                val ob = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+                ob.addView(etiket("EKLENMEDEN ÖNCE (AKAKÇE)", 11f, MUTED, true))
+                val bas = ao.optDouble("bas"); val son = ao.optDouble("son")
+                ob.addView(etiket("${gunYil(ao.optString("bas_t"))}: ${para(bas)}  →  eklenmeden önce (${gunYil(ao.optString("son_t"))}): ${para(son)}", 13f, TEXT))
+                ob.addView(degisimEtiketi(bas, son, "dönem başına göre", 13f))
+                ob.addView(etiket("En düşük ${para(ao.optDouble("en_dusuk"))} (${gunYil(ao.optString("en_dusuk_t"))}), " +
+                    "en yüksek ${para(ao.optDouble("en_yuksek"))} (${gunYil(ao.optString("en_yuksek_t"))}).", 12f))
+                val simdiF = enDusuk0 ?: g?.optDouble("simdi")
+                if (simdiF != null && !simdiF.isNaN()) {
+                    val enAz = ao.optDouble("en_dusuk")
+                    ob.addView(etiket(when {
+                        simdiF <= enAz -> "Şimdiki fiyat bu dönemin en düşüğünden de düşük."
+                        else -> "Şimdiki fiyat bu dönemin en düşüğünün %${String.format(Locale("tr"), "%.1f", (simdiF - enAz) / enAz * 100)} üzerinde."
+                    }, 12f))
+                }
+                ob.addView(etiket("akakçe'nin tüm satıcılardaki en düşük fiyatıdır" +
+                    (if (ao.optBoolean("numarali")) ", numara ayrımı yoktur" else "") + "; uyarılarda kullanılmaz.", 11f, MUTED))
+                ayrinti.ekle(ob, 8)
+            }
+            if (g != null) {
             val simdi = enDusuk0 ?: g.optDouble("simdi")
             val bilgi = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
             bilgi.addView(etiket("EN DÜŞÜK FİYATIN SEYRİ", 11f, MUTED, true))
@@ -710,6 +737,7 @@ class MainActivity : Activity() {
                 bilgi.addView(etiket("Eklendiğinden beri en düşük fiyat hiç değişmedi.", 12f))
             }
             ayrinti.ekle(bilgi, 8)
+            }
         }
         val mg = u.optJSONArray("magazalar")
         if (mg == null || mg.length() == 0) {
@@ -957,6 +985,8 @@ class MainActivity : Activity() {
         val metin = if (kisa) "$ok $tl · $neye" else "$ok $tl ($yz) · $neye ${para(once)}"
         return etiket(metin, boy, if (fark < 0) YESIL else KIRMIZI, true)
     }
+
+    private fun gunYil(ts: String): String = gun(ts).let { if (it.isEmpty() || ts.length < 4) it else it + " " + ts.take(4) }
 
     private fun gun(ts: String): String = try {
         val ay = arrayOf("Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara")

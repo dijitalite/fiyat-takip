@@ -165,6 +165,38 @@ object Akakce {
 
     fun storeUrl(link: String, g: Getir): String? = resolve(link, g)?.let { Fiyat.cleanUrl(it) }
 
+    // ------------------------------------------------------------------ akakçe fiyat geçmişi
+    // Sayfadaki <b id="priceTitle" data-u="https://akakce-g.akamaized.net/<no>:<fiyat>:<..>"> adresine ":s" eklenince
+    // window._PRGJ='...' biçiminde sıkıştırılmış, gün gün en düşük fiyat listesi gelir (son değer bugün, kuruş cinsinden).
+    private val GRAFIK_U = rx("data-u=\"(https://akakce-g\\.[^\"]+)\"")
+    private val PRGJ = rx("_PRGJ\\s*=\\s*['\"]([^'\"]*)['\"]")
+
+    /** akakçe'nin kendi çözme kuralı: "nK" = fiyat K gün daha sürdü, "vK" = K+1 gün veri yok, "." = bir gün daha aynı fiyat. */
+    fun grafikCoz(veri: String, bugun: java.time.LocalDate): List<Pair<String, Double>> {
+        var d = Regex("n(\\d+)?").replace(veri) { ".".repeat(it.groupValues[1].toIntOrNull() ?: 0) }
+        d = Regex("v(\\d+)?").replace(d) { ",".repeat((it.groupValues[1].toIntOrNull() ?: 0) + 1) }
+        d = d.replace("#", "")
+        val tum = d.split(",").joinToString(",") { p -> val fiyat = p.replace(".", ""); p.replace(".", ",$fiyat").trim() }
+            .split(",").reversed()
+        val out = ArrayList<Pair<String, Double>>()
+        tum.forEachIndexed { i, v ->
+            val k = v.trim().toLongOrNull() ?: return@forEachIndexed
+            if (k > 0) out.add(bugun.minusDays(i.toLong()).toString() to k / 100.0)
+        }
+        return out.reversed()   // eskiden yeniye
+    }
+
+    /** Bir akakçe ürün sayfasının fiyat geçmişi (eskiden yeniye [tarih, fiyat]); bulunamazsa null. */
+    fun fiyatGecmisi(sayfa: String, g: Getir): List<Pair<String, Double>>? {
+        val y = g.al(sayfa)
+        if (y.durum != 200) return null
+        val u = GRAFIK_U.ara(y.govde)?.group(1)?.let { Metin.unescape(it) } ?: return null
+        val s = g.al("$u:s")
+        if (s.durum != 200) return null
+        val veri = PRGJ.ara(s.govde)?.group(1) ?: return null
+        return grafikCoz(veri, Metin.simdi().toLocalDate()).takeIf { it.size >= 2 }
+    }
+
     /** akakçe ürün sayfalarındaki bu ürüne ait (aksesuar/varyant/bayat olmayan) ilanlar. */
     fun akakceOffers(code: String, product: Map<String, Any?>, g: Getir, pages: List<String>): List<Obj> {
         val out = ArrayList<Obj>()

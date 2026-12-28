@@ -818,8 +818,24 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                     known.add(url)
                 }
                 info[code] = obj("ts" to now(), "ilanlar" to rows, "cozulen" to resolved)
+                akakceGecmisiAl(code, pages, g)
             } catch (e: Exception) { hatalar.add("kaynak keşfi $code: ${e.message}") }
         }
+    }
+
+    /** Ürün eklenmeden önceki dönemi göstermek için akakçe'nin fiyat geçmişi: bir kez alınır, alınamazsa günde bir denenir.
+     *  Yalnızca grafikte ve yorumda gösterilir; uyarı ve en düşük fiyat hesabına hiç girmez. */
+    private fun akakceGecmisiAl(code: String, pages: List<String>, g: Getir) {
+        val depo = st.alt("akakce_gecmis")
+        val k = depo.o(code)
+        if (k != null && (k.b("ok") || hoursSince(k.s("ts")) < 24)) return
+        // Kodsuz üründe yalnızca kullanıcının verdiği akakçe sayfası kullanılır (adla bulunan sayfa başka ürün olabilir)
+        val elle = products[code]?.let { it["akakce"] != null } ?: false
+        val sayfa = if (kodOf(code).startsWith("~")) pages.firstOrNull()?.takeIf { elle }
+                    else pages.firstOrNull { Akakce.pageIsExact(it, kodOf(code)) }
+        val seri = sayfa?.let { try { Akakce.fiyatGecmisi(it, g) } catch (e: Exception) { null } }
+        depo[code] = if (seri != null) obj("ts" to now(), "ok" to true, "sayfa" to sayfa, "seri" to seri.map { listOf(it.first, it.second) })
+                     else obj("ts" to now(), "ok" to false)
     }
 
     // ------------------------------------------------------------------ telefonun okuyacağı sayfalar
@@ -1064,7 +1080,7 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
         val ls = listings()
         val silinen = ls.entries.filter { (it.value.asObj()?.s("product") ?: "") !in urunler }.map { it.key }
         silinen.forEach { ls.remove(it) }
-        for (ad in listOf("kaynak", "urun_taban", "arama")) st.o(ad)?.let { m -> m.keys.filter { it !in urunler }.forEach { m.remove(it) } }
+        for (ad in listOf("kaynak", "urun_taban", "arama", "akakce_gecmis", "akakce_sayfalar")) st.o(ad)?.let { m -> m.keys.filter { it !in urunler }.forEach { m.remove(it) } }
         st.o("yon_gorevleri")?.let { m -> m.entries.filter { (it.value.asObj()?.s("urun") ?: "") !in urunler }.map { it.key }.forEach { m.remove(it) } }
         if (!gecmisDosyasi.exists()) return
         val satirlar = csvOku(gecmisDosyasi.readText())
@@ -1184,8 +1200,22 @@ class Motor(private val klasor: File, private val getir: Getir? = null, private 
                     "dun" to dun, "degisim_sayisi" to seri.size - 1,
                     "seri" to seri.takeLast(1500).map { listOf(it.first, it.second) })
             }
+            // Eklenmeden önceki dönem: akakçe'nin geçmişi, takibin başladığı günden öncesi
+            val akakceOnce: Obj? = st.o("akakce_gecmis")?.o(p.s("_anahtar"))?.takeIf { it.b("ok") }?.let { a ->
+                val ilkGun = seri.firstOrNull()?.first?.take(10) ?: "9999"
+                val once = (a.l("seri") ?: emptyList()).mapNotNull { r -> val l = r as? List<*> ?: return@mapNotNull null
+                    val t = Fiyat.pyStr(l.getOrNull(0)); val f = (l.getOrNull(1) as? Number)?.toDouble() ?: return@mapNotNull null
+                    if (t < ilkGun) t to f else null }
+                if (once.size < 2) null else {
+                    val lo = once.minBy { it.second }; val hi = once.maxBy { it.second }
+                    obj("seri" to once.map { listOf(it.first, it.second) },
+                        "en_dusuk" to lo.second, "en_dusuk_t" to lo.first, "en_yuksek" to hi.second, "en_yuksek_t" to hi.first,
+                        "bas" to once.first().second, "bas_t" to once.first().first, "son" to once.last().second, "son_t" to once.last().first,
+                        "numarali" to (p["numara"] != null && p.s("numara").isNotEmpty()))
+                }
+            }
             val (durum, uyari) = availability(p, best)
-            out.add(obj(
+            out.add(obj("akakce_once" to akakceOnce,
                 "kod" to p.s("_anahtar"), "ad" to p.s("ad"), "numara" to p["numara"],
                 "hedef" to p.d("hedef_fiyat")?.takeIf { it != 0.0 },
                 "en_dusuk" to best?.price, "en_dusuk_magaza" to (best?.store ?: ""),

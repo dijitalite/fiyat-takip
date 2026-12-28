@@ -19,11 +19,14 @@ import java.util.Locale
  * Aralık: GUN (son 7 gün, her gün bir dikey çizgi: Pzt, Sal…), HAFTA (son 8 hafta), AY (son 12 ay), YIL (tüm yıllar).
  * Sağda fiyat ölçeği, altta tarihler, hedef fiyat kesikli yeşil çizgi. Parmakla dokunup kaydırınca o anki tarih ve fiyat yazılır.
  */
-class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, simdi: Double) : View(ctx) {
+class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, simdi: Double, onceki: JSONArray? = null) : View(ctx) {
     enum class Aralik { GUN, HAFTA, AY, YIL }
 
     private val zaman = ArrayList<Long>()
     private val fiyat = ArrayList<Double>()
+    // Ürün eklenmeden önceki dönem (akakçe'nin gün gün geçmişi): ayrı renkte çizilir
+    private val oZaman = ArrayList<Long>()
+    private val oFiyat = ArrayList<Double>()
     private val d = resources.displayMetrics.density
     private val tr = Locale("tr")
 
@@ -37,13 +40,23 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
             try { zaman.add(f.parse(a.getString(0))!!.time); fiyat.add(a.getDouble(1)) } catch (e: Exception) {}
         }
         if (fiyat.isNotEmpty()) { zaman.add(System.currentTimeMillis()); fiyat.add(simdi) }
+        if (onceki != null) {
+            val g = SimpleDateFormat("yyyy-MM-dd", Locale.ROOT)
+            for (i in 0 until onceki.length()) {
+                val a = onceki.optJSONArray(i) ?: continue
+                try { oZaman.add(g.parse(a.getString(0))!!.time); oFiyat.add(a.getDouble(1)) } catch (e: Exception) {}
+            }
+            // akakçe çizgisi takibin başladığı ana kadar sürer
+            val bitis = zaman.firstOrNull() ?: System.currentTimeMillis()
+            if (oFiyat.isNotEmpty() && oZaman.last() < bitis) { oZaman.add(bitis); oFiyat.add(oFiyat.last()) }
+        }
         aralik = uygunAralik()
     }
 
     /** Takip süresine göre ilk açılışta gösterilecek aralık */
     fun uygunAralik(): Aralik {
-        if (zaman.isEmpty()) return Aralik.GUN
-        val gun = (System.currentTimeMillis() - zaman.first()) / 86_400_000.0
+        val ilk = listOfNotNull(zaman.firstOrNull(), oZaman.firstOrNull()).minOrNull() ?: return Aralik.GUN
+        val gun = (System.currentTimeMillis() - ilk) / 86_400_000.0
         return when { gun <= 7 -> Aralik.GUN; gun <= 56 -> Aralik.HAFTA; gun <= 365 -> Aralik.AY; else -> Aralik.YIL }
     }
 
@@ -53,6 +66,11 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
     }
     private val dolgu = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#26FF8A1F"); style = Paint.Style.FILL }
     private val nokta = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#FF8A1F"); style = Paint.Style.FILL }
+    private val onceCizgi = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = Color.parseColor("#6FA8DC"); strokeWidth = 2f * d; style = Paint.Style.STROKE; strokeJoin = Paint.Join.ROUND
+    }
+    private val onceDolgu = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#1A6FA8DC"); style = Paint.Style.FILL }
+    private val onceNokta = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#6FA8DC"); style = Paint.Style.FILL }
     private val hedefP = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = Color.parseColor("#7CC96B"); strokeWidth = 1.5f * d; style = Paint.Style.STROKE
         pathEffect = DashPathEffect(floatArrayOf(6 * d, 5 * d), 0f)
@@ -121,7 +139,7 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
                 return bas to cizgiler
             }
             Aralik.YIL -> {
-                val ilkYil = Calendar.getInstance(tr).apply { timeInMillis = zaman.firstOrNull() ?: simdi }.get(Calendar.YEAR)
+                val ilkYil = Calendar.getInstance(tr).apply { timeInMillis = listOfNotNull(zaman.firstOrNull(), oZaman.firstOrNull()).minOrNull() ?: simdi }.get(Calendar.YEAR)
                 val buYil = Calendar.getInstance(tr).apply { timeInMillis = simdi }.get(Calendar.YEAR)
                 val c = gunBasi(simdi); c.set(Calendar.DAY_OF_YEAR, 1); c.set(Calendar.YEAR, minOf(ilkYil, buYil - 1))
                 val bas = c.timeInMillis
@@ -138,13 +156,22 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
         return v
     }
 
+    /** t anında akakçe'nin (eklenmeden önceki) fiyatı; takip başladıysa ya da veri yoksa null */
+    private fun onceAn(t: Long): Double? {
+        if (oZaman.isEmpty() || t < oZaman.first() || t > oZaman.last()) return null
+        if (zaman.isNotEmpty() && t >= zaman.first()) return null
+        var v: Double? = null
+        for (i in oZaman.indices) { if (oZaman[i] <= t) v = oFiyat[i] else break }
+        return v
+    }
+
     private fun tl(v: Double) = String.format(tr, "%,.0f TL", v)
     private fun tlKisa(v: Double) = if (v >= 100_000) String.format(tr, "%,.0fB", v / 1000) else String.format(tr, "%,.0f", v)
 
     override fun onDraw(c: Canvas) {
         val w = width.toFloat(); val h = height.toFloat()
         c.drawRoundRect(0f, 0f, w, h, 10 * d, 10 * d, zemin)
-        if (fiyat.size < 2) {
+        if (fiyat.size < 2 && oFiyat.size < 2) {
             c.drawText("Henüz yeterli fiyat geçmişi yok", 12 * d, h / 2, yazi); return
         }
         val simdi = System.currentTimeMillis()
@@ -156,6 +183,10 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
         fiyatAn(bas)?.let { tx.add(bas); ty.add(it) }
         for (i in zaman.indices) if (zaman[i] in (bas + 1)..bit) { tx.add(zaman[i]); ty.add(fiyat[i]) }
         if (tx.isEmpty() || tx.last() < bit) { fiyatAn(bit)?.let { tx.add(bit); ty.add(it) } }
+        // Eklenmeden önceki dönem (akakçe)
+        val ox = ArrayList<Long>(); val oy = ArrayList<Double>()
+        onceAn(bas)?.let { ox.add(bas); oy.add(it) }
+        for (i in oZaman.indices) if (oZaman[i] in (bas + 1)..bit) { ox.add(oZaman[i]); oy.add(oFiyat[i]) }
 
         val pad = 10 * d
         val olcekW = yazi.measureText("000.000") + 8 * d
@@ -174,10 +205,11 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
             }
         }
 
-        if (ty.isEmpty()) {
+        if (ty.isEmpty() && oy.size < 2) {
             c.drawText("Bu aralıkta veri yok", sol + 8 * d, (ust + alt) / 2, yazi); return
         }
-        var lo = ty.min(); var hi = ty.max()
+        val hepsi = ty + (if (oy.size >= 2) oy else emptyList())
+        var lo = hepsi.min(); var hi = hepsi.max()
         hedef?.let { if (it > lo * 0.85 && it < hi * 1.15) { lo = minOf(lo, it); hi = maxOf(hi, it) } }
         val pay = maxOf((hi - lo) * 0.12, hi * 0.01)
         lo -= pay; hi += pay
@@ -192,6 +224,16 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
         }
         hedef?.let { if (it in lo..hi) c.drawLine(sol, y(it), sag, y(it), hedefP) }
 
+        // Eklenmeden önceki dönem: akakçe geçmişi, mavi
+        if (oy.size >= 2) {
+            val oyol = Path(); oyol.moveTo(x(ox[0]), y(oy[0]))
+            for (i in 1 until ox.size) { oyol.lineTo(x(ox[i]), y(oy[i - 1])); oyol.lineTo(x(ox[i]), y(oy[i])) }
+            val oalan = Path(oyol); oalan.lineTo(x(ox.last()), alt); oalan.lineTo(x(ox[0]), alt); oalan.close()
+            c.drawPath(oalan, onceDolgu)
+            c.drawPath(oyol, onceCizgi)
+        }
+        if (ty.isEmpty()) { c.drawText("en düşük ${tl(oy.min())}   ·   en yüksek ${tl(oy.max())}   (akakçe)", sol, pad + 6 * d, yazi) }
+        else {
         // Basamak çizgisi
         val yol = Path(); yol.moveTo(x(tx[0]), y(ty[0]))
         for (i in 1 until tx.size) { yol.lineTo(x(tx[i]), y(ty[i - 1])); yol.lineTo(x(tx[i]), y(ty[i])) }
@@ -204,16 +246,19 @@ class FiyatGrafigi(ctx: Context, seri: JSONArray, private val hedef: Double?, si
         // Üstte: bu aralıktaki en düşük / en yüksek
         val ozet = "en düşük ${tl(ty.min())}   ·   en yüksek ${tl(ty.max())}"
         c.drawText(ozet, sol, pad + 6 * d, yazi)
+        }
 
         // Dokunulan yer: tarih ve fiyat
         imlecX?.let { ix0 ->
             val ix = ix0.coerceIn(sol, sag)
             val t = bas + ((ix - sol) / (sag - sol) * (bit - bas)).toLong()
-            val v = fiyatAn(t) ?: return@let
+            val bizim = fiyatAn(t)
+            val akakce = if (bizim == null) onceAn(t) else null
+            val v = bizim ?: akakce ?: return@let
             c.drawLine(ix, ust, ix, alt, imlecP)
-            c.drawCircle(ix, y(v), 4 * d, nokta)
-            val ytarih = SimpleDateFormat(if (aralik == Aralik.YIL || aralik == Aralik.AY) "d MMM yyyy" else "d MMM EEE HH:mm", tr).format(Date(t))
-            val metin = "$ytarih  ·  ${tl(v)}"
+            c.drawCircle(ix, y(v), 4 * d, if (akakce != null) onceNokta else nokta)
+            val ytarih = SimpleDateFormat(if (akakce != null || aralik == Aralik.YIL || aralik == Aralik.AY) "d MMM yyyy" else "d MMM EEE HH:mm", tr).format(Date(t))
+            val metin = "$ytarih  ·  ${tl(v)}" + (if (akakce != null) "  (akakçe)" else "")
             val bw = yaziAcik.measureText(metin) + 12 * d
             val bx = (ix - bw / 2).coerceIn(2 * d, w - bw - 2 * d)
             c.drawRoundRect(bx, ust - 2 * d, bx + bw, ust + 18 * d, 6 * d, 6 * d, balon)
