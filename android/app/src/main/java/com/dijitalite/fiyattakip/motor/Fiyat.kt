@@ -331,17 +331,51 @@ object Fiyat {
 
     fun isCodeless(code: String) = code.startsWith("~")
 
-    private val CODELESS_STOP = setOf("THE", "A", "AN", "AND", "WITH", "FOR", "KIT", "SET", "SETI", "SETİ", "RAZOR", "JILET",
-        "TIRAS", "TIRAŞ", "MAKINESI", "MAKİNESİ", "DOUBLE", "BLADE", "PIVOTING", "CHROME", "KROM",
-        "BLACK", "SIYAH", "SİYAH", "WHITE", "BEYAZ", "SILVER", "GUMUS", "GÜMÜŞ", "GOLD", "ALTIN",
-        "ERKEK", "KADIN", "UNISEX", "YENI", "YENİ", "ORIJINAL", "ORİJİNAL", "VE", "ILE", "İLE")
-    private val KODSUZ_SOZ = rx("[A-Z0-9ÇĞÖŞÜ]+")
 
+    // Kodsuz ürün: kullanıcının yazdığı adın HER kelimesi ve HER sayısı sayfada geçmeli (yalnızca bağlaçlar ve renkler hariç;
+    // renk ayrıca Ozellik'te eş anlamlılarıyla denetlenir). Ölçü birimleri tek biçime çevrilir: santim/santimetre -> CM.
+    private val KODSUZ_ATLA = setOf("THE", "A", "AN", "AND", "WITH", "FOR", "VE", "ILE", "İLE", "ICIN", "İÇİN", "IÇIN",
+        "BLACK", "SIYAH", "SİYAH", "WHITE", "BEYAZ", "SILVER", "GUMUS", "GÜMÜŞ", "GOLD", "ALTIN")
+    private val BIRIM = mapOf("CM" to "CM", "SANTIM" to "CM", "SANTİM" to "CM", "SANTIMETRE" to "CM", "SANTİMETRE" to "CM",
+        "MM" to "MM", "MILIMETRE" to "MM", "MİLİMETRE" to "MM", "LT" to "LT", "LITRE" to "LT", "LİTRE" to "LT", "L" to "LT",
+        "ML" to "ML", "GR" to "GR", "GRAM" to "GR", "G" to "GR", "KG" to "KG", "KILO" to "KG", "KİLO" to "KG",
+        "INC" to "INC", "İNÇ" to "INC", "INÇ" to "INC", "INCH" to "INC", "W" to "W", "WATT" to "W", "GB" to "GB", "TB" to "TB",
+        "PARCA" to "PARCA", "PARÇA" to "PARCA", "PRC" to "PARCA", "ADET" to "ADET", "KISILIK" to "KISILIK", "KİŞİLİK" to "KISILIK")
+    private val BIRIM_DESEN = mapOf("CM" to "(?:CM|SANT[İI]M(?:ETRE)?)", "MM" to "(?:MM|M[İI]L[İI]METRE)", "LT" to "(?:LT|L[İI]TRE|L)",
+        "ML" to "ML", "GR" to "(?:GR|GRAM|G)", "KG" to "(?:KG|K[İI]LO)", "INC" to "(?:[İI]NÇ|INC|INCH|\"|'')", "W" to "(?:W|WATT)",
+        "GB" to "GB", "TB" to "TB", "PARCA" to "(?:PAR[ÇC]A|PRC|PCS)", "ADET" to "(?:ADET|AD)", "KISILIK" to "K[İI][ŞS][İI]L[İI]K")
+
+    /** Ad kelimelere ayrılır; sayı + birim tek parça olur ("24 cm" -> "24CM"). */
     fun codelessWords(code: String): List<String> {
-        val raw = Metin.buyuk(code.trimStart('~').replace("İ", "I").replace("ı", "I"))
-        val words = KODSUZ_SOZ.hepsi(raw, 0).filter { it.length >= 2 || (it.isNotEmpty() && it.all { c -> c.isDigit() }) }
-        val keep = words.filter { it !in CODELESS_STOP }
-        return (keep.ifEmpty { words }).take(3)
+        val raw = Metin.buyuk(code.trimStart('~')).replace(Regex("(\\d),(\\d)"), "$1.$2")
+        val words = rx("[A-Z0-9ÇĞÖŞÜİ]+(?:\\.\\d+)?").hepsi(raw, 0)
+        val out = ArrayList<String>()
+        var i = 0
+        while (i < words.size) {
+            val w = words[i]
+            val sonraki = words.getOrNull(i + 1)
+            val bitisik = Regex("^(\\d+(?:\\.\\d+)?)([A-ZÇĞÖŞÜİ]+)$").find(w)
+            when {
+                w.first().isDigit() && sonraki != null && BIRIM.containsKey(sonraki) -> { out.add(w + BIRIM[sonraki]); i += 2; continue }
+                bitisik != null && BIRIM.containsKey(bitisik.groupValues[2]) -> out.add(bitisik.groupValues[1] + BIRIM[bitisik.groupValues[2]])
+                w in KODSUZ_ATLA -> {}
+                w.length >= 2 || w.all { it.isDigit() } -> out.add(w)
+            }
+            i++
+        }
+        return out.ifEmpty { words }
+    }
+
+    /** Tek bir kelimenin sayfadaki karşılığı: sayı+birim ("24CM" -> 24 cm / 24cm / 24 santim), sayı tam, kelime ek alabilir (TAVA -> TAVASI). */
+    private fun kodsuzDesen(w: String): String {
+        val ib = { s: String -> s.map { c -> when (c) { 'I', 'İ' -> "[Iİ]"; else -> kacis(c.toString()) } }.joinToString("") }
+        val sb = Regex("^(\\d+(?:\\.\\d+)?)([A-Z]+)$").find(w)
+        if (sb != null && BIRIM_DESEN.containsKey(sb.groupValues[2])) {
+            val sayi = sb.groupValues[1].replace(".", "[.,]")
+            return "(?<![0-9.,])(?:Ø\\s*)?$sayi\\s*${BIRIM_DESEN[sb.groupValues[2]]}(?![A-ZÇĞÖŞÜİ])"
+        }
+        if (w.all { it.isDigit() || it == '.' }) return "(?<![0-9.,])${w.replace(".", "[.,]")}(?![0-9]|[.,]\\d)"
+        return if (w.length >= 3) "(?<![A-Z0-9ÇĞÖŞÜİ])${ib(w)}" else "(?<![A-Z0-9ÇĞÖŞÜİ])${ib(w)}(?![A-Z0-9ÇĞÖŞÜİ])"
     }
 
     private val KOD_PARCA = rx("[A-Z0-9]+")
@@ -352,7 +386,7 @@ object Fiyat {
         rxOnbellek.getOrPut(code) {
             if (isCodeless(code)) {
                 val words = codelessWords(code)
-                rx("\\A" + words.joinToString("") { "(?=[\\s\\S]*(?<![A-Z0-9])${kacis(it)}(?![A-Z0-9]))" })
+                rx("\\A" + words.joinToString("") { "(?=[\\s\\S]*${kodsuzDesen(it)})" })
             } else {
                 val parts = KOD_PARCA.hepsi(Metin.buyuk(code), 0)
                 val sep = "[\\s.\\-_/]*"

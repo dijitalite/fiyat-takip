@@ -9,7 +9,7 @@ object Ozellik {
     data class Miktar(val deger: Double, val tur: String)
 
     private val MIKTAR_RX = Metin.rx(
-        "(?<![\\d.,])(\\d+(?:[.,]\\d+)?)\\s*(kg|kilogram|kilo|gr|gram|g|mg|ml|mililitre|cl|lt|litre|l|adet|kapsül|kapsul|tablet|servis|şase|sase|pcs|caps)(?![a-zçğıöşü])",
+        "(?<![\\d.,])(\\d+(?:[.,]\\d+)?)\\s*(kg|kilogram|kilo|gr|gram|g|mg|ml|mililitre|cl|lt|litre|l|adet|kapsül|kapsul|tablet|servis|şase|sase|pcs|caps|cm|santim|santimetre|mm)(?![a-zçğıöşü])",
         Metin.I)
 
     fun miktarlar(metin: String): List<Miktar> {
@@ -23,6 +23,8 @@ object Ozellik {
                 "mg" -> out.add(Miktar(v / 1000, "g"))
                 "ml", "mililitre" -> out.add(Miktar(v, "ml"))
                 "cl" -> out.add(Miktar(v * 10, "ml"))
+                "cm", "santim", "santimetre" -> out.add(Miktar(v, "cm"))
+                "mm" -> out.add(Miktar(v / 10, "cm"))
                 "lt", "litre", "l" -> out.add(Miktar(v * 1000, "ml"))
                 else -> out.add(Miktar(v, "adet:" + m.group(2).replace("caps", "kapsül").replace("kapsul", "kapsül").replace("sase", "şase")))
             }
@@ -82,6 +84,7 @@ object Ozellik {
         tur == "g" -> "${deger.toInt()} g"
         tur == "ml" && deger >= 1000 -> String.format(java.util.Locale.ROOT, "%.3g lt", deger / 1000).replace(".", ",")
         tur == "ml" -> "${deger.toInt()} ml"
+        tur == "cm" -> (if (deger % 1.0 == 0.0) "${deger.toInt()}" else "$deger".replace(".", ",")) + " cm"
         else -> "${deger.toInt()} ${tur.removePrefix("adet:")}"
     }
 }
