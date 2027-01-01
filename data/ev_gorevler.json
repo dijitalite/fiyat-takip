@@ -2406,6 +2406,12 @@
    "magaza": "idefix"
   },
   {
+   "id": "yon|2697f90b0d",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1923063829",
+   "urun": "910-007562",
+   "magaza": "n11"
+  },
+  {
    "id": "yon|37c6d2ab84",
    "url": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1912541355",
    "urun": "A700W-1ADF",
@@ -2544,6 +2550,12 @@
    "magaza": "epey"
   },
   {
+   "id": "yon|9ad9aa4140",
+   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1922116653",
+   "urun": "910-007562",
+   "magaza": "Hepsiburada"
+  },
+  {
    "id": "yon|9fd23f2c31",
    "url": "https%3A%2F%2Fwww.trendyol.com%2Fbosch%2Fmsm6m974-bosch-uzun-mikser-p-1090218716%3FmerchantId%3D312016%26v%3Dtek-ebat",
    "urun": "MSM6M974",
@@ -2662,18 +2674,6 @@
    "url": "https%3A%2F%2Fwww.n11.com%2Furun%2Fphilips-55oled81012-4k-ultra-hd-55-139-ekran-uydu-alicili-google-smart-oled-tv-114467951%3Fmagaza%3Dlacasedegrup",
    "urun": "55OLED810",
    "magaza": "epey"
-  },
-  {
-   "id": "yon|2697f90b0d",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1923063829",
-   "urun": "910-007562",
-   "magaza": "n11"
-  },
-  {
-   "id": "yon|9ad9aa4140",
-   "url": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1922116653",
-   "urun": "910-007562",
-   "magaza": "Hepsiburada"
   }
  ]
 }
