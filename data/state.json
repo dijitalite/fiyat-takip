@@ -63,7 +63,7 @@
   },
   "T151.422.11.351.00": {
    "pages": [],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "T1514221135100": {
    "pages": [],
@@ -387,7 +387,7 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
     }
    ],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -405,6 +405,7 @@
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1913047159": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1917236797": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1921320348": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1923063829": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1882073937": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=1270503",
     "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1888408361": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257",
     "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1891861660": "https://www.trendyol.com/logitech/mx-master-4-dokunsal-geri-bildirimli-8000-dpi-sessiz-kablosuz-bluetooth-mouse-koyu-gri-910-007562-p-1030384257?merchantId=836939",
@@ -423,6 +424,7 @@
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1915937066": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1920327628": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1921419848": "",
+    "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1922116653": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=13275&pg=1885306084": "",
     "https://www.akakce.com/r/?pr=1302319509&vd=1538&pg=1880220746": "https://www.ucuzbudur.com/logitech-mx-master-4-910-007562-siyah-sarjli-kablosuz-mouse",
     "https://www.akakce.com/r/?pr=1302319509&vd=2146&pg=1868990528": "",
@@ -458,6 +460,24 @@
     },
     {
      "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
+     "fiyat": 6139.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1923063829",
+     "magaza": "n11",
+     "satici": "websiniall",
+     "url": ""
+    },
+    {
+     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli Kablosuz Mouse, Bluetooth, Ultra Hızlı Kaydırma, Çoklu Cihaz Özelliği, 8000 DPI, Optik Sensör, Sessiz, Koyu Gri",
+     "fiyat": 6139.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
+     "magaza": "Amazon Türkiye",
+     "satici": "",
+     "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
+    },
+    {
+     "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
      "fiyat": 6146.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1658533420",
@@ -473,24 +493,6 @@
      "magaza": "n11",
      "satici": "tng",
      "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng"
-    },
-    {
-     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli Kablosuz Mouse, Bluetooth, Ultra Hızlı Kaydırma, Çoklu Cihaz Özelliği, 8000 DPI, Optik Sensör, Sessiz, Koyu Gri",
-     "fiyat": 6146.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=10001&pg=1770257385",
-     "magaza": "Amazon Türkiye",
-     "satici": "",
-     "url": "https://www.amazon.com.tr/dp/B0FHHS787D?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR"
-    },
-    {
-     "baslik": "logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562",
-     "fiyat": 6199.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1920757395",
-     "magaza": "Trendyol",
-     "satici": "mühendis06 cep elektronik",
-     "url": ""
     },
     {
      "baslik": "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)",
@@ -512,7 +514,16 @@
     },
     {
      "baslik": "logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562",
-     "fiyat": 6348.0,
+     "fiyat": 6310.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1904715015",
+     "magaza": "Trendyol",
+     "satici": "Burcu Home Concept",
+     "url": ""
+    },
+    {
+     "baslik": "logitech MX Master 4 Dokunsal Geri Bildirimli 8000 DPI Sessiz Kablosuz Bluetooth Mouse, Koyu Gri 910-007562",
+     "fiyat": 6318.95,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=11707&pg=1914397218",
      "magaza": "Trendyol",
@@ -520,21 +531,12 @@
      "url": ""
     },
     {
-     "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
+     "baslik": "Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse-Grafit - Gri",
      "fiyat": 6399.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1453367025",
-     "magaza": "n11",
-     "satici": "teknosa",
-     "url": ""
-    },
-    {
-     "baslik": "Logitech MX Master 4 Kablosuz Performans Mouse- Grafit",
-     "fiyat": 6399.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=10402&pg=1332999306",
-     "magaza": "Teknosa",
-     "satici": "teknosa",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1921419848",
+     "magaza": "Hepsiburada",
+     "satici": "VATAN BİLGİSAYAR",
      "url": ""
     },
     {
@@ -547,12 +549,12 @@
      "url": ""
     },
     {
-     "baslik": "Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse-Grafit - Gri",
+     "baslik": "Logitech MX Master 4 Kablosuz Performans Mouse- Grafit",
      "fiyat": 6399.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1921419848",
-     "magaza": "Hepsiburada",
-     "satici": "VATAN BİLGİSAYAR",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=10402&pg=1332999306",
+     "magaza": "Teknosa",
+     "satici": "teknosa",
      "url": ""
     },
     {
@@ -574,16 +576,16 @@
      "url": ""
     },
     {
-     "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
-     "fiyat": 6575.3,
+     "baslik": "Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse Siyah 910-007562",
+     "fiyat": 6545.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1805293616",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1922116653",
      "magaza": "Hepsiburada",
-     "satici": "muyubi",
-     "url": "https://www.hepsiburada.com/logitech-mx-master-4-dokunsal-geri-bildirim-ozellikli-8000-dpi-optik-sensorlu-sessiz-kablosuz-bluetooth-mouse-koyu-gri-p-HBCV0000C4QAAY"
+     "satici": "EK_AY bilişim",
+     "url": ""
     }
    ],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -691,15 +693,6 @@
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru"
     },
     {
-     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 2939.25,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=3259&pg=1898779487",
-     "magaza": "Tisaati.com",
-     "satici": "",
-     "url": "https://tisaati.com/erkek-kol-saati/casio-a700w-1adf-erkek-kol-saati"
-    },
-    {
      "baslik": "Casıo A700W-1ADF Unisex Kol Saati",
      "fiyat": 2999.0,
      "kaynak": "akakçe",
@@ -718,7 +711,7 @@
      "url": ""
     }
    ],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -1042,19 +1035,19 @@
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
      "magaza": "n11",
-     "satici": "gunkutsaat",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
+     "satici": "kronossaat",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
     },
     {
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797998601",
      "magaza": "n11",
-     "satici": "kronossaat",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
+     "satici": "gunkutsaat",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
     },
     {
      "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
@@ -1084,7 +1077,7 @@
      "url": ""
     }
    ],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -1136,7 +1129,7 @@
     },
     {
      "baslik": "MSM6M974-BOSCH Uzun Mikser",
-     "fiyat": 13611.29,
+     "fiyat": 13462.37,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1815835735",
      "magaza": "Hepsiburada",
@@ -1144,8 +1137,17 @@
      "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY"
     },
     {
+     "baslik": "Bosch MSM6M974-Bosch 1600 W Uzun Mikser",
+     "fiyat": 13500.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1320811476&vd=10402&pg=1724902912",
+     "magaza": "Teknosa",
+     "satici": "Blacktech",
+     "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020"
+    },
+    {
      "baslik": "Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974 - Inox",
-     "fiyat": 14815.41,
+     "fiyat": 14896.37,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1903138534",
      "magaza": "Hepsiburada",
@@ -1153,7 +1155,7 @@
      "url": ""
     }
    ],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -1325,7 +1327,7 @@
   "T151.422.11.351.00": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2026-12-31T19:43+03:00"
+   "ts": "2027-01-01T21:29+03:00"
   },
   "T1514221135100": {
    "cozulen": {},
@@ -1899,7 +1901,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2027-01-01T13:33+03:00",
+ "last_check": "2027-01-01T21:29+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -12265,11 +12267,11 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2027-01-01T13:33:16+03:00",
+  "son_hatasiz_tur": "2027-01-01T21:29:58+03:00",
   "son_komut": "check",
-  "son_tur": "2027-01-01T13:33:16+03:00",
+  "son_tur": "2027-01-01T21:29:58+03:00",
   "son_tur_hatalari": [],
-  "sure_sn": 2
+  "sure_sn": 35
  },
  "search_usage": {
   "count": 0,
@@ -12406,6 +12408,12 @@
    "magaza": "idefix",
    "satici": "Deppo Market",
    "urun": "CHROME"
+  },
+  "yon|2697f90b0d": {
+   "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1923063829",
+   "magaza": "n11",
+   "satici": "websiniall",
+   "urun": "910-007562"
   },
   "yon|2ebbacf451": {
    "link": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1431528087",
@@ -12622,6 +12630,12 @@
    "magaza": "epey",
    "satici": "95.271,66 TL Ücretsiz Kargo Satıcı: tekloji | Philips 55OLED",
    "urun": "55OLED810"
+  },
+  "yon|9ad9aa4140": {
+   "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1922116653",
+   "magaza": "Hepsiburada",
+   "satici": "EK_AY bilişim",
+   "urun": "910-007562"
   },
   "yon|9bba96bede": {
    "link": "https://www.akakce.com/r/?pr=788900426&vd=11070&pg=1809675062",
