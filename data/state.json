@@ -63,7 +63,7 @@
   },
   "T151.422.11.351.00": {
    "pages": [],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "T1514221135100": {
    "pages": [],
@@ -387,7 +387,7 @@
      "url": "https://www.mediamarkt.com.tr/tr/product/_philips-55oled81012-ss5-55-inc-139-cm-dahili-uydu-alicili-4k-uhd-smart-tv-oled-tv-158279794.html"
     }
    ],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "910-007562": {
    "cozulen": {
@@ -480,19 +480,19 @@
      "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
      "fiyat": 6146.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1658533420",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913",
      "magaza": "n11",
-     "satici": "makerpazar",
-     "url": ""
+     "satici": "tng",
+     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng"
     },
     {
      "baslik": "Logitech MX Master 4 Kablosuz Lazer Mouse grafit",
      "fiyat": 6146.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1886116913",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=11070&pg=1658533420",
      "magaza": "n11",
-     "satici": "tng",
-     "url": "https://www.n11.com/urun/logitech-mx-master-4-kablosuz-lazer-mouse-121245183?renk=grafit&magaza=tng"
+     "satici": "makerpazar",
+     "url": ""
     },
     {
      "baslik": "LOGİTECH MX Master 4 Performans 8000dpi Optik Sensörlü Sessiz Kablosuz Mouse Siyah (910-007562)",
@@ -531,21 +531,21 @@
      "url": ""
     },
     {
-     "baslik": "Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse-Grafit - Gri",
-     "fiyat": 6399.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1921419848",
-     "magaza": "Hepsiburada",
-     "satici": "VATAN BİLGİSAYAR",
-     "url": ""
-    },
-    {
      "baslik": "Logitech MX Master 4 Dokunsal Geri Bildirim Özellikli 8000 DPI Optik Sensörlü Sessiz Kablosuz Bluetooth Mouse, Koyu Gri - Siyah",
      "fiyat": 6399.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1920327628",
      "magaza": "Hepsiburada",
      "satici": "Teknosa",
+     "url": ""
+    },
+    {
+     "baslik": "Logitech Logıtech Mx Master 4 Kablosuz Performans Mouse-Grafit - Gri",
+     "fiyat": 6399.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1302319509&vd=12088&pg=1921419848",
+     "magaza": "Hepsiburada",
+     "satici": "VATAN BİLGİSAYAR",
      "url": ""
     },
     {
@@ -585,7 +585,7 @@
      "url": ""
     }
    ],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "A700W-1ADF": {
    "cozulen": {
@@ -667,15 +667,6 @@
     },
     {
      "baslik": "Casio A700W-1ADF Erkek Kol Saati",
-     "fiyat": 2688.0,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898751412",
-     "magaza": "n11",
-     "satici": "clickshop",
-     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=clickshop"
-    },
-    {
-     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
      "fiyat": 2699.0,
      "kaynak": "akakçe",
      "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1913060908",
@@ -693,6 +684,15 @@
      "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=enguru"
     },
     {
+     "baslik": "Casio A700W-1ADF Erkek Kol Saati",
+     "fiyat": 2867.92,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=541525632&vd=11070&pg=1898848351",
+     "magaza": "n11",
+     "satici": "aalisveris",
+     "url": "https://www.n11.com/urun/casio-a700w-1adf-erkek-kol-saati-2193648?magaza=aalisveris"
+    },
+    {
      "baslik": "Casıo A700W-1ADF Unisex Kol Saati",
      "fiyat": 2999.0,
      "kaynak": "akakçe",
@@ -700,18 +700,9 @@
      "magaza": "Hepsiburada",
      "satici": "Yeni Saat",
      "url": ""
-    },
-    {
-     "baslik": "Casio A700W-1ADF",
-     "fiyat": 3527.1,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=541525632&vd=1645&pg=1886495620",
-     "magaza": "Saatcim.com.tr",
-     "satici": "",
-     "url": ""
     }
    ],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "BULOVA 98K112": {
    "cozulen": {
@@ -1032,13 +1023,13 @@
    },
    "ilanlar": [
     {
-     "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
+     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
-     "magaza": "n11",
-     "satici": "kronossaat",
-     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
+     "magaza": "Hepsiburada",
+     "satici": "Günkut Saat",
+     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
     },
     {
      "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
@@ -1050,13 +1041,13 @@
      "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=gunkutsaat"
     },
     {
-     "baslik": "Mondaine Mondaıne Doppıo Solar  MLE.41910.LBV Erkek Kol Saati",
+     "baslik": "Mondaıne Doppıo Solar Mle.41910.lbv Erkek Kol Saati Metalik Gri",
      "fiyat": 23550.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1637705645&vd=12088&pg=1699448108",
-     "magaza": "Hepsiburada",
-     "satici": "Günkut Saat",
-     "url": "https://www.hepsiburada.com/mondaine-mondaine-doppio-solar-mle-41910-lbv-erkek-kol-saati-p-HBCV0000CCSUMG"
+     "link": "https://www.akakce.com/r/?pr=1637705645&vd=11070&pg=1797988176",
+     "magaza": "n11",
+     "satici": "kronossaat",
+     "url": "https://www.n11.com/urun/mondaine-doppio-solar-mle41910lbv-erkek-kol-saati-metalik-gri-118444943?magaza=kronossaat"
     },
     {
      "baslik": "MONDAINE DOPPIO SOLAR  MLE.41910.LBV Erkek Kol Saati",
@@ -1077,7 +1068,7 @@
      "url": ""
     }
    ],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "MSM6M974": {
    "cozulen": {
@@ -1104,19 +1095,19 @@
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
      "fiyat": 9800.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1905226422",
+     "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882",
      "magaza": "Trendyol",
-     "satici": "yılmazev",
-     "url": ""
+     "satici": "HELVACIOGULLARI",
+     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716"
     },
     {
      "baslik": "Bosch MSM6M974-Bosch Uzun Mikser",
      "fiyat": 9800.0,
      "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1886958882",
+     "link": "https://www.akakce.com/r/?pr=1320811476&vd=11707&pg=1905226422",
      "magaza": "Trendyol",
-     "satici": "HELVACIOGULLARI",
-     "url": "https://www.trendyol.com/bosch/msm6m974-bosch-uzun-mikser-p-1090218716"
+     "satici": "yılmazev",
+     "url": ""
     },
     {
      "baslik": "Bosch MSM6M974 El Blenderı Seti Ergomaster 1600 W - Inox",
@@ -1128,15 +1119,6 @@
      "url": "https://www.hepsiburada.com/bosch-msm6m974-el-blenderi-seti-ergomaster-1600-w-p-HBCV0000ED4WDS"
     },
     {
-     "baslik": "MSM6M974-BOSCH Uzun Mikser",
-     "fiyat": 13462.37,
-     "kaynak": "akakçe",
-     "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1815835735",
-     "magaza": "Hepsiburada",
-     "satici": "ARN PAZAR",
-     "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY"
-    },
-    {
      "baslik": "Bosch MSM6M974-Bosch 1600 W Uzun Mikser",
      "fiyat": 13500.0,
      "kaynak": "akakçe",
@@ -1144,6 +1126,15 @@
      "magaza": "Teknosa",
      "satici": "Blacktech",
      "url": "https://www.teknosa.com/bosch-msm6m974-bosch-1600-w-uzun-mikser-p-786709555?shopId=3020"
+    },
+    {
+     "baslik": "MSM6M974-BOSCH Uzun Mikser",
+     "fiyat": 14892.0,
+     "kaynak": "akakçe",
+     "link": "https://www.akakce.com/r/?pr=1320811476&vd=12088&pg=1815835735",
+     "magaza": "Hepsiburada",
+     "satici": "ARN PAZAR",
+     "url": "https://www.hepsiburada.com/msm6m974-bosch-uzun-mikser-p-HBCV0000PEH0NY"
     },
     {
      "baslik": "Bosch Ergomaster Serie 6 El Blender Seti 1600 W Çift Çırpıcı 1,25 L Mutfak Robotu Çelik Bıçak Kademesiz Hız MSM6M974 - Inox",
@@ -1155,7 +1146,7 @@
      "url": ""
     }
    ],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "NF0A8D8XKX71": {
    "cozulen": {
@@ -1327,7 +1318,7 @@
   "T151.422.11.351.00": {
    "cozulen": {},
    "ilanlar": [],
-   "ts": "2027-01-01T21:29+03:00"
+   "ts": "2027-01-02T21:38+03:00"
   },
   "T1514221135100": {
    "cozulen": {},
@@ -1901,7 +1892,7 @@
   "NF0A8D8XKX71|cimri": "2026-12-13T23:05:55+03:00",
   "~FELES TOZSUZ KEDI KUMU|cimri": "2026-12-21T07:32:22+03:00"
  },
- "last_check": "2027-01-02T15:25+03:00",
+ "last_check": "2027-01-02T21:39+03:00",
  "last_discover": {},
  "last_summary": "2026-12-14",
  "listings": {
@@ -12267,11 +12258,11 @@
   "~STERILISA AIR": "http://sterilisa.com.tr/cdn/shop/files/sterilisa-air-ana-gorsel-akredite-rozet.jpg?v=1797318830"
  },
  "saglik": {
-  "son_hatasiz_tur": "2027-01-02T15:25:25+03:00",
+  "son_hatasiz_tur": "2027-01-02T21:39:31+03:00",
   "son_komut": "check",
-  "son_tur": "2027-01-02T15:25:25+03:00",
+  "son_tur": "2027-01-02T21:39:31+03:00",
   "son_tur_hatalari": [],
-  "sure_sn": 2
+  "sure_sn": 35
  },
  "search_usage": {
   "count": 0,
